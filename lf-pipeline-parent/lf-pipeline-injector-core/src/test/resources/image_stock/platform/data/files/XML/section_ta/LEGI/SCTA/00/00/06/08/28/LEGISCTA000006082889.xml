@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Annexes</TITRE_TA>
+<COMMENTAIRE>Le présent chapitre ne comporte pas de dispositions réglementaires.</COMMENTAIRE>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1981-05-15</DATE_DEBUT>
+<DATE_FIN>2010-07-01</DATE_FIN>
+<CID>LEGISCTA000006082889</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113262" debut="1981-05-15" etat="ABROGE" fin="2010-07-01" id="LEGISCTA000006113262" isParent="F" niv="2" ordre="42949" url="/LEGI/SCTA/00/00/06/11/32/LEGISCTA000006113262.xml">Certificats obtenus suivant le régime du 4 octobre 1963 du diplôme d'études comptables supérieures et le régime du 18 juin 1973 du diplôme d'expertise comptable, dispenses accordées pour les épreuves du certificat préparatoire aux études comptables et financières régi par le décret n° 81-536.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000516314" date_publi="1981-05-15" date_renseignee="T" date_signature="1981-05-12" mesure_nominative="F" ministere="" nature="DECRET" nature_ordre="4" nor="" num="81-536" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°81-536 du 12 mai 1981" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000516314">Décret n°81-536 du 12 mai 1981 RELATIF AU DIPLOME D'EXPERTISE COMPTABLE QUI EST DELIVRE AUX CANDIDATS QUI ONT ACCOMPLI UN STAGE ET ONT SUBI AVEC SUCCES LES EPREUVES DE L'EXAMEN FINAL COMPRENANT 3 EPREUVES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°81-536 du 12 mai 1981" debut="1981-05-15" etat_juridique="ABROGE" fin="2010-07-01" id_txt="LEGITEXT000006063533">Décret n°81-536 du 12 mai 1981 relatif au diplôme d'expertise comptable</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021574345" datedebut="2010-07-01" datepublitexte="2010-01-01" datesignatexte="2009-12-30" id="LEGIARTI000021655347" naturetexte="DECRET" nortexte="ESRS0905375D" num="22" numtexte="2009-1789" sens="cible" typelien="ABROGE">Décret n°2009-1789 du 30 décembre 2009 - art. 22</LIEN>
+</LIENS>
+    <NOTA>
+        <CONTENU>
+            <p>Exemple de contenue des notas. Juste après un exemple de liens vers : <a href="/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&amp;idArticle=LEGIARTI000038610163&amp;dateTexte=&amp;categorieLien=cid" title="Code du travail - art. L3121-38 (V)">article L. 3121-38 du code du travail</a>.</p>
+        </CONTENU>
+    </NOTA>
+</SECTION_TA>

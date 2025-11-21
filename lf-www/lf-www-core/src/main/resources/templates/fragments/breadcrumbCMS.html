@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <nav class="breadcrumb" role="navigation" id="filAriane" aria-label="Vous êtes ici : "
+    th:fragment="filArianeCMS (pathCMS)">
+    <ol class="container">
+      <li class="home">
+        <span aria-hidden="true"></span>
+        <a href="/" title="accueil">
+          <span th:text="#{fil_ariane.home}">Accueil</span>
+        </a>
+      </li>
+      <esi:include th:src="${cmsRestContentPath + '/filAriane?pathCMS=' + pathCMS}"/>
+    </ol>
+  </nav>
+</body>
+</html>

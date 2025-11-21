@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>KALITEXT000022796997</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>texte/version/KALI/TEXT/00/00/22/79/69/KALITEXT000022796997.xml</URL>
+<NATURE>Accord</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>KALITEXT000022796997</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR>ASET1050632M</NOR>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">2010-01-27</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2012-09-18</DERNIERE_MODIFICATION>
+<ORIGINE_PUBLI numero_bo="2010-19">BO n°2010-19</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635938" nature="IDCC" numero="1760" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1</VERSION_TXT>
+<NATURE_ORDRE>50</NATURE_ORDRE>
+<TITRE>Epargne salariale       </TITRE>
+<TITREFULL>Accord du 27 janvier 2010 relatif à l'épargne salariale</TITREFULL>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<LIBELLE_EXTENSION>Etendu par arrêté du 8 mars 2011 JORF 16 mars 2011</LIBELLE_EXTENSION>
+<LIBELLE_ELARGISSEMENT/>
+<NUM_VERSION/>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<RENVOI>
+<CONTENU>#RENVOI_KALITEXT000022796997_1/(1)//</CONTENU>
+</RENVOI>
+<DATE_DEBUT>2010-01-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<MCS_TXT/>
+<MCS_APPELLATION/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023714276" datedebut="2999-01-01" datepublitexte="2011-03-16" datesignatexte="2011-03-08" id="JORFTEXT000023714276" naturetexte="ARRETE" nortexte="ETST1106930A" num="" numtexte="" sens="cible" typelien="ETEND">Arrêté du 8 mars 2011, v. init.</LIEN>
+<LIEN cidtexte="KALITEXT000026804576" datedebut="2012-09-18" datepublitexte="2012-12-20" datesignatexte="2012-09-18" id="KALIARTI000026804579" naturetexte="Avenant" nortexte="ASET1251282M" num="" numtexte="1" sens="cible" typelien="CITATION">Epargne salariale - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000026804576" datedebut="2012-09-18" datepublitexte="2012-12-20" datesignatexte="2012-09-18" id="KALIARTI000026804604" naturetexte="Avenant" nortexte="ASET1251282M" num="10" numtexte="1" sens="cible" typelien="CITATION">Epargne salariale - art. 10 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000028900833" datedebut="2014-02-03" datepublitexte="2014-05-05" datesignatexte="2014-02-03" id="KALITEXT000028900833" naturetexte="Adhésion par lettre" nortexte="ASET1450223M" num="" numtexte="" sens="cible" typelien="ADHERE">Adhésion du SYNAPSES à la convention (VNE)</LIEN>
+</LIENS>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p>
+<font color="808080">
+<em>
+<a name="RENVOI_KALITEXT000038201483_1" shape="rect"> </a>(1) <i>A défaut d'accord prévu à l'article L. 2241-5 du code du travail, précisant la périodicité, les thèmes et les modalités de négociation dans cette branche, avenant étendu sous réserve du respect de l'obligation de prendre en compte lors de la négociation sur les salaires, l'objectif d'égalité professionnelle entre les femmes et les hommes ainsi que les mesures permettant de l'atteindre, en application des dispositions des articles L. 2241-8 et L. 2241-17 du code du travail.  </i>
+<br/> (Arrêté du 8 février 2019 - LAG - art. 1)</em>
+</font>
+</p>
+</CONTENU>
+<CONTENU>
+<p>
+<font color="808080">
+<em>
+<a name="RENVOI_KALITEXT000038201483_1" shape="rect"> </a>(2) <i>Léopold GUEYE</i>
+<br/> (Arrêté du 2 février 2020 - LAG - art. 1)</em>
+</font>
+</p>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<FAIT_A>
+<CONTENU>
+<p align="left">
+<br clear="none">Fait à Paris, le 27 janvier 2010.</br>
+</p>
+<p align="right">
+<br clear="none">(Suivent les signatures.)</br>
+</p>
+</CONTENU>
+</FAIT_A>
+<SIGNPATRON>
+<CONTENU>
+<p align="left">
+<br clear="none">La fédération nationale des métiers de la jardinerie,</br>
+</p>
+</CONTENU>
+</SIGNPATRON>
+<SIGNSYNDIC>
+<CONTENU>
+<p align="left">
+<br clear="none">La CGT commerce ;</br>
+<br clear="none">La CFTC CSFV ;</br>
+<br clear="none">La FS CFDT ;</br>
+<br clear="none">La FGTA FO,</br>
+</p>
+</CONTENU>
+</SIGNSYNDIC>
+<ORGADHERE>
+<CONTENU>
+<br clear="none"/>SYNAPSES, par lettre du 3 février 2014 (BO n°2014-8)</CONTENU>
+</ORGADHERE>
+<ORGDENONCE>
+<CONTENU/>
+</ORGDENONCE>
+<SIGNEXT>
+<CONTENU/>
+</SIGNEXT>
+<EXECUTION>
+<CONTENU/>
+</EXECUTION>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>
+

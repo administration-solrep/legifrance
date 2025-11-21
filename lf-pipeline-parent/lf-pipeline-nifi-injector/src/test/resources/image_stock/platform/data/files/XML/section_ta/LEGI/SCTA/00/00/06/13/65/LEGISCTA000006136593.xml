@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>TITRE II : Ressources et police</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2005-04-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136593</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006150590" debut="2005-04-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150590" isParent="T" niv="4" ordre="42949" url="/LEGI/SCTA/00/00/06/15/05/LEGISCTA000006150590.xml">Chapitre Ier : Fréquences radioélectriques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006150591" debut="2006-01-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150591" isParent="F" niv="4" ordre="85898" url="/LEGI/SCTA/00/00/06/15/05/LEGISCTA000006150591.xml">Chapitre II : Numérotation et adressage.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006150630" debut="2005-04-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150630" isParent="T" niv="4" ordre="128847" url="/LEGI/SCTA/00/00/06/15/06/LEGISCTA000006150630.xml">CHAPITRE III : Etablissement de lignes</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006092417" debut="1962-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006092417">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118591" debut="1991-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006118591">LIVRE II : Les communications électroniques</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

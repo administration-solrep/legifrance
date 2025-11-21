@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'consultation-jurisprudence')}">
+<body th:remove="tag">
+  <div class="content">
+    <div id="stickyPage">
+      <div th:replace="~{fragments/actionList::pageActions}"></div>
+    </div>
+    <div class="main-col">
+      <h1
+        th:class="${#strings.length(jorfText.title)<200}?main-title:main-title-light"
+        th:utext="${jorfText.title}">Directive européenne</h1>
+      <div class="frame-block">
+        <h2 class="title" th:text="${jorfText.jorfText}"></h2>
+        <ul>
+          <li th:if="${jorfText.nor!=null}" th:utext="'CELEX : '+${jorfText.nor}">CELEX : [[${jorfText.nor}]]</li>
+        </ul>
+      </div>
+      <div class="frame-block">
+        <dl>
+          <th:block th:if="${jorfText.nor!=null}">
+            <dt>Directive européenne</dt>
+            <dd>
+              <a th:href="${url}"
+                th:with="url = 'http://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:'+${T(org.jsoup.Jsoup).parse(jorfText.nor).text()}"
+                target="_blank"
+                title="Consulter le texte de la directive sur Eurlex (Nouvelle fenêtre)">
+                Consulter le texte de la directive sur Eurlex</a>
+            </dd>
+          </th:block>
+          <th:block th:if="${!#lists.isEmpty(jorfText.dossiersLegislatifs)}">
+            <dt>Dossiers legislatifs</dt>
+            <dd
+              th:replace="~{fragments/listeDossiersLegislatifs :: listeDossierLegi (${jorfText.dossiersLegislatifs}, 'consultation')}">
+            </dd>
+          </th:block>
+        </dl>
+      </div>
+      <div class="frame-block"
+        th:if="${jorfText.resume!=null || !#lists.isEmpty(jorfText.motsClefs) || jorfText.rectificatif!=null || jorfText.observations!=null
+            || !#lists.isEmpty(jorfText.textesTransposition) || !#lists.isEmpty(jorfText.appliques)
+            || !#lists.isEmpty(jorfText.liensAnterieurs)  || !#lists.isEmpty(jorfText.liensPosterieurs)}">
+        <dl>
+          <th:block th:if="${jorfText.resume!=null}">
+            <dt>Résumé</dt>
+            <div th:utext="${jorfText.resume.replace('<p></p>','<br/>')}"></div>
+          </th:block>
+        </dl>
+        <dl>
+          <th:block th:if="${!#lists.isEmpty(jorfText.motsClefs)}">
+            <dt>Mots-clés</dt>
+            <div th:utext="${#strings.listJoin(jorfText.motsClefs, ', ')}"></div>
+          </th:block>
+        </dl>
+        <dl>
+          <th:block th:if="${jorfText.rectificatif!=null}">
+            <dt>Rectificatifs</dt>
+            <div th:utext="${jorfText.rectificatif}"></div>
+          </th:block>
+        </dl>
+        <dl>
+          <th:block th:if="${jorfText.observations!=null}">
+            <dt>Observations</dt>
+            <div th:utext="${jorfText.observations}"></div>
+          </th:block>
+        </dl>
+        <ul class="button-expand picto-list"
+          th:if="${!#lists.isEmpty(jorfText.textesTransposition)}">
+          <li>
+            <h2>
+              <button type="button" aria-expanded="false">
+                <span class="icon" aria-hidden=true></span>
+                Textes de transposition
+              </button>
+            </h2>
+            <div class="js-child texte"
+              th:each="lien : ${jorfText.textesTransposition}">
+              <a th:utext="${lien.getTitle()}" th:href="'/jorf/id/'+${lien.id}"></a>
+            </div>
+          </li>
+        </ul>
+        <ul class="button-expand picto-list"
+          th:if="${!#lists.isEmpty(jorfText.appliques)}">
+          <li>
+            <h2>
+              <button type="button" aria-expanded="false">
+                <span class="icon" aria-hidden=true></span>
+                Appliques
+              </button>
+            </h2>
+            <div class="js-child texte" th:each="lien : ${jorfText.appliques}">
+              <a th:utext="${lien.getTitle()}" th:href="'/jorf/id/'+${lien.id}"></a>
+            </div>
+          </li>
+        </ul>
+        <ul class="button-expand picto-list"
+          th:if="${!#lists.isEmpty(jorfText.liensAnterieurs)}">
+          <li>
+            <h2>
+              <button type="button" aria-expanded="false">
+                <span class="icon" aria-hidden=true></span>
+                Liens antérieurs
+              </button>
+            </h2>
+            <div class="js-child texte"
+              th:each="lien : ${jorfText.liensAnterieurs}">
+              <a th:utext="${lien.getTitle()}" th:href="'/jorf/id/'+${lien.id}"></a>
+            </div>
+          </li>
+        </ul>
+        <ul class="button-expand picto-list"
+          th:if="${!#lists.isEmpty(jorfText.liensPosterieurs)}">
+          <li>
+            <h2>
+              <button type="button" aria-expanded="false">
+                <span class="icon" aria-hidden=true></span>
+                Liens postérieurs
+              </button>
+            </h2>
+            <div class="js-child texte"
+              th:each="lien : ${jorfText.liensPosterieurs}">
+              <a th:utext="${lien.getTitle()}" th:href="'/jorf/id/'+${lien.id}"></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'publications_officielles';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'jorf';
+
+      //page_category2
+      pageCategory2 = 'texte';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

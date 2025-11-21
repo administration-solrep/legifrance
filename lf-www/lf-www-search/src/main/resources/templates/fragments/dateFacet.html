@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <th:block th:fragment="frag (facet, id, name, value, type, classAppend)">
+    <div th:replace="~{fragments/dateRange :: frag (name=${name}, id=${id}, label=${label}, type=${type}, value=${value}, disabledDate=${disabledDate}, minDate=${minDate}, maxDate=${maxDate}, validationValidators=${validationValidators})}"></div>
+    <div>
+      <a href="#results" class="sr-only sr-only-focusable no-print small">Aller à la liste des résultats de recherche</a>
+    </div>
+    <div class="search-reset">
+      <button th:if="${id} != 'joDatePublication'" th:id="${id}+'-reset'" class="search-reset-cta" type="button"
+              th:title="'Réinitialiser '+#{__${facet+'.initLabel'}__}" th:data-id="${id}" onclick="videChampDate(this.getAttribute('data-id'))">
+        <span class="icon" aria-hidden="true"></span>
+        <span class="text">
+          Réinitialiser
+          <span class="hidden-element">
+            [[#{__${facet+'.initLabel'}__}]]
+          </span>
+        </span>
+      </button>
+      <button th:if="${id} == 'joDatePublication'" th:id="${id}+'-reset'" class="search-reset-cta" type="button"
+              th:title="'Réinitialiser '+#{__${facet+'.initLabel'}__}+' et recharger la page'" th:data-id="${id}" onclick="videChampDate(this.getAttribute('data-id'))">
+        <span class="icon" aria-hidden="true"></span>
+        <span class="text">
+          Réinitialiser
+          <span class="hidden-element">
+            [[#{__${facet+'.initLabel'}__}]]
+          </span>
+        </span>
+      </button>
+    </div>
+    <div class="search-confirm">
+      <button class="search-confirm-cta" type="button" th:title="'Valider ' + #{__${facet+'.initLabel'}__} + ' et rafraichir les résultats'"
+              onclick="formFacetteSoumission(this)">
+        <span class="text">
+          Valider
+          <span class="hidden-element">[[#{__${facet+'.initLabel'}__}]] et rafraichir les résultats</span>
+        </span>
+      </button>
+    </div>
+  </th:block>
+</body>
+</html>

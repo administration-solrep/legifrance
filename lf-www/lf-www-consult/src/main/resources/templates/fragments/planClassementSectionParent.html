@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <li th:fragment="listSections(fond, listPlanClassement, searchParameter, isSearchByNiveau, totalHitPdc, page)" th:class="${(elem.niveau==0)?'opened niveau_0':'opened'}" th:each="elem,statusSection : ${listPlanClassement}" th:id="${'pdc_'+elem.id}"
+      th:aria-value="${(elem.niveau==0)?elem.libelleNiveau:''}" th:with="fondVal=${((fond=='ceta')?'cetat':fond)}">
+
+      <div class="pdc_btn" th:if="${isSearchByNiveau}" th:style="${'padding-left:'+ ((elem.niveau*2)+1)+'em;'}">
+        <button th:if="${!elem.isFeuille()}" type="button" class="expanded title-link js-planclassement-jurinome" aria-expanded="true" th:aria-describedby="${elem.id+'-'+statusSection.index}"
+            th:id="${'fold_planclassement_' + elem.id}" th:aria-jurinome="${elem.id}" th:aria-niveau="${elem.niveau}" th:aria-loaded="false" th:aria-parent="${elem.parent}"
+            th:aria-libelleArbo="${elem.libelleArbo}" th:aria-arbo="${elem.arbo}" onclick="pdc(this)">
+            <span class="hidden-element">Deplier</span>
+        </button>
+        <a th:remove="${elem.niveau==0}?all" th:for="${'fold_planclassement' + elem.id+'-'+statusSection.index}" th:data-anchor="${elem.id}" th:id="${elem.id+'-'+statusSection.index}" class="title-link"
+            th:classappend="${elem.isFeuille()?'pdc_label_feuille':''}" th:aria-niveau="${elem.niveau}"
+            th:href="${'/search/'+fondVal+'?tab_selection='+fond+'&searchField=ALL&pdcSearchArbo='+elem.libelleNiveau+'&pdcSearchArboId='+elem.arbo}"> [[${elem.libelleNiveau}]]
+        </a>
+        <span th:remove="${elem.niveau!=0}?all" th:for="${'fold_planclassement' + elem.id+'-'+statusSection.index}" th:data-anchor="${elem.id}" th:id="${elem.id+'-'+statusSection.index}" class="title-link"
+            th:classappend="${elem.isFeuille()?'pdc_label_feuille':''}" th:aria-niveau="${elem.niveau}"> [[${elem.libelleNiveau}]]
+        </span>
+      </div>
+
+      <div class="pdc_btn" th:if="${!isSearchByNiveau}">
+        <th:block th:each="elemArbo,StatusElem : ${elem.libelleArboByList()}">
+          <a th:remove="${StatusElem.index==0}?all" th:id="${elem.id+'_'+StatusElem.index}" class="title-link"
+            th:href="${'/search/'+fondVal+'?tab_selection='+fond+'&searchField=ALL&pdcSearchArbo='+elemArbo.replace('<mark>','').replace('</mark>','')+'&pdcSearchArboId='+elem.getChaineOfArbo(StatusElem.index)}"
+            th:utext="${elemArbo + ((StatusElem.index==elem.libelleArboByList().size()-1)?'':' &rsaquo; ')}"> [[${elemArbo}]]
+          </a>
+          <span th:remove="${StatusElem.index!=0}?all" th:id="${elem.id+'_'+StatusElem.index}" class="title-link"
+              th:utext="${elemArbo + ((StatusElem.index==elem.libelleArboByList().size()-1)?'':' &rsaquo; ')}"> [[${elemArbo}]]
+          </span>
+        </th:block>
+      </div>
+
+      <div class="pdc_btn pdc_btn_pager" th:id="${'pdc_pager-'+elem.parent}" th:if="${(statusSection.index==(listPlanClassement.size()-1)) && ((page*50)<totalHitPdc)}" th:style="${!isSearchByNiveau? 'text-align: center':'padding-left:'+ ((elem.niveau*2)+1)+'em;'}">
+        <a class="expanded title-link js-planclassement-jurinome" aria-expanded="true" th:aria-pager="${page+1}"
+          th:aria-jurinome="${elem.parent}" th:aria-niveau="${elem.niveau-1}" aria-type="pager" onclick="pdc(this)"> Afficher plus d'éléments
+        </a>
+      </div>
+    </li>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='', noTopButton='noTopButton')}">
+<body th:remove="tag">
+    <div class="content">
+      <div th:if="${success}" class="main-col" id="subscription-confirmation">
+        <p>Félicitations,<br>
+        Votre inscription pour recevoir quotidiennement le <i>Journal officiel</i> de la République Française est confirmée.<br>
+        <a href="/">Retourner à la page d’accueil du site</a></p>
+      </div>
+      <div th:if="${!success}" class="main-col" id="subscription-confirmation">
+        <p>Le lien utilisé n'est pas valide. Les liens ne peuvent être utilisés que pour 48h.<br>
+        Pour effectuer une nouvelle tentative, utiliser le formulaire sur <a href="/jorf/jo">la page du <i>Journal officiel</i>.</a></p>
+      </div>
+    </div>
+</body>
+</html>

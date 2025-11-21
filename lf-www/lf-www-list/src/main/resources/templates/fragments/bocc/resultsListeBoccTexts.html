@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<body>
+  <div th:fragment="liste_resultat (listOfBoccAndTexts, tabName)">
+    <div class="loader" th:remove="${listOfBoccAndTexts!=null}?all"></div>
+    <article class="result-item item-for-liste-idcc"
+      th:each="result : ${listOfBoccAndTexts}">
+      <!-- S'il s'agit d'un BOCC global. -->
+      <h2 class="title-result-item"
+        th:if="${result.isSearchForGlobalBocc() && !#strings.isEmpty(result.title)}"
+        th:classappend="${result.title.length() > 485 ? ' typo-xxs':''}"
+        style="width: 85%; font-size: 20px">
+        <span class="title-icon"
+          aria-hidden="true"
+          style="padding-top: 2.3px; margin-left: 0px !important">
+        </span>
+        <a class="title-convention"
+          th:remove="${result.title == null}?tag" style="text-decoration: none !important">
+          [[${result.title}]]
+        </a>
+      </h2>
+      <!-- S'il s'agit d'un BOCC unitaire. -->
+      <h5 class="title-icon.bocctext"
+        th:if="${result.isSearchForGlobalAndTextsBocc() && !#strings.isEmpty(result.title) && !#strings.isEmpty(result.enteteTitle)}"
+        style="width: 85%; margin-left: +25px">
+        <b>[[${result.enteteTitle}]] :</b> [[${result.title}]]
+      </h5>
+
+      <!-- Affichage du bouton de consultation/telechargement uniquement
+      si le BOCC cible (global ou unitaire) dispose bien d'un PDF.
+      -->
+      <div th:if="${result.hasPdf()}">
+        <a class="doc-download doc-small doc-small-bocc"
+          target="_blank"
+          rel="noopener noreferrer nofollow"
+          th:href="${'/download/pdf/bocc?id='+result.fileName+'&isForGlobalBocc='+result.AGlobalBocc}"
+          th:title="'Consulter & télécharger le fichier'"
+          style="margin: auto; font-size: 0.8em;">
+          <span style="padding: 2px 0px 0px 2px;">
+            [[${result.downloadFileOption}]]
+            <span class="info-doc">
+            PDF, [[${result.displaySize}]]
+          </span>
+        </span> </a>
+      </div>
+    </article>
+
+    <th:block th:if="${listOfBoccAndTexts!=null}">
+      <div class="container-pager"
+        th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

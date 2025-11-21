@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre II : Dispositions diverses et transitoires.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-10-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006089681</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-10-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006417158" num="10" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006417159" num="11" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006417160" num="12" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006417161" num="13" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-19" etat="MODIFIE" fin="2010-11-12" id="LEGIARTI000006417162" num="14" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-11-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023052537" num="14" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-10-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006417164" num="15" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006417165" num="16" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006268916" num="17" ordre="1073892145" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000252523" date_publi="2007-10-19" date_renseignee="T" date_signature="2007-10-17" mesure_nominative="F" ministere="MINISTERE DE L'INTERIEUR, DE L'OUTRE-MER ET DES COLLECTIVITES TERRITORIALES" nature="DECRET" nature_ordre="4" nor="IOCA0762718D" num="2007-1488" num_parution_jo="0243">
+<TITRE_TXT c_titre_court="Décret n°2007-1488 du 17 octobre 2007" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000252523">Décret n° 2007-1488 du 17 octobre 2007 relatif à l'emploi de conseiller d'administration de l'intérieur et de l'outre-mer</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-1488 du 17 octobre 2007" debut="2007-10-19" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006057105">Décret n°2007-1488 du 17 octobre 2007 relatif à l'emploi de conseiller d'administration de l'intérieur et de l'outre-mer.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

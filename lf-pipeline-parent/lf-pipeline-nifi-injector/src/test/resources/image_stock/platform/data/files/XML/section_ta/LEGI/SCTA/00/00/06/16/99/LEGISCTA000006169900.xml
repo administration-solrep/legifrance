@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>TRAVAIL PROTEGE .</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1973-11-23</DATE_DEBUT>
+<DATE_FIN>1984-04-21</DATE_FIN>
+<CID>LEGISCTA000006169900</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1981-01-25" id="LEGIARTI000006644751" num="D323-17" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1981-01-25" etat="ABROGE" fin="1984-04-21" id="LEGIARTI000006644755" num="D323-18" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1976-06-04" etat="MODIFIE" fin="1981-01-25" id="LEGIARTI000006644754" num="D323-18" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1981-01-25" id="LEGIARTI000006644758" num="D323-19" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1981-01-25" id="LEGIARTI000006644760" num="D323-20" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1981-01-25" etat="ABROGE" fin="1984-04-21" id="LEGIARTI000006644761" num="D323-20" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1981-01-25" id="LEGIARTI000006644764" num="D323-21" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1981-01-25" id="LEGIARTI000006644766" num="D323-22" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1981-01-25" id="LEGIARTI000006644768" num="D323-23" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1981-01-25" id="LEGIARTI000006644770" num="D323-24" ordre="429490" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006101374" debut="1973-08-04" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006123854" debut="1973-11-23" etat="ABROGE" fin="1984-07-20" id="LEGISCTA000006123854">EMPLOI</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006139723" debut="1973-11-23" etat="ABROGE" fin="1984-04-21" id="LEGISCTA000006139723">DISPOSITIONS REGISSANT L'EMPLOI DE CERTAINES CATEGORIES DE  TRAVAILLEURS</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153901" debut="1973-11-23" etat="ABROGE" fin="1984-04-21" id="LEGISCTA000006153901">TRAVAILLEURS HANDICAPES</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

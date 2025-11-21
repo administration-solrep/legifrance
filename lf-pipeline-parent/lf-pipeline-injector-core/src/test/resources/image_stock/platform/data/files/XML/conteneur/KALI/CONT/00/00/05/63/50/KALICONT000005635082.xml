@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IDCC>
+<META>
+<META_COMMUN>
+<ID>KALICONT000005635082</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>conteneur/KALI/CONT/00/00/05/63/50/KALICONT000005635082.xml</URL>
+<NATURE>TI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_CONTENEUR>
+<TITRE>Accord du 30 juin 2000 relatif à la cessation anticipée d'activité des salariés postés en fin de carrière</TITRE>
+<ETAT>PERIME</ETAT>
+<NUM/>
+<NUMERO/>
+<DATE_PUBLI>2000-09-01</DATE_PUBLI>
+</META_CONTENEUR>
+</META_SPEC>
+</META>
+<STRUCTURE_TXT>
+<TM niv="1" ordre="85898">
+<TITRE_TM>Texte de base</TITRE_TM>
+<LIEN_TXT derniere_modification="2000-01-01" etat="PERIME" idtxt="KALITEXT000005672388" ordre="8418004" titrelong="Accord du 30 juin 2000 relatif à la cessation anticipée d'activité des salariés postés en fin de carrière" titretxt="Cessation anticipée d'activité des salariés postés en fin de carrière"/>
+</TM>
+<TM niv="1" ordre="128847">
+<TITRE_TM>Textes Attachés</TITRE_TM>
+<LIEN_TXT derniere_modification="2000-01-01" etat="PERIME" idtxt="KALITEXT000005672536" ordre="59613212" titrelong="Avenant à l'accord du 30 juin 2000 relatif à la cessation anticipée d'activité des salariés en fin de carrière Avenant n° 1 du 20 septembre 2000" titretxt="Avenant à l'accord du 30 juin 2000 relatif à la cessation anticipée d'activité des salariés en fin de carrière"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005672538" ordre="81130661" titrelong="Extrait du procès-verbal du 20 septembre 2000 relatif à la cessation anticipée d'activité Procès-verbal du 20 septembre 2000" titretxt="Extrait du procès-verbal du 20 septembre 2000 relatif à la cessation anticipée d'activité"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="PERIME" idtxt="KALITEXT000005672544" ordre="98911547" titrelong="Avenant à l'accord professionnel relatif à la cessation d'activité des salariés postés en fin de carrière Avenant n° 3 du 9 juin 2004" titretxt="Avenant à l'accord professionnel relatif à la cessation d'activité des salariés postés en fin de carrière"/>
+<LIEN_TXT derniere_modification="" etat="VIGUEUR_ETEN" idtxt="KALITEXT000031988725" ordre="216413080" titrelong="" titretxt=" Annexe IV.2. – Régime décès, incapacité de travail, invalidité, maternité-paternité et régime frais de soins de santé du personnel cadre et assimilé de la pharmacie d'officine. "/>
+</TM>
+<TM niv="1" ordre="171796">
+<TITRE_TM>Textes Salaires</TITRE_TM>
+</TM>
+<TM niv="1" ordre="214745">
+<TITRE_TM>Textes Extensions</TITRE_TM>
+</TM>
+</STRUCTURE_TXT>
+<TXTS_ISO/>
+<ACTS_PRO>
+<ACT_PRO>Transformation des papiers-cartons et de la pellicule cellulosique (ingénieurs et cadres)</ACT_PRO>
+<ACT_PRO>Production des papiers, cartons et celluloses (Ingénieurs et cadres)</ACT_PRO>
+<ACT_PRO>Production des papiers-cartons et celluloses (OEDTAM)</ACT_PRO>
+<ACT_PRO>Transformation des papiers-cartons et industries connexes (OEDTAM)</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3011</NUM_BROCH>
+<NUM_BROCH>3250</NUM_BROCH>
+<NUM_BROCH>3068</NUM_BROCH>
+<NUM_BROCH>3242</NUM_BROCH>
+</NUMS_BROCH>
+<MCS_TXT/>
+<MCS_APPELLATION/>
+</IDCC>

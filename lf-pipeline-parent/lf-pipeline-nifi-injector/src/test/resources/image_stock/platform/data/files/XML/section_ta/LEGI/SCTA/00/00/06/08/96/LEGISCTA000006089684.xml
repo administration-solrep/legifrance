@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Partie législative</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1990-09-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006089684</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117596" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117596" isParent="T" niv="2" ordre="42949" url="/LEGI/SCTA/00/00/06/11/75/LEGISCTA000006117596.xml">Livre Ier : Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117597" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117597" isParent="T" niv="2" ordre="85898" url="/LEGI/SCTA/00/00/06/11/75/LEGISCTA000006117597.xml">Livre II : Des crimes et délits contre les personnes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117598" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117598" isParent="T" niv="2" ordre="128847" url="/LEGI/SCTA/00/00/06/11/75/LEGISCTA000006117598.xml">Livre III : Des crimes et délits contre les biens</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117602" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117602" isParent="T" niv="2" ordre="171796" url="/LEGI/SCTA/00/00/06/11/76/LEGISCTA000006117602.xml">Livre IV : Des crimes et délits contre la nation, l'Etat et la paix publique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000022681796" debut="2010-08-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000022686378" isParent="T" niv="2" ordre="193270" url="/LEGI/SCTA/00/00/22/68/63/LEGISCTA000022686378.xml">Livre IV bis : Des crimes et des délits de guerre</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117604" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117604" isParent="T" niv="2" ordre="214745" url="/LEGI/SCTA/00/00/06/11/76/LEGISCTA000006117604.xml">Livre V : Des autres crimes et délits</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000018687337" debut="1996-05-01" etat="MODIFIE" fin="2016-04-15" id="LEGISCTA000018687337" isParent="T" niv="2" ordre="236219" url="/LEGI/SCTA/00/00/18/68/73/LEGISCTA000018687337.xml">Livre VI : Des contraventions.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000018687337" debut="2016-04-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032400793" isParent="T" niv="2" ordre="236219" url="/LEGI/SCTA/00/00/32/40/07/LEGISCTA000032400793.xml">Livre VI : Des contraventions</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117606" debut="1998-09-04" etat="MODIFIE" fin="2011-04-01" id="LEGISCTA000006117606" isParent="T" niv="2" ordre="257694" url="/LEGI/SCTA/00/00/06/11/76/LEGISCTA000006117606.xml">Livre VII : Dispositions applicables dans les territoires d'outre-mer, en Nouvelle-Calédonie et à Mayotte.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117606" debut="2011-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000023785584" isParent="T" niv="2" ordre="257694" url="/LEGI/SCTA/00/00/23/78/55/LEGISCTA000023785584.xml">Livre VII : Dispositions relatives à l'outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117605" debut="1996-05-01" etat="ABROGE" fin="1999-03-21" id="LEGISCTA000006117605" isParent="T" niv="2" ordre="300643" url="/LEGI/SCTA/00/00/06/11/76/LEGISCTA000006117605.xml">Livre VII : Dispositions applicables dans les territoires d'outre-mer et dans la collectivité territoriale de Mayotte.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117608" debut="1997-01-01" etat="ABROGE" fin="2001-07-13" id="LEGISCTA000006117608" isParent="T" niv="2" ordre="343592" url="/LEGI/SCTA/00/00/06/11/76/LEGISCTA000006117608.xml">Livre VII : Dispositions applicables dans les territoires d'outre-mer, en Nouvelle-Calédonie et dans la collectivité territoriale de Mayotte.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006117609" debut="1997-01-01" etat="ABROGE" fin="1999-03-21" id="LEGISCTA000006117609" isParent="T" niv="2" ordre="386541" url="/LEGI/SCTA/00/00/06/11/76/LEGISCTA000006117609.xml">Livre VII : Dispositions applicables dans les territoires d'outre-mer dans la collectivité territoriale de Mayotte.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036241146" datedebut="2999-01-01" datepublitexte="2017-12-21" datesignatexte="2017-12-07" id="JORFARTI000036241198" naturetexte="DELIBERATION" nortexte="CREE1735956X" num="" numtexte="2017-275" sens="cible" typelien="CITATION">Délibération n°2017-275 du 7 décembre 2017 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029525406" datedebut="2999-01-01" datepublitexte="2014-10-01" datesignatexte="2999-01-01" id="JORFARTI000029525407" naturetexte="AVIS" nortexte="PRMX1402587V" num="" numtexte="" sens="cible" typelien="CITATION">AVIS DIVERS du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035373907" datedebut="2017-08-06" datepublitexte="2017-08-05" datesignatexte="2017-08-03" id="LEGITEXT000035375596" naturetexte="DECRET" nortexte="JUSD1714912D" num="" numtexte="2017-1230" sens="cible" typelien="CITATION">Décret n°2017-1230 du 3 août 2017 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000022683377" datedebut="2999-01-01" datepublitexte="2010-08-11" datesignatexte="2010-07-23" id="JORFARTI000022683496" naturetexte="ARRETE" nortexte="PRMD1019225A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 juillet 2010 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036241005" datedebut="2999-01-01" datepublitexte="2017-12-21" datesignatexte="2999-01-01" id="JORFARTI000036241057" naturetexte="DECISION" nortexte="CREE1735973S" num="" numtexte="" sens="cible" typelien="CITATION">Décision - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000024892134" datedebut="2999-01-01" datepublitexte="2011-12-02" datesignatexte="2011-11-30" id="JORFARTI000024892234" naturetexte="ARRETE" nortexte="PRMD1132480A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 30 novembre 2011 - art., v. init.</LIEN>
+</LIENS>
+</SECTION_TA>

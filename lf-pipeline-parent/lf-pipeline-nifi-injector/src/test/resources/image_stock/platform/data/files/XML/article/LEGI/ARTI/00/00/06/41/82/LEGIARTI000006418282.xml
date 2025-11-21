@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006418282</ID>
+<ANCIEN_ID>PCAXXXXXXXX1X322L06BXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/82/LEGIARTI000006418282.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006418282</CID>
+<NUM>322-6-1</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="1553">386541</TECH_ORDRE>
+<DATE_DEBUT>2004-03-10</DATE_DEBUT>
+<DATE_FIN>2011-05-19</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117598" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117598">Livre III : Des crimes et délits contre les biens</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136043" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136043">Titre II : Des autres atteintes aux biens</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149838" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149838">Chapitre II : Des destructions, dégradations et détériorations</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165342" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165342">Section 2 : Des destructions, dégradations et détériorations dangereuses pour les personnes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie législative</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre III : Des crimes et délits contre les biens</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre II : Des autres atteintes aux biens</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre II : Des destructions, dégradations et détériorations</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 2 : Des destructions, dégradations et détériorations dangereuses pour les personnes</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-03-10" etat="MODIFIE" fin="2011-05-19" id="LEGIARTI000006418282" num="322-6-1" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-05-19" etat="MODIFIE" fin="2016-06-05" id="LEGIARTI000024041196" num="322-6-1" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-06-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032654715" num="322-6-1" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Le fait de diffuser par tout moyen, sauf à destination des professionnels, des procédés permettant la fabrication d'engins de destruction élaborés à partir de poudre ou de substances explosives, de matières nucléaires, biologiques ou chimiques, ou à partir de tout autre produit destiné à l'usage domestique, industriel ou agricole, est puni d'un an d'emprisonnement et de 15 000 Euros d'amende.<p/>
+<p/>   Les peines sont portées à trois ans d'emprisonnement et à 45 000 Euros d'amende lorsqu'il a été utilisé, pour la diffusion des procédés, un réseau de télécommunications à destination d'un public non déterminé.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000359433" datedebut="2999-01-01" datepublitexte="1992-07-23" datesignatexte="1992-07-22" id="JORFTEXT000000359433" naturetexte="LOI" nortexte="JUSX8900011L" num="" numtexte="92-685" sens="source" typelien="CODIFICATION">Loi 92-685 1992-07-22</LIEN>
+<LIEN cidtexte="JORFTEXT000000249995" datedebut="2004-03-10" datepublitexte="2004-03-10" datesignatexte="2004-03-09" id="LEGIARTI000006494272" naturetexte="LOI" nortexte="JUSX0300028L" num="7" numtexte="2004-204" sens="source" typelien="CREATION">Loi n°2004-204 du 9 mars 2004 - art. 7 () JORF 10 mars 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000032627231" datedebut="2999-01-01" datepublitexte="2016-06-04" datesignatexte="2016-06-03" id="JORFARTI000032627420" naturetexte="LOI" nortexte="JUSD1532276L" num="25" numtexte="2016-731" sens="cible" typelien="CITATION">LOI n°2016-731 du 3 juin 2016 - art. 25, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034104875" datedebut="2999-01-01" datepublitexte="2017-03-01" datesignatexte="2999-01-01" id="JORFARTI000034104876" naturetexte="AVIS" nortexte="CDHX1706463V" num="" numtexte="" sens="cible" typelien="CITATION">null - art., v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2017-10-31" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000035937420" naturetexte="CODE" nortexte="" num="706-73" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 706-73 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2016-10-31" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000033328567" naturetexte="CODE" nortexte="" num="D147-31" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D147-31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2016-07-03" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000032751714" naturetexte="CODE" nortexte="" num="421-1" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 421-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <ul>
+    <li role="presentation" class="js-tablist__item tabs__item"
+      th:fragment="tab (tab,nbResults,nbResultsAffiner)"
+      th:classappend="${tab.isSmallTab()}?'small-tab'">
+      <a role="tab"
+      th:href="'#'+${tab.getTabName()}" th:id="'label_'+${tab.getTabName()}" th:aria-controls="${tab.getTabName()}"
+      class="js-tablist__link tabs__link"
+      th:attr="data-selected= ${tabSelected.getTabName() == tab.getTabName() ? '1' : '0'},
+      aria-selected= ${tabSelected.getTabName() == tab.getTabName() ? 'true' : 'false'}"
+      th:utext="'<div class=&quot;tabs_header_text ' + ${tab.isSmallTab()?'small-tab':''} + '&quot;>' + #{result.tab.__${tab.getTabName()}__}+' '+${nbResults==nbResultsAffiner ? '(<span id=''nbResults_'+tab.getTabName()+'''>'+nbResults+'</span>) </div><img class=''tabs_header_text'' id=''filtre_'+tab.getTabName()+''' style=''display:none'' src=/resources/images/filter.svg height=15 width=15 alt=''recherche filtrée'' />' : '(<span id=''nbResults_'+tab.getTabName()+'''>'+nbResultsAffiner+'</span>) </div><img class=''tabs_header_text'' id=''filtre_'+tab.getTabName()+''' src=''/resources/images/filter.svg'' height=15 width=15 alt=''recherche filtrée'' />'}"
+      >Onglet (xx) </a> <input th:id="default_+${tab.getTabName()}" type="hidden"
+      th:value="${nbResults}" />
+    </li>
+  </ul>
+</body>
+</html>

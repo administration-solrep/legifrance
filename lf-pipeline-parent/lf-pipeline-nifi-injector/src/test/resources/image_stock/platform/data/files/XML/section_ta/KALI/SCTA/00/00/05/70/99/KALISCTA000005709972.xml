@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Réduction et l'aménagement de la durée du travail conclu dans le cadre de la convention collective pour le personnel des industries de cartonnage (1)</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1982-07-01</DATE_DEBUT>
+<DATE_FIN>2001-04-26</DATE_FIN>
+<CID>KALISCTA000005709972</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744995" debut="1982-07-01" etat="ABROGE" fin="2001-04-26" id="KALISCTA000005744995" isParent="F" niv="2" ordre="42949" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744995.xml">Ouvriers</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666604" date_publi="2999-01-01" date_renseignee="T" date_signature="1982-07-01" mesure_nominative="F" ministere="" nature="ACCORD" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Durée du travail" debut="1982-07-01" etat_juridique="ABROGE" fin="2001-04-26" id_txt="KALITEXT000005666604">Accord du 1 juillet 1982 relatif à la durée du travail</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

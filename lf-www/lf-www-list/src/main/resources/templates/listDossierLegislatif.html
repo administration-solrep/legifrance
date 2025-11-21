@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='dossier-legislatif page-dossiers-legislatifs')}">
+<body th:remove="tag">
+  <div class="content">
+    <div class="layout-colonne">
+      <div th:replace="~{fragments/menuLegislature :: menuLegislature(legislatures=${legislatures}, legislature=${legislatureDossiersLegislatifs.legislature}, type=${legislatureDossiersLegislatifs.type})}"></div>
+      <div class="main-col">
+
+        <div th:replace="~{fragments/actionList::pageActions}"></div>
+
+        <h1 class="main-title">
+          [[${legislatureDossiersLegislatifs.type.listeLibelleCategorie}]] de la
+          <th:block th:utext="${legislatureDossiersLegislatifs.legislature.libelleToDisplay}"></th:block>
+        </h1>
+
+        <div class="small-search-block" role="search">
+          <fieldset>
+            <legend class="hidden-element">Recherche simple dans la page</legend>
+            <label for="small-search-dossiers-legislatifs" class="hidden-element">[[#{dossierLegislatif.liste.recherche}]]</label>
+            <input id="small-search-dossiers-legislatifs"
+              type="text" class="text-input"
+              th:placeholder="#{dossierLegislatif.liste.recherche}">
+            <button type="submit" class="form-submit search" id="recherche-dossiers-legislatifs">
+              <span aria-hidden="true" class="icon"></span>
+              <span class="hidden-element">Valider la recherche dans le contenu de la page</span>
+            </button>
+            <a class="reset-link reset-link-search" role="button" title="Réinitialiser le champ de recherche"
+              id="reset-link-dossiers-legislatifs" href="javascript:void(0)">Réinitialiser le champ de recherche</a>
+          </fieldset>
+        </div>
+
+        <div id="liste-dossiers-legislatifs" class="expandmore__to_expand-list-container">
+          <div th:each="annee : ${annees}" th:with="dossiersLegislatifs=${legislatureDossiersLegislatifs.dossiersLegislatifs[__${annee}__]}" class="expandmore__to_expand">
+            <h2 class="js-expandmore">
+              [[${annee}]]
+            </h2>
+            <div class="js-to_expand" th:classappend="${anneeStat.first}? 'is-opened'">
+              <ul>
+                <th:block th:each="dossierLegislatif : ${dossiersLegislatifs}">
+                  <li class="dossier-legislatif-item" th:classappend="${(legislatureDossiersLegislatifs.type.name() == 'ORDONNANCE_PUBLIEE')}? 'dossier-legislatif-item-separator'">
+                    <div class="dossier-legislatif-item-link">
+                      <a th:href="@{/dossierlegislatif/{dossierLegislatifId}/(dossierLegislatifId=${dossierLegislatif.id})}">
+                        <th:block th:switch="${legislatureDossiersLegislatifs.type.name()}">
+                          <th:block th:case="'LOI_PUBLIEE'">
+                            <th:block th:with="expr = ${!#lists.isEmpty(dossierLegislatif.dossiers) && !#strings.isEmpty(dossierLegislatif.dossiers[0].idTexte)}">
+                              <th:block th:if="${expr}">
+                                [[${dossierLegislatif.dossiers[0].libelleTexte}]]
+                              </th:block>
+                              <th:block th:unless="${expr}">
+                                [[${dossierLegislatif.titre}]]
+                              </th:block>
+                            </th:block>
+                          </th:block>
+                          <th:block th:case="*">
+                            [[${dossierLegislatif.titre}]]
+                          </th:block>
+                        </th:block>
+                      </a>
+                    </div>
+                  </li>
+                </th:block>
+              </ul>
+              <div th:if="${#lists.isEmpty(dossiersLegislatifs)}">
+                Aucun dossier législatif pour ce type de texte sur la période considérée.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'autour_de_la_loi';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'dossiers_legislatifs';
+
+      //page_category2
+      pageCategory2 = cleanTitleForEulerian(/*[[${legislatureDossiersLegislatifs.type}]]*/);
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

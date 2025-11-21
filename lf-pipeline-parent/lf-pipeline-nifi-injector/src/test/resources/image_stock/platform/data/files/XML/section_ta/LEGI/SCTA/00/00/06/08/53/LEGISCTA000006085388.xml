@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>TITRE Ier : PRINCIPES GÉNÉRAUX.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1996-11-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085388</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1996-11-15" etat="ABROGE" fin="2014-02-23" id="LEGIARTI000006340213" num="1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006340214" num="2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-11-15" etat="MODIFIE" fin="2003-08-02" id="LEGIARTI000006340215" num="3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2003-08-02" etat="ABROGE" fin="2004-07-02" id="LEGIARTI000006340216" num="3" ordre="171796" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000196404" date_publi="1996-11-15" date_renseignee="T" date_signature="1996-11-14" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="AVIX9600044L" num="96-987" num_parution_jo="0266">
+<TITRE_TXT c_titre_court="Loi n°96-987 du 14 novembre 1996" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000196404">LOI no 96-987 du 14 novembre 1996 relative à la mise en oeuvre du pacte de    relance pour la ville (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 96-987 du 14 novembre 1996" debut="1996-11-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005622075">Loi n° 96-987 du 14 novembre 1996 relative à la mise en oeuvre du pacte de relance pour la ville</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

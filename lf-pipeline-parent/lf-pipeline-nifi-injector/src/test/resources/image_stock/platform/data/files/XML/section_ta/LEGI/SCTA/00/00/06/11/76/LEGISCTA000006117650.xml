@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Paragraphe 4 : Délits contre les chefs d'Etat et agents diplomatiques étrangers.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE>LEGISCTA000029783740</ID_VERSION_PRECEDENTE>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006117650</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-06-16" id="LEGIARTI000006419747" num="36" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419748" num="36" ordre="42949" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2002-01-01" etat="ABROGE" fin="2004-03-10" id="LEGIARTI000006419749" num="36" ordre="42949" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-06-16" id="LEGIARTI000006419751" num="37" ordre="1073849196" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419752" num="37" ordre="1073849196" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2002-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419753" num="37" ordre="1073849196" origine="LEGI" version="5.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_renseignee="T" date_signature="1881-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089707" debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089707">CHAPITRE IV : DES CRIMES ET DELITS COMMIS PAR LA VOIE DE LA PRESSE OU PAR TOUT AUTRE MOYEN DE PUBLICATION</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

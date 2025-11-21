@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>CHAPITRE II : Des chambres territoriales des comptes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-02-22</DATE_DEBUT>
+<DATE_FIN>2017-05-01</DATE_FIN>
+<CID>LEGISCTA000006164132</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180683" debut="2007-02-22" etat="ABROGE" fin="2017-07-01" id="LEGISCTA000006180683" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/06/LEGISCTA000006180683.xml">Section préliminaire : Création</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180684" debut="2007-02-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180684" isParent="T" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/18/06/LEGISCTA000006180684.xml">Section 1 : Missions</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180685" debut="2007-02-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180685" isParent="T" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/18/06/LEGISCTA000006180685.xml">Section 2 : Organisation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180686" debut="2007-02-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180686" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/06/18/06/LEGISCTA000006180686.xml">Section 3 : Dispositions statutaires</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085909" debut="1994-12-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085909">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115526" debut="1994-12-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115526">LIVRE II : Les chambres régionales et territoriales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134855" debut="2007-02-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134855">DEUXIEME PARTIE : Les chambres territoriales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148671" debut="2007-02-22" etat="MODIFIE" fin="2011-03-31" id="LEGISCTA000006148671">TITRE V : Dispositions applicables à Mayotte, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006148671" debut="2011-03-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000023264208">TITRE V : Dispositions applicables   à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

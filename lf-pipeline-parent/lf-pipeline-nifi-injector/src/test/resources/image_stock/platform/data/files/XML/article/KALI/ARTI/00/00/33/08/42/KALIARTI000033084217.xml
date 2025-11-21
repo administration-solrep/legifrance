@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000033084217</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/33/08/42/KALIARTI000033084217.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000033084217</CID>
+<NUM>1er</NUM>
+<TITRE>Champ d'application</TITRE>
+<VERSION_ART>1</VERSION_ART>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<TECH_ORDRE numero="1">524287</TECH_ORDRE>
+<MCS_TXT>
+<MC>FERROVIAIRE</MC>
+<MC>TRANSPORT</MC>
+</MCS_TXT>
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2016-11-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000033373201" nature="IDCC" numero="3217" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000033084215" date_publi="2999-01-01" date_renseignee="T" date_signature="2016-05-31" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="ASET1650697M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) " debut="2016-11-11" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000033084215">Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) </TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000033373201" date_publi="2017-07-28" etat="VIGUEUR_ETEN" nature="IDCC" num="3217" numero="0000000000003217" origine="KALI" titre="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (FORMATION PROFESSIONNELLE) (Accord du 6 juin 2017)" url="conteneur/KALI/CONT/00/00/33/37/32/KALICONT000033373201.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084217" num="1er" ordre="" origine="KALI" version="1"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Les dispositions prévues en annexe du présent accord sont partie intégrante de la convention collective nationale de la branche ferroviaire. Elles s'appliquent aux entreprises relevant du champ d'application de cette convention.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033368092" datedebut="2999-01-01" datepublitexte="2016-11-11" datesignatexte="2016-11-04" id="JORFARTI000033368096" naturetexte="ARRETE" nortexte="ETST1630917A" num="1" numtexte="" sens="cible" typelien="ETEND">Arrêté du 4 novembre 2016 - art. 1, v. init.</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Branche ferroviaire</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH/>
+<NUMERO_BO>2016-27</NUMERO_BO>
+</ARTICLE>

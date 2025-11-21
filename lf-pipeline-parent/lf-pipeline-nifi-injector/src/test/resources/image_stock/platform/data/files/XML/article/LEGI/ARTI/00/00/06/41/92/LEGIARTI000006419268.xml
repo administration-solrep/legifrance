@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419268</ID>
+<ANCIEN_ID>ABIAAXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/92/LEGIARTI000006419268.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419268</CID>
+<NUM>Annexe</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="19">85898</TECH_ORDRE>
+<DATE_DEBUT>1986-11-08</DATE_DEBUT>
+<DATE_FIN>1991-10-09</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070720" date_publi="2999-01-01" date_renseignee="T" date_signature="1986-10-16" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 16 octobre 1986" debut="1986-11-08" etat_juridique="ABROGE" fin="2006-03-31" id_txt="LEGITEXT000006070720">Arrêté du 16 octobre 1986 fixant le programme et les modalités de l'examen d'aptitude à la profession d'administrateur judiciaire</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089694" debut="1986-11-08" etat="ABROGE" fin="2006-03-31" id="LEGISCTA000006089694">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117607" debut="1986-11-08" etat="ABROGE" fin="2006-03-31" id="LEGISCTA000006117607">Examen d'aptitude à la profession d'administrateur judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136055" debut="1986-11-08" etat="ABROGE" fin="2006-03-31" id="LEGISCTA000006136055">Programme.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Annexes</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Examen d'aptitude à la profession d'administrateur judiciaire</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Programme.</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-11-08" etat="MODIFIE" fin="1991-10-09" id="LEGIARTI000006419268" num="Annexe" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-10-09" etat="ABROGE" fin="2006-03-31" id="LEGIARTI000006419269" num="Annexe" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Epreuves d'admissibilité.<p/>
+<p/>   Première épreuve : Droit civil et commercial.<p/>
+<p/>   - Principes généraux.<p/>
+<p/>   - Droit des structures de l'entreprise (fonds de commerce, sociétés...).<p/>
+<p/>   - Droit de l'entreprise en difficulté.<p/>
+<p/>   - Régimes matrimoniaux, successions, incapacités, absence, droit de la copropriété.<p/>
+<p/>   - Techniques juridiques de financement, sûretés.<p/>
+<p/>   Deuxième épreuve : Gestion et comptabilité.<p/>
+<p/>   - Comptabilité générale et analytique.<p/>
+<p/>   - Analyse et gestion financières.<p/>
+<p/>   - Rôle de la politique commerciale.<p/>
+<p/>   - Gestion des ressources humaines.<p/>
+<p/>   - Initiation à l'informatisation de la gestion des entreprises. <p/>
+<p/>   Epreuves d'admission.<p/>
+<p/>   Première épreuve : Economie.<p/>
+<p/>   - Principaux aspects de la vie économique.<p/>
+<p/>   - Economie de l'entreprise.<p/>
+<p/>   - Institutions financières.<p/>
+<p/>   - Fonctions économiques de l'Etat.<p/>
+<p/>   Deuxième épreuve : Droit pénal, procédure pénale et procédure civile.<p/>
+<p/>   - Principes généraux du droit pénal.<p/>
+<p/>   - Droit pénal des affaires.<p/>
+<p/>   - Principes généraux de la procédure pénale.<p/>
+<p/>   - Principes généraux de la procédure civile et commerciale.<p/>
+<p/>   Troisième épreuve : Droit fiscal.<p/>
+<p/>   - Principes généraux.<p/>
+<p/>   - Fiscalité des personnes physiques.<p/>
+<p/>   - Fiscalité des entreprises.<p/>
+<p/>   - Fiscalité immobilière et plus-values.<p/>
+<p/>   - Obligations déclaratives ; pouvoirs de l'administration fiscale ; contentieux de l'impôt.<p/>
+<p/>   Quatrième épreuve : Droit social.<p/>
+<p/>   - Relations individuelles de travail.<p/>
+<p/>   - Rémunération du travail.<p/>
+<p/>   - Institutions représentatives du personnel et négociations collectives.<p/>
+<p/>   - Applications particulières du droit du travail aux entreprises en difficulté.<p/>
+<p/>   - Procédure prud'homale.<p/>
+<p/>   - Principes généraux de la sécurité sociale et de la prévoyance.    Cinquième épreuve : Réglementation professionnelle et gestion du cabinet.<p/>
+<p/>   - Obligations légales et usages de la profession.<p/>
+<p/>   - Organisation des cabinets.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

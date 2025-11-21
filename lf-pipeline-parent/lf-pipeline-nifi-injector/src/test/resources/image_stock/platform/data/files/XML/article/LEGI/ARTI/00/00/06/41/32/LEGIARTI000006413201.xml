@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006413201</ID>
+<ANCIEN_ID>PBHE3XXXXXX006AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/32/LEGIARTI000006413201.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006413201</CID>
+<NUM>6</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="8">128847</TECH_ORDRE>
+<DATE_DEBUT>2005-05-26</DATE_DEBUT>
+<DATE_FIN>2010-03-05</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000448227" date_publi="2005-05-26" date_renseignee="T" date_signature="2005-05-24" mesure_nominative="F" ministere="MINISTERE DE LA JUSTICE" nature="DECRET" nature_ordre="4" nor="JUSF0550031D" num="2005-533" num_parution_jo="0121">
+<TITRE_TXT c_titre_court="Décret n°2005-533 du 24 mai 2005" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000448227">Décret n° 2005-533 du 24 mai 2005 relatif aux statuts d'emplois des directeurs territoriaux et des directeurs fonctionnels de la protection judiciaire de la jeunesse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2005-533 du 24 mai 2005" debut="2005-05-26" etat_juridique="ABROGE" fin="2013-05-01" id_txt="LEGITEXT000006051729">Décret n°2005-533 du 24 mai 2005 relatif aux statuts d'emplois des directeurs territoriaux et des directeurs fonctionnels de la protection judiciaire de la jeunesse.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089222" debut="2005-05-26" etat="ABROGE" fin="2013-05-01" id="LEGISCTA000006089222">TITRE Ier : DISPOSITIONS PERMANENTES.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117319" debut="2005-05-26" etat="MODIFIE" fin="2010-03-05" id="LEGISCTA000006117319">Chapitre Ier : Dispositions applicables à l'emploi de directeur régional de la protection judiciaire de la jeunesse.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006117319" debut="2010-03-05" etat="ABROGE" fin="2013-05-01" id="LEGISCTA000021947279">Chapitre Ier : Dispositions applicables à l'emploi de        directeur interrégional de la protection judiciaire de la jeunesse.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>TITRE Ier : DISPOSITIONS PERMANENTES.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre Ier : Dispositions applicables à l'emploi de directeur régional de la protection judiciaire de la jeunesse.</TITRE_TM_CV>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-05-26" etat="MODIFIE" fin="2010-03-05" id="LEGIARTI000006413201" num="6" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-03-05" etat="ABROGE" fin="2013-05-01" id="LEGIARTI000021947163" num="6" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Peuvent être nommés dans un emploi de directeur régional de la protection judiciaire de la jeunesse :<p/>
+<p/>   1° Les fonctionnaires occupant ou ayant occupé un emploi de directeur fonctionnel du 1er groupe ;<p/>
+<p/>   2° Les fonctionnaires occupant ou ayant occupé un emploi de directeur départemental ou de directeur fonctionnel du 2e groupe de la protection judiciaire de la jeunesse pendant au moins trois ans ;<p/>
+<p/>   3° Les fonctionnaires remplissant les conditions fixées par les articles 1er et 2 du décret du 18 juin 2001 susvisé.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000224572" datedebut="2001-06-19" datepublitexte="2001-06-19" datesignatexte="2001-06-18" id="LEGIARTI000006568335" naturetexte="DECRET" nortexte="PRMG0170142D" num="1" numtexte="2001-529" sens="source" typelien="CITATION">Décret n°2001-529 du 18 juin 2001 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000224572" datedebut="2001-06-19" datepublitexte="2001-06-19" datesignatexte="2001-06-18" id="LEGIARTI000006568337" naturetexte="DECRET" nortexte="PRMG0170142D" num="2" numtexte="2001-529" sens="source" typelien="CITATION">Décret n°2001-529 du 18 juin 2001 - art. 2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

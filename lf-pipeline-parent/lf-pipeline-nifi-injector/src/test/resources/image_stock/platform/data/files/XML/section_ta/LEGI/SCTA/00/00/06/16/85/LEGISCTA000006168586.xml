@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 4 : Contrats de travail</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2006-07-01</DATE_DEBUT>
+<DATE_FIN>2010-09-17</DATE_FIN>
+<CID>LEGISCTA000006168586</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2006-07-01" etat="MODIFIE" fin="2010-05-08" id="LEGIARTI000006596695" num="D718-6" ordre="585677358" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-05-08" etat="MODIFIE" fin="2010-09-17" id="LEGIARTI000022359305" num="D718-6" ordre="585677358" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2006-07-01" etat="MODIFIE" fin="2009-06-20" id="LEGIARTI000006596696" num="D718-7" ordre="780903144" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-06-20" etat="MODIFIE" fin="2010-09-17" id="LEGIARTI000020763251" num="D718-7" ordre="780903144" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2006-07-01" etat="MODIFIE" fin="2010-09-17" id="LEGIARTI000006596697" num="D718-8" ordre="976128930" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" etat_juridique="MODIFIE" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006098287" debut="1979-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006121479" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006121479">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138444" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138444">Titre Ier : Réglementation du travail salarié</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006152671" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006152671">Chapitre VIII : Dispositions diverses</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022820905" datedebut="2010-09-17" datepublitexte="2010-09-16" datesignatexte="2010-09-14" id="LEGIARTI000022821315" naturetexte="DECRET" nortexte="AGRS1016195D" num="1" numtexte="2010-1086" sens="cible" typelien="ABROGE">Décret n°2010-1086
+ du 14 septembre 2010 - art. 1</LIEN>
+</LIENS>
+</SECTION_TA>

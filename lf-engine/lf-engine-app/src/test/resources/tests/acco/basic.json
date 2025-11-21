@@ -1,0 +1,17 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "proximite": 2,
+            "valeur": "coin",
+            "typeRecherche": "UN_DES_MOTS"
+          }
+        ]
+      }
+    ]
+  },
+  "fond" : "ACCO"
+}

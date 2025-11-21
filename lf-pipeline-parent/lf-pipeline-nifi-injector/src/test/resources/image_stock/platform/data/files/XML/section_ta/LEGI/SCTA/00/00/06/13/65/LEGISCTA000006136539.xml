@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre Ier : Dispositions générales.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136539</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433489" num="893" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433497" num="894" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433504" num="895" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433514" num="896" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="MODIFIE" fin="2009-05-14" id="LEGIARTI000006433532" num="898" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-05-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020616245" num="898" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433542" num="899" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433551" num="900" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433561" num="900-1" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433570" num="900-2" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433580" num="900-3" ordre="429490" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433591" num="900-4" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433599" num="900-5" ordre="515388" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433610" num="900-6" ordre="558337" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433619" num="900-7" ordre="601286" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433629" num="900-8" ordre="644235" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006090271" debut="1803-04-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006090271">Livre III : Des différentes manières dont on acquiert la propriété</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118022" debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006118022">Titre II : Des libéralités</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

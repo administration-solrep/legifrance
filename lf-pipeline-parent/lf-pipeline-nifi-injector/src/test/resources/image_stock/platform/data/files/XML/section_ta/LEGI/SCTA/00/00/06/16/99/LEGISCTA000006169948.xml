@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 5 : Création d'entreprises par les salariés privés d'emploi.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1981-01-01</DATE_DEBUT>
+<DATE_FIN>1994-03-22</DATE_FIN>
+<CID>LEGISCTA000006169948</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1981-01-01" etat="ABROGE" fin="1994-03-22" id="LEGIARTI000006644836" num="D351-4" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1981-01-01" etat="ABROGE" fin="1994-03-22" id="LEGIARTI000006644839" num="D351-5" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1981-01-01" etat="ABROGE" fin="1994-03-22" id="LEGIARTI000006644842" num="D351-6" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1981-01-01" etat="ABROGE" fin="1994-03-22" id="LEGIARTI000006644845" num="D351-7" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1981-01-01" etat="ABROGE" fin="1994-03-22" id="LEGIARTI000006644853" num="D351-8" ordre="214745" origine="LEGI" version="7.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006101374" debut="1973-08-04" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006123853" debut="1973-11-23" etat="ABROGE" fin="2008-05-01" id="LEGISCTA000018517886">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006139720" debut="1973-11-23" etat="ABROGE" fin="2008-05-01" id="LEGISCTA000018517342">Titre V : Travailleurs privés d'emploi</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153964" debut="1979-07-01" etat="ABROGE" fin="2008-05-01" id="LEGISCTA000018517340">Chapitre Ier : Garanties de ressources des travailleurs privés d'emploi</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,18 @@
+<li th:fragment="section(elem, firstLevel)"
+  class="opened montrer-noeud title-link noeud-jorf"
+  th:if="${elem.isSection()}"
+  th:id="${elem.isCurrentlySelected()}? listeSectionCourante" th:attr="data-sa=${elem.jurisState == 'ABROGE' && !elem.isCurrentlySelected()?'true':'false'}">
+  <span
+    th:if="${elem.isSection() and !elem.containsArticle()}"
+    th:id="${elem.id}"
+    th:classappend="${elem.jurisState == 'ABROGE'}?abrogated">[[${elem.title}]]<span class="complement-titre-code"></span>
+    <th:block th:if="${elem.isSection() && elem.jurisState == 'ABROGE'}"> (abrogé)</th:block>
+  </span>
+
+  <div th:if="${elem.containsArticle()}" class="jorf-section-title">[[${elem.title}]]</div>
+
+  <ul th:if="${!elem.containsArticle()}" class="js-child"
+    th:remove="${elem.lstSubParts == null or elem.lstSubParts.isEmpty()}?all">
+    <li th:replace="~{fragments/sectionJorfNoeud :: section(${elem.lstSubParts.get(0)}, false)}"></li>
+  </ul>
+</li>

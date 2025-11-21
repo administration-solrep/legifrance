@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006079080</ID>
+<ANCIEN_ID>SEHQI</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/90/LEGITEXT000006079080.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000173768</CID>
+<NUM>92-408</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>TEFF9204708D</NOR>
+<DATE_PUBLI>1992-04-28</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1992-04-27</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1992-04-28</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>4</NATURE_ORDRE>
+<TITRE>Décret n°92-408 du 27 avril 1992</TITRE>
+<TITREFULL>Décret n°92-408 du 27 avril 1992 portant modification du décret n° 84-1057 du 30 novembre 1984 relatif aux contrats d'adaptation à un emploi ou à un type d'emploi.</TITREFULL>
+<NUM_VERSION>92-408</NUM_VERSION>
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>1992-04-28</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000885149" datedebut="2999-01-01" datepublitexte="1984-12-01" datesignatexte="1984-11-30" id="JORFTEXT000000885149" naturetexte="DECRET" nortexte="" num="" numtexte="84-1057" sens="source" typelien="TXT_ASSOCIE">Décret 84-1057 1984-11-30</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000173768</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le Premier ministre,<p/>
+<p/>   Sur le rapport du ministre du travail, de l'emploi et de la formation professionnelle,<p/>
+<p/>   Vu le livre IX du code du travail ;<p/>
+<p/>   Vu le décret n° 84-1057 du 30 novembre 1984 modifié relatif aux contrats d'adaptation à un emploi ou à un type d'emploi,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>PIERRE BÉRÉGOVOY               Par le Premier ministre :<p/>
+ Le ministre du travail, de l'emploi<p/>
+ et de la formation professionnelle,<p/>
+ MARTINE AUBRY<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

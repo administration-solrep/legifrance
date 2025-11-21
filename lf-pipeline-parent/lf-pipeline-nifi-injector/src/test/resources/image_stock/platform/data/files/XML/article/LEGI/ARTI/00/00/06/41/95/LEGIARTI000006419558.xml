@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419558</ID>
+<ANCIEN_ID>PCAXXXXXXXX2X644R02AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/95/LEGIARTI000006419558.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419558</CID>
+<NUM>R644-2</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="3034">42949</TECH_ORDRE>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089698" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117618" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117618">Livre VI : Des contraventions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136076" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136076">Titre IV : Des contraventions contre la nation, l'Etat ou la paix publique</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149932" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149932">Chapitre IV : Des contraventions de la 4e classe contre la nation, l'Etat ou la paix publique</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165444" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165444">Section 2 : Des entraves à la libre circulation sur la voie publique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre VI : Des contraventions</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre IV : Des contraventions contre la nation, l'Etat ou la paix publique</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre IV : Des contraventions de la 4e classe contre la nation, l'Etat ou la paix publique</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 2 : Des entraves à la libre circulation sur la voie publique</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419558" num="R644-2" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Le fait d'embarrasser la voie publique en y déposant ou y laissant sans nécessité des matériaux ou objets quelconques qui entravent ou diminuent la liberté ou la sûreté de passage est puni de l'amende prévue pour les contraventions de la 4e classe.<p/>
+<p/>   Les personnes coupables de la contravention prévue au présent article encourent également la peine complémentaire de confiscation de la chose qui a servi ou était destinée à commettre l'infraction ou de la chose qui en est le produit.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000177662" datedebut="2999-01-01" datepublitexte="1992-12-23" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="SPEC_APPLI">Loi 92-1336 1992-12-16 art. 373</LIEN>
+<LIEN cidtexte="JORFTEXT000000729725" datedebut="2999-01-01" datepublitexte="1994-02-26" datesignatexte="1993-03-29" id="JORFTEXT000000729725" naturetexte="DECRET" nortexte="JUSX9300012Z" num="" numtexte="93-726" sens="source" typelien="CODIFICATION">Décret 93-726 1993-03-29</LIEN>
+<LIEN cidtexte="LEGITEXT000006074947" datedebut="2000-03-26" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006876060" naturetexte="CODE" nortexte="" num="R248" numtexte="" sens="cible" typelien="CITATION">Code de la route - art. R248 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074947" datedebut="2000-03-26" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006876065" naturetexte="CODE" nortexte="" num="R250" numtexte="" sens="cible" typelien="CITATION">Code de la route - art. R250 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datedebut="2005-04-06" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006841285" naturetexte="CODE" nortexte="" num="R130-1" numtexte="" sens="cible" typelien="CITATION">Code de la route. - art. R130-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datedebut="2017-11-05" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000035977153" naturetexte="CODE" nortexte="" num="R130-2" numtexte="" sens="cible" typelien="CITATION">Code de la route. - art. R130-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datedebut="2017-11-05" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000035977057" naturetexte="CODE" nortexte="" num="R130-3" numtexte="" sens="cible" typelien="CITATION">Code de la route. - art. R130-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2015-03-28" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000030404149" naturetexte="CODE" nortexte="" num="R15-33-29-3" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R15-33-29-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2018-08-09" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037304583" naturetexte="CODE" nortexte="" num="R48-1" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R48-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2015-03-28" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000030402227" naturetexte="CODE" nortexte="" num="R633-6" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. R633-6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

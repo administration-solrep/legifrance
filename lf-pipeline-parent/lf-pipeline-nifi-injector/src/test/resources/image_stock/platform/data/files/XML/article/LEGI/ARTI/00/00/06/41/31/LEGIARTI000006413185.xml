@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006413185</ID>
+<ANCIEN_ID>PBHDVXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/31/LEGIARTI000006413185.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006413185</CID>
+<NUM>7</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="7">42949</TECH_ORDRE>
+<DATE_DEBUT>2005-03-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000257363" date_publi="2005-03-30" date_renseignee="T" date_signature="2005-03-25" mesure_nominative="F" ministere="MINISTERE DE LA JUSTICE" nature="DECRET" nature_ordre="4" nor="JUSD0530048D" num="2005-284" num_parution_jo="0074">
+<TITRE_TXT c_titre_court="Décret n°2005-284 du 25 mars 2005" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000257363">Décret n° 2005-284 du 25 mars 2005 relatif aux contraventions de diffamation, d'injure et de provocation non publiques à caractère discriminatoire et à la compétence du tribunal de police et de la juridiction de proximité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2005-284 du 25 mars 2005" debut="2005-03-30" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006051462">Décret n°2005-284 du 25 mars 2005 relatif aux contraventions de diffamation, d'injure et de provocation non publiques à caractère discriminatoire et à la compétence du tribunal de police et de la juridiction de proximité.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089219" debut="2005-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089219">TITRE III : DISPOSITIONS DIVERSES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>TITRE III : DISPOSITIONS DIVERSES.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2005-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006413185" num="7" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Outre leur application de plein droit à Mayotte conformément au 4° du I de l'article 3 de la loi du 11 juillet 2001, les dispositions du titre Ier sont applicables en Polynésie française, dans les îles Wallis et Futuna, dans les Terres australes et antarctiques françaises et en Nouvelle-Calédonie.<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000407771" datedebut="2001-07-13" datepublitexte="2001-07-13" datesignatexte="2001-07-11" id="LEGIARTI000006386492" naturetexte="LOI" nortexte="INTX0000187L" num="3" numtexte="2001-616" sens="source" typelien="CITATION">Loi n°2001-616 du 11 juillet 2001 - art. 3 (AbD)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,231 @@
+<div th:fragment="detailNoeud(chronolegiObject, isNavigationDate)"
+  class="modal-dialog chronolegi timeline-modal" role="document"
+  th:remove="${modalLoaded}?tag">
+  <div class="modal-content">
+    <div class="print-page" role="presentation">
+      <div class="modal-header">
+        <button class="btn-inverse btn-close" type="button"
+          data-dismiss="modal" title="Fermer" aria-describedby="Chronolegi">
+          <span aria-hidden="true">&times;</span> <span class="sr-only">Fermer</span>
+        </button>
+        <div class="title-popin title-popin-div" id="Chronolegi">
+          [[${chronolegiObject.title}]] <span
+            th:if="${chronolegiObject.subTitle!=null}" class="subtitle-popin">Modifications
+            pour : &laquo; [[${chronolegiObject.subTitle}]] &raquo;</span>
+        </div>
+      </div>
+      <div>
+        <div class="modal-body">
+          <div class="action">
+            <button th:if="${chronolegiObject.isImpressionEnable}"
+              type="button" class="btn-inverse print" title="Imprimer la page" onclick="eulerianClick(this, 'ImprimerChrono')">Imprimer</button>
+            <button th:if="${chronolegiObject.isCompareEnable}" type="button"
+              class="btn diff-btn">Comparer</button>
+          </div>
+          <div class="accordion-timeline"
+            th:if="${chronolegiObject.getRegroupement() !=null && !chronolegiObject.getRegroupement().isEmpty()}"
+            th:with="chronoBaseURL=${chronolegiObject.url}">
+            <div
+              th:each="regroupement,status : ${chronolegiObject.regroupement}"
+              th:remove="tag">
+              <div class="accordion-timeline-item"
+                th:data-year="${regroupement.title}"
+                th:data-is-detail-loaded="${regroupement.isDetailLoaded()}">
+                <h2 class="js-expandmore">
+                  <button class="expandmore__button js-expandmore-button"
+                    th:id="'label_expand_'+${status.index}"
+                    th:data-controls="'expand_'+${status.index}"
+                    aria-expanded="false">
+                    [(${regroupement.title})] <span
+                      th:if="${regroupement.versions !=null}"
+                      th:text="'- '+${regroupement.versions.size()}+' version'+${regroupement.versions.size()>1?'s':''}">-
+                      1 version</span>
+                  </button>
+                </h2>
+                <div class="js-to_expand expandmore__to_expand"
+                  th:id="'expand_'+${status.index}" data-hidden="true"
+                  th:data-labelledby="'label_expand_'+${status.index}">
+                  <th:block th:unless="${regroupement.isDetailLoaded()}">
+                    <div class="loader"></div>
+                  </th:block>
+                  <th:block th:if="${regroupement.isDetailLoaded()}">
+                    <div th:each="version : ${regroupement.versions}"
+                      th:with="current=${chronolegiObject.isCurrent(version.value.dateDebut, dateConsult)}"
+                      class="version-item"
+                      th:classappend="${current? 'current-version current-version-opened' : ''} ">
+                      <div class="detail-timeline">
+                        <button class="detail-timeline-cta"
+                          th:aria-expanded="${current}"
+                          th:classappend="${current} ? 'opened' : ''"
+                          th:title="'Détail des modifications du ' + ${#dates.format(version.value.dateDebut,'dd/MM/yyyy').equals('22/02/2222')? '__#{date.not.found}__' : #dates.format(version.value.dateDebut,'dd MMMM yyyy')}">
+                          <span class="hidden-element">Détail des modifications</span>
+                        </button>
+                        <h3 class="detail-timeline-title" onclick="eulerianClick(this,'ChronoTexteVersion')">
+                          <th:block
+                            th:if="${#dates.format(version.value.dateDebut,'dd/MM/yyyy').equals('22/02/2222')}">
+                            <a
+                              th:if='${isNavigationDate && !version.value.isEndVersion}'
+                              th:href="${chronoBaseURL}+${#dates.format(version.value.dateDebut,'yyyy-MM-dd')}"
+                              th:data-date="${#dates.format(version.value.dateDebut,'dd/MM/yyyy')}">
+                              [[#{date.not.found}]] </a>
+                            <th:block
+                              th:if='${!isNavigationDate || version.value.isEndVersion }'>
+                              <a
+                                th:if="${useUrlBuilder && !version.value.isEndVersion }"
+                                th:href="${T(fr.gouv.lf.www.shared.dto.URLBuilder).buildUrlNavigationChrono(type,chronolegiObject.idToLoad, chronolegiObject.idToLoadSection, #dates.format(version.value.dateDebut,'dd/MM/yyyy'), #dates.format(#dates.createNow(),'dd/MM/yyyy'))}"
+                                class="version-navigation"> [[#{date.not.found}]] </a>
+                              <span
+                                th:if="${!useUrlBuilder || version.value.isEndVersion}">[[#{date.not.found}]]</span>
+                            </th:block>
+                          </th:block>
+                          <th:block
+                            th:if="${!#dates.format(version.value.dateDebut,'dd/MM/yyyy').equals('22/02/2222')}">
+                            <a
+                              th:if="${isNavigationDate && !version.value.isEndVersion}"
+                              th:href="${chronoBaseURL}+${#dates.format(version.value.dateDebut,'yyyy-MM-dd')}"
+                              th:data-date="${#dates.format(version.value.dateDebut,'dd/MM/yyyy')}">
+                              [[${#dates.format(version.value.dateDebut,'dd MMMM yyyy')}]] </a>
+                            <th:block
+                              th:if='${!isNavigationDate || version.value.isEndVersion}'>
+                              <a
+                                th:if="${useUrlBuilder && !version.value.isEndVersion }"
+                                th:href="${T(fr.gouv.lf.www.shared.dto.URLBuilder).buildUrlNavigationChrono(type,chronolegiObject.idToLoad, chronolegiObject.idToLoadSection, #dates.format(version.value.dateDebut,'dd/MM/yyyy'), #dates.format(#dates.createNow(),'dd/MM/yyyy'))}"
+                                class="version-navigation">
+                                [[${#dates.format(version.value.dateDebut,'dd MMMM yyyy')}]] </a>
+                              <span
+                                th:if="${!useUrlBuilder || version.value.isEndVersion}">[[${#dates.format(version.value.dateDebut,'dd MMMM yyyy')}]]</span>
+                            </th:block>
+                          </th:block>
+                          <span th:if="${current}" class="hidden-element">actif</span>
+                        </h3>
+                      </div>
+                      <div
+                        th:each="articleModif : ${version.value.articlesModificateurs}"
+                        class="content-detail-timeline">
+                        <th:block th:if="${articleModif.value.id != 'UNKNOWN'} and ${articleModif.value.actions.get('CODIFICATION')==null}">
+                          <th:block
+                            th:if="${articleModif.value.transformeDateDebutCiblePourUR() != null}">
+                            <h4 class="txt-title">
+                              <a
+                                th:href="'/loda/id/'+${articleModif.value.id}+'/'+${articleModif.value.transformeDateDebutCiblePourUR()}+'#'+${articleModif.value.id}">[[${articleModif.value.title}]]</a>
+                            </h4>
+                          </th:block>
+                          <th:block
+                            th:if="${articleModif.value.transformeDateDebutCiblePourUR() == null}">
+                            <h4 class="txt-title">
+                              <a
+                                th:href="'/loda/id/'+${articleModif.value.id}+'/'+${version.value.calculDateDebutPourURL()}+'#'+${articleModif.value.id}">[[${articleModif.value.title}]]</a>
+                            </h4>
+                          </th:block>
+                        </th:block>
+                        <th:block th:if="${articleModif.value.id == 'UNKNOWN'}">
+                          <p>[[${articleModif.value.title}]]</p>
+                        </th:block>
+                        <div id="tip-detail-timeline1" class="content-tip-timeline"
+                          th:aria-hidden="${!current}">
+                          <ul>
+                            <li th:each="action : ${articleModif.value.actions}">
+                              <th:block th:if="${action.value.action.type}!='CODIFICATION'">
+                              <p class="tag-state-small">[[${action.value.action.actionText}]]</p>
+                              <ul>
+                                <li th:each="sectionParent : ${action.value.parents}">
+                                  <th:block
+                                    th:if="${sectionParent.value.texteCible == null}">
+                                    <div class="list-item"
+                                      th:if="${sectionParent.value.articlesCibles!=null && !sectionParent.value.articlesCibles.isEmpty()}">
+                                      <div>
+                                        Article
+                                        <ul class="list-arcticle-chrono">
+                                          <li
+                                            th:each="article : ${sectionParent.value.articlesCibles}">
+                                            <a th:href="${article.value.constructLink()}">[[${article.value.name}]]</a>
+                                          </li>
+                                        </ul>
+                                        - <a
+                                          th:href="${sectionParent.value.constructLink2(version.value.dateDebut)}+'#'+${sectionParent.value.id}">
+                                          [[${sectionParent.value.name}]]</a>
+                                      </div>
+                                    </div>
+                                    <div class="list-item"
+                                      th:if="${sectionParent.value.sectionsCibles!=null && !sectionParent.value.sectionsCibles.isEmpty()}">
+                                      <p>
+                                        <a th:href="${sectionParent.value.constructLink()}">
+                                          [[${sectionParent.value.name}]]</a>
+                                      </p>
+                                      <div>
+                                        Section
+                                        <ul class="list-section-chrono">
+                                          <li
+                                            th:each="section : ${sectionParent.value.sectionsCibles}">
+                                            <a th:href="${section.value.constructLink()}">[[${section.value.name}]]</a>
+                                          </li>
+                                        </ul>
+                                      </div>
+                                    </div>
+                                  </th:block> <th:block
+                                    th:if="${sectionParent.value.texteCible != null && action.value.action.getType() != 'VERSEMENT'}">
+                                    <th:block
+                                      th:if="${articleModif.value.id != 'UNKNOWN'}">
+                                      <div class="list-item">Modification du titre :
+                                        [[${sectionParent.value.texteCible.name}]]</div>
+                                    </th:block>
+                                    <th:block
+                                      th:if="${articleModif.value.id == 'UNKNOWN'}">
+                                      <div class="list-item">Création du texte :
+                                        [[${sectionParent.value.texteCible.name}]]</div>
+                                    </th:block>
+                                  </th:block>
+                                </li>
+                              </ul>
+                              </th:block>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </th:block>
+                </div>
+              </div>
+            </div>
+
+            <th:block th:if='${afficheVersionInitiale}'>
+              <div class="accordion-timeline-item version-init">
+                <h2 class="version-init">
+                  <a class="versionInitiale" aria-expanded="false"
+                    th:href="'/jorf/id/'+${cidText}"> Version initiale</a>
+                </h2>
+              </div>
+            </th:block>
+          </div>
+          <ul class="list-section"
+            th:remove="${(chronolegiObject.codification==null || chronolegiObject.codification.isEmpty())}?all">
+            <li>
+              <h5 class="title-section">[[#{revision.codification}]]</h5>
+              <ul>
+                <li th:each="articleModif : ${chronolegiObject.codification}" th:with="first=true">
+                  <div class="text-section">
+                    <div class="edit" th:if="${articleModif.title!=null && !articleModif.title.isEmpty()}">
+                      <th:block th:if="${articleModif.determineSiLienDefiniPourURL()}">
+                        [[${T(fr.gouv.lf.commons.core.enums.ModificationType).CODIFICATION.getActionTextInverse()}]]
+                        <a th:href="${articleModif.calculLienPourChrono()}">
+                          [[${articleModif.title}]]
+                        </a>
+                      </th:block>
+                      <th:block th:if="${!articleModif.determineSiLienDefiniPourURL()}">
+                        [[${articleModif.calculTitlePourID()}]]
+                      </th:block>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="loader"
+            th:unless="${chronolegiObject.getRegroupement() !=null && !chronolegiObject.getRegroupement().isEmpty()}">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

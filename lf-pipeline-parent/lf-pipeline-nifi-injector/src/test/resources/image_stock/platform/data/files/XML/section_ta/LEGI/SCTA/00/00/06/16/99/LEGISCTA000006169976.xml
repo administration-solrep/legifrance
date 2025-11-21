@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre Ier : Etablissement du contrat.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1973-11-23</DATE_DEBUT>
+<DATE_FIN>2005-01-19</DATE_FIN>
+<CID>LEGISCTA000006169976</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645698" num="L111-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645699" num="L111-2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645700" num="L111-3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645701" num="L111-4" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645703" num="L111-5" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645704" num="L111-6" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645705" num="L111-7" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1993-09-01" id="LEGIARTI000006645706" num="L111-8" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645707" num="L111-8" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645708" num="L111-9" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGIARTI000006645709" num="L111-10" ordre="472439" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006101375" debut="1973-01-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006123870" debut="1973-01-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006123870">Livre Ier : Conventions relatives au travail</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006139772" debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGISCTA000006139772">Titre Ier : Contrat d'apprentissage</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153985" debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGISCTA000006153985">Dispositions applicables aux contrats conclus avant le 1er juillet 1972</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

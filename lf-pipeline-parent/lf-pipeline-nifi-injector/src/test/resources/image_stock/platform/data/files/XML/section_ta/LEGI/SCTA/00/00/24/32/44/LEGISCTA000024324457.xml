@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre IV : De l'utilisation des techniques d'imagerie cérébrale</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2011-07-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000024324448</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2011-07-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024324450" num="16-14" ordre="1073741823" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117610" debut="1994-07-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117610">Titre Ier : Des droits civils</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024323102" datedebut="2011-07-09" datepublitexte="2011-07-08" datesignatexte="2011-07-07" id="LEGIARTI000024324031" naturetexte="LOI" nortexte="ETSX1117652L" num="45" numtexte="2011-814" sens="cible" typelien="CREE">LOI n°2011-814
+ du 7 juillet 2011 - art. 45</LIEN>
+</LIENS>
+</SECTION_TA>

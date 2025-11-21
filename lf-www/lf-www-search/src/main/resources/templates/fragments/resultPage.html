@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="content (resultList, nbResults,id,nbResultsArti)" th:id="${id}"
+    class="js-tabcontent tabs__content">
+    <form th:id="form_+${id}" method="GET" th:object="${tabForm}" >
+      <div class="layout-colonne">
+        <div class="col-left" id="searchData" data-anchor="listResult">
+          <div class="col-left-header">
+            <div th:replace="~{fragments/searchSumary :: yourSearch}"></div>
+          </div>
+          <div class="btn-hide">
+            <button type="button" class="hide-col js-hide-col btn"
+              title="Masquer les critères de recherche" data-on="Masquer les critères de recherche"
+              data-off="Affiner votre recherche" aria-expanded="true"
+              aria-controls="col-left-content">
+              <span class="icon" aria-hidden="true"></span> <span class="text">Masquer
+                les critères</span>
+            </button>
+          </div>
+          <div class="col-left-content" id="col-left-content">
+            <div class="btn-hide">
+              <button type="button" class="hide-col js-hide-col-in btn"
+                title="Masquer les critères" aria-expanded="true"
+                aria-controls="col-left-content">
+                <span class="icon" aria-hidden="true"></span> <span class="text">Masquer
+                  les critères</span>
+              </button>
+              <div class="anchor">
+                <a href="#col-left-content" class="sr-only sr-only-focusable no-print small">Revenir au début de la liste des filtres</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div th:insert="~{fragments/overlay}" id="overlay"></div>
+        <div
+          th:replace="~{fragments/mainContent :: contenu_principal(${resultList}, ${nbResults},${id},${tooManyResult},${nbResultsArti})}"></div>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

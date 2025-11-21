@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Droit syndical et liberté d'opinion</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1982-03-22</DATE_DEBUT>
+<DATE_FIN>2017-07-09</DATE_FIN>
+<CID>KALISCTA000005709943</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000035144028" nature="TI" numero="" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="1982-03-22" etat="REMPLACE" fin="1995-11-23" id="KALIARTI000005816941" num="5" ordre="42949" origine="KALI" version="1.0"/>
+<LIEN_ART debut="1995-11-23" etat="ABROGE" fin="2017-07-09" id="KALIARTI000005816942" num="5" ordre="85898" origine="KALI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666529" date_publi="2999-01-01" date_renseignee="T" date_signature="1982-03-22" mesure_nominative="F" ministere="" nature="Accord professionnel" nature_ordre="50" nor="ASET0450683M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Statut du personnel des associations chargées de la gestion des CFA du bâtiment" debut="1982-03-22" etat_juridique="ABROGE" fin="2017-07-09" id_txt="KALITEXT000005666529">Accord professionnel  du 22 mars 1982 relatif au statut du personnel des associations chargées de la gestion des CFA du bâtiment</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000035144028" date_publi="1982-03-22" etat="ABROGE" nature="TI" num="" numero="" origine="KALI" titre="Accord professionnel  du 22 mars 1982 relatif au statut du personnel des associations chargées de la gestion des CFA du bâtiment" url="conteneur/KALI/CONT/00/00/35/14/40/KALICONT000035144028.xml"/>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="KALITEXT000031493255" datedebut="2015-09-01" datepublitexte="2999-01-01" datesignatexte="2015-06-30" id="KALIARTI000031493257" naturetexte="Accord" nortexte="ASET1550780M" num="" numtexte="" sens="source" typelien="ABROGATION">Statut du personnel des associations gestionnai... - art. (VE)</LIEN>
+</LIENS>
+</SECTION_TA>

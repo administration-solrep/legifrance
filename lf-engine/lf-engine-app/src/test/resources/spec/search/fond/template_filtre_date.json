@@ -1,0 +1,22 @@
+{
+  "fond": "%s",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "valeur": "%s",
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP"
+          }
+        ]
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "%s",
+        "singleDate": %s
+      }
+    ]
+  }
+}

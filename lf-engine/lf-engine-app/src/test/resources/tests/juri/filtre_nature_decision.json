@@ -1,0 +1,11 @@
+{
+    "recherche": {
+        "filtres": [
+            {
+                "facette": "CASSATION_NATURE_DECISION",
+                "valeurs": ["ARRET"]
+            }
+        ]
+    },
+    "fond" : "JURI"
+}

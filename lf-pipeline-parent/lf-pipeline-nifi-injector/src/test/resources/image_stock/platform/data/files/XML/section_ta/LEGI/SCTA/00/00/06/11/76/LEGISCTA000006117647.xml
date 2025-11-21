@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Paragraphe 1er : De l'affichage.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE>LEGISCTA000029783736</ID_VERSION_PRECEDENTE>
+<DATE_DEBUT>2004-12-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006117647</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1969-11-29" etat="MODIFIE" fin="2004-12-10" id="LEGIARTI000006419691" num="15" ordre="10737" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1969-11-29" id="LEGIARTI000029783737" num="15" ordre="10737" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419692" num="15" ordre="21474" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="2004-12-10" id="LEGIARTI000006419693" num="16" ordre="53686" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-12-10" etat="ABROGE" fin="2011-05-19" id="LEGIARTI000006419694" num="16" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1980-07-23" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006419700" num="17" ordre="1073806247" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2004-12-10" id="LEGIARTI000006419701" num="17" ordre="1073806247" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2004-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419702" num="17" ordre="1073806247" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1980-07-23" id="LEGIARTI000030735133" num="17" ordre="1073806247" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_renseignee="T" date_signature="1881-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089710" debut="2004-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089710">CHAPITRE III : DE L'AFFICHAGE</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006089710" debut="1881-07-29" etat="MODIFIE" fin="2004-12-10" id="LEGISCTA000029783735">CHAPITRE III : DE L'AFFICHAGE, DU COLPORTAGE ET DE LA VENTE SUR LA VOIE PUBLIQUE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

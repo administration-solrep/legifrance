@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 3 : De la poursuite de l'activité.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-03-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006161532</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269290" num="R622-9" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2009-02-15" id="LEGIARTI000006269306" num="R622-10" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-02-15" etat="MODIFIE" fin="2014-07-02" id="LEGIARTI000020250131" num="R622-10" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-07-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029175216" num="R622-10" ordre="85898" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2009-02-15" id="LEGIARTI000006269307" num="R622-11" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-02-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020250136" num="R622-11" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269308" num="R622-12" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2009-02-15" id="LEGIARTI000006269314" num="R622-13" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-02-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020250142" num="R622-13" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2009-02-15" id="LEGIARTI000006269321" num="R622-14" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-02-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020250146" num="R622-14" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2009-02-15" id="LEGIARTI000006269322" num="R622-15" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-02-15" etat="MODIFIE" fin="2014-07-02" id="LEGIARTI000020250149" num="R622-15" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-07-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029175221" num="R622-15" ordre="300643" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269323" num="R622-16" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269324" num="R622-17" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269325" num="R622-18" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2012-06-01" id="LEGIARTI000006269328" num="R622-19" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026458993" num="R622-19" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2014-07-02" id="LEGIARTI000006269337" num="R622-20" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-07-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029175227" num="R622-20" ordre="515388" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006083283" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006083283">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006113780" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006113780">LIVRE VI : Des difficultés des entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133268" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133268">TITRE II : De la sauvegarde.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146269" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146269">Chapitre II : De l'entreprise au cours de la période d'observation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

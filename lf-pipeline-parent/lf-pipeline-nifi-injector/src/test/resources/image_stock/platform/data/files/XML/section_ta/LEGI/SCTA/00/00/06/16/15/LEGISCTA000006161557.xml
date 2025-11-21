@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 1 : Du règlement des créanciers.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-03-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006161557</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269735" num="R643-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269736" num="R643-2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2009-02-15" id="LEGIARTI000006269737" num="R643-3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-02-15" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000020271470" num="R643-3" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026854507" num="R643-3" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000006269738" num="R643-4" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026854509" num="R643-4" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2014-07-02" id="LEGIARTI000006269739" num="R643-5" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-07-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029180374" num="R643-5" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269740" num="R643-6" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269741" num="R643-7" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269742" num="R643-8" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2012-06-01" id="LEGIARTI000006269743" num="R643-9" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-06-01" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000026459849" num="R643-9" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026854514" num="R643-9" ordre="386541" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269744" num="R643-10" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2012-06-01" id="LEGIARTI000006269745" num="R643-11" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026459467" num="R643-11" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269746" num="R643-12" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269747" num="R643-13" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="MODIFIE" fin="2009-02-15" id="LEGIARTI000006269748" num="R643-14" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-02-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020251408" num="R643-14" ordre="601286" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269749" num="R643-15" ordre="644235" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006083283" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006083283">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006113780" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006113780">LIVRE VI : Des difficultés des entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133270" debut="2007-03-27" etat="MODIFIE" fin="2014-07-02" id="LEGISCTA000006133270">TITRE IV : De la liquidation judiciaire.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006133270" debut="2014-07-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029180304">TITRE IV : De la liquidation judiciaire et du rétablissement professionnel.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146279" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146279">Chapitre III : De l'apurement du passif.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

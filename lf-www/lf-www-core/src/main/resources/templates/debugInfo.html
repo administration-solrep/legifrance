@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout (~{::body},'home')}">
+
+  <body>
+
+    <h2 th:text="#{layout.debugInfo}">Hello</h2>
+    <h3>Version</h3>
+    <p>
+      <strong>branche :</strong> [[${gitBranch}]]; <strong>id de commit :</strong> [[${gitCommit}]]; <strong>n°
+            de version :</strong> [[${version}]]
+    </p>
+
+    <h3>Elastic Search</h3>
+    <ul th:remove="${debugEsInfo==null}?all">
+      <li th:each="data : ${debugEsInfo}"><b>[[${data.indexName}]] :</b>
+        <ul>
+          <li>Nombre de documents indexés : [[${data.nbDoc}]]</li>
+          <li>Description : [[${data.usage}]]</li>
+          <li>Date connue de dernière indexation : [[${data.transformLastIndexDate()}]]</li>
+        </ul>
+      </li>
+    </ul>
+    <div th:if="${debugEsInfo==null}">
+      <p>Les informations de débogage ne sont pas disponibles, cela peut être dû à un problème de configuration d'environnement.</p>
+      <p>Etes-vous sûrs que l'IHM et l'API sont configurées pour afficher les informations de débug ?</p>
+    </div>
+
+  </body>
+
+</html>

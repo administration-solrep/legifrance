@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<div th:fragment="frag (name,id, legende, facette,showHeader)">
+  <fieldset th:remove="${facette == null} ? all">
+    <legend
+      th:class="${showHeader?'search-filter-criterion-title':'hidden-element'}">[[${legende}]]</legend>
+      <div class="search-filter-criterion-content">
+
+
+        <div class="form-radio" th:each="elem:${facette.values}" >
+          <input class="form-check-input" th:id="${id+'_'+elem.key}" th:value="${elem.key}" th:name="${name}" type="radio" th:checked="${elem.value.cochee}" th:data-default="${elem.value.cochee}"/>
+          <label th:for="${id+'_'+elem.key}" class="form-check-label">[[${elem.value.label}]]</label>
+        </div>
+          <button class="search-reset-cta" type="button"
+            th:title="'Réinitialiser '+#{__${name+'.initLabel'}__}">
+            <span class="icon" aria-hidden="true"></span> <span class="text">Réinitialiser
+              <span class="hidden-element">[[#{__${name+'.initLabel'}__}]]</span>
+            </span>
+          </button>
+
+    </div>
+  </fieldset>
+</div>

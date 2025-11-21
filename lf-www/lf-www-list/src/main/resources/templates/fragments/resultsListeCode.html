@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+  <div th:fragment="liste_resultat (resultList)">
+    <div class="loader" th:remove="${resultList!=null}?all"></div>
+    <ul class="code-list">
+      <li th:each="result : ${resultList}">
+        <div class="content">
+          <h2 class="title-result-item-code">
+            <a th:href="${url}"
+               th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/codes/texte_lc/' + result.cid + ((result.etat.name()=='VIGUEUR_DIFF')?'/'+T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatDate(result.dateDebut, 'yyyy-MM-dd'):''),'')}"
+            th:id="id+${result.cid}">[[${result.titre}]]</a>
+            <p class="tag">[[${result.getEtatStr()}]]</p>
+          </h2>
+          <p class="code-info">
+          Version au [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(result.lastUpdate,'dd MMMM yyyy')}]]. [[${result.getVigorPeriod()}]].
+          </p>
+        </div>
+        <th:block th:if="!${#strings.isEmpty(result.getEtatStr()) || 'Abrogé'.equals(result.getEtatStr())}">
+        <div class="picto-download" style="overflow:visible;"
+        th:if="${!#strings.isEmpty(result.fileName) && !#strings.isEmpty(result.filePath) && !#strings.isEmpty(result.fileSize) }">
+          <a target="_blank" rel="noopener noreferrer nofollow" style="margin:auto;font-size:20px;" th:href="${url}"
+             th:with="url = ${'/download/pdf/legiOrKali?id='+result.fileName+'&size='+result.fileSize+'&pathToFile='+result.filePath+'&title='+result.titre}"
+            th:title="'Télécharger (PDF - ' + ${result.fileSize}+')'"> </a>
+        </div>
+        </th:block>
+      </li>
+    </ul>
+    <th:block th:if="${resultList!=null && resultList.size() ==0}">
+      <div class="container-pager" th:insert="~{fragments/emptyPage :: emptyPage}"></div>
+    </th:block>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre V : Des contraventions de la 5e classe contre les personnes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006149922</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006165421" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165421" isParent="F" niv="5" ordre="42949" url="/LEGI/SCTA/00/00/06/16/54/LEGISCTA000006165421.xml">Section 1 : Des violences</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006165422" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165422" isParent="F" niv="5" ordre="85898" url="/LEGI/SCTA/00/00/06/16/54/LEGISCTA000006165422.xml">Section 2 : Des atteintes involontaires à l'intégrité de la personne</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006165460" debut="2005-03-30" etat="MODIFIE" fin="2017-08-06" id="LEGISCTA000006165460" isParent="F" niv="5" ordre="128847" url="/LEGI/SCTA/00/00/06/16/54/LEGISCTA000006165460.xml">Section 3 : De la provocation non publique à la discrimination, à la haine ou à la violence</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006165460" debut="2017-08-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035376977" isParent="F" niv="5" ordre="128847" url="/LEGI/SCTA/00/00/35/37/69/LEGISCTA000035376977.xml">Section 3 : Des provocations, diffamations et injures non publiques présentant un caractère raciste ou discriminatoire</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006165423" debut="1994-03-01" etat="ABROGE" fin="2005-03-30" id="LEGISCTA000006165423" isParent="F" niv="5" ordre="171796" url="/LEGI/SCTA/00/00/06/16/54/LEGISCTA000006165423.xml">Section 3 : De la provocation non publique à la discrimination, à la haine ou à la violence raciales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006165424" debut="1994-03-01" etat="ABROGE" fin="2004-09-29" id="LEGISCTA000006165424" isParent="F" niv="5" ordre="214745" url="/LEGI/SCTA/00/00/06/16/54/LEGISCTA000006165424.xml">Section 4 : Du racolage.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006165425" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165425" isParent="F" niv="5" ordre="257694" url="/LEGI/SCTA/00/00/06/16/54/LEGISCTA000006165425.xml">Section 5 : De la violation des dispositions réglementant le commerce de certains matériels susceptibles d'être utilisés pour porter atteinte à l'intimité de la vie privée</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006165426" debut="2005-10-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165426" isParent="F" niv="5" ordre="300643" url="/LEGI/SCTA/00/00/06/16/54/LEGISCTA000006165426.xml">Section 6 : Des atteintes aux droits de la personne résultant des fichiers ou des traitements informatiques</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089698" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117618" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117618">Livre VI : Des contraventions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136073" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136073">Titre II : Des contraventions contre les personnes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

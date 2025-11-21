@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006079066</ID>
+<ANCIEN_ID>PPHUT</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/90/LEGITEXT000006079066.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000539917</CID>
+<NUM>92-394</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>PRMX9200072D</NOR>
+<DATE_PUBLI>1992-04-18</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1992-04-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1992-05-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>4</NATURE_ORDRE>
+<TITRE>Décret n°92-394 du 16 avril 1992</TITRE>
+<TITREFULL>Décret n°92-394 du 16 avril 1992 portant transfert au Premier ministre des attributions de porte-parole du Gouvernement et de celles relatives aux grands travaux et aux relations avec le Parlement</TITREFULL>
+<NUM_VERSION>92-394</NUM_VERSION>
+<ETAT>PERIME</ETAT>
+<DATE_DEBUT>1992-04-18</DATE_DEBUT>
+<DATE_FIN>1992-05-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000175401" datedebut="2999-01-01" datepublitexte="1992-04-30" datesignatexte="1992-04-29" id="JORFTEXT000000175401" naturetexte="DECRET" nortexte="PRMX9210122D" num="" numtexte="92-411" sens="source" typelien="PEREMPTION">Décret n°92-411 du 29 avril 1992, v. init.</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000539917</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le Président de la République,<p/>
+<p/>   Sur le rapport du Premier ministre,<p/>
+<p/>   Vu le décret n° 59-178 du 22 janvier 1959 relatif aux attributions des ministres ;<p/>
+<p/>   Vu le décret n° 86-82 du 16 janvier 1986 modifié portant création d'une mission interministérielle de coordination des grandes opérations d'architecture et d'urbanisme ;<p/>
+<p/>   Vu le décret n° 91-560 du 18 juin 1991 relatif aux attributions du ministre de la culture et de la communication, porte-parole du Gouvernement ;<p/>
+<p/>   Vu le décret n° 92-395 du 16 avril 1992 relatif aux attributions du ministre d'Etat, ministre de l'éducation nationale et de la culture ;<p/>
+<p/>   Vu le décret du 2 avril 1992 portant nomination du Premier ministre ;<p/>
+<p/>   Vu le décret du 2 avril 1992 relatif à la composition du Gouvernement ;<p/>
+<p/>   Le Conseil d'Etat (section de l'intérieur) entendu ;<p/>
+<p/>   Le conseil des ministres entendu,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>FRANçOIS MITTERRAND               Par le Président de la République :<p/>
+ Le Premier ministre,<p/>
+ PIERRE BÉRÉGOVOY<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

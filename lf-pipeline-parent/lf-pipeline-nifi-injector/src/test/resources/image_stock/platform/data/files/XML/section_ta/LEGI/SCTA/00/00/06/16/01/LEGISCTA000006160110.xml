@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Récupération.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1983-10-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006160110</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1983-10-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006863737" num="8" ordre="42949" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000679432" date_publi="1983-10-04" date_renseignee="T" date_signature="1983-05-31" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 31 mai 1983" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000679432">Arrêté du 31 mai 1983 REGLES TECHNIQUES AUXQUELLES DOIVENT SATISFAIRE,AU TITRE DE LA PROTECTION DE L'ENVIRONNEMENT,LES ETABLISSEMENTS TRAVAILLANT DU LAIT ET SES DERIVES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 mai 1983" debut="1983-10-04" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006074687">Arrêté du 31 mai 1983 fixant les règles techniques auxquelles doivent satisfaire, au titre de la protection de l'environnement, les établissements travaillant du lait et ses dérivés.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006110293" debut="1983-10-04" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006110293">Etablissements nouveaux</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006130285" debut="1983-10-04" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006130285">Aménagement et exploitation de l'établissement</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006144642" debut="1983-10-04" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006144642">Lutte contre les pertes de matières premières ou les rejets de produits dérivés du lait</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

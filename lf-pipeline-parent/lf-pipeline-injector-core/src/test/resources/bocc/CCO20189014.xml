@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PARUTION_JO_BOCC SYSTEM "BOCC_COMPLET2.2.dtd">
+<PARUTION_JO_BOCC dateparution="21042018" numparution="20189014">
+<TRA>
+		<AVENANTS_ACCORDS>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201890140001</NOJO>
+					<NUM_ANN>1</NUM_ANN>
+					<NOM_HTML>boc_20189014_0000_0001.pdf</NOM_HTML>
+					<ENTETE_TITRE> </ENTETE_TITRE>
+					<TEXTE_NATURE> </TEXTE_NATURE>
+					<TEXTE_DATE> </TEXTE_DATE>
+					<TEXTE_TITRE>Annonce de non-parution</TEXTE_TITRE>
+					<NOR> </NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR> </SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+		</AVENANTS_ACCORDS>
+	</TRA>
+</PARUTION_JO_BOCC>

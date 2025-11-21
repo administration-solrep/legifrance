@@ -1,0 +1,64 @@
+<div class="modal-header">
+  <button class="btn-inverse btn-close" type="button" data-dismiss="modal" title="Fermer" aria-describedby="Chronolegi comparaison">
+    <span aria-hidden="true">&times;</span>
+    <span class="sr-only">Fermer</span>
+  </button>
+    <h1 class="title-popin" id="Chronolegi_comparaison">
+      [[${titreTexte}]]
+      <span class="subtitle-popin">Modifications de l’article [[${numeroArticle}]]</span>
+    </h1>
+</div>
+<div class="modal-body">
+  <button class="btn-inverse print" type="button" title="Imprimer la page" aria-describedby="Chronolegi comparaison">Imprimer</button>
+  <div class="compare-content">
+
+    <div class="paragraphe">
+
+      <div class="col">
+        <div class="filter-select-compare">
+          <select title="Version 1" id="selectGauche" onchange="changementComparaison();">
+            <option th:each="detailListeCourant : ${listeVersions}" th:attrappend="selected=${detailListeCourant.isVersionCouranteGauche()==true}?@{selected}" th:value="${detailListeCourant.getIdArticle()}">[[${detailListeCourant.getLibelleSelect()}]]</option>
+          </select>
+          </div>
+      </div>
+
+      <div class="col">
+        <div class="filter-select-compare">
+          <select title="Version 2" id="selectDroite" onchange="changementComparaison();">
+            <option th:each="detailListeCourant : ${listeVersions}" th:attrappend="selected=${detailListeCourant.isVersionCouranteDroite()==true}?@{selected}" th:value="${detailListeCourant.getIdArticle()}">[[${detailListeCourant.getLibelleSelect()}]]</option>
+          </select>
+        </div>
+      </div>
+
+    </div>
+
+    <div th:each="paragrapheCourant : ${listeParagraphes}" class="paragraphe tableauxComparaison">
+
+      <div class="col">
+
+        <div th:class="${paragrapheCourant.getCssClassGauche()}">
+          <p class="picto" aria-hidden="false"></p>
+          <p class="hidden-element">[(${paragrapheCourant.getEvolutionParagraphe()})]</p>
+
+          <p class="hidden-element">Version 1</p>
+          <p th:class="${paragrapheCourant.getGauche().contains('</table>')}?'table-scroll':''">[(${paragrapheCourant.getGauche()})]</p>
+        </div>
+
+      </div>
+
+      <div class="col">
+
+        <div th:class="${paragrapheCourant.getCssClassDroite()}">
+          <p class="picto" aria-hidden="false"></p>
+          <p class="hidden-element">[(${paragrapheCourant.getEvolutionParagraphe()})]</p>
+          <span class="hidden-element">Version 2</span>
+          <p th:class="${paragrapheCourant.getDroite().contains('</table>')}?'table-scroll':''" >[(${paragrapheCourant.getDroite()})]</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
+

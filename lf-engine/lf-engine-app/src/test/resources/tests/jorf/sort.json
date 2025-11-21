@@ -1,0 +1,8 @@
+{
+  "recherche": {
+    "sort": "SIGNATURE_DATE_DESC",
+    "page_number": 1,
+    "page_size": 100
+  },
+  "fond" : "JORF"
+}

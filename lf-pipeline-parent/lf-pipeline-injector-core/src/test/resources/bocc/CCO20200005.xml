@@ -1,0 +1,791 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE PARUTION_JO_BOCC SYSTEM "BOCC_COMPLET2.2.dtd">
+<PARUTION_JO_BOCC dateparution="15022020" numparution="20200005">
+<TRA>
+<AVENANTS_ACCORDS>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050001</NOJO>
+<NUM_ANN>1</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0001.pdf</NOM_HTML>
+<ENTETE_TITRE>Bâtiment (Bretagne [ouvriers, entreprises occupant jusqu'à 10 salariés et plus de 10 salariés])</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>2</TEXTE_NUMERO>
+<TEXTE_DATE>11 décembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 2 du 11 décembre 2019 relatif aux salaires minimaux au 1er janvier 2020 (Bretagne)</TEXTE_TITRE>
+<NOR>ASET2050088M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3193</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Bâtiment</SECTEUR>
+<CONVENTION>
+<IDCC>1596</IDCC>
+<TIT_CONV>Ouvriers (entreprises occupant jusqu'à 10 salariés)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+<BROCHURE>
+<NUM_BROC>3258</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Bâtiment</SECTEUR>
+<CONVENTION>
+<IDCC>1597</IDCC>
+<TIT_CONV>Ouvriers (entreprises occupant plus de 10 salariés)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050002</NOJO>
+<NUM_ANN>2</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0002.pdf</NOM_HTML>
+<ENTETE_TITRE>Chimie (industries)</ENTETE_TITRE>
+<TEXTE_NATURE>Accord</TEXTE_NATURE>
+<TEXTE_DATE>16 décembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Accord du 16 décembre 2019 relatif à l'indemnisation des salariés placés en activité partielle</TEXTE_TITRE>
+<NOR>ASET2050087M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3108</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>44</IDCC>
+<TIT_CONV>Industries chimiques et connexes
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050003</NOJO>
+<NUM_ANN>3</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0003.pdf</NOM_HTML>
+<ENTETE_TITRE>Journalistes</ENTETE_TITRE>
+<TEXTE_NATURE>Protocole d'accord</TEXTE_NATURE>
+<TEXTE_DATE>7 novembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Protocole d'accord du 7 novembre 2019 relatif aux salaires au 1er novembre 2019</TEXTE_TITRE>
+<NOR>ASET2050092M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3136</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>1480</IDCC>
+<TIT_CONV>Journalistes
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050004</NOJO>
+<NUM_ANN>4</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0004.pdf</NOM_HTML>
+<ENTETE_TITRE>Marchés financiers (activités)</ENTETE_TITRE>
+<TEXTE_NATURE>Accord</TEXTE_NATURE>
+<TEXTE_DATE>3 décembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Accord du 3 décembre 2019 relatif aux salaires minima hiérarchiques au 1er janvier 2020</TEXTE_TITRE>
+<NOR>ASET2050098M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3257</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>2931</IDCC>
+<TIT_CONV>Activités de marchés financiers
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050005</NOJO>
+<NUM_ANN>5</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0005.pdf</NOM_HTML>
+<ENTETE_TITRE>Médico-sociaux (établissements)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>03-2019</TEXTE_NUMERO>
+<TEXTE_DATE>4 décembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 03-2019 du 4 décembre 2019 relatif à la mise en place d'un régime collectif et obligatoire de complémentaire santé</TEXTE_TITRE>
+<NOR>ASET2050086M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>405</IDCC>
+<TIT_CONV>Etablissements médico-sociaux de l'union intersyndicale des secteurs sanitaires et sociaux
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050006</NOJO>
+<NUM_ANN>6</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0006.pdf</NOM_HTML>
+<ENTETE_TITRE>Presse hebdomadaire régionale (employés)</ENTETE_TITRE>
+<TEXTE_NATURE>Protocole d'accord</TEXTE_NATURE>
+<TEXTE_DATE>7 novembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Protocole d'accord du 7 novembre 2019 relatif aux salaires au 1er novembre 2019</TEXTE_TITRE>
+<NOR>ASET2050093M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3291</NUM_BROC>
+<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Presse hebdomadaire régionale</SECTEUR>
+<CONVENTION>
+<IDCC>1281</IDCC>
+<TIT_CONV>Employés
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050007</NOJO>
+<NUM_ANN>7</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0007.pdf</NOM_HTML>
+<ENTETE_TITRE>Presse hebdomadaire régionale (cadres)</ENTETE_TITRE>
+<TEXTE_NATURE>Protocole d'accord</TEXTE_NATURE>
+<TEXTE_DATE>7 novembre 2019 </TEXTE_DATE>
+<TEXTE_TITRE>Protocole d'accord du 7 novembre 2019 relatif aux salaires au 1er novembre 2019</TEXTE_TITRE>
+<NOR>ASET2050095M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3291</NUM_BROC>
+<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Presse hebdomadaire régionale</SECTEUR>
+<CONVENTION>
+<IDCC>1563</IDCC>
+<TIT_CONV>Cadres
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050008</NOJO>
+<NUM_ANN>8</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0008.pdf</NOM_HTML>
+<ENTETE_TITRE>Travaux publics (Picardie [ouvriers])</ENTETE_TITRE>
+<TEXTE_NATURE>Accord</TEXTE_NATURE>
+<TEXTE_DATE>6 décembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Accord du 6 décembre 2019 relatif aux salaires minima hiérarchiques pour l'année 2020 (Picardie)</TEXTE_TITRE>
+<NOR>ASET2050103M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3005 T2</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>1702</IDCC>
+<TIT_CONV>Travaux publics (tome II : ouvriers)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050009</NOJO>
+<NUM_ANN>9</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0009.pdf</NOM_HTML>
+<ENTETE_TITRE>Travaux publics (Picardie [ETAM])</ENTETE_TITRE>
+<TEXTE_NATURE>Accord</TEXTE_NATURE>
+<TEXTE_DATE>6 décembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Accord du 6 décembre 2019 relatif aux salaires minima hiérarchiques pour l'année 2020 (Picardie)</TEXTE_TITRE>
+<NOR>ASET2050104M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3005 T3</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>2614</IDCC>
+<TIT_CONV>Travaux publics (tome III : ETAM)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050010</NOJO>
+<NUM_ANN>10</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0010.pdf</NOM_HTML>
+<ENTETE_TITRE>Travaux publics (Picardie [ouvriers, ETAM])</ENTETE_TITRE>
+<TEXTE_NATURE>Accord</TEXTE_NATURE>
+<TEXTE_DATE>6 décembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Accord du 6 décembre 2019 relatif aux indemnités de petits déplacements pour l'année 2020 (Picardie)</TEXTE_TITRE>
+<NOR>ASET2050105M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3005 T2</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>1702</IDCC>
+<TIT_CONV>Travaux publics (tome II : ouvriers)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+<BROCHURE>
+<NUM_BROC>3005</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>2614</IDCC>
+<TIT_CONV>Travaux publics (tome III : ETAM)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050011</NOJO>
+<NUM_ANN>11</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0011.pdf</NOM_HTML>
+<ENTETE_TITRE>Vétérinaires (cabinets et cliniques)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>78</TEXTE_NUMERO>
+<TEXTE_DATE>22 novembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 78 du 22 novembre 2019 relatif à la valeur du point conventionnel pour 2020</TEXTE_TITRE>
+<NOR>ASET2050100M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3282</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>1875</IDCC>
+<TIT_CONV>Cabinets et cliniques vétérinaires (personnel salarié)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050012</NOJO>
+<NUM_ANN>12</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0012.pdf</NOM_HTML>
+<ENTETE_TITRE>Vétérinaires (praticiens salariés)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>48</TEXTE_NUMERO>
+<TEXTE_DATE>22 novembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 48 du 22 novembre 2019 relatif à la valeur du point conventionnel pour 2020</TEXTE_TITRE>
+<NOR>ASET2050102M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3332</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>2564</IDCC>
+<TIT_CONV>Vétérinaires (praticiens salariés)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+</AVENANTS_ACCORDS>
+</TRA>
+<AGR>
+<CONV_AVENANTS_ACCORDS>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050013</NOJO>
+<NUM_ANN>13</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0013.pdf</NOM_HTML>
+<ENTETE_TITRE>Caves coopératives vinicoles et leurs unions</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>7</TEXTE_NUMERO>
+<TEXTE_DATE>2 juillet 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 7 du 2 juillet 2019</TEXTE_TITRE>
+<NOR>AGRS2097001M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<NUM_BROC>3604</NUM_BROC>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>7005</IDCC>
+<TIT_CONV>Caves coopératives vinicoles et leurs unions
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050014</NOJO>
+<NUM_ANN>14</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0014.pdf</NOM_HTML>
+<ENTETE_TITRE>Conchyliculture</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>35</TEXTE_NUMERO>
+<TEXTE_DATE>13 juin 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 35 du 13 juin 2019</TEXTE_TITRE>
+<NOR>AGRS2097003M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>7019</IDCC>
+<TIT_CONV>Conchyliculture
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050015</NOJO>
+<NUM_ANN>15</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0015.pdf</NOM_HTML>
+<ENTETE_TITRE>Entreprises de travaux agricoles et ruraux (Nord – Pas-de-Calais [salariés non cadres])</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>5</TEXTE_NUMERO>
+<TEXTE_DATE>25 octobre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 5 du 25 octobre 2019</TEXTE_TITRE>
+<NOR>AGRS2097006M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Accord régional</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Régime d'assurance sociale complémentaire frais de santé pour les salariés non cadres des entreprises de travaux agricoles et ruraux (Nord - Pas-de-Calais)</SECTEUR>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050016</NOJO>
+<NUM_ANN>16</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0016.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations agricoles, entreprises de travaux agricoles et ruraux, coopératives d'utilisation de matériels agricoles (Gers)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>7</TEXTE_NUMERO>
+<TEXTE_DATE>16 septembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 7 du 16 septembre 2019</TEXTE_TITRE>
+<NOR>AGRS2097012M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>9321</IDCC>
+<TIT_CONV>Exploitations agricoles entreprises de travaux agricoles et ruraux coopératives d'utilisation de matériels agricoles (Gers)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050001</NOJO>
+<NUM_ANN>17</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0017.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations agricoles, ETAF et CUMA (Franche-Comté [salariés non cadres])</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>7</TEXTE_NUMERO>
+<TEXTE_DATE>11 octobre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 7 du 11 octobre 2019</TEXTE_TITRE>
+<NOR>AGRS2097005M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>8434</IDCC>
+<TIT_CONV>Exploitations agricoles, ETAF et CUMA (Franche-Comté)</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050018</NOJO>
+<NUM_ANN>18</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0018.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations agricoles (Orne [salariés non cadres])</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>4</TEXTE_NUMERO>
+<TEXTE_DATE>26 septembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 4 du 26 septembre 2019</TEXTE_TITRE>
+<NOR>AGRS2097009M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Accord départemental</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Assurance complémentaire frais de santé des salariés non cadres des exploitations agricoles (Orne)</SECTEUR>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050019</NOJO>
+<NUM_ANN>19</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0019.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations et entreprises agricoles (Côte-d'Or, Nièvre et Yonne)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>63</TEXTE_NUMERO>
+<TEXTE_DATE>15 octobre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 63 du 15 octobre 2019</TEXTE_TITRE>
+<NOR>AGRS2097011M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>8262</IDCC>
+<TIT_CONV>Exploitations et entreprises agricoles (Côte-d'Or, Nièvre, Yonne)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050020</NOJO>
+<NUM_ANN>20</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0020.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations forestières et propriétaires forestiers, sylviculteurs (Doubs, Jura, Haute-Saône et territoire de Belfort [personnel])</ENTETE_TITRE>
+<TEXTE_NATURE>Convention collective interdépartementale</TEXTE_NATURE>
+<TEXTE_DATE>17 novembre 2017</TEXTE_DATE>
+<TEXTE_TITRE>Convention collective interdépartementale du 17 novembre 2017</TEXTE_TITRE>
+<NOR>AGRS2097017M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective interdépartementale</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<TIT_CONV>Exploitations forestières et propriétaires forestiers, sylviculteurs (personnel) (Doubs, Jura, Haute-Saône et territoire de Belfort)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050021</NOJO>
+<NUM_ANN>21</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0021.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations forestières et propriétaires forestiers, sylviculteurs (Doubs, Jura, Haute-Saône et Territoire de Belfort)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>1</TEXTE_NUMERO>
+<TEXTE_DATE>3 décembre 2018</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 1 du 3 décembre 2018</TEXTE_TITRE>
+<NOR>AGRS2097013M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective interdépartementale</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Exploitations forestières et propriétaires forestiers, sylviculteurs (Doubs, Jura, Haute-Saône et Territoire de Belfort)</SECTEUR>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050022</NOJO>
+<NUM_ANN>22</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0022.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations de production agricole (Calvados)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>5</TEXTE_NUMERO>
+<TEXTE_DATE>2 octobre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 5 du 2 octobre 2019</TEXTE_TITRE>
+<NOR>AGRS2097008M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Accord départemental</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Exploitations de production agricole (Calvados)</SECTEUR>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050023</NOJO>
+<NUM_ANN>23</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0023.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations viticoles (Champagne délimitée)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>213</TEXTE_NUMERO>
+<TEXTE_DATE>8 octobre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 213 du 8 octobre 2019</TEXTE_TITRE>
+<NOR>AGRS2097014M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>8216</IDCC>
+<TIT_CONV>Exploitations viticoles (Champagne délimitée)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050024</NOJO>
+<NUM_ANN>24</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0024.pdf</NOM_HTML>
+<ENTETE_TITRE>Exploitations viticoles (Champagne délimitée)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>214</TEXTE_NUMERO>
+<TEXTE_DATE>8 octobre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 214 du 8 octobre 2019</TEXTE_TITRE>
+<NOR>AGRS2097010M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>8216</IDCC>
+<TIT_CONV>Exploitations viticoles (Champagne délimitée)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050025</NOJO>
+<NUM_ANN>25</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0025.pdf</NOM_HTML>
+<ENTETE_TITRE>Protection sociale complémentaire (Picardie et Aisne [salariés non cadres])</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>6</TEXTE_NUMERO>
+<TEXTE_DATE>27 septembre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 6 du 27 septembre 2019</TEXTE_TITRE>
+<NOR>AGRS2097002M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Accord collectif</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Exploitations agricoles et CUMA (Vendée)</SECTEUR>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050026</NOJO>
+<NUM_ANN>26</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0026.pdf</NOM_HTML>
+<ENTETE_TITRE>Protection sociale complémentaire en agriculture (Var)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>6</TEXTE_NUMERO>
+<TEXTE_DATE>9 octobre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 6 du 9 octobre 2019</TEXTE_TITRE>
+<NOR>AGRS2097007M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Accord collectif</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Protection sociale complémentaire (Picardie et Aisne) (non cadre)</SECTEUR>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050027</NOJO>
+<NUM_ANN>27</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0027.pdf</NOM_HTML>
+<ENTETE_TITRE>Protection sociale complémentaire en agriculture (Var)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>3</TEXTE_NUMERO>
+<TEXTE_DATE>3 octobre 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 3 du 3 octobre 2019</TEXTE_TITRE>
+<NOR>AGRS2097015M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Accord départemental</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Protection sociale complémentaire en agriculture (Var)</SECTEUR>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050028</NOJO>
+<NUM_ANN>28</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0028.pdf</NOM_HTML>
+<ENTETE_TITRE>Scieries agricoles et exploitations forestières (Franche-Comté)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>2</TEXTE_NUMERO>
+<TEXTE_DATE>3 décembre 2018</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 2 du 3 décembre 2018</TEXTE_TITRE>
+<NOR>AGRS2097016M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Accord collectif régional</ENTETE_BROC>
+<CONVENTIONS>
+<SECTEUR>Prévoyance complémentaire des salariés des scieries agricoles et salariés au temps des exploitations forestières (Franche-Comté)</SECTEUR>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+<ANNONCE_REF>
+<GESTION>
+<NOJO>CCO202000050029</NOJO>
+<NUM_ANN>29</NUM_ANN>
+<NOM_HTML>boc_20200005_0000_0029.pdf</NOM_HTML>
+<ENTETE_TITRE>Scieries agricoles et exploitations forestières (Rhône-Alpes, à l'exception de la Loire)</ENTETE_TITRE>
+<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+<TEXTE_NUMERO>37</TEXTE_NUMERO>
+<TEXTE_DATE>14 mai 2019</TEXTE_DATE>
+<TEXTE_TITRE>Avenant n° 37 du 14 mai 2019</TEXTE_TITRE>
+<NOR>AGRS2097004M</NOR>
+</GESTION>
+<DONNEES>
+<BROCHURES>
+<BROCHURE>
+<ENTETE_BROC>Convention collective</ENTETE_BROC>
+<CONVENTIONS>
+<CONVENTION>
+<IDCC>8822</IDCC>
+<TIT_CONV>Scieries agricoles et exploitations forestières (Rhône-Alpes, à l'exception de la Loire)
+</TIT_CONV>
+</CONVENTION>
+</CONVENTIONS>
+</BROCHURE>
+</BROCHURES>
+</DONNEES>
+</ANNONCE_REF>
+</CONV_AVENANTS_ACCORDS>
+</AGR>
+</PARUTION_JO_BOCC>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000033084241</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/33/08/42/KALIARTI000033084241.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000033084241</CID>
+<NUM>6.3</NUM>
+<TITRE>Procédures d'interprétation, de validation et de conciliation</TITRE>
+<VERSION_ART>1</VERSION_ART>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<TECH_ORDRE numero="16">6815731</TECH_ORDRE>
+<MCS_TXT>
+<MC>FERROVIAIRE</MC>
+<MC>TRANSPORT</MC>
+</MCS_TXT>
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2016-11-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000033373201" nature="IDCC" numero="3217" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000033084215" date_publi="2999-01-01" date_renseignee="T" date_signature="2016-05-31" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="ASET1650697M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) " debut="2016-11-11" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000033084215">Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) </TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000033084223" debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000033084223">DISPOSITIONS GENERALES</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000033373201" date_publi="2017-07-28" etat="VIGUEUR_ETEN" nature="IDCC" num="3217" numero="0000000000003217" origine="KALI" titre="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (FORMATION PROFESSIONNELLE) (Accord du 6 juin 2017)" url="conteneur/KALI/CONT/00/00/33/37/32/KALICONT000033373201.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084241" num="6.3" ordre="" origine="KALI" version="1"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">a) Procédure d'interprétation </p>
+<p align="left">Les organisations syndicales de salariés ou l'organisation professionnelle d'employeurs, représentatives dans le champ d'application de la présente convention collective, transmettent une demande d'interprétation des dispositions de la présente convention collective au secrétariat de la CPNIC par courrier recommandé avec accusé de réception ou par courrier électronique avec accusé de lecture. Cette demande précise les articles de la convention collective dont l'interprétation est demandée. <br/>La CPNIC se réunit au plus tard dans un délai de 2 mois à compter de la réception du courrier recommandé avec accusé de réception ou du courrier électronique. <br/>Sans préjudice des dispositions relatives à la révision de la présente convention collective, si l'ensemble des signataires des dispositions à interpréter estiment que les dispositions concernées doivent être révisées, ils adressent au président de la CMPN une demande de réunion de la CMPN en vue de leur éventuelle révision. <br/>Lorsque l'interprétation sera commune à l'ensemble des signataires et adhérents des dispositions à interpréter, ceux-ci établiront un avis d'interprétation qui aura la valeur d'un avenant à la présente convention collective. Il sera transmis au président de la CMPN et fera l'objet de dépôt dans les conditions prévues par voie réglementaire. <br/>Lorsque l'interprétation des dispositions concernées n'est pas commune à l'ensemble des signataires et adhérents des dispositions à interpréter, le secrétariat de la CPNIC établira un relevé de conclusions faisant état des différentes positions, qui pourra être adressé par chaque délégation à titre d'information à ses mandants ou adhérents. <br/>b) <i>Procédure de validation des accords conclus dans les entreprises dépourvues de délégués syndicaux dans les cas prévus par le code du travail</i>
+<a href="#RENVOI_KALIARTI000033084241_1" shape="rect"> (1)</a>
+<br/>La demande de validation d'un accord conclu dans les entreprises dépourvus de délégués syndicaux est transmise, dans les cas prévus par le code du travail, au secrétariat de la CPNIC par courrier recommandé avec accusé de réception ou par courrier électronique avec accusé de lecture. <br/>Elle est accompagnée d'un exemplaire de l'accord signé, ainsi que des pièces attestant de la validité de la procédure : <br/>– les noms, adresse, et code NAF de l'entreprise ; <br/>– un document indiquant, à la date de la signature de l'accord, l'effectif de l'entreprise calculé selon les règles fixées par le code du travail ; <br/>– la qualité de l'instance représentative au sein de laquelle l'accord a été signé ; <br/>– la copie du formulaire CERFA des procès-verbaux des dernières élections des représentants du personnel ayant précédé l'accord (résultats du premier tour pour chaque collège et, le cas échéant, procès-verbal de carence aux élections du comité d'entreprise) ; <br/>– une copie des courriers que l'entreprise a adressés, préalablement à la négociation de l'accord, au siège national de chacune des organisations syndicales représentatives dans le champ d'application de la présente convention collective pour les informer de sa décision d'engager des négociations. <br/>La CPNIC vérifie que l'accord collectif n'enfreint pas les dispositions législatives, réglementaires ou conventionnelles applicables. Elle ne se prononce pas sur l'opportunité de l'accord. <br/>Le (s) membre (s) s'opposant à la validation de l'accord transmis doivent motiver leur décision, en précisant la disposition légale, réglementaire ou conventionnelle qui n'est pas respectée. A défaut de motivation, il ne sera pas tenu compte d'une telle opposition. <br/>En l'absence d'opposition motivée d'au moins 50 % des membres présents ou représentés, l'accord est validé. A défaut, il est réputé non écrit. <br/>La CPNIC se réunit dans un délai de 3 mois à compter de la réception de la saisine par courrier recommandé avec avis de réception ou du courrier électronique. <br/>La décision de la CPNIC est envoyée dans un délai de 1 mois à compter de la réunion, par courrier recommandé avec avis de réception ou par courrier électronique, aux parties signataires de l'accord qui a été transmis à la CPNIC. A défaut, l'accord est réputé validé. </p>
+<p align="left">c) Procédure de conciliation </p>
+<p align="left">En cas de différend d'ordre collectif lié à l'application de la présente convention collective, une organisation syndicale de salariés ou l'organisation professionnelle d'employeurs, représentative dans le champ d'application de la présente convention collective, peut saisir, par courrier recommandé avec accusé de réception, ou par courrier électronique avec accusé de lecture, la CPNIC en vue de l'examen dudit différend. Cette saisine expose précisément la nature du différend. <br/>La CPNIC se réunit au plus tard dans un délai de 2 mois à compter de la réception du courrier recommandé avec avis de réception ou du courrier électronique. <br/>L'examen d'un différend d'ordre collectif en vue de sa résolution donne lieu à la rédaction d'un procès-verbal de conciliation ou de non-conciliation. Ce procès-verbal sera adressé par chaque délégation à titre d'information à ses mandants ou adhérents.</p>
+<font color="#808080" size="1">
+<em>
+<a name="RENVOI_KALIARTI000033084241_1" shape="rect" title="RENVOI_KALIARTI000033084241_1"> </a>(1) Le 2e tiret de l'alinéa 1er de l'article 6-1 et le b de l'article 6-3 sont exclus de l'extension comme étant contraires aux dispositions de l'article L. 2232-22 du code du travail.</em>
+</font>
+<font color="#808080" size="1">
+<em>
+<p align="left">
+<br/>
+<br/>(Arrêté du 4 novembre 2016 - art. 1)</p>
+</em>
+</font>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033368092" datedebut="2999-01-01" datepublitexte="2016-11-11" datesignatexte="2016-11-04" id="JORFARTI000033368096" naturetexte="ARRETE" nortexte="ETST1630917A" num="1" numtexte="" sens="cible" typelien="ETEND">Arrêté du 4 novembre 2016 - art. 1, v. init.</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Branche ferroviaire</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH/>
+<NUMERO_BO>2016-27</NUMERO_BO>
+</ARTICLE>

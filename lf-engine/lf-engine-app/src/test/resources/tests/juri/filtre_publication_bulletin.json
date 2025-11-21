@@ -1,0 +1,23 @@
+{
+    "recherche": {
+        "champs": [
+            {
+                "typeChamp": "TITLE",
+                "criteres": [
+                    {
+                        "proximite": 2,
+                        "valeur": "cassation",
+                        "typeRecherche": "UN_DES_MOTS"
+                    }
+                ]
+            }
+        ],
+        "filtres": [
+            {
+                "facette": "CASSATION_TYPE_PUBLICATION_BULLETIN",
+                "valeurs": ["T"]
+            }
+        ]
+    },
+    "fond" : "JURI"
+}

@@ -1,0 +1,22 @@
+{
+  "recherche": {
+    "champs": [],
+    "filtres": [
+      {
+        "facette": "NUM_ARTICLE",
+        "valeurs": [
+          "tot"
+        ],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": "SIGNATURE_DATE_DESC",
+    "operateur": null,
+    "typePagination": "DEFAUT"
+  },
+  "fond": "JORF"
+}

@@ -1,0 +1,5 @@
+<groups xmlns="http://www.isdc.ro/wro">
+  <group name="legifrance">
+    <css>/legifrance.less</css>
+  </group>
+</groups>

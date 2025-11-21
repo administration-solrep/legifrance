@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <ul class="links-categories links-dossier-legislatif lois-dossier"
+    th:fragment="listeDossierLegi (liste, class)" th:classAppend="${class}">
+
+    <li th:each="dossierLegislatif, iter : ${liste}"
+      th:classappend="${!iter.first? 'displayNone' : ''}">
+
+      <a th:href="@{/dossierlegislatif/{id}/(id=${dossierLegislatif.id})}">
+        Dossier Législatif : [[${dossierLegislatif.titre}]] </a>
+      <span th:if="${dossierLegislatif.echeancier != null && !dossierLegislatif.echeancier.equals('')  && class == 'consultation' }"> /
+              <a th:href="@{/dossierlegislatif/{id}/?detailType=ECHEANCIER&detailId= (id=${dossierLegislatif.id})}">
+      &Eacute;chéancier d'application</a>
+      </span>
+      <button
+        th:if="${iter.first && #lists.size(liste) > 1}"
+        aria-expanded="false" class="expand-btn"
+        onclick="toogleDlListe(this,event)"
+        title="Afficher les dossiers législatifs plus anciens">
+        [+]<span class="displayNone">Afficher les dossiers
+          législatifs plus anciens</span>
+
+      </button>
+    </li>
+  </ul>
+</body>
+</html>

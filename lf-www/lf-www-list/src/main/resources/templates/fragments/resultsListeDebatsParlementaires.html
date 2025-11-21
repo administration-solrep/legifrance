@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="liste_resultat (listOfResults, tabName)">
+    <div class="loader"
+      th:remove="${listOfResults!=null}?all">
+    </div>
+
+    <article class="result-item item-for-liste-debat"
+      th:each="result : ${listOfResults}">
+      <div style="margin:auto; display: initial; width:95%">
+        <h2 class="title-result-item"
+          th:classappend="${result.titre.length() > 485 ? ' typo-xxs':''}">
+          <span class="title-icon"
+            aria-hidden="true" style="padding-top: 2.3px;">
+          </span>
+        [[${result.titre}]]
+        </h2>
+      </div>
+      <div class="title-icon">
+        <a class="doc-download doc-small" target="_blank"
+          rel="noopener noreferrer nofollow"
+           th:with="url = ${'/download/pdf/debat?id='+result.fileName+'&size='+result.fileSize+'&pathToFile='+result.pathToFile}"
+          th:href="${url}"
+          th:title="'Consulter & télécharger le fichier (PDF - ' + ${result.fileSize} + ', nouvelle fenêtre)'"
+          style="margin: auto; font-size: 0.9em;"> <span
+          style="padding: 2px 0px 2px 7px;"> Télécharger <span
+          class="info-doc"> PDF, [[${result.fileSize}]] </span>
+          </span>
+        </a>
+      </div>
+
+    </article>
+
+    <th:block th:if="${listOfResults!=null && listOfResults.size() ==0}">
+      <div class="container-pager" th:insert="~{fragments/emptyPage :: emptyPage}"></div>
+    </th:block>
+    <th:block th:if="${listOfResults!=null}">
+      <div class="container-pager" th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

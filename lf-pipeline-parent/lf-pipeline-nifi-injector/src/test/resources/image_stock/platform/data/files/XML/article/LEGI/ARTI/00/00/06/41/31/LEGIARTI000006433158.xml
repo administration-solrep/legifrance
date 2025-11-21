@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006433158</ID>
+<ANCIEN_ID>PDIGWXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/31/LEGIARTI000006433158.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006433158</CID>
+<NUM>ANNEXE</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>PERIME</ETAT>
+<TECH_ORDRE numero="8">42949</TECH_ORDRE>
+<DATE_DEBUT>1997-01-07</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000198588" date_publi="1997-01-07" date_renseignee="T" date_signature="1996-12-26" mesure_nominative="F" ministere="MINISTERE DE LA POSTE, DES TELECOMMUNICATIONS ET DE L'ESPACE" nature="ARRETE" nature_ordre="5" nor="MIPP9600547A" num="" num_parution_jo="0005">
+<TITRE_TXT c_titre_court="Arrêté du 26 décembre 1996" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000198588">Arrêté du 26 décembre 1996 portant autorisation d'établissement et    d'exploitation d'un réseau indépendant radioélectrique à usage partagé du    service mobile terrestre sur des canaux radioélectriques prédésignés de la    bande de fréquences 35-40 MHz</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 décembre 1996" debut="1997-01-07" etat_juridique="PERIME" fin="2001-01-01" id_txt="LEGITEXT000005622568">Arrêté du 26 décembre 1996 portant autorisation d'établissement et d'exploitation d'un réseau indépendant radioélectrique à usage partagé du service mobile terrestre sur des canaux radioélectriques prédésignés de la bande de fréquences 35-40 MHz</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006090467" debut="1997-01-07" etat="PERIME" fin="2001-01-01" id="LEGISCTA000006090467">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Annexes</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1997-01-07" etat="PERIME" fin="2001-01-01" id="LEGIARTI000006433158" num="ANNEXE" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>CAHIER DES CHARGES RELATIF À L'AUTORISATION D'ÉTABLISSEMENT ET D'EXPLOITATION DU RÉSEAU INDÉPENDANT RADIOÉLECTRIQUE DE LA DIRECTION DES ROUTES (MINISTÈRE DE L'ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DU TOURISME)<p/>
+ Exploitant<p/>
+ Direction des routes<p/>
+ (ministère de l'équipement, du logement,<p/>
+ des transports et du tourisme)<p/>
+ (Arrêté du 26 décembre 1996)<p/>
+ PRÉAMBULE<p/>
+<p/>      Dans le présent cahier des charges, il est fait usage de termes qui sont entendus de la manière suivante :<p/>
+<p/>   L'exploitant (ou permissionnaire). - Il s'agit de la direction des routes (ministère de l'équipement, du logement, des transports et du tourisme) autorisée par le ministre chargé des télécommunications à établir et exploiter un réseau indépendant radioélectrique à usage partagé utilisant des fréquences dans les bandes 35-40 MHz dont la gestion dépend de la direction générale des postes et télécommunications ;<p/>
+<p/>   Le réseau. - Il s'agit du réseau que l'exploitant est autorisé à établir et exploiter dans le cadre des missions qui lui sont fixées par l'arrêté du 9 juillet 1992 fixant l'organisation de la direction des routes.<p/>
+<p/>   L'installation du réseau est multisite (chaque site - ou relais - étant pourvu d'équipements émetteurs-récepteurs, ou canaux, dont le nombre total caractérise la taille du réseau). Le terme générique réseau englobe aussi bien le réseau support de l'exploitant (composé de sites-relais reliés entre eux par liaisons filaires et éventuellement par faisceaux hertziens, d'unités de commutation et de gestion établis sur une base départementale...) que les équipements, fixes et mobiles, des utilisateurs qui y sont raccordés ;<p/>
+<p/>   Le service. - Il s'agit du service consistant en une possibilité de raccordement à son réseau, d'équipements terminaux radioélectriques privés (fixes, mobiles et portatifs) exploités par les utilisateurs finaux afin d'établir des communications phoniques, de données ;<p/>
+<p/>   L'utilisateur final. - Il s'agit des services départementaux de l'équipement dépendant de la direction des routes qui se raccordent au réseau, éventuellement des services de l'Etat, tels les services hydrologiques d'annonces des crues et de défense contre l'inondation, et des tiers pouvant constituer un groupe fermé d'utilisateurs (G.F.U.) avec les services des directions départementales de l'équipement ;<p/>
+<p/>   La flotte (ou groupe fermé d'abonnés). - Il s'agit de l'ensemble d'équipements terminaux radioélectriques mobiles ou portatifs et fixes d'un même groupe, entre lesquels peuvent être établies des communications ;<p/>
+<p/>   L'équipement terminal. - Il s'agit d'une installation radioélectrique privée (fixe, mobile ou portative) appartenant à la flotte d'un utilisateur final ;<p/>
+<p/>   La base (ou dispatcheur). - Il s'agit d'un équipement fixe raccordé au réseau pour lequel l'établissement de communications avec les mobiles d'une flotte est possible ;<p/>
+<p/>   Le cahier des clauses techniques particulières (C.C.T.P.). - Il s'agit d'un document qui précise, pour le réseau de l'exploitant et les services qu'il offre, un certain nombre de points techniques spécifiques. Ce document fera l'objet d'une mise à jour au moins annuelle tout au long de la période d'autorisation. Son plan figure en annexe au présent cahier des charges.<p/>
+<p/>
+ Chapitre Ier<p/>
+ Conditions de l'autorisation<p/>
+ I.1. Objet et durée de l'autorisation<p/>
+<p/>      Le réseau objet de cette autorisation est établi et exploité dans le cadre des missions qui lui sont fixées par l'arrêté du 9 juillet 1992 fixant l'organisation de la direction des routes, notamment la gestion et la conservation du domaine routier, la viabilité hivernale. L'exploitant est autorisé à raccorder les services départementaux de l'équipement dépendant de son autorité directe. Dans un but d'une gestion efficace des fréquences, l'exploitant peut raccorder des services de l'Etat, tels les services hydrologiques d'annonces des crues et de défense contre l'inondation, et des tiers pouvant constituer un groupe fermé d'utilisateurs (G.F.U.) avec les services des directions départementales de l'équipement.<p/>
+<p/>   La présente autorisation est délivrée jusqu'au 1er janvier 2001.<p/>
+<p/>   L'autorisation peut ne pas être reconduite, notamment en cas de modification des attributions des bandes de fréquences par le Comité de coordination des télécommunications.<p/>
+ I.2. Caractère intuitu personae de l'autorisation<p/>
+<p/>      La présente autorisation est personnelle à son titulaire et ne peut être transférée à un tiers.<p/>
+<p/>   L'exploitant peut demander au directeur général des postes et télécommunications d'autoriser à sa place un autre exploitant qu'il a choisi. Les éléments descriptifs de cet exploitant lui sont communiqués.<p/>
+ I.3. Relations avec la direction générale<p/>
+ des postes et télécommunications<p/>
+<p/>      Sauf cas particuliers prévus par le code des postes et télécommunications, et notamment par les articles L. 93 et L. 96, l'administration ne connaît pas les utilisateurs finals du réseau.<p/>
+<p/>   L'exploitant est seul responsable vis-à-vis de l'administration chargée des télécommunications du bon fonctionnement de son réseau et du respect des obligations liées à l'autorisation dont il bénéficie.<p/>
+<p/>   Le service technique de la navigation maritime et des transmissions de l'équipement, dans le cadre des missions fixées par l'arrêté du 20 août 1990 portant constitution et attributions du service technique de la navigation maritime et des transmissions de l'équipement, étudie et met en place le réseau pour le compte de l'exploitant. A ce titre, il effectue les démarches auprès de la direction générale des postes et télécommunications en vue de l'inscription des fréquences au fichier national des fréquences.<p/>
+<p/>   L'exploitant doit fournir périodiquement à l'administration chargée des télécommunications des éléments chiffrés relatifs à l'exploitation de son réseau. La définition des éléments à fournir et leur périodicité sont précisées au cahier des clauses techniques particulières.<p/>
+ I.4. Relations avec les utilisateurs finals<p/>
+<p/>      L'exploitant doit notamment rappeler dans ses conditions générales d'offre de service les obligations qui s'imposent aux utilisateurs du fait de la législation et la réglementation en vigueur concernant notamment l'accès des services de contrôle de l'administration chargée des télécommunications aux équipements leur permettant de vérifier le respect des conditions techniques d'établissement et d'exploitation des réseaux indépendants radioélectriques.<p/>
+<p/>   Il appartient à l'exploitant de délivrer, pour chacun des matériels radioélectriques des utilisateurs raccordés à son réseau, un document justifiant leur appartenance au réseau, aux fins de contrôle de l'application des conditions d'autorisation du réseau.<p/>
+<p/>
+ Chapitre II<p/>
+ Caractéristiques des services offerts<p/>
+ II.1. Définition<p/>
+<p/>      Il s'agit d'un service radiotéléphonique destiné à établir des communications nécessaires à la réalisation des missions de la direction des routes.<p/>
+ II.2. Qualité<p/>
+<p/>      Les modalités de calcul de la qualité de service sont précisées au cahier des clauses techniques particulières. La qualité de service peut être différente suivant les utilisateurs raccordés. Elle peut être redéfinie en fonction des conditions d'utilisation du réseau.<p/>
+<p/>   Le service est réputé permanent.<p/>
+ II.3. Zone de couverture<p/>
+<p/>      La zone de couverture du service est nationale. Elle est organisée sur une base de couverture départementale.<p/>
+<p/>
+ Chapitre III<p/>
+ Obligations particulières de l'exploitant<p/>
+ III.1. Accessibilité<p/>
+<p/>      Le service est ouvert aux utilisateurs finals désignés dans le préambule. L'exploitant organise son réseau de manière à pouvoir satisfaire dans des délais convenables toute demande située dans la zone de couverture.<p/>
+ III.2. Conditions particulières d'établissement<p/>
+ et d'exploitation du service<p/>
+<p/>      Les équipements radioélectriques du réseau de l'exploitant et les équipements (fixes, mobiles et portatifs) composant les flottes des utilisateurs qui y sont raccordés sont des installations radioélectriques telles que définies dans le code des postes et télécommunications.<p/>
+ III.3. Contributions pour l'établissement<p/>
+ et l'exploitation du réseau<p/>
+<p/>      L'exploitant titulaire de l'autorisation paye au budget de l'Etat les taxes et redevances relatives à l'ensemble des équipements radioélectriques du réseau, selon les modalités des textes en vigueur. Les tiers utilisateurs ne sont pas soumis à ces contributions.<p/>
+<p/>   L'exploitant titulaire de l'autorisation est assujetti notamment au paiement des redevances de gestion et de mise à disposition des fréquences radioélectriques. Conformément aux dispositions de l'article 3 bis du décret du 3 février 1993 modifié, l'exploitant paie une redevance annuelle de gestion de 50 000 F. Il est dispensé du paiement de la redevance de mise à disposition des fréquences pour les fréquences désignées en annexe, au regard des missions de sécurité qui lui sont dévolues.<p/>
+ III.4. Défense nationale et sécurité publique<p/>
+<p/>      En cas de nécessité, l'exploitant se conforme aux dispositions prescrites par les autorités judiciaires, militaires ou de police.<p/>
+<p/>   L'arrêté du 2 mai 1979 fixant les modalités de l'exploitation des stations radioélectriques, autres que militaires et de radiodiffusion, dans les circonstances prévues aux articles 2 et 6 de l'ordonnance du 7 janvier 1959 portant organisation de la défense, s'applique à l'exploitation du réseau. Les stations radioélectriques de ce réseau sont classées en groupe 3.<p/>
+<p/>
+ Chapitre IV<p/>
+ Caractéristiques techniques du réseau<p/>
+ IV.1. Fréquences de fonctionnement<p/>
+<p/>      Le réseau utilise 100 fréquences de la bande 35,000 MHz à 36,250 0 MHz couplée à la bande 39,400 0 MHz à 40,650 0 MHz, avec un espacement entre fréquences centrales de 12,5 kHz.<p/>
+<p/>   Cette bande de fréquences n'est pas entièrement exclusive au réseau autorisé sur tout le territoire. Des fréquences sont assignées à d'autres utilisateurs : réseaux indépendants radioélectriques, réseaux de radiocommande. Toutefois la qualité de service du réseau faisant l'objet de la présente autorisation ne doit pas être dégradée.<p/>
+<p/>   Les plans de fréquences ainsi que le calendrier prévisionnel de mise à disposition des canaux pour chacun des sites du réseau sont précisés au cahier des clauses techniques particulières. Les fréquences nécessaires au bon fonctionnement du réseau seront enregistrées au Fichier national des fréquences.<p/>
+<p/>   L'exploitant peut demander des fréquences pour l'établissement des liaisons fixes d'infrastructure du réseau dans les bandes du service fixe prévues pour les réseaux radioélectriques indépendants.<p/>
+ IV.2. Conditions techniques générales<p/>
+<p/>      Organisation du réseau : le réseau est organisé sur une base départementale. Les stations radioélectriques fixes du réseau couvrant un département sont rattachées à un centre de commutation installé dans les locaux des services routiers des directions départementales de l'équipement. Les centres départementaux sont connectés aux centres départementaux voisins.<p/>
+<p/>   Protocole de signalisation : le réseau utilise le protocole de signalisation pr. I-ETS 300-230 (Binary Interchange of information and signalling at 1 200 b/s - BIIS 1 200) établi par l'ETSI. Le réseau ne comprend pas de canaux spécifiques de signalisation.<p/>
+<p/>   Raccordement aux réseaux ouverts au public : le réseau peut être raccordé au réseau téléphonique commuté public et aux autres réseaux ouverts au public, dans les conditions notamment de l'article R. 20-22 du code des postes et télécommunications.<p/>
+<p/>   Toute modification des conditions initiales doit faire l'objet d'une demande d'accord préalable de l'administration, enregistrée, le cas échéant, au cahier des clauses techniques particulières.<p/>
+ IV.3. Conditions techniques particulières<p/>
+<p/>      Un cahier des clauses techniques particulières (C.C.T.P.) précise certains points particuliers liés à l'établissement et à l'exploitation du réseau de l'exploitant. Il est mis à jour au moins une fois par an durant la période d'autorisation.<p/>
+<p/>   L'exploitant fait connaître une fois par an les prévisions de développement de son réseau.<p/>
+<p/>   Le descriptif technique des stations fixes du réseau de l'exploitant et la valeur des fréquences associées sont définis suivant les formats informatiques du Fichier national des fréquences.<p/>
+ IV.4. Agrément des équipements<p/>
+<p/>      Conformément à l'article L. 89 du code des postes et télécommunications, les stations radioélectriques fixes, mobiles et portatives utilisées dans le réseau doivent être agréées.<p/>
+<p/>
+ Chapitre V<p/>
+ Contrôle et sanctions<p/>
+ V.1. Contrôle<p/>
+<p/>      Le ministre chargé des postes et télécommunications peut exercer un contrôle sur le respect des conditions de l'autorisation, notamment sur l'utilisation des fréquences.<p/>
+<p/>   Les modalités pratiques du contrôle sont précisées au cahier des clauses techniques particulières.<p/>
+ V.2. Dispositions particulières<p/>
+<p/>      Au cas notamment où des installations radioélectriques nécessaires à l'exploitation du service autorisé ne sont pas mises en service selon le calendrier prévu au C.C.T.P., le ministre chargé des télécommunications en accord avec le titulaire de l'autorisation peut retirer tout ou partie des fréquences qui lui ont été assignées.<p/>
+ V.3. Non-versement d'indemnités<p/>
+<p/>      Aucune des dispositions prises par le ministre chargé des télécommunications en vertu du présent chapitre n'ouvre droit à l'indemnité au bénéfice de l'exploitant.<p/>
+<p/>
+ PLAN DU CAHIER DES CLAUSES TECHNIQUES PARTICULIÈRES (C.C.T.P.)<p/>
+ Sommaire<p/>
+<p/>   1. Formulaire récapitulatif :<p/>
+ 1.1. Renseignements administratifs.<p/>
+ 1.2. Renseignements techniques : description technique du fonctionnement du réseau.<p/>
+ 1.3. Fréquences : plan de fréquences et fichier d'assignation des fréquences.<p/>
+2. Modalités de contrôle :<p/>
+ 2.1. Contrôle technique des installations.<p/>
+ 2.2. Contrôle administratif.<p/>
+ 3. Brouillages et gênes.<p/>
+ 4. Modifications techniques, infractions.<p/>
+ 5. Eléments chiffrés à fournir.<p/>
+ 6. Divers, procédures pour modification du C.C.T.P.<p/>
+ 7. Annexes :<p/>
+<p/>      Tableau des fréquences.<p/>
+<p/>      Exemple d'attestation de licence.<p/>
+ ATTESTATION DE LICENCE TYPE<p/>
+ CLICHÉ<p/>
+<p/>
+ PLAN DE FRÉQUENCES DU RÉSEAU RADIOÉLECTRIQUE INDÉPENDANT DE LA DIRECTION DES ROUTES<p/>
+<p/>
+ NUMÉRO<p/>
+ FRÉQUENCE ÉMISSION FIXE<p/>
+ FRÉQUENCE RÉCEPTION FIXE<p/>
+ FRÉQUENCE EXCLUSIVE DR PARTAGÉE<p/>
+<p/>
+<p/>
+<p/>
+<p/>
+<p/>
+<p/>  1<p/>
+ 39,400 0<p/>
+ 35,000 0<p/>
+ Oui<p/>
+<p/>
+<p/>  2<p/>
+ 39,412 5<p/>
+ 35,012 5<p/>
+ Oui<p/>
+<p/>
+<p/>  3<p/>
+ 39,425 0<p/>
+ 35,025 0<p/>
+ Oui<p/>
+<p/>
+<p/>  4<p/>
+ 39,437 5<p/>
+ 35,037 5<p/>
+ Oui<p/>
+<p/>
+<p/>  5<p/>
+ 39,450 0<p/>
+ 35,050 0<p/>
+ Oui<p/>
+<p/>
+<p/>  6<p/>
+ 39,462 5<p/>
+ 35,062 5<p/>
+ Oui<p/>
+<p/>
+   7<p/>
+ 39,475 0<p/>
+ 35,075 0<p/>
+ Oui<p/>
+<p/>
+<p/>  8<p/>
+ 39,487 5<p/>
+ 35,087 5<p/>
+ Oui<p/>
+<p/>
+<p/>  9<p/>
+ 39,500 0<p/>
+ 35,100 0<p/>
+ Oui<p/>
+<p/>
+<p/> 10<p/>
+ 39,512 5<p/>
+ 35,112 5<p/>
+ Oui<p/>
+<p/>
+<p/> 11<p/>
+ 39,525 0<p/>
+ 35,125 0<p/>
+ Oui<p/>
+<p/>
+<p/> 12<p/>
+ 39,537 5<p/>
+ 35,137 5<p/>
+ Oui<p/>
+<p/>
+<p/> 13<p/>
+ 39,550 0<p/>
+ 35,150 0<p/>
+ Oui<p/>
+<p/>
+<p/> 14<p/>
+ 39,562 5<p/>
+ 35,162 5<p/>
+ Oui<p/>
+<p/>
+<p/> 15<p/>
+ 39,575 0<p/>
+ 35,175 0<p/>
+ Oui<p/>
+<p/>
+<p/> 16<p/>
+ 39,587 5<p/>
+ 35,187 5<p/>
+ Oui<p/>
+<p/>
+<p/> 17<p/>
+ 39,600 0<p/>
+ 35,200 0<p/>
+Oui<p/>
+<p/>
+<p/> 18<p/>
+ 39,612 5<p/>
+ 35,212 5<p/>
+ Oui<p/>
+<p/>
+<p/> 19<p/>
+ 39,625 0<p/>
+ 35,225 0<p/>
+ Oui<p/>
+<p/>
+<p/> 20<p/>
+ 39,637 5<p/>
+ 35,237 5<p/>
+ Oui<p/>
+<p/>
+<p/> 21<p/>
+ 36,650 0<p/>
+ 35,250 0<p/>
+ Oui<p/>
+<p/>
+<p/> 22<p/>
+ 39,662 5<p/>
+ 35,262 5<p/>
+ Oui<p/>
+<p/>
+<p/> 23<p/>
+ 39,675 0<p/>
+ 35,275 0<p/>
+ Oui<p/>
+<p/>
+<p/> 24<p/>
+ 39,687 5<p/>
+ 35,287 5<p/>
+ Oui<p/>
+<p/>
+<p/> 25<p/>
+ 39,700 0<p/>
+ 35,300 0<p/>
+ Oui<p/>
+<p/>
+<p/> 26<p/>
+ 39,712 5<p/>
+ 35,312 5<p/>
+ Oui<p/>
+<p/>
+<p/> 27<p/>
+ 39,725 0<p/>
+ 35,325 0<p/>
+ Oui<p/>
+<p/>
+<p/> 28<p/>
+ 39,737 5<p/>
+35,337 5<p/>
+ Oui<p/>
+<p/>
+<p/> 29<p/>
+ 39,750 0<p/>
+ 35,350 0<p/>
+ Oui<p/>
+<p/>
+<p/> 30<p/>
+ 39,762 5<p/>
+ 35,362 5<p/>
+ Oui<p/>
+<p/>
+<p/> 31<p/>
+ 39,775 0<p/>
+ 35,375 0<p/>
+ Oui<p/>
+<p/>
+<p/> 32<p/>
+ 39,787 5<p/>
+ 35,387 5<p/>
+ Oui<p/>
+<p/>
+<p/> 33<p/>
+ 39,800 0<p/>
+ 35,400 0<p/>
+ Oui<p/>
+<p/>
+<p/> 34<p/>
+ 39,812 5<p/>
+ 35,412 5<p/>
+ Oui<p/>
+<p/>
+<p/> 35<p/>
+ 39,825 0<p/>
+ 35,425 0<p/>
+ Oui<p/>
+<p/>
+<p/> 36<p/>
+ 39,837 5<p/>
+ 35,437 5<p/>
+ Oui<p/>
+<p/>
+<p/> 37<p/>
+ 39,850 0<p/>
+ 35,450 0<p/>
+ Oui<p/>
+<p/>
+<p/> 38<p/>
+ 39,862 5<p/>
+ 35,462 5<p/>
+ Oui<p/>
+<p/>
+<p/> 39<p/>
+39,875 0<p/>
+ 35,475 0<p/>
+ Oui<p/>
+<p/>
+<p/> 40<p/>
+ 39,887 5<p/>
+ 35,487 5<p/>
+ Oui <p/>
+<p/> 41<p/>
+ 39,900 0<p/>
+ 35,500 0<p/>
+ Oui <p/>
+<p/> 42<p/>
+ 39,912 5<p/>
+ 35,512 5<p/>
+ Oui <p/>
+<p/> 43<p/>
+ 39,925 0<p/>
+ 35,525 0<p/>
+ Oui <p/>
+<p/> 44<p/>
+ 39,937 5<p/>
+ 35,537 5<p/>
+ Oui <p/>
+<p/> 45<p/>
+ 39,950 0<p/>
+ 35,550 0<p/>
+ Oui <p/>
+<p/> 46<p/>
+ 39,962 5<p/>
+ 35,562 5<p/>
+ Oui <p/>
+<p/> 47<p/>
+ 39,975 0<p/>
+ 35,575 0<p/>
+ Oui <p/>
+<p/> 48<p/>
+ 39,987 5<p/>
+ 35,587 5<p/>
+ Oui <p/>
+<p/> 49<p/>
+ 40,000 0<p/>
+ 35,600 0<p/>
+ Oui <p/>
+<p/> 50<p/>
+ 40,012 5<p/>
+ 35,612 5<p/>
+ Oui <p/>
+<p/> 51<p/>
+ 40,025 0<p/>
+ 35,625 0<p/>
+ Oui <p/>
+<p/> 52<p/>
+ 40,037 5<p/>
+35,637 5<p/>
+ Oui <p/>
+<p/> 53<p/>
+ 40,050 0<p/>
+ 35,650 0<p/>
+ Oui <p/>
+<p/> 54<p/>
+ 40,062 5<p/>
+ 35,662 5<p/>
+ Oui <p/>
+<p/> 55<p/>
+ 40,075 0<p/>
+ 35,675 0<p/>
+ Oui <p/>
+<p/> 56<p/>
+ 40,087 5<p/>
+ 35,687 5<p/>
+ Oui <p/>
+<p/> 57<p/>
+ 40,100 0<p/>
+ 35,700 0<p/>
+ Oui <p/>
+<p/> 58<p/>
+ 40,112 5<p/>
+ 35,712 5<p/>
+ Oui <p/>
+<p/> 59<p/>
+ 40,125 0<p/>
+ 35,725 0<p/>
+ Oui <p/>
+<p/> 60<p/>
+ 40,137 5<p/>
+ 35,737 5<p/>
+ Oui <p/>
+<p/> 61<p/>
+ 40,150 0<p/>
+ 35,750 0<p/>
+ Oui <p/>
+<p/> 62<p/>
+ 40,162 5<p/>
+ 35,762 5<p/>
+ Oui <p/>
+<p/> 63<p/>
+ 40,175 0<p/>
+ 35,775 0<p/>
+ Oui <p/>
+<p/> 64<p/>
+ 40,187 5<p/>
+ 35,787 5<p/>
+ Oui <p/>
+<p/> 65<p/>
+ 40,200 0<p/>
+ 787 5<p/>
+ 35,387 5<p/>
+Oui<p/>
+<p/>
+<p/> 33<p/>
+ 39,800 0<p/>
+ 35,400 0<p/>
+ Oui<p/>
+<p/>
+<p/> 34<p/>
+ 39,812 5<p/>
+ 35,412 5<p/>
+ Oui<p/>
+<p/>
+<p/> 35<p/>
+ 39,825 0<p/>
+ 35,425 0<p/>
+ Oui<p/>
+<p/>
+<p/> 36<p/>
+ 39,837 5<p/>
+ 35,437 5<p/>
+ Oui<p/>
+<p/>
+<p/> 37<p/>
+ 39,850 0<p/>
+ 35,450 0<p/>
+ Oui<p/>
+<p/>
+<p/> 38<p/>
+ 39,862 5<p/>
+ 35,462 5<p/>
+ Oui<p/>
+<p/>
+<p/> 39<p/>
+ 39,875 0<p/>
+ 35,475 0<p/>
+ Oui<p/>
+<p/>
+<p/> 40<p/>
+ 39,887 5<p/>
+ 35,487 5<p/>
+ Oui <p/>
+<p/> 41<p/>
+ 39,900 0<p/>
+ 35,500 0<p/>
+ Oui <p/>
+<p/> 42<p/>
+ 39,912 5<p/>
+ 35,512 5<p/>
+ Oui <p/>
+<p/> 43<p/>
+ 39,925 0<p/>
+ 35,525 0<p/>
+ Oui <p/>
+<p/> 44<p/>
+39,937 5<p/>
+ 35,537 5<p/>
+ Oui <p/>
+<p/> 45<p/>
+ 39,950 0<p/>
+ 35,550 0<p/>
+ Oui <p/>
+<p/> 46<p/>
+ 39,962 5<p/>
+ 35,562 5<p/>
+ Oui <p/>
+<p/> 47<p/>
+ 39,975 0<p/>
+ 35,575 0<p/>
+ Oui <p/>
+<p/> 48<p/>
+ 39,987 5<p/>
+ 35,587 5<p/>
+ Oui <p/>
+<p/> 49<p/>
+ 40,000 0<p/>
+ 35,600 0<p/>
+ Oui <p/>
+<p/> 50<p/>
+ 40,012 5<p/>
+ 35,612 5<p/>
+ Oui <p/>
+<p/> 51<p/>
+ 40,025 0<p/>
+ 35,625 0<p/>
+ Oui <p/>
+<p/> 52<p/>
+ 40,037 5<p/>
+ 35,637 5<p/>
+ Oui <p/>
+<p/> 53<p/>
+ 40,050 0<p/>
+ 35,650 0<p/>
+ Oui <p/>
+<p/> 54<p/>
+ 40,062 5<p/>
+ 35,662 5<p/>
+ Oui <p/>
+<p/> 55<p/>
+ 40,075 0<p/>
+ 35,675 0<p/>
+ Oui <p/>
+<p/> 56<p/>
+ 40,087 5<p/>
+ 35,687 5<p/>
+ Oui <p/>
+<p/> 57<p/>
+ 40,100 0<p/>
+ 35,700 0<p/>
+Oui <p/>
+<p/> 58<p/>
+ 40,112 5<p/>
+ 35,712 5<p/>
+ Oui <p/>
+<p/> 59<p/>
+ 40,125 0<p/>
+ 35,725 0<p/>
+ Oui <p/>
+<p/> 60<p/>
+ 40,137 5<p/>
+ 35,737 5<p/>
+ Oui <p/>
+<p/> 61<p/>
+ 40,150 0<p/>
+ 35,750 0<p/>
+ Oui <p/>
+<p/> 62<p/>
+ 40,162 5<p/>
+ 35,762 5<p/>
+ Oui <p/>
+<p/> 63<p/>
+ 40,175 0<p/>
+ 35,775 0<p/>
+ Oui <p/>
+<p/> 64<p/>
+ 40,187 5<p/>
+ 35,787 5<p/>
+ Oui <p/>
+<p/> 65<p/>
+ 40,200 0<p/>
+ 35,800 0<p/>
+ Oui <p/>
+<p/> 66<p/>
+ 40,212 5<p/>
+ 35,812 5<p/>
+ Oui <p/>
+<p/> 67<p/>
+ 40,225 0<p/>
+ 35,825 0<p/>
+ Oui <p/>
+<p/> 68<p/>
+ 4<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1979-05-02</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1990-08-20</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1992-07-09</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1996-12-26 annexe</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des postes et télécommunications R20-22, L89</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret 1993-02-03 art. 3 bis</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Ordonnance 1959-01-07 art. 2, art. 6</LIEN>
+</LIENS>
+</ARTICLE>

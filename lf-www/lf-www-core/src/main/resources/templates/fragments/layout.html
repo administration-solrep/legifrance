@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js" dir="ltr" th:fragment="layout (template, templateClass)" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title th:if="${htmlTitle != null && 'JORF'.equals(fond)}" th:text="${htmlTitle}+' - '+#{layout.jorf.title}">[[${breadcrumbLast==''?'':breadcrumbLast+' - '}]][[#{layout.jorf.title}]]</title>
+    <title th:if="${htmlTitle != null && fond == null}" th:text="${htmlTitle}+' - '+#{layout.legifrance.title}">[[${breadcrumbLast==''?'':breadcrumbLast+' - '}]][[#{layout.legifrance.title}]]</title>
+    <title th:if="${htmlTitle == null && jorfText!=null && jorfText.title!=null}">[[${T(org.jsoup.Jsoup).parse(jorfText.title).text()+' - '}]][[#{layout.legifrance.title}]]</title>
+    <title th:if="${htmlTitle == null && (jorfText==null || jorfText.title==null)}">[[${(breadcrumbLast==null || breadcrumbLast=='')?'':T(org.jsoup.Jsoup).parse(breadcrumbLast).text()+' - '}]][[#{layout.legifrance.title}]]</title>
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="description" th:content="${T(fr.gouv.lf.www.utils.ComputeDataUtils).computeMetaDescription(pathCMS, metadescription)}"/>
+    <meta name="author" content=""/>
+    <meta name="format-detection" content="telephone=no"/>
+    <meta name="_csrf" th:content="${_csrf != null ? _csrf.token : ''}"/>
+    <meta name="_csrf_header" th:content="${_csrf != null ? _csrf.headerName : ''}"/>
+    <th:block th:if="${dereferenced!=null && dereferenced==true}">
+      <meta name="robots" content="noindex"/>
+    </th:block>
+    <th:block th:if="${dereferenced==null || dereferenced==false}">
+      <meta name="robots" content="index, follow">
+    </th:block>
+    <link th:if="${canonical != null}"  rel="canonical" th:href="${externalUrl + canonical}" />
+    <link rel="Shortcut icon" type="image/x-icon" href="/resources/images/favicon.ico"/>
+    <link rel="icon" sizes="16x16 32x32 48x48 64x64" href="/resources/images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="/resources/images/favicon-152.png"/>
+<!--  		Optional: IE10 Tile.  -->
+    <meta name="msapplication-TileColor" content="#FFFFFF"/>
+    <meta name="msapplication-TileImage" content="/resources/images/favicon-144.png"/>
+<!-- 		Optional: ipads, androids, iphones, ... -->
+    <link rel="apple-touch-icon" sizes="152x152" href="/resources/images/favicon-152.png"/>
+    <link rel="apple-touch-icon" sizes="144x144" href="/resources/images/favicon-144.png"/>
+    <link rel="apple-touch-icon" sizes="120x120" href="/resources/images/favicon-120.png"/>
+    <link rel="apple-touch-icon" sizes="114x114" href="/resources/images/favicon-114.png"/>
+    <link rel="apple-touch-icon" sizes="72x72" href="/resources/images/favicon-72.png"/>
+    <link rel="apple-touch-icon" href="/resources/images/favicon-57.png"/>
+
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <link rel="stylesheet" type="text/css" href="/resources/css/vendors/introjs.css" />
+    <link rel="stylesheet" type="text/css" href="/resources/css/vendors/introjs-legi.css" />
+    <link rel="stylesheet" type="text/css" href="/resources/css/vendors/tarteaucitron.css" />
+    <link rel="stylesheet" type="text/css" href="/resources/css/legifrance.css" />
+
+
+      <!-- Gestion du onboarding -->
+      <script type="text/javascript">displayOnboarding = [[${displayOnboarding}]];</script>
+
+    <!-- Gestion du popin -->
+    <script type="text/javascript">displayPopinSatisfaction = [[${displayPopinSatisfaction}]];</script>
+    <script type="text/javascript">displayPopinSatisfactionTimer = [[${displayPopinSatisfactionTimer}]];</script>
+
+    <script type="text/javascript" src="/webjars/jquery/jquery.min.js"></script>
+    <script type="text/javascript" src="/webjars/bootstrap/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="/webjars/js-cookie/js.cookie.js"></script>
+    <script type="text/javascript" src="/resources/scripts/vendors/jquery-accessible-accordion-aria.js"></script>
+    <script type="text/javascript" src="/resources/scripts/vendors/jquery-accessible-tabs.js"></script>
+    <script type="text/javascript" src="/resources/scripts/vendors/modernizr.js"></script>
+    <script type="text/javascript" src="/resources/scripts/vendors/jquery.easy-autocomplete.js"></script>
+    <script type="text/javascript" src="/resources/scripts/vendors/jquery-accessible-simple-tooltip-aria.js"></script>
+    <script type="text/javascript" src="/resources/scripts/vendors/datepicker-fr.min.js"></script>
+    <script type="text/javascript" src="/resources/scripts/vendors/datepicker.min.js"></script>
+    <script type="text/javascript" src="/resources/scripts/vendors/intro.js"></script>
+    <script type="text/javascript" src="/resources/scripts/legifrance.js"></script>
+
+    <!-- Gestion des cookies -->
+    <script type="text/javascript" src="/resources/scripts/tarteaucitron/tarteaucitron.js"></script>
+
+    <script type="text/javascript">
+      (function(e,a){var i=e.length,y=5381,k='script',s=window,v=document,o=v.createElement(k);for(;i;){i-=1;y=(y*33)^e.charCodeAt(i)}y='_EA_'+(y>>>=0);
+      (function(e,a,s,y){s[a]=s[a]||function(){(s[y]=s[y]||[]).push(arguments);s[y].eah=e;};}(e,a,s,y));
+      i=new Date/1E7|0;o.ea=y;y=i%26;o.async=1;o.src='//'+e+'/'+String.fromCharCode(97+y,122-y,65+y)+(i%1E3)+'.js?2';
+      s=v.getElementsByTagName(k)[0];s.parentNode.insertBefore(o,s);})
+      ('[[${trackingDomain}]]','EA_push');
+    </script>
+    <!-- A mettre en commentaire si tarteaucitron activé !important -->
+        <!-- <script th:inline="javascript" th:remove="${hotjar==null or #strings.isEmpty(hotjar)}? all">
+    /*<![CDATA[*/
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:/*[[${hotjar}]]*/,hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    /*]]>*/
+    </script>-->
+
+    <!-- <link rel="stylesheet" type="text/css" href="http://cdn.datatables.net/1.10.19/css/jquery.dataTables.min.css">-->
+
+<!-- Donnée structurée Logo  -->
+    <script type="application/ld+json" th:inline="text">
+      {
+          "@context": "http://schema.org",
+          "@type": "Organization",
+      "url": "[[ ${externalUrl} ]]",
+      "logo": "[[ ${externalUrl} + ${cmsContentPath + '/logo'} ]]"
+        }
+    </script>
+
+
+    <!-- Données structurées Breadcrumb  -->
+    <script type="application/ld+json" th:inline="text">
+    {
+      "@context": "http://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [[# th:each="crumb, iter: ${breadcrumbList}"]
+        {
+        "@type": "ListItem",
+        "position": [# th:utext="${iter.index+1}" /],
+          "item": {
+            "@id": "[# th:utext="${externalUrl} + ${crumb.url}" /]",
+            "name": "[# th:utext="${#strings.replace(crumb.text,'&quot;','')}" /]"
+          }
+        }[#  th:if="${not iter.last}"],[/]
+      [/]]
+    }
+    </script>
+
+    <!-- Données structurées Searchbox  -->
+    <script type="application/ld+json" th:inline="text" th:if="${home=='true'}">
+    {
+      "@context": "http://schema.org",
+      "@type": "WebSite",
+      "url": "[[ ${externalUrl} ]]",
+      "potentialAction": [{
+        "@type": "SearchAction",
+        "target": "[[ ${externalUrl} +'/search/all?query={search_term_string}']]",
+        "query-input": "required name=search_term_string"
+      }]
+    }
+  </script>
+
+
+
+  </head>
+
+  <body class="page-recherche" th:class="${templateClass}">
+    <div id="scrollable-area">
+
+      <noscript>
+        <p class="js-off">Javascript est desactivé dans votre navigateur.</p>
+      </noscript>
+
+      <!--[if lt IE 8]>
+      <div class="browsehappy">
+        <div class="container">
+          <p>Savez-vous que votre navigateur est obsolète ?</p>
+          <p>Pour naviguer de la manière la plus satisfaisante sur le Web, nous vous recommandons de procéder à une <a href="http://windows.microsoft.com/fr-fr/internet-explorer/download-ie">mise à jour de votre navigateur</a>.
+            <br>Vous pouvez aussi <a href="http://browsehappy.com/">essayer d’autres navigateurs web populaires</a>.
+          </p>
+        </div>
+      </div>
+      <![endif]-->
+
+      <div class="print-page">
+        <header role="banner">
+        <div class="skip-link">
+          <div class="container" id="top">
+            <ul>
+              <li><a href="#main">Aller au contenu</a></li>
+              <li class="only-desktop"><a href="#navigation">Aller au menu</a></li>
+              <li class="only-tactile"><a href="#navigation-mobile">Aller au menu</a></li>
+              <li><a href="#search-container">Aller à la recherche</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="header-top menu-mobile">
+          <div class="container">
+            <div class="top-content">
+              <ul class="logos block-link">
+                <li>
+                  <img class="logo-rf"
+                  alt="République Française. Liberté, Égalité, Fraternité."
+                  th:src="${cmsContentPath + '/logo-mobile-rf'}"
+                  />
+                </li>
+                <li>
+                <th:block th:if="${home == null}">
+                <a href="/">
+                    <span>
+                      <img class="logo-legifrance"
+                      alt="Accueil Légifrance.fr - le service public de la diffusion du droit"
+                      th:src="${cmsContentPath + '/logo-mobile'}"
+                      />
+                    </span>
+                  </a>
+                  </th:block>
+                  <th:block th:if="${home != null}">
+                <h1 title="Légifrance - Le service public de la diffusion du droit">
+                  <a href="/">
+                    <span>
+                      <img class="logo-legifrance"
+                      alt="Accueil Légifrance.fr - le service public de la diffusion du droit"
+                      th:src="${cmsContentPath + '/logo-mobile'}"
+                      />
+                    </span>
+                  </a>
+                  </h1>
+                  </th:block>
+                </li>
+              </ul>
+              <div class="container-block">
+                <div class="quick-access">
+                </div>
+                <button class="button-burger" type="button">
+                <span class="hidden-element">Menu</span> <span class="icon" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+            <div class="menu-block" style="display:none;">
+              <div th:insert="~{fragments/menu :: menu (${menuList},true, ${home})}">Bandeau de navigation</div>
+              <div class="quick-access">
+                <esi:include th:src="${cmsContentPath + '/en-tete-mobile'}"/>
+                <ul class="speed-menu display-demo-mobile">
+                  <li>
+                    <a class="start-demo-btn" onclick="initDemoOnboarding(true)">Activer l’aide sur la page</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="header-top menu-desktop">
+          <div class="container">
+            <div class="quick-access">
+              <esi:include th:src="${cmsContentPath + '/en-tete'}"/>
+              <div class="start-demo-block">
+                <button class="start-demo-btn" onclick="initDemoOnboarding(true)">Activer l’aide sur la page</button>
+              </div>
+            </div>
+
+            <div th:replace="~{fragments/menu :: menu (${menuList},false, ${home})}">Bandeau de navigation</div>
+              <p class="header-date"></p>
+            </div>
+          </div>
+          <div class="header-bottom">
+            <div class="content">
+              <div th:if="${isCMS != true}" th:insert="~{fragments/breadcrumb :: filAriane (${breadcrumbList})}">Fil d'ariane</div>
+              <div th:if="${isCMS == true}"th:insert="~{fragments/breadcrumbCMS :: filArianeCMS (${pathCMS})}">Fil d'ariane</div>
+            <div th:if="${displayedJO == null && sommaireCode != null && sommaireCode.title != null && sommaireCode.title != '' && summaryFund == 'ARTICLE_PAGE_CODE'}" class="print-only print-title-code">[(${sommaireCode.title})]</div>
+            <div th:if="${displayedJO == null && textMetadata != null && textMetadata.title != null && textMetadata.title != ''}" class="print-only print-title-code">[(${textMetadata.title})]</div>
+            <div th:if="${displayedJO == null}" class="print-only print-title-main"
+              th:utext="${(textObject!=null && textObject.title!=null && textObject.title!='') ? textObject.title : ((kaliText != null && kaliText.title != null && kaliText.title != '') ? kaliText.title : ((jorfText!=null && jorfText.title!=null && jorfText.title!='') ? jorfText.title :(breadcrumbArticleTitle!=null?breadcrumbArticleTitle:(breadcrumbLast==''?'':breadcrumbLast))))}"></div>
+            <div th:insert="~{fragments/preciseSearch :: recherche}" th:if="${addGlobalSearch != false}">Bandeau de recherche</div>
+              <div th:if="${addGlobalSearch == false}" class="general-search-block without-title">
+                <div class="container">
+
+                      </div>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <main role="main" id="main" class="main">
+          <div class="container main-container" th:classappend="${isError == false and errorMsg != null} ? 'content'">
+            <div th:if="${isError == false and errorMsg != null}"
+              id="mainError"
+              class="alert alert-danger block-input-errors">
+
+              <span aria-hidden="true" class="icon"></span>
+              <div class="alert-content">
+                [(${errorMsg})]
+              </div>
+            </div>
+
+            <div th:replace="${template}"></div>
+            <a th:if="${noTopButton == null}" class="back-top" href="#top"><span class="hidden-element" th:text="#{layout.goBackToTop}">Retourner
+            en haut de page</span></a>
+          </div>
+        </main>
+
+        <th:block th:if="${chronolegiObject!=null || (lodaText!=null && lodaText.title!=null) || (kaliCont!=null && kaliCont.titre!=null) || titreTexte!=null || (jorfText!=null && jorfText.title!=null) || (textObject!=null && textObject.title!=null)}">
+                <div th:replace="~{fragments/stickyScroll :: sticky}"></div>
+            </th:block>
+
+
+        <div class="modal fade" id="modal-timeline" tabindex="-1" role="dialog"
+          aria-label="Chronologie des versions de l’article" aria-hidden="true">
+          <div th:if="${chronolegiObject!=null}" th:insert="~{fragments/chronolegiDetailNoeud :: detailNoeud(${chronolegiObject}, true)}" th:remove="tag"></div>
+        </div>
+
+        <div class="modal fade" id="modal-compare" tabindex="-1" role="dialog"
+          aria-label="Comparaison entre les versions des articles" aria-hidden="true">
+          <div id="content_compare" class="modal-dialog chronolegi compare" role="document">
+            <div class="modal-content" id="modaleComparaisonContenu">
+              <div class="loader"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="idCookiesModal" class="cookiesModal">
+          <form class="cookiesModal-content">
+            <span class="cookiesModalBtnClose" title="Fermer">×</span>
+            <div class="cookiesContainer">
+              <p class="cookiesModalTitre"><span id="cookiesModalName">Cookies</span> est désactivé.</p>
+              <p>Autorisez le dépot de cookies pour accéder à cette fonctionnalité</p>
+
+              <div class="clearfix">
+                <button type="button" class="cookiesAcceptBtn">Autoriser</button>
+                <button type="button" class="cookiesPersonaliseBtn">Personnaliser</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <input id="anchor-to-go" type="hidden" th:value="${anchorTarget}" th:data-priority="${priority}"/>
+
+        <footer role="contentinfo">
+          <esi:include th:src="${cmsContentPath + '/pied-de-page'}"/>
+        </footer>
+        </div>
+    </div>
+
+
+  <!-- Gestion Cookie Tarteaucitron -->
+  <script type="text/javascript">
+        (tarteaucitron.job = tarteaucitron.job || []).push('eulerian');
+    </script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Remarque préliminaire</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1985-11-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006160149</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1985-11-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006864416" num="3" ordre="42949" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000842406" date_publi="1985-11-16" date_renseignee="T" date_signature="1985-09-26" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 26 septembre 1985" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000842406">Arrêté du 26 septembre 1985 RELATIF AUX ATELIERS DE TRAITEMENT DE SURFACES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 septembre 1985" debut="1985-11-16" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006074776">Arrêté du 26 septembre 1985 relatif aux ateliers de traitements de surfaces</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006110340" debut="1985-11-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006110340">Instruction technique relative aux règles d'aménagement et d'exploitation des ateliers de traitements de surfaces</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006130322" debut="1985-11-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006130322">TITRE II : Prévention de la pollution des eaux</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006144673" debut="1985-11-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006144673">Les normes de rejets</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,142 @@
+<div id="advancedSearchFilterACCO" class="search-advanced-precise"
+  xmlns:th="http://www.thymeleaf.org" th:fragment="rechercheAvanceeACCO">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Thème de l'accord <span class="tag-filter"> <span
+            class="icon" aria-hidden="true"></span> <span
+            class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${accoFacetThemeName},'accoFacetteTheme','Nom du thème',${accoFacetteTheme},true)}"></div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Signataire <span class="tag-filter"> <span class="icon"
+            aria-hidden="true"></span> <span class="hidden-element">(contient
+              des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${accoFacetSignataireName},'accoFacetteSyndicat','Nom du signataire',${accoFacetteSyndicat},true)}"></div>
+
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par date <span class="tag-filter"> <span class="icon"
+            aria-hidden="true"></span> <span class="hidden-element">(contient
+              des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de signature</legend>
+
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${accoFacetDateSignatureName},'accoDateSignature','Date ou période de signature','ds-range',${accoDateSignature})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de signature">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          signature</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par référence précise <span class="tag-filter"> <span
+            class="icon" aria-hidden="true"></span> <span
+            class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset
+                th:replace="~{fragments/filterSimple :: filtreTexte ('Activité principale','accoActivitePrincipale',${accoFacetActivitePrincipaleName},${activitePrincipale})}"></fieldset>
+
+            </div>
+
+            <div class="search-filter-criterion">
+              <fieldset
+                th:replace="~{fragments/filterSimple :: filtreTexte ('Code APE','accoCodeAPE',${accoFacetCodeApeName},${codeAPE})}"></fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset
+                th:replace="~{fragments/filterSimple :: filtreTexte ('IDCC','accoIdcc',${accoFacetIdccName},${idcc})}"></fieldset>
+
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset
+                th:replace="~{fragments/filterSimple :: filtreTexte ('Ville de l\'établissement','accoVille',${accoFacetVilleName},${ville})}"></fieldset>
+
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset
+                th:replace="~{fragments/filterSimple :: filtreTexte ('Code postal de l\'établissement','accoCodePostal',${accoFacetCodePostalName},${codePostal})}"></fieldset>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+  </fieldset>
+</div>

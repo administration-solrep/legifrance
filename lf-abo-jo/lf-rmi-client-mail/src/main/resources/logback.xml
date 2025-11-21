@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xml>
+<configuration>
+
+	<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>[%d{yyyy-MM-dd HH:mm:ss}][%5p][%c] %m %n</pattern>
+        </encoder>
+    </appender>
+    
+	<appender name="logFileABONNEMENTJO" class="ch.qos.logback.core.rolling.RollingFileAppender">
+	    <file>log/ABONNEMENTJO.log</file>
+	    <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">        
+	        <fileNamePattern>log/${date:yyyy-MM}/ABONNEMENTJO-%d{MM-dd-yyyy}.log.gz</fileNamePattern>
+	        <maxHistory>50</maxHistory>
+	    </rollingPolicy>	 
+	    <encoder>
+	        <pattern>[%d{yyyy-MM-dd HH:mm:ss}][%5p][%c] %m %n</pattern>
+	    </encoder>
+	</appender>   
+	
+	<appender name="errFileABONNEMENTJO" class="ch.qos.logback.core.rolling.RollingFileAppender">
+	    <file>log/ABONNEMENTJO.err</file>
+	    <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">        
+	        <fileNamePattern>log/${date:yyyy-MM}/ABONNEMENTJO-%d{MM-dd-yyyy}.err.gz</fileNamePattern>
+	        <maxHistory>50</maxHistory>
+	    </rollingPolicy>	 
+	    <encoder>
+	        <pattern>[%d{yyyy-MM-dd HH:mm:ss}][%5p][%c] %m %n</pattern>
+	    </encoder>
+	</appender> 
+	
+	<logger name="fr.gouv" level="DEBUG">
+	    <appender-ref ref="logFileABONNEMENTJO" />
+	    <appender-ref ref="STDOUT" />
+	</logger> 
+
+	<logger name="fr.gouv" level="ERROR">
+	    <appender-ref ref="errFileABONNEMENTJO" />
+	    <appender-ref ref="STDOUT" />
+	</logger> 
+
+	<root level="INFO">
+		<appender-ref ref="logFileABONNEMENTJO" />
+	</root>
+
+</configuration>

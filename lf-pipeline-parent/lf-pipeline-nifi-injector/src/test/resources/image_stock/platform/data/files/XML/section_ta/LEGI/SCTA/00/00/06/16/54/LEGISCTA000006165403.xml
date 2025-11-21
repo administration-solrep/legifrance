@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : Des modes de personnalisation des peines</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2003-07-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006165403</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000018687464" debut="2003-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000018687464" isParent="F" niv="6" ordre="21474" url="/LEGI/SCTA/00/00/18/68/74/LEGISCTA000018687464.xml">  Sous-section 1</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000018687469" debut="2003-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000018687469" isParent="F" niv="6" ordre="32211" url="/LEGI/SCTA/00/00/18/68/74/LEGISCTA000018687469.xml">  Sous-section 2</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000018687470" debut="2003-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000018687470" isParent="F" niv="6" ordre="37580" url="/LEGI/SCTA/00/00/18/68/74/LEGISCTA000018687470.xml">  Sous-section 3</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006181788" debut="2003-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006181788" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/17/LEGISCTA000006181788.xml">Sous-section 4 : Du sursis avec mise à l'épreuve</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089698" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117613" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117613">Livre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136065" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136065">Titre III : Des peines</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149909" debut="2003-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149909">Chapitre II : Du régime des peines</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,17 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "%s",
+        "criteres": [
+          {
+            "proximite": %d,
+            "valeur": "%s",
+            "typeRecherche": "%s"
+          }
+        ]
+      }
+    ]
+  },
+  "fond" : "%s"
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div class="general-search-block" id="search-container" th:fragment="recherche">
+    <div class="container">
+      <form id="searchForm" method="get" action="/search/all" enctype="application/x-www-form-urlencoded">
+        <p id="label-recherche" class="title" th:text="#{searchbar.searchIn}">Effectuer une recherche dans :</p>
+        <div class="search-wrapper" role="search">
+          <div class="search-elements">
+            <div class="search-base">
+              <div th:replace="~{fragments/searchBase :: searchBaseCombo('search-select-filter-content',false)}"></div>
+              <div th:replace="~{fragments/searchField :: searchFieldCombo('',null)}"></div>
+              <div class="search-input">
+                              <label for="query" class="hidden-element">Rechercher un mot, une expression, une référence… Ex. : L. 121-1, CGI, 10-15056, dol, majeurs protégés</label>
+                              <input type="text" id="query" name="query" class="text-input" th:placeholder="#{searchbar.cue}"
+                              title="Rechercher un mot, une expression, une référence… Ex. : L. 121-1, CGI, 10-15056, dol, majeurs protégés"
+                              th:onkeyup="'validateTroncatureSearchPrecise(\'\', \'\')'"/>
+                            </div>
+              <input type="hidden" name="page" id="page" value="1"/>
+              <input type="hidden" name="init" id="init" value="true"/>
+            </div>
+
+            <div id="search-precise-facet"></div>
+
+          </div>
+          <button id="submitPreciseSearch" type="submit" class="form-submit search" aria-describedby="label-recherche search-select-filter-content searchField-control">
+            <span aria-hidden="true" class="icon"></span>
+            <span class="text" th:text="#{searchbar.searchButton}">rechercher</span>
+          </button>
+        </div>
+        <a rel="nofollow" href="/recherche" class="advanced-search" onclick="eulerianClick(this, 'rechercheAvancee')">Recherche avancée</a>
+      </form>
+    </div>
+    <div class="main-title-search hidden-element" th:if="${query!=null}">
+      <div class="container">
+        [[#{searchbar.search}]]
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "legi": {
+    "champs": [
+      {
+        "typeChamp": "TITLE",
+        "criteres": [
+          {
+            "typeRecherche": "EXACTE",
+            "valeur": "coin"
+          }
+        ]
+      }
+    ]
+  }
+}

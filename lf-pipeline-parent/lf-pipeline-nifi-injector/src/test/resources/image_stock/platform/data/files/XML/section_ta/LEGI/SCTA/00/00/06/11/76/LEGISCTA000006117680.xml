@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Dispositions applicables au secteur privé.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1989-01-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006117680</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006420822" num="13" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006420824" num="14" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006420825" num="15" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1989-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006420826" num="16" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006420827" num="17" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006420828" num="18" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006420829" num="19" ordre="300643" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000321869" date_publi="1989-01-18" date_renseignee="T" date_signature="1989-01-17" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="MCCX8800132L" num="89-25" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°89-25 du 17 janvier 1989" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000321869">Loi n°89-25 du 17 janvier 1989 MODIFIANT LA LOI 861067 DU 30-09-1986 RELATIVE A LA LIBERTE DE COMMUNICATION</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 89-25 du 17 janvier 1989" debut="1989-01-18" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069081">Loi n° 89-25 du 17 janvier 1989 modifiant la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089742" debut="1989-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089742">Titre IV : Autorisations</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

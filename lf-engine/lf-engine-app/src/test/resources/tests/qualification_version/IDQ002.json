@@ -1,0 +1,33 @@
+{
+                "recherche": {
+
+        "champs": [{
+                                              "typeChamp": "TITLE",
+                                              "criteres": [{
+                                                              "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+                                                              "valeur": "taux de redevances pour la période 2019 à 2024 de l'Agence de l'eau Adour-Garonne",
+                                                              "proximite": null,
+                                                              "criteres": null,
+                                                              "operateur": "OU"
+                                              }],
+                                              "operateur": "OU"
+                              },
+                              {
+                                              "typeChamp": "TITLE",
+                                              "criteres": [{
+                                                              "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+                                                              "valeur": "restauration scolaire dans les établissements des départements et collectivités d'outre-mer pour l'année 2018",
+                                                              "proximite": null,
+                                                              "criteres": null,
+                                                              "operateur": "OU"
+                                              }],
+                                              "operateur": "OU"
+                              }],
+                              "pageNumber": 1,
+                              "pageSize": 10,
+                              "sort": null,
+                              "operateur": "OU",
+                              "typePagination": "DEFAUT"
+                },
+                "fond": "JORF"
+}

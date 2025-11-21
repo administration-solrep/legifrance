@@ -1,0 +1,25 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+            "valeur": "Service territorial éducatif de milieu ouvert à Avignon",
+            "proximite": null,
+            "criteres": null,
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": "PERTINENCE",
+    "operateur": "ET",
+    "typePagination": "DEFAUT"
+  },
+  "fond": "ALL"
+}

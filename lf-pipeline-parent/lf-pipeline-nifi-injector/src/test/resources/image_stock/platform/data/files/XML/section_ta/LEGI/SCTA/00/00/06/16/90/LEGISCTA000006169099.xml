@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>A. - A l'importation.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1993-03-16</DATE_DEBUT>
+<DATE_FIN>2012-06-30</DATE_FIN>
+<CID>LEGISCTA000006169099</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1993-03-16" etat="ABROGE" fin="2012-06-30" id="LEGIARTI000006618436" num="20" ordre="42949" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000361009" date_publi="1993-03-15" date_renseignee="T" date_signature="1993-02-12" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="BUDD9350002A" num="" num_parution_jo="63">
+<TITRE_TXT c_titre_court="Arrêté du 12 février 1993" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000361009">Arrêté du 12 février 1993 relatif à l'application des dispositions de l'article 2 ter du code des douanes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 février 1993" debut="2001-09-17" etat_juridique="ABROGE" fin="2012-06-30" id_txt="LEGITEXT000006081403">Arrêté du 12 février 1993 relatif à l'application des dispositions de l'article 2 ter du code des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006099464" debut="1993-03-16" etat="ABROGE" fin="2012-06-30" id="LEGISCTA000006099464">Titre II : Formalités de dédouanement</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006122332" debut="1993-03-16" etat="ABROGE" fin="2012-06-30" id="LEGISCTA000006122332">Chapitre III : Procédure de dédouanement à domicile.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006139067" debut="1993-03-16" etat="ABROGE" fin="2012-06-30" id="LEGISCTA000006139067">Section 2 : Enregistrement dans les écritures du bénéficiaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153221" debut="1993-03-16" etat="ABROGE" fin="2012-06-30" id="LEGISCTA000006153221">I. - Renseignements obligatoires</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026053124" datedebut="2012-06-30" datepublitexte="2012-06-24" datesignatexte="2012-06-20" id="LEGIARTI000026053817" naturetexte="ARRETE" nortexte="BUDD1221446A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 20 juin 2012 - art. 1</LIEN>
+</LIENS>
+</SECTION_TA>

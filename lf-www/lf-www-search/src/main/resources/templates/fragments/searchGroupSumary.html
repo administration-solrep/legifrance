@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <ul th:fragment="sumUpGroup(group,removeTag)" class="search-resume-list" th:remove="${removeTag}?tag">
+    <th:block th:if="${group.rules != null}"
+      th:each="rule, iterStat :${group.rules}">
+      <li class="search-resume-item"
+        th:classappend="${iterStat.index>0} ? type-linked : null">
+        <p class="search-resume-rule">
+          <strong th:if="${iterStat.index>0}" class="param-and-or">[[#{__${group.operator.operatorLabel}__}]]</strong>
+          <strong th:if="${rule.ruleTarget!=null}">[[#{__${rule.ruleTarget.targetLabel}__}]]</strong>
+          [[#{__${rule.type.ruleLabel}__}]]
+          <th:block
+            th:if="${rule.type== T(fr.gouv.lf.commons.core.search.enums.RuleType).ALL}">(proximité&nbsp;: [[${rule.proximity}]])</th:block>
+          &nbsp;<em th:if="${!rule.term.equals('*')}">: &laquo;&nbsp;[[${rule.term}]]&nbsp;&raquo;</em>
+        </p>
+      </li>
+    </th:block>
+    <th:block th:if="${group.groups != null}"
+      th:each="groupChild, iterStat : ${group.groups}">
+      <li class="search-resume-item type-group"
+        th:classappend="${(group.rules != null and !group.rules.isEmpty()) or (iterStat.index>0)} ? type-linked : null">
+        <p class="search-resume-rule">
+          <strong
+            th:if="${(group.rules != null and !group.rules.isEmpty()) or (iterStat.index>0)}"
+            class="param-and-or">[[#{__${group.operator.operatorLabel}__}]]</strong>
+        </p>
+        <ul
+          th:replace="~{fragments/searchGroupSumary :: sumUpGroup(${groupChild}, false)}"></ul>
+      </li>
+    </th:block>
+  </ul>
+</body>
+</html>

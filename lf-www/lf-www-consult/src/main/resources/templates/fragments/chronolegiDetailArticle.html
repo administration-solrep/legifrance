@@ -1,0 +1,116 @@
+<th:block th:fragment="detailArticle(chronolegiObject,id,idArticle,idComplement,isInContext)" th:remove="${revisionObject.chronolegi.regroupement == null || revisionObject.chronolegi.regroupement.isEmpty()}? all">
+  <div class="action" id="actionVersions">
+    <h5 class="title-section" th:remove="${idComplement!=null && idComplement.startsWith('-M')}?all">
+      [[${chronolegiObject.title}]]&nbsp;
+    </h5>
+
+    <button th:if="${chronolegiObject.isImpressionEnable}" type="button"
+      class="btn-inverse print" title="Imprimer la page">Imprimer</button>
+    <button type="button" th:if="${afficherComparaison}"
+      class="lancerComparaisonBouton btn-inverse diff-btn" data-toggle="modal" data-target="#modal-compare" th:data-article="${idArticle}">Comparer</button>
+  </div>
+  <div class="accordion-timeline">
+    <th:block th:each="regroupement,status: ${chronolegiObject.regroupement}">
+      <div class="accordion-timeline-item">
+        <h6 class="js-expandmore">
+          <button type="button" class="expandmore__button js-expandmore-button" th:id="'label_expand_'+${id}+'_'+${status.index}+'_'+${idComplement}" th:data-controls="'expand_'+${id}+'_'+${status.index}+'_'+${idComplement}" aria-expanded="false">
+          [[${'2222'.equals(regroupement.title)?'Date non précisée':regroupement.title}]] <span th:if="${regroupement.versions !=null}"
+            th:text="'- '+${regroupement.versions.size()}+' version'+${regroupement.versions.size()>1?'s':''}">-
+            1 version</span>
+          </button>
+        </h6>
+        <div class="js-to_expand expandmore__to_expand printable" th:id="'expand_'+${id}+'_'+${status.index}+'_'+${idComplement}" th:data-labelledby="'label_expand_'+${id}+'_'+${status.index}+'_'+${idComplement}" data-hidden="true">
+          <ul class="versions-list">
+            <li th:each="version : ${regroupement.versions}" th:with="first=true, isArticleIdEquals = ${T(fr.gouv.lf.www.consult.util.VersionsUtils).getFirstIdArticle(version).equals(idArticle)}, isEndEvent = ${T(fr.gouv.lf.www.consult.util.VersionsUtils).isEndEvent(version)}"
+            th:classappend="${isArticleIdEquals && !isEndEvent ? 'current-version current-version-opened' : ''}" >
+              <h6 th:if="${first}" th:with="myArticle=${T(fr.gouv.lf.www.consult.util.VersionsUtils).getArticle(version)}">
+                <a
+                  th:if="${!revisionObject.isKALI() && !T(fr.gouv.lf.www.consult.util.VersionsUtils).isEndEvent(version) && T(fr.gouv.lf.www.consult.util.VersionsUtils).getActionType(version) != 'TRANSFERT'}"
+                  th:href="${isInContext} ? ${myArticle.constructLink()} : ${myArticle.constructLinkArticle()}"
+                  class="version" onclick="checkAnchor(this, event); eulerianClick(this,'ChronoTexteVersion')" >
+                  <th:block th:if="${T(fr.gouv.lf.www.consult.util.VersionsUtils).getActionType(version) == 'TRANSFERT'}">
+                    Version [[${T(fr.gouv.lf.www.consult.util.VersionsUtils).getActionVersion(version)}]]
+                    au [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(myArticle.dateFin,'dd MMMM yyyy')}]]
+                  </th:block>
+                  <th:block th:if="${!myArticle.isEndDateInfinite() && myArticle.isStarted() && T(fr.gouv.lf.www.consult.util.VersionsUtils).getActionType(version) != 'TRANSFERT'}">
+                    Version en vigueur du [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(myArticle.dateDebut,'dd MMMM yyyy')}]]
+                    au [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(myArticle.dateFin,'dd MMMM yyyy')}]]
+                  </th:block>
+                  <th:block th:if="${myArticle.isEndDateInfinite() && myArticle.isStarted() && !revisionObject.hasEtatArticleVersion()}">
+                    le [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(myArticle.dateDebut,'dd MMMM yyyy')}]]
+                  </th:block>
+                  <th:block th:if="${myArticle.isEndDateInfinite() && myArticle.isStarted() && revisionObject.hasEtatArticleVersion()}">
+                    Version en vigueur depuis le [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(myArticle.dateDebut,'dd MMMM yyyy')}]]
+                  </th:block>
+                  <th:block th:if="${!#dates.format(version.value.dateDebut,'dd/MM/yyyy').equals('22/02/2222') && !myArticle.isStarted()}">
+                    Version en vigueur à partir du [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(myArticle.dateDebut,'dd MMMM yyyy')}]]
+                  </th:block>
+                  <th:block th:if="${#dates.format(version.value.dateDebut,'dd/MM/yyyy').equals('22/02/2222') && !myArticle.isStarted()}">
+                    Version en vigueur différée à une date non précisée
+                  </th:block>
+                </a>
+
+                <a
+                    th:if="${!revisionObject.isKALI() && (T(fr.gouv.lf.www.consult.util.VersionsUtils).isEndEvent(version) && T(fr.gouv.lf.www.consult.util.VersionsUtils).getActionType(version) == 'TRANSFERT')}"
+                    th:href="${isInContext} ? ${myArticle.constructLinkTransfert()} : ${myArticle.constructLinkArticleTransfert()}"
+                    class="version" onclick="checkAnchor(this, event); eulerianClick(this,'ChronoTexteVersion')" >
+                  <th:block>
+                    Version [[${T(fr.gouv.lf.www.consult.util.VersionsUtils).getActionVersion(version)}]]
+                    au [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(myArticle.dateFin,'dd MMMM yyyy')}]]
+                  </th:block>
+                </a>
+
+                <span
+                  th:if="${!revisionObject.isKALI() && T(fr.gouv.lf.www.consult.util.VersionsUtils).isEndEvent(version) && T(fr.gouv.lf.www.consult.util.VersionsUtils).getActionType(version) != 'TRANSFERT'}"
+                  class="version" >
+                  <th:block th:if="${!myArticle.isEndDateInfinite() && myArticle.isStarted() }">
+                    Version [[${T(fr.gouv.lf.www.consult.util.VersionsUtils).getActionVersion(version)}]]
+                    au [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(myArticle.dateFin,'dd MMMM yyyy')}]]
+                  </th:block>
+                </span>
+                <a
+                  th:if="${revisionObject.isKALI()}"
+                  th:href="'/conv_coll/article/'+${myArticle.id}"
+                  class="version">
+                  <th:block>
+                    [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(version.value.dateDebut,'dd MMMM yyyy')}]]
+                    <span class="hidden-element" th:if="${T(fr.gouv.lf.www.consult.util.VersionsUtils).getFirstIdArticle(version).equals(idArticle)
+                    && !T(fr.gouv.lf.www.consult.util.VersionsUtils).isEndEvent(version)
+                    && (isAbrogated==null || !isAbrogated)}"> (version active)</span>
+                  </th:block>
+                </a>
+              </h6>
+              <th:block th:each="articleModif : ${version.value.articlesModificateurs}" >
+                <th:block th:each="action : ${articleModif.value.actions}">
+                  <p th:if="${action.value.action.type}!='CODIFICATION'">
+                    <span class="tag-state-small">[[${action.value.estUnLienSource()?action.value.action.actionArticleModificateur:action.value.action.actionTextInverse}]]&nbsp;</span>
+                    <span class="edit" th:if="${articleModif.value.title!=null && !articleModif.value.title.isEmpty()}">
+                      <th:block th:if="${articleModif.value.determineSiLienDefiniPourURL()}">
+                        <a th:href="${articleModif.value.calculLienPourChrono()}">
+                          [[${articleModif.value.title}]]
+                        </a>
+                      </th:block>
+                      <th:block th:if="${!articleModif.value.determineSiLienDefiniPourURL()}">
+                        [[${articleModif.value.calculTitlePourID()}]]
+                      </th:block>
+                    </span>
+                  </p>
+                </th:block>
+              </th:block>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </th:block>
+    <th:block th:if='${afficheVersionInitialeArticle}' th:remove="${(!isInContext && idArticleInit.equals('')) || (isInContext && texteCid == null)}?all">
+      <div class="accordion-timeline-item version-init">
+        <h6 class="version-init">
+          <a th:if="${!idArticleInit.equals('')}" class="versionInitiale" aria-expanded="false"
+            th:href="${isInContext} ? '/jorf/id/'+${texteCid}+'/#'+${idArticleInit} : '/jorf/article_jo/'+${idArticleInit}"> Version initiale</a>
+          <a th:if="${idArticleInit.equals('')}" class="versionInitiale" aria-expanded="false"
+            th:href="'/jorf/id/'+${texteCid}"> Version initiale</a>
+        </h6>
+      </div>
+    </th:block>
+  </div>
+</th:block>

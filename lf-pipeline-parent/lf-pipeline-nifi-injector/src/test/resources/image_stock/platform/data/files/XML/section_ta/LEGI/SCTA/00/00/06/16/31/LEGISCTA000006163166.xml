@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>c) Mesures diverses.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1989-12-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163166</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317666" num="28" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1989-12-30" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006317667" num="29" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1989-12-30" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006317668" num="30" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1990-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317669" num="31" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317670" num="32" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317671" num="33" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317672" num="34" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1990-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317673" num="35" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317675" num="36" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1990-01-01" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006317676" num="37" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1990-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317677" num="38" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317678" num="39" ordre="644235" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317679" num="40" ordre="687184" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018687845" date_publi="1989-12-30" date_renseignee="T" date_signature="1989-12-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="ECOX8900115L" num="89-935" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 89-935 du 29 décembre 1989 de finances pour 1990" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000018687845">Loi n° 89-935 du 29 décembre 1989 de finances pour 1990</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 89-935 du 29 décembre 1989" debut="1989-12-30" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069133">Loi n° 89-935 du 29 décembre 1989 de finances pour 1990 (1)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084517" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084517">Première partie : Conditions générales de l'équilibre financier</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114684" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114684">Titre Ier : Dispositions relatives aux ressources</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134053" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134053">I. : Impôts et revenus autorisés</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147434" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147434">B. : Mesures fiscales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

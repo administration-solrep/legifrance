@@ -1,0 +1,159 @@
+<th:block th:fragment="pageContent(kaliText, sommaire, kaliConsult, dateConsult, dereferenced, idConteneur, anchorTarget, fondEnCours, numIdcc, titreTexte, sommaireKaliText, summaryFund, searchedString, id, searchParameter)">
+
+  <div class="main-col">
+    <div class="head-code-page">
+
+      <h1 th:class="${#strings.length(titreTexte)<200}?main-title:main-title-light" th:utext="${titreTexte}">Code de la consommation</h1>
+      <p th:if="!${kaliText.libelles.isEmpty()}" th:utext="${kaliText.libelles}"/>
+
+      <div class="frame-block" th:remove="${kaliText.numeroBo==null and kaliText.signataires == null and kaliText.nota==null and kaliText.infosRestructurationBrancheHtml==null and kaliText.conditionDiffere==null and kaliText.infosComplementairesHtml==null and (kaliText.codeNaf==null or kaliText.codeNaf.isEmpty()) and (kaliText.motsCles==null or kaliText.motsCles.isEmpty())}?all">
+        <div th:if="${numIdcc != null}" style="width:100%;" class="bloc-info">
+                <h2>IDCC</h2>
+              <ul class="picto-list">
+                        <li th:each="Idcc:${numIdcc}" th:utext="${Idcc}">[[${Idcc}]]</li>
+              </ul>
+        </div>
+        <div th:if="${kaliText.signataires != null}" style="width:100%;" class="bloc-info">
+          <h2>Signataires</h2>
+          <ul class="picto-list">
+            <li th:remove="${kaliText.signataires.faitA==null}?all">Fait à : <br/>[(${kaliText.signataires.faitA})]</li>
+                  <li th:remove="${kaliText.signataires.patron==null}?all">Organisations d'employeurs : <br/>[(${kaliText.signataires.patron})]</li>
+            <li th:remove="${kaliText.signataires.syndic==null}?all">Organisations syndicales des salariés : <br/>[(${kaliText.signataires.syndic})]</li>
+                  <li th:remove="${kaliText.signataires.adhesion==null}?all">Adhésion : <br/>[(${kaliText.signataires.adhesion})]</li>
+                  <li th:remove="${kaliText.signataires.denonciation==null}?all">Dénoncé par : <br/>[(${kaliText.signataires.denonciation})]</li>
+                  <li th:remove="${kaliText.signataires.signExt==null}?all">[(${kaliText.signataires.signExt})]</li>
+                  <li th:remove="${kaliText.signataires.execution==null}?all">[(${kaliText.signataires.execution})]</li>
+                </ul>
+
+              </div>
+        <div th:if="${kaliText.infosRestructurationBrancheHtml != null && !kaliText.infosRestructurationBrancheHtml.isEmpty()}" style="width:100%;" class="bloc-info">
+          <h2>Information sur la restructuration de branche</h2>
+          <ul class="picto-list">
+            <li class="inline-firstChild" th:utext="${kaliText.infosRestructurationBrancheHtml}">[[${kaliText.infosRestructurationBrancheHtml}]]</li>
+          </ul>
+        </div>
+        <div th:if="${kaliText.conditionDiffere != null && !kaliText.conditionDiffere.isEmpty()}" style="width:100%;" class="bloc-info">
+          <h2>Condition de vigueur</h2>
+          <ul class="picto-list">
+            <li class="inline-firstChild" th:utext="${kaliText.conditionDiffere}">[[${kaliText.conditionDiffere}]]</li>
+          </ul>
+        </div>
+        <div th:if="${kaliText.infosComplementairesHtml != null && !kaliText.infosComplementairesHtml.isEmpty()}" style="width:100%;" class="bloc-info">
+          <h2>Information complémentaire</h2>
+          <ul class="picto-list">
+            <li class="inline-firstChild" th:utext="${kaliText.infosComplementairesHtml}">[[${kaliText.infosComplementairesHtml}]]</li>
+          </ul>
+        </div>
+              <div th:if="${kaliText.nota != null}" class="bloc-info">
+                <h2>Nota</h2>
+                <ul class="picto-list">
+                  <li th:utext="${kaliText.nota}">[(${kaliText.nota})]</li>
+                </ul>
+              </div>
+              <div th:if="${kaliText.numeroBo != null}" class="bloc-info">
+                <h2>Numéro du BO</h2>
+                <ul class="picto-list">
+                  <li th:utext="${kaliText.numeroBo}">[[${kaliText.numeroBo}]]</li>
+                </ul>
+              </div>
+              <div th:if="${kaliText.codeNaf!=null && !kaliText.codeNaf.isEmpty()}" class="bloc-info">
+                <h2>Code NAF</h2>
+                <ul class="picto-list">
+                  <li th:each="codeNaf:${kaliText.codeNaf}" th:utext="${codeNaf}">[[${codeNaf}]]</li>
+                </ul>
+              </div>
+              <div th:if="${kaliText.motsCles!= null && !kaliText.motsCles.isEmpty()}" class="bloc-info">
+                <h2>Mots-clés</h2>
+                <ul class="picto-list">
+                  <li th:each="motCle:${kaliText.motsCles}">[[${motCle}]]</li>
+                </ul>
+              </div>
+      </div>
+
+      &nbsp;
+      <div class="small-search-block" role="search" th:remove="${idConteneur==null or !kaliText.isTextBase()}?all">
+        <fieldset>
+          <legend class="hidden-element" id="kaliSearchInfo">Recherche simple dans la convention</legend>
+          <label for="small-search-noeud" class="hidden-element">[[#{kali.noeud.recherche}]]</label>
+          <input id="small-search-noeud" type="text"
+            class="text-input" th:placeholder="#{kali.noeud.recherche}">
+          <button type="submit" class="form-submit search"
+            id="recherche-noeud">
+            <span aria-hidden="true" class="icon"></span> <span
+              class="hidden-element">Valider la recherche</span>
+          </button>
+          <p class="nbResult" role="status"></p>
+          <div class="form-radio" role="radiogroup"
+            aria-labelledby="kaliSearchInfo">
+            <input name="search" class="form-radio-input" type="radio" id="searchInSectionCode" checked />
+            <label class="form-radio-label" for="searchInSectionCode">Rechercher dans le texte affiché</label>
+            <input name="search" class="form-radio-input" type="radio" id="searchInAllKali" />
+            <label class="form-radio-label" for="searchInAllKali">Rechercher dans toute la convention</label>
+          </div>
+          <input type="hidden" th:value="${sommaire!=null?sommaire.id:''}" id="kaliIdContInput" />
+          <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire" id="reset-link-noeud"
+            href="javascript:void(0)">Réinitialiser</a>
+        </fieldset>
+      </div>
+
+          <div class="under-frame" th:if="${!kaliText.isTextBase() && !kaliText.getConteneurs().isEmpty()}">
+              <h2>Liste des conventions auxquelles ce texte est rattaché</h2>
+              <ul class="picto-list">
+                <li th:each="cont:${kaliText.getConteneurs()}"><a th:remove="${cont.id == null or cont.id==''}?tag" th:href="'/conv_coll/id/' + ${cont.id}" title="Consulter la convention contenant ce texte">[[${cont.title}]]</a></li>
+              </ul>
+          </div>
+
+    </div>
+
+    <th:block th:if="${titreTexte!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+    <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+    <div class="page-content">
+            <div class="see-abrogated">
+        <input type="checkbox" name="seeAbrogated" id="seeAbrogatedConsult"
+              onclick="javascript:showHideAbrogatedKali($('#seeAbrogatedConsult').is(':checked'), this.getAttribute('data-id'))"
+              th:checked="${consultAbrogated}" th:title="#{kali.seeabrogated}" th:data-id="${idConteneur}"/>
+        <label for="seeAbrogatedConsult">[[#{kali.seeabrogated}]]</label>
+      </div>
+
+      <div class="summary-box">
+        <a class="summary-link closed"
+          th:if="${sommaire!=null && sommaire.sections!=null && !sommaire.sections.isEmpty()}"
+          href=""
+          id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          onkeypress="javascript:buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire');javascript:buildSummaryOnClick();return false;"
+          data-off="Naviguer dans le sommaire"
+          data-on="Replier le sommaire"
+          th:isSummaryLoaded="0">
+          Naviguer dans le sommaire
+        </a>
+
+        <div th:replace="~{fragments/sommaireKaliText :: sommaire_kali_text(${sommaireKaliText}, ${dateConsult})}"></div>
+      </div>
+
+      <input type="hidden" id="dateConsultation" th:value="${dateConsult}"/>
+
+      <div th:if="${kaliText.visasHtml != null}" class="bloc-visas" th:utext="${kaliText.visasHtml}">
+            (${kaliText.visasHtml})]
+          </div>
+
+            <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element" id="liste-article-noeud" data-on="Replier" data-off="Déplier">
+        <th:block th:if="${kaliConsult instanceof T(fr.gouv.lf.www.consult.legi.dto.SectionDTO)}">
+          <li th:replace="~{fragments/kaliSection :: listSections(${kaliConsult.lstSubParts}, ${kaliText.cid},'', ${searchParameter}, ${kaliConsult.notaHtml}, ${kaliConsult.dateDebut})}"></li>
+        </th:block>
+        <th:block th:if="${!(kaliConsult instanceof T(fr.gouv.lf.www.consult.legi.dto.SectionDTO))}">
+          <li th:replace="~{fragments/kaliSection :: listSections(${kaliConsult.lstSubParts}, ${kaliText.cid},'', ${searchParameter}, null, null)}"></li>
+        </th:block>
+            </ul>
+
+          </div>
+  </div>
+
+</th:block>

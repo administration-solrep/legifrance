@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006068892</ID>
+<ANCIEN_ID>SSEACL</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/06/88/LEGITEXT000006068892.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000878402</CID>
+<NUM>85-1480</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1986-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1985-12-31</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1986-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>1</NATURE_ORDRE>
+<TITRE>Loi n° 85-1480 du 31 décembre 1985</TITRE>
+<TITREFULL>Loi n° 85-1480 du 31 décembre 1985 autorisant l'approbation du code européen de sécurité sociale, fait à Strasbourg le 16 avril 1964.</TITREFULL>
+<NUM_VERSION>85-1480</NUM_VERSION>
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>1986-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code européen de sécurité sociale 1964-04-16</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code européen de sécurité sociale 1964-04-16</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000878402</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Le Président de la République : FRANCOIS MITTERRAND.<p/>
+ Le Premier ministre, LAURENT FABIUS.<p/>
+ Le ministre des relations extérieures, ROLAND DUMAS.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU>   Est autorisée l'approbation du code européen de sécurité sociale (ensemble une annexe et deux addenda), fait à Strasbourg le 16 avril 1964 et dont le texte est annexé à la présente loi (1).<p/>
+    La présente loi sera exécutée comme loi de l'Etat.<p/>
+<p/>   (1) Il sera publié ultérieurement au Journal officiel de la République française.<p/>
+<p/>
+</CONTENU>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

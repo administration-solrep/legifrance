@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : Du scrutin et des opérations électorales.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-03-28</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006161581</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006270128" num="R723-5" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006178988" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006178988" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/17/89/LEGISCTA000006178988.xml">Sous-section 1 : Des candidatures et des opérations préalables au scrutin.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006178989" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006178989" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/17/89/LEGISCTA000006178989.xml">Sous-section 2 : Du vote par correspondance.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006178990" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006178990" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/06/17/89/LEGISCTA000006178990.xml">Sous-section 3 : Du vote électronique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006178991" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006178991" isParent="F" niv="6" ordre="214745" url="/LEGI/SCTA/00/00/06/17/89/LEGISCTA000006178991.xml">Sous-section 4 : De la proclamation des résultats et du contentieux de l'élection des juges consulaires.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006083283" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006083283">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006113781" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006113781">LIVRE VII : Des juridictions commerciales et de l'organisation du commerce.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133275" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133275">TITRE II : Du tribunal de commerce.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146293" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146293">Chapitre III : De l'élection des juges des tribunaux de commerce</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="liste_resultat (resultList, tabName)">
+    <div class="loader" th:remove="${resultList!=null}?all"></div>
+
+    <article class="result-item item-for-liste-idcc" th:each="result : ${resultList}">
+      <div style="display: initial;width:95%; padding-right: 5px;">
+      <h2 class="title-result-item" th:classappend="${result.titre.length() > 485 ? ' typo-xxs':''}" >
+        <span aria-hidden="true" class="title-icon" style="padding-top: 2.3px;"></span>
+        [[${result.titre}]]
+      </h2>
+      <p class="hook-subTitle">
+            [[${result.sousTitre}]]
+            </p>
+            </div>
+      <a target="_blank" rel="noopener noreferrer nofollow" th:with="url = ${'/download/pdf?id='+result.fileName}" th:href="${url}"
+         class="doc-download code-title-convention" th:if="${result.fileName != null}" style="font-size:0.9em;"
+         th:title="'Télécharger le fichier authentifié (PDF - ' + ${result.fileSize} + ', nouvelle fenêtre)'">
+        <span style="padding:2px 0px 2px 7px;">Télécharger le fichier authentifié <span class="info-doc">PDF - [[${result.fileSize}]]</span>
+        </span>
+      </a>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="liste_resultat (resultList, tabName)">
+    <div class="loader" th:remove="${resultList!=null}?all"></div>
+    <article class="result-item item-for-liste" th:each="result : ${resultList}">
+      <h2 class="title-result-item" th:classappend="${result.titre.length() > 485 ? ' typo-xxs':''}">
+        <div><span aria-hidden="true" class="title-icon"></span></div>
+
+        <div><a th:remove="${result.urlCurVersion == null or result.urlCurVersion == ''} ? all" th:href="${url}"
+                th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.urlCurVersion, searchParameter)}"
+          th:id="id+${result.cid}">[[${result.titre}]]</a>
+
+        <span th:remove="${result.urlCurVersion != null and result.urlCurVersion != ''} ? all">
+          [[${result.titre}]]
+        </span>
+
+        <span class="tag tag-for-list">[[${result.getEtatStr()}]]</span>
+        </div>
+      </h2>
+      <ul class="links-versions links-for-list">
+        <li th:remove="${result.urlInitVersion == null} ? all">
+          <a th:href="${result.urlInitVersion}" onclick="eulerianClick(this, 'RechTCVI')">Version
+            initiale</a>
+        </li>
+        <li th:remove="${result.urlCurVersion == '' or result.urlCurVersion == null} ? all">
+          <a th:href="${result.urlCurVersion}" onclick="eulerianClick(this,'RechTCVC')">Version
+            consolidée</a>
+        </li>
+      </ul>
+      <th:block th:if="${!#lists.isEmpty(result.dossiersLegislatifs)}">
+        <ul th:replace="~{fragments/listeDossiersLegislatifs :: listeDossierLegi (${result.dossiersLegislatifs}, 'results')}">
+        </ul>
+      </th:block>
+    </article>
+    <th:block th:if="${resultList!=null && resultList.size() ==0}">
+      <div class="container-pager" th:insert="~{fragments/emptyPage :: emptyPage}"></div>
+    </th:block>
+    <th:block th:if="${resultList!=null}">
+      <div class="container-pager" th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

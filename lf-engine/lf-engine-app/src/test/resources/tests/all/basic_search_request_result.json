@@ -1,0 +1,249 @@
+{
+  "searchType": "DFS_QUERY_THEN_FETCH",
+  "indices": ["data_next_cnil",
+  "data_next_juri",
+  "data_next_kali",
+  "data_next_jorf_computed",
+  "data_next_circulaire",
+  "data_next_legi_computed"],
+  "source": {
+    "from": 0,
+    "size": 10,
+    "query": {
+      "function_score": {
+        "query": {
+          "bool": {
+            "should": [{
+              "bool": {
+                "should": [{
+                  "bool": {
+                    "must": [{
+                      "query_string": {
+                        "query": "coin",
+                        "fields": ["aggregateSearchField^1.0",
+                        "attachment.content^1.0",
+                        "ecli^1.0",
+                        "nor.search^5.0",
+                        "nota^1.0",
+                        "notice^1.0",
+                        "num^50.0",
+                        "numeroAffaire.search^20.0",
+                        "sommaire.abstrats^1.0",
+                        "sommaire.autreResume^1.0",
+                        "sommaire.resumePrincipal^1.0",
+                        "texte^1.0",
+                        "titre^1.0",
+                        "titreLong^20.0",
+                        "visas^1.0"],
+                        "type": "best_fields",
+                        "default_operator": "or",
+                        "max_determinized_states": 10000,
+                        "enable_position_increments": true,
+                        "fuzziness": "AUTO",
+                        "fuzzy_prefix_length": 0,
+                        "fuzzy_max_expansions": 50,
+                        "phrase_slop": 0,
+                        "escape": false,
+                        "auto_generate_synonyms_phrase_query": true,
+                        "fuzzy_transpositions": true,
+                        "boost": 1.0
+                      }
+                    }],
+                    "adjust_pure_negative": true,
+                    "boost": 1.0
+                  }
+                },
+                {
+                  "nested": {
+                    "query": {
+                      "bool": {
+                        "must": [{
+                          "query_string": {
+                            "query": "coin",
+                            "fields": ["articles.contenu^1.0",
+                            "articles.num^50.0",
+                            "articles.pathTitle^1.2"],
+                            "type": "best_fields",
+                            "default_operator": "or",
+                            "max_determinized_states": 10000,
+                            "enable_position_increments": true,
+                            "fuzziness": "AUTO",
+                            "fuzzy_prefix_length": 0,
+                            "fuzzy_max_expansions": 50,
+                            "phrase_slop": 0,
+                            "escape": false,
+                            "auto_generate_synonyms_phrase_query": true,
+                            "fuzzy_transpositions": true,
+                            "boost": 1.0
+                          }
+                        }],
+                        "adjust_pure_negative": true,
+                        "boost": 1.0
+                      }
+                    },
+                    "path": "articles",
+                    "ignore_unmapped": true,
+                    "score_mode": "max",
+                    "boost": 1.0,
+                    "inner_hits": {
+                      "ignore_unmapped": true,
+                      "from": 0,
+                      "size": 3,
+                      "version": false,
+                      "explain": false,
+                      "track_scores": false,
+                      "stored_fields": ["articles.contenu",
+                      "articles.pathTitle",
+                      "articles.path",
+                      "articles.pathCid",
+                      "articles.num",
+                      "articles.titre",
+                      "articles.id",
+                      "articles.dateDebut",
+                      "articles.dateFin",
+                      "articles.sectionParentId",
+                      "articles.sectionParentCid",
+                      "articles.sectionParentTitre",
+                      "articles.texte"],
+                      "docvalue_fields": ["articles.path",
+                      "articles.pathCid",
+                      "articles.etat",
+                      "articles.id",
+                      "articles.origine"],
+                      "highlight": {
+                        "pre_tags": ["<mark>"],
+                        "post_tags": ["</mark>"],
+                        "fields": {
+                          "articles.contenu": {
+                            "fragment_size": 100,
+                            "number_of_fragments": 1
+                          },
+                          "articles.texte": {
+                            "fragment_size": 100,
+                            "number_of_fragments": 1
+                          }
+                        }
+                      }
+                    }
+                  }
+                }],
+                "adjust_pure_negative": true,
+                "boost": 1.0
+              }
+            }],
+            "adjust_pure_negative": true,
+            "minimum_should_match": "1",
+            "boost": 1.0
+          }
+        },
+        "functions": [{
+          "filter": {
+            "bool": {
+              "must_not": [{
+                "term": {
+                  "nature": {
+                    "value": "CODE",
+                    "boost": 1.0
+                  }
+                }
+              }],
+              "adjust_pure_negative": true,
+              "boost": 1.0
+            }
+          },
+          "exp": {
+            "relevantDate": {
+              "origin": 1,
+              "scale": "100000d",
+              "decay": 0.5
+            },
+            "multi_value_mode": "MIN"
+          }
+        },
+        {
+          "filter": {
+            "bool": {
+              "must": [{
+                "query_string": {
+                  "query": "coin",
+                  "fields": ["nature.search^1.0"],
+                  "type": "best_fields",
+                  "default_operator": "or",
+                  "max_determinized_states": 10000,
+                  "enable_position_increments": true,
+                  "fuzziness": "AUTO",
+                  "fuzzy_prefix_length": 0,
+                  "fuzzy_max_expansions": 50,
+                  "phrase_slop": 0,
+                  "escape": false,
+                  "auto_generate_synonyms_phrase_query": true,
+                  "fuzzy_transpositions": true,
+                  "boost": 1.0
+                }
+              },
+              {
+                "terms": {
+                  "nature": ["LOI",
+                  "ORDONNANCE",
+                  "DECRET",
+                  "ARRETE",
+                  "CODE"],
+                  "boost": 1.0
+                }
+              }],
+              "adjust_pure_negative": true,
+              "boost": 1.0
+            }
+          },
+          "weight": 50.0
+        }],
+        "score_mode": "multiply",
+        "boost_mode": "multiply",
+        "max_boost": 3.4028235E38,
+        "boost": 1.0
+      }
+    },
+    "stored_fields": ["titreLong",
+    "texte",
+    "titre",
+    "attachment.content",
+    "num",
+    "dateDebut",
+    "dateFin"],
+    "docvalue_fields": ["id",
+    "cid",
+    "etat",
+    "origine",
+    "nature",
+    "dateDebut",
+    "dateFin"],
+    "highlight": {
+      "pre_tags": ["<mark>"],
+      "post_tags": ["</mark>"],
+      "fields": {
+        "texte": {
+          "fragment_size": 100
+        },
+        "texte.exacte": {
+          "fragment_size": 100
+        }
+      }
+    }
+  },
+  "batchedReduceSize": 512,
+  "maxConcurrentShardRequests": 0,
+  "preFilterShardSize": 128,
+  "types": ["cnil",
+  "kali",
+  "juri",
+  "jorf_computed",
+  "circulaire",
+  "legi_computed"],
+  "indicesOptions": {
+    "id": 38
+  },
+  "parentTaskId": {
+    "nodeId": "",
+    "id": -1
+  }
+}

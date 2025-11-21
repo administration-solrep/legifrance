@@ -1,0 +1,18 @@
+{
+  "fond": "%s",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "%s",
+        "criteres": [
+          {
+            "valeur": "%s",
+            "typeRecherche": "%s"
+          }
+        ]
+      }
+    ],
+    "operateur": "ET",
+    "sort": "DATE_DESC"
+  }
+}

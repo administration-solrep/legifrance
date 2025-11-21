@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>CHAPITRE II : Organisation</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006164177</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180759" debut="2000-04-16" etat="MODIFIE" fin="2017-05-01" id="LEGISCTA000006180759" isParent="T" niv="6" ordre="715827882" url="/LEGI/SCTA/00/00/06/18/07/LEGISCTA000006180759.xml">Section 1 : Organisation des juridictions</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180759" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034608955" isParent="T" niv="6" ordre="715827882" url="/LEGI/SCTA/00/00/34/60/89/LEGISCTA000034608955.xml">Section 1 : Ressorts et sièges</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034526778" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034526778" isParent="T" niv="6" ordre="1073741823" url="/LEGI/SCTA/00/00/34/52/67/LEGISCTA000034526778.xml">Section 2 : Magistrats </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034529697" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034529697" isParent="F" niv="6" ordre="1252698793" url="/LEGI/SCTA/00/00/34/52/96/LEGISCTA000034529697.xml">Section 3 : Rapporteurs </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034529869" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034529869" isParent="F" niv="6" ordre="1342177278" url="/LEGI/SCTA/00/00/34/52/98/LEGISCTA000034529869.xml">Section 4 : Vérificateurs des juridictions financières </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034529983" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034529983" isParent="F" niv="6" ordre="1386916521" url="/LEGI/SCTA/00/00/34/52/99/LEGISCTA000034529983.xml">Section 5 : Formations délibérantes </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034530784" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034530784" isParent="T" niv="6" ordre="1409286142" url="/LEGI/SCTA/00/00/34/53/07/LEGISCTA000034530784.xml">Section 6 : Gestion et fonctionnement </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034531750" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034531750" isParent="F" niv="6" ordre="1420470953" url="/LEGI/SCTA/00/00/34/53/17/LEGISCTA000034531750.xml">Section 7 : Dispositions particulières aux collectivités relevant de l'article 73 de la Constitution </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180760" debut="2000-04-16" etat="ABROGE" fin="2017-05-01" id="LEGISCTA000006180760" isParent="T" niv="6" ordre="1431655764" url="/LEGI/SCTA/00/00/06/18/07/LEGISCTA000006180760.xml">Section 2 : Le Conseil supérieur des chambres régionales des comptes</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115553" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115553">LIVRE II : Les chambres régionales et territoriales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134870" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134870">PREMIÈRE PARTIE : Les chambres régionales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148705" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148705">TITRE Ier : Missions et organisation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

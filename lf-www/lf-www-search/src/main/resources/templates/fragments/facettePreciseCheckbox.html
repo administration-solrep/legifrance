@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<div th:fragment="frag (name,id, legende, facette,showHeader)">
+  <fieldset th:remove="${facette == null} ? all">
+    <legend
+      th:class="${showHeader?'search-filter-criterion-title':'hidden-element'}">[[${legende}]]</legend>
+      <div class="search-filter-criterion-content">
+      <div class="filter-autocomplete"
+        th:data-autocomplete="${facette.toJson()}" th:data-name="${name}">
+        <div class="filter-autocomplete-content"></div>
+      </div>
+    </div>
+  </fieldset>
+</div>

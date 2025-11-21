@@ -1,0 +1,93 @@
+<div id="advancedSearchFilterCODE" class="search-advanced-precise" xmlns:th="http://www.thymeleaf.org" th:fragment="rechercheAvanceeCODE">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par nom
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${codeFacetTextNomCodeName},'codeFacetteNom','Nom du code',${codeNomFacet},true)}"></div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par état juridique
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${codeFacetTextLegalStatusName},'codeFacetteEtatTexte','État juridique des codes',${codeTexteFacet},true)}"></div>
+
+            </div>
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${codeFacetArticleLegalStatusName},'codeFacetteEtatArticle','État juridique des articles dans les codes',${codeArticleFacet},true)}"></div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par référence précise
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte (${'Numéro d''article'},'searchCodeNumArticle',${codeFacetNumArticleName},${numArticle})}"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+
+  </fieldset>
+</div>

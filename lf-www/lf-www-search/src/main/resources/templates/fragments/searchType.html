@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="searchType(idLevel,rule)"
+    class="search-select type-word js-collapsible"
+    data-collapsible-close="true">
+
+    <button th:id="'select-refine-'+${idLevel}"
+      class="search-select-cta js-collapsible-cta" aria-expanded="false"
+      th:aria-controls="'search-select-tip-word-'+${idLevel}" type="button" th:value="${rule!=null and rule.type !=null? rule.type:'ALL'}">
+      <span class="text">Tous les mots</span>
+    </button>
+    <div th:id="'search-select-tip-word-'+${idLevel}"
+      class="search-select-content js-collapsible-content"
+      aria-hidden="true">
+      <span class="arrow" aria-hidden="true"></span>
+      <fieldset>
+        <legend class="hidden-element">Sélectionner un type de
+          recherche</legend>
+        <div class="search-choice">
+          <div class="form-radio"
+            th:each="type : ${T(fr.gouv.lf.commons.core.search.enums.RuleType).values()}">
+            <input class="form-check-input"
+              th:attr="data-autoclose=${type.proximityEnable==null or !type.proximityEnable},checked=${(rule!=null and rule.type==type) or (type==RuleTypeAll and (rule==null or rule!=null and rule.type==null))}?'checked'"
+              th:id="'select-filter-word-'+${idLevel+'-'+type}" type="radio"
+              th:name="'select-filter-word-'+${idLevel}"
+              th:value="${type}"
+              th:data-id="${idLevel}" th:data-type="${type}"
+              onclick="validateTroncatureSearchAdvancesSltChmp('select-refine', this.getAttribute('data-id'), this.getAttribute('data-type'),'true')" />
+            <label class="form-check-label"
+              th:for="'select-filter-word-'+${idLevel+'-'+type}">
+              [[#{__${type.ruleLabel}__}]] </label>
+            <div class="search-proximity"
+              th:if="${type.proximityEnable!=null and type.proximityEnable}">
+              <label th:for="'select-filter-word-'+${idLevel}+'-proximity'">Proximité
+                entre les mots&nbsp;:
+                <span class="hidden-element">
+                  (Veuillez saisir un nombre entier définissant le nombre maximal de mots pouvant se trouver entre vos termes)
+                </span>
+              </label>
+                <input type="number" class="form-control" title="Nombre entier"
+                th:id="'select-filter-word-'+${idLevel}+'-proximity'" step="1" onkeypress="return isNumberKey(event)"
+                min="0" th:value="${rule?.proximity}" data-validation="integer" data-validation-display-mode="block" placeholder="Ex:2"/>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+  </div>
+</body>
+</html>

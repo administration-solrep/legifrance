@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<article class="js-child list-article-consommation" th:fragment="displayArticle(article, texteCid, idComplement, withLink, searchParameter, showModifyLink, sectionNotaHtml, sectionDateDebut)" th:remove="${!article.isArticle()}?all">
+              <div  th:attr="data-a=${article.isAbrogated()?'true':'false'}">
+        <th:block th:if="${!article.isAbrogated()}">
+          <div>
+            <div>
+              <th:block th:if="${article.getNum()!=''}">
+                <h3 th:class="${article.getNum()==''?'':'name-article'}" th:data-anchor="${article.id}" th:id="${article.id+idComplement}">
+                  <a th:if="${withLink}"
+                     th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/conv_coll/article/'+article.getId(),searchParameter) + '#' + article.getId()}"
+                     th:href="${url}" th:text="(${article.getNum()=='' || article.getNum().toLowerCase().contains('annexe')}?'':'Article ')+${article.num}"
+                  th:id="link+${article.id+idComplement}">Article L112-1</a>
+                  <span th:if="${!withLink}" th:text="(${article.getNum()=='' || article.getNum().toLowerCase().contains('annexe')}?'':'Article ')+${article.num}">Article L112-1</span>
+                </h3>
+              </th:block>
+              <th:block th:if="${article.getNum()==''}">
+                <h3 class="name-article" th:data-anchor="${article.id}" th:id="${article.id+idComplement}" aria-label="Article non numéroté">
+                  <a th:if="${withLink}"
+                     th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/conv_coll/article/'+article.getId(),searchParameter) + '#' + article.getId()}"
+                     th:href="${url}" th:text="Article"
+                  th:id="link+${article.id+idComplement}">Article</a>
+                  <span th:if="${!withLink}">Article</span>
+                </h3>
+              </th:block>
+                <p class="date">[[${article.labelEtatJuridique()}]]</p>
+            </div>
+                    <th:block th:remove="${article.lstLiensModifPar.isEmpty() || !showModifyLink}?all">
+                          <p class="date" th:each="modification:${article.lstLiensModifPar}">
+                              <a th:href="${modification.url}"
+                                  th:remove="${modification.url==null}?tag">[[${modification.modifType}]]
+                                  [[${modification.linkTitle}]]</a>
+                          </p>
+                    </th:block>
+          </div>
+                  <th:block th:if="${!article.isFullyModificator()}">
+                    <div class="content">
+
+                      <div class="surtitre">[[${article.surtitre}]]</div>
+                      [(${article.content})]
+                    </div>
+                  </th:block>
+                  <th:block th:if="${article.isFullyModificator()}">
+                    <div class="content centered" th:if="${!article.lstLiensModif.isEmpty() && showModifyLink}">
+                      A modifié les dispositions suivantes<br/>
+                      <ul>
+                        <li th:each="lienModif : ${article.lstLiensModif}">[[${lienModif.modifType}]] <a th:href="${lienModif.url}" th:remove="${lienModif.url==null}?tag">[[${lienModif.linkTitle}]]</a></li>
+                      </ul>
+                    </div>
+                    <div class="content" th:if="${article.lstLiensModif.isEmpty()}" th:utext="${article.content.replace('<p></p>','<br/>')}">
+                    </div>
+                  </th:block>
+          <th:block th:if="${article.nota!=null}">
+            <div th:remove="${article.nota==null}?all" class="nota" th:utext="${article.nota!=null?article.getNota().replace('<p></p>','<br/>'):''}">
+            </div>
+          </th:block>
+          <th:block  th:if="${article.notaSectionsAafficher!=null && !article.notaSectionsAafficher.isEmpty()}"
+              th:each="notaSection,iter : ${article.notaSectionsAafficher}">
+            <div class="nota" th:utext="${notaSection.replace('<p></p>','<br/>')}"/>
+          </th:block>
+          <th:block th:if="${article.infosRestructurationBrancheHtml!=null}">
+            <div th:remove="${article.infosRestructurationBrancheHtml==null}?all" class="nota" th:utext="${article.infosRestructurationBrancheHtml!=null?article.infosRestructurationBrancheHtml.replace('<p></p>','<br/>'):''}">
+            </div>
+          </th:block>
+                </th:block>
+                <th:block th:if="${article.isAbrogated()}">
+                    <div>
+                    <h3 th:class="${articleTitle==''?'abrogated':'name-article abrogated'}" th:data-anchor="${article.id}" th:id="${article.id+idComplement}" th:with="articleTitle = (${article.getNum()=='' || article.getNum().toLowerCase().contains('Annexe')}?'':'Article ')+${article.num}">
+                      [[${articleTitle}]] (non en vigueur)
+                    </h3>
+                    <p class="date">[[${article.labelEtatJuridique()}]]</p>
+                  </div>
+                  <th:block th:remove="${article.lstLiensModifPar.isEmpty() || !showModifyLink}?all">
+                            <p class="date" th:each="modification:${article.lstLiensModifPar}">
+                                <a th:href="${modification.url}"
+                                    th:remove="${modification.url==null}?tag">[[${modification.modifType}]]
+                                    [[${modification.linkTitle}]]</a>
+                            </p>
+                    </th:block>
+                  <div class="content" th:utext="${article.content.replace('<p></p>','<br/>')}">
+                    </div>
+                </th:block>
+        <div class="tabs-secondary tabs-main">
+          <button class="js-tab-secondary tabs__link ajax-load-tab-revision" tabindex="0" th:data-textecid="${texteCid}" th:data-articlecid="${article.cid}"
+              th:data-articleid="${article.id}" th:data-num="${article.num}" aria-expanded="false" th:id="'tip-tab-revision-'+${article.id+idComplement}+'-button'"
+              th:data-tip="'tip-tab-revision-'+${article.id+idComplement}" th:data-fond="${fondEnCours}" th:aria-describedby="${article.id+idComplement}"
+              th:data-complement="${idComplement}" th:data-abrogated="${article.isAbrogated()?'true':'false'}" onclick="eulerianClick(this, 'Versions')">
+            [[#{article.versions}]]
+          </button>
+          <div th:id="'tip-tab-revision-'+${article.id+idComplement}" class="tabs-secondary-content" aria-hidden="true">
+            <div th:if="${article.historique != null}" class="kali-historique">
+              <h5>Dernière modification : </h5>
+              <p>[[${article.historique}]]</p>
+            </div>
+            <h4 class="hidden-element js-first" tabindex="-1">[[#{article.versions}]]</h4>
+            <div th:id="'tip-tab-revision-'+${article.id+idComplement}+'-content'" class="loader"></div>
+          </div>
+                  <th:block th:if="${article.conditionDiff!=null or !article.citations.isEmpty() or !article.citeurs.isEmpty() or (article.infosComplementairesHtml!=null and !article.infosComplementairesHtml.isEmpty())}">
+                      <button class="js-tab-secondary tabs__link" tabindex="0" th:data-textecid="${texteCid}" th:data-articlecid="${article.cid}"
+                          th:data-articleid="${article.id}" aria-expanded="false" th:id="'tip-tab-liens-'+${article.id+idComplement}+'-button'"
+                          th:data-tip="'tip-tab-liens-'+${article.id+idComplement}" th:aria-describedby="${article.id+idComplement}"
+                          onclick="eulerianClick(this, 'Informations')">
+                        [[#{article.infoComplem}]]
+                      </button>
+            <div th:id="'tip-tab-liens-'+${article.id+idComplement}" class="tabs-secondary-content" aria-hidden="true">
+              <h4 class="hidden-element js-first" tabindex="-1">[[#{article.infoComplem}]]</h4>
+              <div th:id="'tip-tab-liens-'+${article.id+idComplement}+'-content'">
+                <div th:remove="${article.conditionDiff==null}?all">
+                  <h5>Conditions de vigueur</h5>
+                  <p>[[${article.conditionDiff}]]</p>
+                </div>
+                <div th:if="${article.infosComplementairesHtml!=null and !article.infosComplementairesHtml.isEmpty()}">
+                  <h5>Information complémentaire</h5>
+                  <div th:if="${article.infosComplementairesHtml}" th:utext="${article.infosComplementairesHtml.replace('<p></p>','<br/>')}"/>
+                          </div>
+
+
+                <div th:remove="${article.citations.isEmpty()}?all">
+                  <h5>Articles cités</h5>
+                  <ul class="relative-link">
+                    <li th:each="citation:${article.citations}" th:with="lienCitation=${citation.constructLink()}">
+                      <a th:href="${lienCitation}" th:remove="${#strings.isEmpty(lienCitation)}?tag">[[${citation.name}]]</a>
+                    </li>
+                  </ul>
+                </div>
+                <div th:remove="${article.citeurs.isEmpty()}?all">
+                  <h5>Articles cités par</h5>
+                  <ul class="relative-link">
+                    <li th:each="citation:${article.citeurs}"th:with="lienCitation=${citation.constructLink()}" >
+                      <a th:href="${lienCitation}" th:remove="${#strings.isEmpty(lienCitation)}?tag">[[${citation.name}]]</a>
+                    </li>
+                  </ul>
+                </div>
+                        </div>
+            </div>
+          </th:block>
+                  </div>
+              </div>
+</article>
+</body>
+</html>

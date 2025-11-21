@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PARUTION_JO_BOCC SYSTEM "BOCC_COMPLET2.2.dtd">
+<PARUTION_JO_BOCC dateparution="03062017" numparution="20170020">
+	<TRA>
+		<AVENANTS_ACCORDS>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172001</NOJO>
+					<NUM_ANN>1</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0001.pdf</NOM_HTML>
+					<ENTETE_TITRE>Automobile (cabinets d'expertises)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>60</TEXTE_NUMERO>
+					<TEXTE_DATE>20 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 60 du 20 mars 2017 à l'avenant n° 56 du 6 novembre 2015 relatif au régime de frais de soins de santé</TEXTE_TITRE>
+					<NOR>ASET1750455M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3295</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1951</IDCC>
+									<TIT_CONV>Cabinets ou entreprises d'expertises en automobile
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172002</NOJO>
+					<NUM_ANN>2</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0002.pdf</NOM_HTML>
+					<ENTETE_TITRE>Automobile (services)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 22 mars 2017 relatif au capital de fin de carrière en cas de retraite anticipée</TEXTE_TITRE>
+					<NOR>ASET1750450M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3034</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1090</IDCC>
+									<TIT_CONV>Services de l'automobile (commerce et réparation de l'automobile, du cycle et du motocycle, activités connexes, contrôle technique automobile, formation des conducteurs)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172003</NOJO>
+					<NUM_ANN>3</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0003.pdf</NOM_HTML>
+					<ENTETE_TITRE>Automobile (services)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 22 mars 2017 relatif à la santé et à la sécurité des salariés</TEXTE_TITRE>
+					<NOR>ASET1750451M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3034</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1090</IDCC>
+									<TIT_CONV>Services de l'automobile (commerce et réparation de l'automobile, du cycle et du motocycle, activités connexes, contrôle technique automobile, formation des conducteurs)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172004</NOJO>
+					<NUM_ANN>4</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0004.pdf</NOM_HTML>
+					<ENTETE_TITRE>Automobile (services)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>28 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 28 mars 2017 relatif aux commissions paritaires régionales</TEXTE_TITRE>
+					<NOR>ASET1750454M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3034</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1090</IDCC>
+									<TIT_CONV>Services de l'automobile (commerce et réparation de l'automobile, du cycle et du motocycle, activités connexes, contrôle technique automobile, formation des conducteurs)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172005</NOJO>
+					<NUM_ANN>5</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0005.pdf</NOM_HTML>
+					<ENTETE_TITRE>Automobile (services)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>12</TEXTE_NUMERO>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 12 du 22 mars 2017 à l'accord du 26 avril 1994 relatif aux statuts de l'ANFA</TEXTE_TITRE>
+					<NOR>ASET1750449M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3034</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1090</IDCC>
+									<TIT_CONV>Services de l'automobile (commerce et réparation de l'automobile, du cycle et du motocycle, activités connexes, contrôle technique automobile, formation des conducteurs)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172006</NOJO>
+					<NUM_ANN>6</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0006.pdf</NOM_HTML>
+					<ENTETE_TITRE>Automobile (services)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>83</TEXTE_NUMERO>
+					<TEXTE_DATE>22 mars 2017 </TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 83 du 22 mars 2017 relatif à la santé et à la sécurité des salariés</TEXTE_TITRE>
+					<NOR>ASET1750452M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3034</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1090</IDCC>
+									<TIT_CONV>Services de l'automobile (commerce et réparation de l'automobile, du cycle et du motocycle, activités connexes, contrôle technique automobile, formation des conducteurs)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172007</NOJO>
+					<NUM_ANN>7</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0007.pdf</NOM_HTML>
+					<ENTETE_TITRE>Avocats (cabinets [avocats salariés])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>17</TEXTE_NUMERO>
+					<TEXTE_DATE>27 janvier 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 17 du 27 janvier 2017 relatif aux salaires minima au 1er mars 2017</TEXTE_TITRE>
+					<NOR>ASET1750466M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3078</NUM_BROC>
+							<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Cabinets d'avocats</SECTEUR>
+								<CONVENTION>
+									<IDCC>1000</IDCC>
+									<TIT_CONV>Personnel salarié
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>1850</IDCC>
+									<TIT_CONV>Avocats salariés
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172008</NOJO>
+					<NUM_ANN>8</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0008.pdf</NOM_HTML>
+					<ENTETE_TITRE>Bois de pin maritime (Gascogne)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>12</TEXTE_NUMERO>
+					<TEXTE_DATE>15 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 12 du 15 février 2017 relatif à la politique salariale</TEXTE_TITRE>
+					<NOR>ASET1750456M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective interrégionale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>172</IDCC>
+									<TIT_CONV>Industrie du bois de pin maritime en forêt de Gascogne
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>29 mars 1956</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172009</NOJO>
+					<NUM_ANN>9</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0009.pdf</NOM_HTML>
+					<ENTETE_TITRE>Habillement et articles textiles (commerce de détail)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>23</TEXTE_NUMERO>
+					<TEXTE_DATE>21 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 23 du 21 mars 2017 relatif aux salaires minima pour l'année 2017</TEXTE_TITRE>
+					<NOR>ASET1750462M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3241</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1483</IDCC>
+									<TIT_CONV>Commerce de détail de l'habillement et des articles textiles
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172010</NOJO>
+					<NUM_ANN>10</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0010.pdf</NOM_HTML>
+					<ENTETE_TITRE>Immobilier</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>72</TEXTE_NUMERO>
+					<TEXTE_DATE>1er mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 72 du 1er mars 2017 modifiant l'annexe II « Salaires » au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>ASET1750464M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3090</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1527</IDCC>
+									<TIT_CONV>Immobilier (administrateurs de biens, sociétés immobilières, agents immobiliers, etc.)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172011</NOJO>
+					<NUM_ANN>11</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0011.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Hautes-Pyrénées)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>27 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 27 mars 2017 relatif aux rémunérations minimales hiérarchiques au 1er mai 2017</TEXTE_TITRE>
+					<NOR>ASET1750457M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective départementale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1626</IDCC>
+									<TIT_CONV>Industries métallurgiques, mécaniques, électriques, électro-céramiques et connexes (Hautes-Pyrénées)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>18 février 1992</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172012</NOJO>
+					<NUM_ANN>12</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0012.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Hautes-Pyrénées)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>27 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 27 mars 2017 relatif aux taux effectifs garantis annuels pour l'année 2017</TEXTE_TITRE>
+					<NOR>ASET1750458M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective départementale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1626</IDCC>
+									<TIT_CONV>Industries métallurgiques, mécaniques, électriques, électro-céramiques et connexes (Hautes-Pyrénées)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>18 février 1992</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172013</NOJO>
+					<NUM_ANN>13</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0013.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Vienne)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>31 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 31 mars 2017 relatif à la valeur du point et à la garantie de rémunération effective au 1er mai 2017</TEXTE_TITRE>
+					<NOR>ASET1750453M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective départementale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>920</IDCC>
+									<TIT_CONV>Industries métallurgiques, électriques et connexes (Vienne)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>21 décembre 1976</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172014</NOJO>
+					<NUM_ANN>14</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0014.pdf</NOM_HTML>
+					<ENTETE_TITRE>Particulier employeur (salariés, assistants maternels)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord interbranches du</TEXTE_NATURE>
+					<TEXTE_DATE> 29 mars 2017 </TEXTE_DATE>
+					<TEXTE_TITRE>Accord interbranches du 29 mars 2017 relatif au renforcement du paritarisme et du dialogue social</TEXTE_TITRE>
+					<NOR>ASET1750465M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3180</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2111</IDCC>
+									<TIT_CONV>Salariés du particulier employeur
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3317</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2111</IDCC>
+									<TIT_CONV>Assistants maternels du particulier employeur
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172015</NOJO>
+					<NUM_ANN>15</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0015.pdf</NOM_HTML>
+					<ENTETE_TITRE>Poissonnerie</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>91</TEXTE_NUMERO>
+					<TEXTE_DATE>11</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 91 du 11 Janvier 2017 Relatif aux salaires minima au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>ASET1750463M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3243</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1504</IDCC>
+									<TIT_CONV>Poissonnerie (commerce de détail, demi-gros et gros)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172016</NOJO>
+					<NUM_ANN>16</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0016.pdf</NOM_HTML>
+					<ENTETE_TITRE>Retraites complémentaires (institutions)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>2 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 2 mars 2017 relatif à la qualité de vie au travail</TEXTE_TITRE>
+					<NOR>ASET1750461M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3276</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1794</IDCC>
+									<TIT_CONV>Institutions de retraite complémentaire (personnel)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172017</NOJO>
+					<NUM_ANN>17</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0017.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sociétés financières</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 22 mars 2017 relatif aux congés exceptionnels</TEXTE_TITRE>
+					<NOR>ASET1750459M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3059</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>478</IDCC>
+									<TIT_CONV>Sociétés financières
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172018</NOJO>
+					<NUM_ANN>18</NUM_ANN>
+					<NOM_HTML>boc_20170020_0000_0018.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sociétés financières</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 22 mars 2017 relatif à l'entretien professionnel</TEXTE_TITRE>
+					<NOR>ASET1750460M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3059</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>478</IDCC>
+									<TIT_CONV>Sociétés financières
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+		</AVENANTS_ACCORDS>
+	</TRA>
+</PARUTION_JO_BOCC>

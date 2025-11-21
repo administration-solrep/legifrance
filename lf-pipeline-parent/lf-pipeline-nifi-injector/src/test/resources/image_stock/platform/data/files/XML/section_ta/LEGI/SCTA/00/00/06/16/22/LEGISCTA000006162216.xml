@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section V : Crédit d'impôt pour dépenses de recherche effectuées par les entreprises industrielles et commerciales ou agricoles</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1983-06-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006162216</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1983-07-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298486" num="49 septies F" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298487" num="49 septies G" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-01-01" etat="PERIME" fin="2006-01-01" id="LEGIARTI000006298489" num="49 septies H" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1983-07-10" etat="MODIFIE" fin="2005-01-15" id="LEGIARTI000006298488" num="49 septies H" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-03-27" etat="MODIFIE" fin="2005-01-15" id="LEGIARTI000006296859" num="49 septies I" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2005-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006296860" num="49 septies I" ordre="257694" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1992-07-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298490" num="49 septies I bis" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-03-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298491" num="49 septies I ter" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298492" num="49 septies I quater" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-03-27" etat="MODIFIE" fin="2005-01-15" id="LEGIARTI000006298498" num="49 septies J" ordre="429490" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-12-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028390844" num="49 septies I quinquies" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2008-06-26" id="LEGIARTI000006298499" num="49 septies J" ordre="472439" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2008-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000019065899" num="49 septies J" ordre="472439" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1994-09-02" etat="MODIFIE" fin="2005-01-15" id="LEGIARTI000006298502" num="49 septies K" ordre="515388" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2005-01-01" etat="ABROGE" fin="2008-06-26" id="LEGIARTI000006298503" num="49 septies K" ordre="558337" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1983-06-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298493" num="49 septies L" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-01-01" etat="ABROGE" fin="2008-06-26" id="LEGIARTI000006298494" num="49 septies L bis" ordre="644235" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-03-27" etat="MODIFIE" fin="1998-04-22" id="LEGIARTI000006296866" num="49 septies M" ordre="687184" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2006-01-01" id="LEGIARTI000006296868" num="49 septies M" ordre="730133" origine="LEGI" version="8.0"/>
+<LIEN_ART debut="1998-04-22" etat="MODIFIE" fin="2005-01-15" id="LEGIARTI000006296867" num="49 septies M" ordre="773082" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-06-26" id="LEGIARTI000006296869" num="49 septies M" ordre="816031" origine="LEGI" version="9.0"/>
+<LIEN_ART debut="2008-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000019065903" num="49 septies M" ordre="816031" origine="LEGI" version="10.0"/>
+<LIEN_ART debut="1983-07-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298495" num="49 septies N" ordre="858980" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe 3, CGIAN3." debut="1967-09-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe 3</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084185" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114428" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133750" debut="1975-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133750">Titre premier : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146816" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146816">Chapitre II : Dispositions communes à l'impôt sur le revenu et à l'impôt sur les sociétés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

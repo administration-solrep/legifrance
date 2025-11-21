@@ -1,0 +1,25 @@
+{
+  "recherche": {
+    "groupes": [
+      {
+        "champs": [
+          {
+            "typeChamp": "TITLE",
+            "type": "UN_DES_MOTS",
+            "valeur": "coin",
+            "proximite": 2
+          }
+        ],
+        "groupes": [],
+        "operateur": "ET"
+      }
+    ],
+    "filtres":[
+      {
+        "facette":"NON_EXISTING_FILTER",
+        "valeurs":["DELIBERATION","DECISION"]
+      }
+    ]
+  },
+  "fond" : "JORF"
+}

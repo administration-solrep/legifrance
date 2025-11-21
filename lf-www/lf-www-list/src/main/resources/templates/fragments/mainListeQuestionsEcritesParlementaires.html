@@ -1,0 +1,25 @@
+<div class="main-col"
+  th:fragment="contenu_principal (listOfResults, nbResults, id, tooManyResult)"
+  th:object="${searchQuestionsEcritesParlementairesForm}"
+  th:id="main_+${id}">
+
+  <h1 class="main-title">
+    Questions écrites parlementaires
+  </h1>
+
+  <div th:replace="~{fragments/resultHeader :: entete_recherche (${nbResults},${id},${searchQuestionsEcritesParlementairesForm})}">
+  </div>
+
+  <div th:if="${tooManyResult== true}"
+    th:insert="~{fragments/tooManyResult :: too_many_result}">
+  </div>
+
+  <div th:if="${nbResults &gt; 0 && tooManyResult == false}"
+    th:insert="~{fragments/resultsListeQuestionsEcritesParlementaires :: liste_resultat (${listOfResults},${id})}">
+  </div>
+
+  <div th:if="${nbResults == 0 && tooManyResult == false}"
+    th:insert="~{fragments/emptyResultsListQuestionsEcritesParlementaires :: empty_result}">
+  </div>
+
+</div>

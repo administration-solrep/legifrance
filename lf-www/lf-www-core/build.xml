@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ====================================================================== -->
+<!-- Ant build file (http://ant.apache.org/) for Ant 1.6.2 or above.        -->
+<!-- ====================================================================== -->
+
+<project name="lf-www-maintenance" default="buildSiteMaintenance" basedir=".">
+	
+	<target name="buildSiteMaintenance" depends="createDir,copyHtml,copyFont,copyCss,copyImages,createArchive" >
+	 </target>
+	<target name="createDir" description="Création du répertoire d'export du site">
+		<delete dir="../target/maintenance" />
+		<mkdir dir="../target/maintenance"/>
+	 </target>
+
+	<target name="copyHtml" description="Copie des fichiers htmls" depends="createDir">
+		<copy todir="../target/maintenance" >
+			<fileset dir="src/main/resources/public">
+                <include name="*.html" />
+            </fileset>
+		</copy>
+	 </target>
+	
+	<target name="copyFont" description="Copie des fonts" depends="createDir">
+		<mkdir dir="../target/maintenance/resources"/>
+		<copy todir="../target/maintenance/resources/fonts" >
+			<fileset dir="src/main/resources/static/resources/fonts"/>
+		</copy>
+	</target>
+	<target name="copyCss" description="Copie des css" depends="createDir">
+		<copy todir="../target/maintenance/resources/css" >
+			<fileset dir="target/classes/static/resources/css">
+				<include name="legifrance.css" />
+			</fileset>
+		</copy>
+	</target>
+	<target name="copyImages" description="Copie des images nécessaires au site de maintenance" depends="createDir">
+		
+		<copy todir="../target/maintenance/resources/images" >
+			<fileset dir="src/main/resources/static/resources/images">
+				<include name="favicon*" />
+				<include name="logo.*" />
+				<include name="logo-rf.*" />
+				<include name="lien_externe.svg" />
+				<include name="Logo-Legifrance.svg" />
+			</fileset>
+		</copy>
+	</target>
+	<target name="createArchive" description="zip pour créer l'archive pour le site de maintenance pour livraison" depends="createDir">
+		
+		<zip destfile="../site-maintenance.zip" basedir="../target" excludes="antrun,antrun/*"/>
+		
+	    
+	</target>
+</project>

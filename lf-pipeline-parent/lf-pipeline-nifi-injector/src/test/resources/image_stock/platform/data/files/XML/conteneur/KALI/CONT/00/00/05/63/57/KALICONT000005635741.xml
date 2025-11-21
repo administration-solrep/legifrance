@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IDCC>
+<META>
+<META_COMMUN>
+<ID>KALICONT000005635741</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>conteneur/KALI/CONT/00/00/05/63/57/KALICONT000005635741.xml</URL>
+<NATURE>IDCC</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_CONTENEUR>
+<TITRE>Convention collective nationale de la radiodiffusion du 11 avril 1996 (accord d'étape).  Etendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996.</TITRE>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<NUM>1922</NUM>
+<NUMERO>0000000000001922</NUMERO>
+<DATE_PUBLI>1996-04-11</DATE_PUBLI>
+</META_CONTENEUR>
+    <DESCRIPTION_FUSION>
+            <CONTENU>
+               <p>
+                  Nouveau contenu du description fusion. Juste apres un exemple de liens vers :
+                  <a href="/conv_coll/article/KALIARTI000020495225" title="Convention collective nationale de la distribution directe du 9 février 2004 - art. 1.1 (V)">article 1.1 de la convention collective de la distribution du 9 février 2004</a>
+                  .
+               </p>
+            </CONTENU>
+    </DESCRIPTION_FUSION>
+</META_SPEC>
+</META>
+<STRUCTURE_TXT>
+<TM niv="1" ordre="85898">
+<TITRE_TM>Texte de base</TITRE_TM>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000005668049" ordre="23793746" titrelong="Convention collective nationale de la radiodiffusion du 11 avril 1996 (accord d'étape).  Etendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996." titretxt="Convention collective nationale du 11 avril 1996"/>
+</TM>
+<TM niv="1" ordre="128847">
+<TITRE_TM>Textes Attachés</TITRE_TM>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000005668053" ordre="65711970" titrelong="Annexe : Loi n° 86-1067 du 30 septembre 1986 Convention collective nationale du 11 avril 1996" titretxt="Annexe : Loi n° 86-1067 du 30 septembre 1986"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000005668055" ordre="81989641" titrelong="Annexe : Conseil supérieur de l'audiovisuel Communiqué n° 34 Convention collective nationale du 11 avril 1996" titretxt="Annexe : Conseil supérieur de l'audiovisuel Communiqué n° 34"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000005668057" ordre="97708975" titrelong="Annexe : Conseil supérieur de l'audiovisuel Communiqué n° 281 Convention collective nationale du 11 avril 1996" titretxt="Annexe : Conseil supérieur de l'audiovisuel Communiqué n° 281"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="ABROGE" idtxt="KALITEXT000005668059" ordre="112053941" titrelong="Avenant n° 2 du 11 décembre 1998 relatif à la collecte et à la gestion de la contribution nécessaire au fonctionnement de la commission nationale de conciliation et d'interprétation " titretxt="Collecte et à la gestion de la contribution nécessaire au fonctionnement de la commission nationale de conciliation et d'interprétation"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000005668061" ordre="132798308" titrelong="Accord du 28 juin 1999 relatif à l'aménagement et à la réduction du temps de travail" titretxt="Aménagement et réduction du temps de travail"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR" idtxt="KALITEXT000005668063" ordre="145725957" titrelong="Adhésion par lettre du 8 septembre 2004 de la fédération nationale SAMUP (FNS) à la convention collective et à l'ensemble de ses avenants" titretxt="Lettre d'adhésion de la fédération nationale SAMUP (FNS) à la convention collective et à l'ensemble de ses avenants"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR" idtxt="KALITEXT000005668065" ordre="165095956" titrelong="Adhésion par lettre du 25 juillet 2005 du syndicat national des radios libres à deux conventions et à l'avenant du 31 décembre 2003 relatif à la formation professionnelle " titretxt="Adhésion "/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR" idtxt="KALITEXT000005668065" ordre="165095956" titrelong="Adhésion par lettre du 25 juillet 2005 du syndicat national des radios libres à deux conventions et à l'avenant du 31 décembre 2003 relatif à la formation professionnelle " titretxt="Adhésion "/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR" idtxt="KALITEXT000005652437" ordre="255890142" titrelong="Adhésion par lettre du 25 juillet 2005 du syndicat national des radios libres" titretxt="Adhésion "/>
+<LIEN_TXT derniere_modification="2009-04-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000020468726" ordre="1201686894" titrelong="Accord du 5 décembre 2008 relatif aux classifications et aux salaires" titretxt="Classifications et salaires"/>
+<LIEN_TXT derniere_modification="2011-10-05" etat="VIGUEUR_ETEN" idtxt="KALITEXT000024629760" ordre="1674585270" titrelong="Accord du 25 mars 2011 relatif à la période d'essai" titretxt="Période d'essai"/>
+<LIEN_TXT derniere_modification="2015-03-10" etat="VIGUEUR_ETEN" idtxt="KALITEXT000030335221" ordre="1911034458" titrelong="Accord du 6 novembre 2014 relatif à la durée de travail des personnels à temps partiel" titretxt="Durée de travail des personnels à temps partiel"/>
+<LIEN_TXT derniere_modification="2015-11-03" etat="VIGUEUR_ETEN" idtxt="KALITEXT000031415730" ordre="2029259052" titrelong="Avenant du 8 juillet 2015 à l'accord du 6 novembre 2014 relatif à la durée de travail des personnels à temps partiel" titretxt="Durée de travail des personnels à temps partiel"/>
+<LIEN_TXT derniere_modification="2016-03-17" etat="VIGUEUR_ETEN" idtxt="KALITEXT000032241924" ordre="2088371349" titrelong="Accord du 17 décembre 2015 relatif à la création d'un régime de santé et de prévoyance" titretxt="Création d'un régime de santé et de prévoyance"/>
+<LIEN_TXT derniere_modification="2017-01-16" etat="VIGUEUR_ETEN" idtxt="KALITEXT000033867445" ordre="2103149423" titrelong="Avenant n° 1 du 15 mai 2016 à l'accord du 17 décembre 2015 relatif à la création d'un régime de santé et de prévoyance" titretxt="Création d'un régime de santé et de prévoyance"/>
+<LIEN_TXT derniere_modification="2017-01-16" etat="VIGUEUR" idtxt="KALITEXT000033867487" ordre="2117927498" titrelong="Adhésion par lettre du 12 octobre 2016 de la FASAP FO à l'accord du 17 décembre 2015 relatif à la création d'un régime de santé et de prévoyance" titretxt="Adhésion par lettre de la FASAP FO à l'accord du 17 décembre 2015 relatif à la création d'un régime de santé et de prévoyance"/>
+<LIEN_TXT derniere_modification="2018-01-17" etat="VIGUEUR_ETEN" idtxt="KALITEXT000036504331" ordre="2132705572" titrelong="Accord du 8 juin 2017 relatif à l'égalité professionnelle entre femmes et hommes" titretxt="Egalité professionnelle entre femmes et hommes"/>
+<LIEN_TXT derniere_modification="2019-06-26" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000038683856" ordre="2140094609" titrelong="Accord de méthode du 1er février 2019 relatif à la négociation pour la mise en œuvre d'une convention collective nationale pour les entreprises de radiodiffusion privées et publiques" titretxt="Négociation pour la mise en œuvre d'une convention collective nationale pour les entreprises de radiodiffusion privées et publiques"/>
+<LIEN_TXT derniere_modification="2019-06-26" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000038688306" ordre="2143789128" titrelong="Avenant n° 1 du 17 janvier 2019 à l'accord du 6 novembre 2014 relatif à la durée de travail des personnels à temps partiel" titretxt="Durée de travail des personnels à temps partiel"/>
+<LIEN_TXT derniere_modification="2019-09-10" etat="VIGUEUR_ETEN" idtxt="KALITEXT000039071136" ordre="2145636387" titrelong="Avenant du 19 mars 2019 relatif à la mise en place de la commission paritaire permanente de négociation et d'interprétation (CPPNI)" titretxt="Mise en place de la CPPNI"/>
+<LIEN_TXT derniere_modification="2019-10-09" etat="VIGUEUR_ETEN" idtxt="KALITEXT000039196088" ordre="2146560017" titrelong="Avenant du 5 juin 2019 à l'accord du 6 mars 2019 relatif aux salaires minimums conventionnels" titretxt="Salaires minimums conventionnels"/>
+<LIEN_TXT derniere_modification="2020-01-15" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000041405593" ordre="2147021832" titrelong="Avenant n° 2 du 2 juillet 2019 à l'accord du 6 novembre 2014 relatif à la durée du travail des personnels à temps partiel" titretxt="Durée du travail à temps partiel"/>
+<LIEN_TXT derniere_modification="2020-11-18" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000042531495" ordre="2147252739" titrelong="Avenant du 27 novembre 2019 à l'accord du 17 décembre 2015 relatif à la création d'un régime de santé et de prévoyance" titretxt="Modification de l'accord du 17 décembre 2015 (régime de santé et de prévoyance)"/>
+<LIEN_TXT derniere_modification="2020-03-30" etat="VIGUEUR_ETEN" idtxt="KALITEXT000041764325" ordre="2147368193" titrelong="Avenant correctif du 27 novembre 2019 à l'avenant du 19 mars 2019 relatif à la mise en place de la CPPNI" titretxt="Avenant correctif à l'avenant du 19 mars 2019 (CPPNI)"/>
+<LIEN_TXT derniere_modification="2020-08-03" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000042191963" ordre="2147425920" titrelong="Avenant n° 3 du 27 novembre 2019 à l'accord du 6 novembre 2014 relatif à la durée du travail à temps partiel" titretxt="Modification de l'accord du 6 novembre 2014 (durée du travail à temps partiel)"/>
+</TM>
+<TM niv="1" ordre="171796">
+<TITRE_TM>Textes Salaires</TITRE_TM>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000005668069" ordre="372840269" titrelong="Convention collective nationale du 11 avril 1996 relative aux salaires" titretxt="Salaires"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000005668071" ordre="376791577" titrelong="Avenant n° 1 du 14 janvier 1998 relatif aux salaires au 1er janvier 1998" titretxt="Salaires au 1er janvier 1998"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="ABROGE" idtxt="KALITEXT000005668073" ordre="401272507" titrelong="SALAIRES des journalistes Accord du 6 juillet 1999" titretxt="SALAIRES des journalistes"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="ABROGE" idtxt="KALITEXT000005668075" ordre="412868737" titrelong="SALAIRES journalistes Avenant n° 3 du 27 septembre 2001" titretxt="SALAIRES journalistes"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="ABROGE" idtxt="KALITEXT000005668077" ordre="428888714" titrelong="SALAIRES journalistes Avenant n° 4 du 2 juillet 2003" titretxt="SALAIRES journalistes"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="ABROGE" idtxt="KALITEXT000005668079" ordre="437478514" titrelong="Salaires. Avenant n° 5 du 30 septembre 2003" titretxt="Salaires."/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="ABROGE" idtxt="KALITEXT000005668081" ordre="448129866" titrelong="Salaires Avenant n° 6 du 23 juin 2004" titretxt="Salaires"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="ABROGE" idtxt="KALITEXT000005668083" ordre="455989533" titrelong="Salaires Avenant n° 7 du 27 avril 2005" titretxt="Salaires"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="ABROGE" idtxt="KALITEXT000005668085" ordre="471021683" titrelong="Salaires Avenant n° 8 du 19 octobre 2005" titretxt="Salaires"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000005668087" ordre="488716671" titrelong="Avenant n° 9 du 30 novembre 2006 relatif aux salaires " titretxt="Salaires"/>
+<LIEN_TXT derniere_modification="2008-02-14" etat="VIGUEUR_ETEN" idtxt="KALITEXT000018121807" ordre="1318100159" titrelong="Avenant n° 10 du 5 juillet 2007 relatif aux salaires" titretxt="Salaires"/>
+<LIEN_TXT derniere_modification="2009-04-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000020468743" ordre="1732791903" titrelong="Accord du 5 décembre 2008 relatif aux salaires" titretxt="Salaires"/>
+<LIEN_TXT derniere_modification="2010-12-08" etat="VIGUEUR_ETEN" idtxt="KALITEXT000023176097" ordre="1940137775" titrelong="Accord du 8 juin 2010 relatif aux salaires et à la valeur du point pour l'année 2010" titretxt="Salaires"/>
+<LIEN_TXT derniere_modification="2011-12-01" etat="VIGUEUR_ETEN" idtxt="KALITEXT000024892008" ordre="2043810711" titrelong="Accord du 12 juillet 2011 relatif aux salaires et à la valeur du point pour l'année 2011" titretxt="Salaires et valeur du point pour l'année 2011"/>
+<LIEN_TXT derniere_modification="2012-11-28" etat="VIGUEUR_ETEN" idtxt="KALITEXT000026695897" ordre="2095647179" titrelong="Accord du 11 juillet 2012 relatif aux salaires minima au 1er janvier 2012" titretxt="Salaires minima au 1er janvier 2012"/>
+<LIEN_TXT derniere_modification="2013-10-17" etat="VIGUEUR_ETEN" idtxt="KALITEXT000028080308" ordre="2121565413" titrelong="Accord du 4 juillet 2013 relatif aux salaires minima pour l'année 2013" titretxt="Salaires minima pour l'année 2013"/>
+<LIEN_TXT derniere_modification="2015-03-04" etat="VIGUEUR_ETEN" idtxt="KALITEXT000030309568" ordre="2134524530" titrelong="Accord du 6 novembre 2014 relatif aux salaires minima pour l'année 2014" titretxt="Salaires minima pour l'année 2014"/>
+<LIEN_TXT derniere_modification="2016-05-10" etat="VIGUEUR_ETEN" idtxt="KALITEXT000032508566" ordre="2141004088" titrelong="Accord du 17 décembre 2015 relatif aux salaires minima" titretxt="Salaires minima"/>
+<LIEN_TXT derniere_modification="2017-07-12" etat="VIGUEUR_ETEN" idtxt="KALITEXT000035176414" ordre="2144243867" titrelong="Accord du 25 janvier 2017 relatif aux salaires minima" titretxt="Salaires minima au titre de l'année 2016"/>
+<LIEN_TXT derniere_modification="2019-01-03" etat="VIGUEUR_ETEN" idtxt="KALITEXT000037940390" ordre="2145863757" titrelong="Accord du 10 avril 2018 relatif aux salaires minimums conventionnels" titretxt="Salaires minimums conventionnels"/>
+<LIEN_TXT derniere_modification="2019-10-03" etat="VIGUEUR_ETEN" idtxt="KALITEXT000039179885" ordre="2146673702" titrelong="Accord du 19 mars 2019 relatif aux salaires minimums conventionnels" titretxt="Salaires au 1er janvier 2019"/>
+</TM>
+<TM niv="1" ordre="214745">
+<TITRE_TM>Textes Extensions</TITRE_TM>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668089" ordre="591665424" titrelong="Arrêté portant extension d'un avenant conclu dans le cadre de l'accord d'étape de la convention collective nationale de la radiodiffusion.  JORF 2 mai 1998." titretxt="ARRETE du 21 avril 1998"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668091" ordre="614084802" titrelong="Arrêté portant extension d'un avenant conclu dans le cadre de l'accord d'étape de la convention collective nationale de la radiodiffusion." titretxt="ARRETE du 20 octobre 1999"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668093" ordre="627828482" titrelong="Arrêté portant extension d'un accord conclu dans le cadre de l'accord d'étape de la convention collective nationale de la radiodiffusion." titretxt="ARRETE du 17 novembre 1999"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668095" ordre="641615111" titrelong="Arrêté portant extension d'un accord conclu dans le cadre de l'accord d'étape de la convention collective nationale de la radiodiffusion." titretxt="ARRETE du 2 mars 2000"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668097" ordre="649131186" titrelong="Arrêté portant extension d'un accord conclu dans le cadre de l'accord d'étape de la convention collective nationale de la radiodiffusion." titretxt="ARRETE du 29 janvier 2002"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668099" ordre="659138303" titrelong="Arrêté portant extension d'un avenant aux conventions collectives nationales de la radiodiffusion (n° 1922) et des journalistes (n° 1480).  JORF 21 octobre 2003." titretxt="ARRETE du 8 octobre 2003"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668101" ordre="675201229" titrelong="Arrêté portant extension d'un avenant aux conventions collectives nationales de la radiodiffusion (n° 1922) et des journalistes (n° 1480).  JORF 8 juin 2004." titretxt="ARRETE du 26 mai 2004"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668103" ordre="684048723" titrelong="Arrêté portant extension d'un avenant aux conventions collectives nationales de la radiodiffusion (n° 1922) et des journalistes (n° 1480).  JORF 21 novembre 2004." titretxt="ARRETE du 5 novembre 2004"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668105" ordre="690233379" titrelong="Arrêté portant extension d'un avenant aux conventions collectives nationales de la radiodiffusion (n° 1922) et des journalistes (n° 1480).  JORF 30 novembre 2005." titretxt="ARRETE du 21 novembre 2005"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668107" ordre="693196860" titrelong="Arrêté portant extension d'un avenant aux conventions collectives nationales de la radiodiffusion (n° 1922) et des journalistes (n° 1480).  JORF 21 février 2006." titretxt="ARRETE du 1 février 2006"/>
+<LIEN_TXT derniere_modification="2000-01-01" etat="VIGUEUR_NON_ETEN" idtxt="KALITEXT000005668109" ordre="703504620" titrelong="Arrêté portant extension d'un avenant aux conventions collectives nationales de la radiodiffusion (n° 1922) et des journalistes (n° 1480).  JORF 14 juin 2007." titretxt="ARRETE du 5 juin 2007"/>
+</TM>
+</STRUCTURE_TXT>
+<TXTS_ISO/>
+<ACTS_PRO>
+<ACT_PRO>Radiodiffusion</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3285</NUM_BROCH>
+</NUMS_BROCH>
+<MCS_TXT>
+<MC>RADIODIFFUSION</MC>
+<MC>PROGRAMMATEUR, PROGRAMMATRICE </MC>
+<MC>ASSISTANT, ASSISTANTE A LA PROGRAMMATION</MC>
+<MC>CHEF D'ANTENNE</MC>
+<MC>ANIMATRICE-TECHNICO-REALISATRICE</MC>
+<MC>PRODUCTEUR-SPEAKER, PRODUCTRICE SPEAKER DE MESSAGES PUBLICITAIRES</MC>
+<MC>ANIMATEUR-TECHNICO-REALISATEUR</MC>
+<MC>SERVICES DE RADIODIFFUSION SONORE</MC>
+<MC>DIRECTEUR DES PROGRAMMES RADIO</MC>
+<MC>Radio</MC>
+</MCS_TXT>
+<MCS_APPELLATION/>
+</IDCC>

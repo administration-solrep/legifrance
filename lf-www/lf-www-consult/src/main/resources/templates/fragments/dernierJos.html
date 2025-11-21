@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <ul
+    th:fragment="displayLastJos(lstPrevJos)"
+    th:remove="${lstPrevJos.isEmpty()}?all">
+
+    <li th:each="jo : ${lstPrevJos}"><a th:href="'/jorf/jo/'+${jo.formattedPublicationYear()}+'/'+${jo.formattedPublicationMonth()}+'/'+${jo.formattedPublicationDay()}+'/'+${jo.num}">[[${jo.title}]]</a></li>
+
+
+  </ul>
+</body>
+</html>

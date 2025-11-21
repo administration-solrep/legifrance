@@ -1,0 +1,26 @@
+{
+  "fond": "%s",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "operateur": "ET",
+        "criteres": [
+          {
+            "valeur": "%s",
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+            "operateur": "ET"
+          }
+        ]
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "%s",
+        "valeurs": [
+          "%s"
+        ]
+      }
+    ]
+  }
+}

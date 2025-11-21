@@ -1,0 +1,50 @@
+<li th:fragment="listSections(lst, firstLevel,idConteneur)"
+  th:classappend="${elem.calculClassePourArbre()}"
+  th:each="elem : ${lst}" th:if="${elem.isSection()}"
+  th:id="${elem.isCurrentlySelected()}? listeSectionCourante" th:attr="data-sa=${elem.isAbrogated() && !elem.isCurrentlySelected()?'true':'false'}">
+  <button th:if="${elem.isSection() and (elem.containsArticle() or elem.containsSection())}" type="button"
+    class="expanded title-link" th:aria-expanded="${elem.isNoeudCheminSommaire() && ! elem.isCurrentlySelected()? 'true' : 'false'}"
+    th:aria-describedby="${elem.id}"
+    th:classappend="${(elem.isNoeudCheminSommaire() && ! elem.isCurrentlySelected()? 'opened montrer-noeud' : 'closed cacher-noeud')+(elem.isAbrogated() ? ' abrogated':'')}">
+    <span class="hidden-element" th:text="${elem.isNoeudCheminSommaire() && ! elem.isCurrentlySelected()? 'Replier' : 'Déplier'}">Replier</span>
+  </button> <a
+  th:if="${elem.isSection() and (elem.isCurrentlySelected() == false)}"
+  th:href="${elem.id==null}?'javascript:void(0)':'/conv_coll/id/'+${elem.id}+'/?idConteneur='+${idConteneur+(elem.isAbrogated()?'&isAbrogated=true':'')}"
+  th:id="${elem.id}" class="title-link"
+  th:classappend="${elem.isAbrogated()}?abrogated" th:utext="${elem.title}">[[${elem.title}]] <span class="complement-titre-code"></span><th:block
+      th:if="${elem.isSection() && elem.isAbrogated()}"> (non en vigueur)</th:block></a>
+
+  <span th:if="${elem.isSection() and elem.isCurrentlySelected()}">
+  <a
+  th:href="${elem.id==null}?'javascript:void(0)':'/conv_coll/id/'+${elem.id}+'/?idConteneur='+${idConteneur+(elem.isAbrogated()?'&isAbrogated=true':'')}"
+  th:id="${elem.id}" class="title-link section-non-selectionne" style="font-size: 18px;"
+  th:classappend="${elem.isAbrogated()}?abrogated" th:utext="${elem.title}">[[${elem.title}]] <span class="complement-titre-code"></span><th:block
+      th:if="${elem.isSection() && elem.isAbrogated()}"> (non en vigueur)</th:block></a>
+  </span>
+
+  <div class="js-child" th:if="${elem.containsArticle()}">
+    <ul class="articles-code js-child" style="display: block;">
+      <th:block th:each="article : ${elem.articles}">
+        <li th:if="${article.isArticle()}">
+          <a	th:remove="${article.isRemoveFromSummary()}?all"
+            th:href="'/conv_coll/id/'+${article.id}+'/?idConteneur='+${idConteneur+(article.isAbrogated()?'&isAbrogated=true':'')}"
+            th:if="${article.isArticle()}"
+            th:classappend="${article.isAbrogated()} ? abrogated"
+            th:data-sa="${article.isAbrogated()?'true':'false'}"
+            th:data-na="${article.num.equals('')?'non-numéroté':article.num}">
+            [[${#strings.trim((article.getNum().contains('Annexe')?'':'Article ')+article.num)}]]</a>&nbsp;
+      </th:block>
+    </ul>
+    <ul th:if="${elem.containsSection()}" class="js-child"
+      th:remove="${elem.sections == null or elem.sections.isEmpty()}?all">
+      <li
+        th:replace="~{fragments/sectionKaliNoeud :: listSections(${elem.sections}, false,${idConteneur})}"></li>
+    </ul>
+  </div>
+
+  <ul th:if="${!elem.containsArticle()}" class="js-child"
+    th:remove="${elem.sections == null or elem.sections.isEmpty()}?all">
+    <li
+      th:replace="~{fragments/sectionKaliNoeud :: listSections(${elem.sections}, false,${idConteneur})}"></li>
+  </ul>
+</li>

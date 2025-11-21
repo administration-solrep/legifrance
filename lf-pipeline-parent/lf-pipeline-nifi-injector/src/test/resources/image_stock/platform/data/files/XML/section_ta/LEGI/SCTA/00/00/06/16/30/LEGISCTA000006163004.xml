@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>7 : Non-respect des obligations de déclaration ou paiement par voie électronique</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2006-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163004</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2012-01-01" id="LEGIARTI000006314328" num="1738" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2012-01-01" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000025092398" num="1738" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2013-01-01" etat="MODIFIE" fin="2015-12-31" id="LEGIARTI000026949712" num="1738" ordre="42949" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2015-12-31" etat="MODIFIE" fin="2018-08-12" id="LEGIARTI000031781305" num="1738" ordre="42949" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2018-08-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037312444" num="1738" ordre="42949" origine="LEGI" version="6.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084265" debut="1969-12-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114518" debut="1977-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114518">Chapitre II : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133936" debut="1977-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133936">Section I : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147255" debut="2005-12-08" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147255">B : Sanctions fiscales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

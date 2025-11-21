@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006410158</ID>
+<ANCIEN_ID>PBAXXXXXXXX5X0057AAAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/01/LEGIARTI000006410158.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006410158</CID>
+<NUM>57</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="107">300643</TECH_ORDRE>
+<DATE_DEBUT>1976-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089127" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089127">Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117224" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117224">Titre IV : La demande en justice.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006135864" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006135864">Chapitre Ier : La demande initiale.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149644" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149644">Section I : La demande en matière contentieuse.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre IV : La demande en justice.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre Ier : La demande initiale.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section I : La demande en matière contentieuse.</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006410158" num="57" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La requête conjointe est l'acte commun par lequel les parties soumettent au juge leurs prétentions respectives, les points sur lesquels elles sont en désaccord ainsi que leurs moyens respectifs.<p/>
+<p/>
+<p/>   Elle contient, en outre, à peine d'irrecevabilité :<p/>
+<p/>   1° a) Pour les personnes physiques, les nom, prénoms, profession, domicile, nationalité, date et lieu de naissance de chacun des requérants ;<p/>
+<p/>      b) Pour les personnes morales, leur forme, leur dénomination, leur siège social et l'organe qui les représente légalement ;<p/>
+<p/>   2° L'indication de la juridiction devant laquelle la demande est portée ;<p/>
+<p/>   3° Le cas échéant, les mentions relatives à la désignation des immeubles exigées pour la publication au fichier immobilier.<p/>
+<p/>   Elle comprend aussi l'indication des pièces sur lesquelles la demande est fondée.<p/>
+<p/>   Elle est datée et signée par les parties.<p/>
+<p/>   Elle vaut conclusions.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datedebut="2999-01-01" datepublitexte="1975-12-09" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret 75-1123 1975-12-05 JORF 9 décembre 1975 rectificatif JORF 27 janvier 1976</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datedebut="2005-01-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006411800" naturetexte="CODE" nortexte="" num="1052" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1052 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datedebut="2017-05-11" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000034747239" naturetexte="CODE" nortexte="" num="1560" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1560 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datedebut="2010-12-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000022890087" naturetexte="CODE" nortexte="" num="842" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 842 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datedebut="2012-05-06" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000025820298" naturetexte="CODE" nortexte="" num="927" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 927 (V)</LIEN>
+</LIENS>
+</ARTICLE>

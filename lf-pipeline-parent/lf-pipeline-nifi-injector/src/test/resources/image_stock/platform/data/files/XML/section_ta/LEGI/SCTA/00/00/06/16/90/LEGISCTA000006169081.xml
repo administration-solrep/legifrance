@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>B. - Prescription contre l'administration.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2002-12-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006169081</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2002-12-31" etat="MODIFIE" fin="2016-05-01" id="LEGIARTI000006615849" num="354" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031817278" num="354" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2016-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031770018" num="354 bis" ordre="1073763298" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031770029" num="354 ter" ordre="1610623472" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031770040" num="354 quater" ordre="1879053559" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071570" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des douanes" debut="1949-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006071570">Code des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006099277" debut="2002-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099277">Titre XII : Contentieux et recouvrement</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006122133" debut="2002-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006122133">Chapitre II : Poursuites et recouvrement</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138924" debut="2002-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138924">Section 3 : Extinction des droits de poursuite et de répression</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153167" debut="2002-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006153167">Paragraphe 3 : Prescription des droits particuliers de l'administration et des redevables</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

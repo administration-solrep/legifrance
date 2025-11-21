@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='dossier-legislatif page-dossier-legislatif')}">
+<body th:remove="tag">
+  <div class="content">
+    <div class="layout-colonne">
+      <div th:replace="~{fragments/menuLegislature :: menuLegislature(legislatures=${legislatures}, legislature=${dossierLegislatif.legislature})}"></div>
+      <div class="main-col">
+
+        <div th:replace="~{fragments/actionList::pageActions}"></div>
+
+        <h1 class="main-title" th:classappend="${dossierLegislatif.titre.length() > 150 ? ' typo-s':''}">
+          [[${dossierLegislatif.titre}]]
+        </h1>
+        <p class="info-maj">
+          <span class="icon" aria-hidden="true"></span>
+          Dernière modification: [[${#dates.format(dossierLegislatif.dateModification,'dd MMMM yyyy')}]]
+        </p>
+
+        <div th:if="${!#lists.isEmpty(dossierLegislatif.textes) || dossierLegislatif?.echeancier?.lien != null}" class="frame-block">
+          <ul>
+            <li th:each="texte : ${dossierLegislatif.textes}">
+              <a th:href="@{/jorf/id/{texteId}/(texteId=${texte.id})}">
+                <strong>Consulter le texte :</strong>
+                [[${texte.libelle}]]
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <ul th:if="${!#lists.isEmpty(dossierLegislatif.details) || !#lists.isEmpty(dossierLegislatif.echeancier)}" class="links-categories">
+          <li th:each="detail : ${dossierLegislatif.details}"
+            th:if="${!#lists.isEmpty(dossierLegislatif.details)}">
+            <a class="marker" th:href="@{/dossierlegislatif/{dossierLegislatifId}/(dossierLegislatifId=${dossierLegislatif.id}, detailType=${detail.type}, detailId=${detail.id})}">[[${detail.libelle}]]</a>
+          </li>
+
+          <th:block th:if="${dossierLegislatif.echeancier != null && dossierLegislatif.echeancier.detail != null && !#lists.isEmpty(dossierLegislatif.echeancier.detail)}">
+            <li th:each="detail : ${dossierLegislatif.echeancier.detail}" th:if="${!#lists.isEmpty(dossierLegislatif.echeancier.detail)}">
+              <a class="marker" th:href="@{/dossierlegislatif/{dossierLegislatifId}/(dossierLegislatifId=${dossierLegislatif.id}, detailType=${detail.type}, detailId=${detail.id})}">Echeancier</a>
+            </li>
+          </th:block>
+        </ul>
+
+        <th:block th:each="niveau : ${dossierLegislatif.arborescence}">
+          <th:block th:replace="~{fragments/dossierLegislatifNiveau::dossierLegislatifNiveau(${niveau}, 1)}"></th:block>
+        </th:block>
+      </div>
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'autour_de_la_loi';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'dossiers_legislatifs';
+
+      //page_category2
+      pageCategory2 = 'dossier';
+
+      //page_category3
+      detailType = /*[[${detailType}]]*/ ;
+      pageCategory3 = (detailType != null) ? cleanTitleForEulerian(detailType) : "";
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      if (pageCategory3 != "") {
+        window.EA_datalayer.push('page_category3', pageCategory3);
+      }
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419319</ID>
+<ANCIEN_ID>ACAXXXXXXXX5X00016AAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/93/LEGIARTI000006419319.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419319</CID>
+<NUM>16</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="48">1431655764</TECH_ORDRE>
+<DATE_DEBUT>1803-03-18</DATE_DEBUT>
+<DATE_FIN>1975-07-10</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117611" debut="1803-03-18" etat="ABROGE" fin="1993-09-02" id="LEGISCTA000006117611">Titre Ier : De la jouissance et de la privation des droits civils.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136063" debut="1803-03-18" etat="ABROGE" fin="1993-09-02" id="LEGISCTA000006136063">Chapitre Ier : De la jouissance des droits civils.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre Ier : Des personnes</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre Ier : De la jouissance et de la privation des droits civils.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre Ier : De la jouissance des droits civils.</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1803-03-18" etat="ABROGE" fin="1975-07-10" id="LEGIARTI000006419319" num="16" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1994-07-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419320" num="16" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   (article abrogé).<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000699737" datedebut="1975-06-20" datepublitexte="1945-11-04" datesignatexte="1945-11-02" id="LEGIARTI000006336348" naturetexte="ORDONNANCE" nortexte="" num="17" numtexte="45-2658" sens="cible" typelien="CITATION">Ordonnance n°45-2658 du 2 novembre 1945 - art. 17 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000522099" datedebut="2999-01-01" datepublitexte="1975-07-10" datesignatexte="1975-07-09" id="JORFTEXT000000522099" naturetexte="LOI" nortexte="" num="" numtexte="75-596" sens="source" typelien="ABROGATION">Loi 75-596 1975-07-09 art. 6 JORF 10 juillet 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000000441469" datedebut="2012-03-24" datepublitexte="2004-08-07" datesignatexte="2004-08-06" id="LEGIARTI000025577319" naturetexte="LOI" nortexte="SANX0100053L" num="37" numtexte="2004-800" sens="cible" typelien="CITATION">Loi n°2004-800 du 6 août 2004 - art. 37 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025516952" datedebut="2012-03-17" datepublitexte="2012-03-16" datesignatexte="2012-03-14" id="LEGITEXT000025518059" naturetexte="DECRET" nortexte="ETSP1201057D" num="" numtexte="2012-360" sens="cible" typelien="CITATION">Décret n°2012-360
+ du 14 mars 2012 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025516952" datedebut="2999-01-01" datepublitexte="2012-03-16" datesignatexte="2012-03-14" id="JORFARTI000025516963" naturetexte="DECRET" nortexte="ETSP1201057D" num="1" numtexte="2012-360" sens="cible" typelien="CITATION">Décret n°2012-360  du 14 mars 2012 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000025554402" datedebut="2999-01-01" datepublitexte="2012-03-23" datesignatexte="2012-01-16" id="JORFTEXT000025554402" naturetexte="DECISION" nortexte="ETSB1200030S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 16 janvier 2012, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000025677164" datedebut="2999-01-01" datepublitexte="2012-04-12" datesignatexte="2012-04-11" id="JORFARTI000025677170" naturetexte="DECRET" nortexte="ETSP1201063D" num="1" numtexte="2012-467" sens="cible" typelien="CITATION">Décret n°2012-467  du 11 avril 2012 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000025677164" datedebut="2999-01-01" datepublitexte="2012-04-12" datesignatexte="2012-04-11" id="JORFARTI000025677196" naturetexte="DECRET" nortexte="ETSP1201063D" num="2" numtexte="2012-467" sens="cible" typelien="CITATION">Décret n°2012-467  du 11 avril 2012 - art. 2, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000025711787" datedebut="2999-01-01" datepublitexte="2012-04-20" datesignatexte="2012-04-18" id="JORFARTI000025711831" naturetexte="ORDONNANCE" nortexte="OMEO1202571R" num="4" numtexte="2012-514" sens="cible" typelien="CITATION">Ordonnance n°2012-514  du 18 avril 2012 - art. 4, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000026457471" datedebut="2999-01-01" datepublitexte="2012-10-05" datesignatexte="2012-07-16" id="JORFTEXT000026457471" naturetexte="DECISION" nortexte="AFSB1200226S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 16 juillet 2012, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000026457483" datedebut="2999-01-01" datepublitexte="2012-10-05" datesignatexte="2012-07-16" id="JORFTEXT000026457483" naturetexte="DECISION" nortexte="AFSB1200227S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 16 juillet 2012, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000026945109" datedebut="2999-01-01" datepublitexte="2013-01-17" datesignatexte="2012-11-23" id="JORFTEXT000026945109" naturetexte="DECISION" nortexte="AFSB1300001S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 23 novembre 2012, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000027192386" datedebut="2999-01-01" datepublitexte="2013-03-19" datesignatexte="2013-02-11" id="JORFTEXT000027192386" naturetexte="DECISION" nortexte="AFSB1300057S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 février 2013, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000027192422" datedebut="2999-01-01" datepublitexte="2013-03-19" datesignatexte="2013-02-11" id="JORFTEXT000027192422" naturetexte="DECISION" nortexte="AFSB1300061S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 février 2013, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000027570259" datedebut="2999-01-01" datepublitexte="2013-06-19" datesignatexte="2013-06-13" id="JORFARTI000027570260" naturetexte="AVIS" nortexte="CETX1315489V" num="" numtexte="362981" sens="cible" typelien="CITATION">Avis n°362981  du 13 juin 2013 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000027811440" datedebut="2999-01-01" datepublitexte="2013-08-07" datesignatexte="2013-08-01" id="JORFARTI000027811441" naturetexte="DECISION" nortexte="CSCL1320657S" num="" numtexte="2013-674 DC" sens="cible" typelien="CITATION">Décision n°2013-674 DC  du 1er août 2013 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000027811484" datedebut="2999-01-01" datepublitexte="2013-08-07" datesignatexte="2999-01-01" id="JORFARTI000027811485" naturetexte="OBSERVATION" nortexte="CSCL1319774X" num="" numtexte="" sens="cible" typelien="CITATION">Observations du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000027811465" datedebut="2999-01-01" datepublitexte="2013-08-07" datesignatexte="2999-01-01" id="JORFARTI000027811466" naturetexte="SAISINE" nortexte="CSCL1318831X" num="" numtexte="" sens="cible" typelien="CITATION">Saisine du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000027894671" datedebut="2999-01-01" datepublitexte="2013-08-27" datesignatexte="2013-06-19" id="JORFTEXT000027894671" naturetexte="DECISION" nortexte="AFSB1300151S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 19 juin 2013, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028051174" datedebut="2999-01-01" datepublitexte="2013-10-10" datesignatexte="2013-07-11" id="JORFTEXT000028051174" naturetexte="DECISION" nortexte="AFSB1300175S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 juillet 2013, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028051186" datedebut="2999-01-01" datepublitexte="2013-10-10" datesignatexte="2013-07-11" id="JORFTEXT000028051186" naturetexte="DECISION" nortexte="AFSB1300177S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 juillet 2013, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028051198" datedebut="2999-01-01" datepublitexte="2013-10-10" datesignatexte="2013-07-11" id="JORFTEXT000028051198" naturetexte="DECISION" nortexte="AFSB1300181S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 juillet 2013, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028902830" datedebut="2999-01-01" datepublitexte="2014-05-06" datesignatexte="2014-03-03" id="JORFTEXT000028902830" naturetexte="DECISION" nortexte="AFSB1400077S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 3 mars 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028902842" datedebut="2999-01-01" datepublitexte="2014-05-06" datesignatexte="2014-03-03" id="JORFTEXT000028902842" naturetexte="DECISION" nortexte="AFSB1400078S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 3 mars 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028902854" datedebut="2999-01-01" datepublitexte="2014-05-06" datesignatexte="2014-03-03" id="JORFTEXT000028902854" naturetexte="DECISION" nortexte="AFSB1400079S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 3 mars 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028902865" datedebut="2999-01-01" datepublitexte="2014-05-06" datesignatexte="2014-03-03" id="JORFTEXT000028902865" naturetexte="DECISION" nortexte="AFSB1400080S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 3 mars 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028902877" datedebut="2999-01-01" datepublitexte="2014-05-06" datesignatexte="2014-03-03" id="JORFTEXT000028902877" naturetexte="DECISION" nortexte="AFSB1400081S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 3 mars 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028902888" datedebut="2999-01-01" datepublitexte="2014-05-06" datesignatexte="2014-03-03" id="JORFTEXT000028902888" naturetexte="DECISION" nortexte="AFSB1400082S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 3 mars 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028902900" datedebut="2999-01-01" datepublitexte="2014-05-06" datesignatexte="2014-03-03" id="JORFTEXT000028902900" naturetexte="DECISION" nortexte="AFSB1400083S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 3 mars 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028928008" datedebut="2999-01-01" datepublitexte="2014-05-13" datesignatexte="2999-01-01" id="JORFTEXT000028928008" naturetexte="DECISION" nortexte="AFSB1400087S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du , v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029102449" datedebut="2999-01-01" datepublitexte="2014-06-19" datesignatexte="2014-04-24" id="JORFTEXT000029102449" naturetexte="DECISION" nortexte="AFSB1400103S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 24 avril 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029362992" datedebut="2999-01-01" datepublitexte="2014-08-17" datesignatexte="2014-07-11" id="JORFARTI000029362997" naturetexte="DECISION" nortexte="AFSB1400131S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 11 juillet 2014 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029363016" datedebut="2999-01-01" datepublitexte="2014-08-17" datesignatexte="2014-07-11" id="JORFARTI000029363021" naturetexte="DECISION" nortexte="AFSB1400133S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 11 juillet 2014 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029363004" datedebut="2999-01-01" datepublitexte="2014-08-17" datesignatexte="2014-07-11" id="JORFTEXT000029363004" naturetexte="DECISION" nortexte="AFSB1400132S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 11 juillet 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029675991" datedebut="2017-11-04" datepublitexte="2014-11-01" datesignatexte="2014-10-23" id="LEGIARTI000035971526" naturetexte="DECRET" nortexte="AFSX1419046D" num="" numtexte="2014-1286" sens="cible" typelien="CITATION">DÉCRET n°2014-1286 du 23 octobre 2014 - art. (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000031421408" datedebut="2999-01-01" datepublitexte="2015-11-05" datesignatexte="2015-05-13" id="JORFARTI000031421413" naturetexte="DECISION" nortexte="AFSB1526110S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 13 mai 2015 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031421432" datedebut="2999-01-01" datepublitexte="2015-11-05" datesignatexte="2015-05-13" id="JORFARTI000031421437" naturetexte="DECISION" nortexte="AFSB1526114S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 13 mai 2015 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031421392" datedebut="2999-01-01" datepublitexte="2015-11-05" datesignatexte="2015-05-13" id="JORFTEXT000031421392" naturetexte="DECISION" nortexte="AFSB1526099S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 13 mai 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031421420" datedebut="2999-01-01" datepublitexte="2015-11-05" datesignatexte="2015-05-13" id="JORFTEXT000031421420" naturetexte="DECISION" nortexte="AFSB1526112S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 13 mai 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031421444" datedebut="2999-01-01" datepublitexte="2015-11-05" datesignatexte="2015-05-13" id="JORFTEXT000031421444" naturetexte="DECISION" nortexte="AFSB1526115S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 13 mai 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031469402" datedebut="2999-01-01" datepublitexte="2015-11-13" datesignatexte="2015-07-17" id="JORFTEXT000031469402" naturetexte="DECISION" nortexte="AFSB1527076S" num="" numtexte="" sens="cible" typelien="CITATION">DÉCISION du 17 juillet 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629632" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-10-13" id="JORFTEXT000031629632" naturetexte="DECISION" nortexte="AFSB1530527S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 13 octobre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629644" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-10-13" id="JORFTEXT000031629644" naturetexte="DECISION" nortexte="AFSB1530532S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 13 octobre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629655" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-10-13" id="JORFTEXT000031629655" naturetexte="DECISION" nortexte="AFSB1530535S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 13 octobre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629666" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-10-13" id="JORFTEXT000031629666" naturetexte="DECISION" nortexte="AFSB1530538S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 13 octobre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629677" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-10-13" id="JORFTEXT000031629677" naturetexte="DECISION" nortexte="AFSB1530540S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 13 octobre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629689" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-11-02" id="JORFTEXT000031629689" naturetexte="DECISION" nortexte="AFSB1530498S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 2 novembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629701" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-11-02" id="JORFTEXT000031629701" naturetexte="DECISION" nortexte="AFSB1530499S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 2 novembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629714" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-11-02" id="JORFTEXT000031629714" naturetexte="DECISION" nortexte="AFSB1530500S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 2 novembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629725" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-11-02" id="JORFTEXT000031629725" naturetexte="DECISION" nortexte="AFSB1530502S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 2 novembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629736" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-11-02" id="JORFTEXT000031629736" naturetexte="DECISION" nortexte="AFSB1530503S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 2 novembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031629747" datedebut="2999-01-01" datepublitexte="2015-12-16" datesignatexte="2015-11-02" id="JORFTEXT000031629747" naturetexte="DECISION" nortexte="AFSB1530522S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 2 novembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031879008" datedebut="2999-01-01" datepublitexte="2016-01-21" datesignatexte="2015-12-04" id="JORFTEXT000031879008" naturetexte="DECISION" nortexte="AFSB1601375S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 4 décembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031879020" datedebut="2999-01-01" datepublitexte="2016-01-21" datesignatexte="2015-12-04" id="JORFTEXT000031879020" naturetexte="DECISION" nortexte="AFSB1601383S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 4 décembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031879032" datedebut="2999-01-01" datepublitexte="2016-01-21" datesignatexte="2015-12-04" id="JORFTEXT000031879032" naturetexte="DECISION" nortexte="AFSB1601396S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 4 décembre 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031914686" datedebut="2999-01-01" datepublitexte="2016-01-27" datesignatexte="2999-01-01" id="JORFARTI000031914687" naturetexte="SAISINE" nortexte="CSCL1531980X" num="" numtexte="" sens="cible" typelien="CITATION">Saisine - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032439361" datedebut="2999-01-01" datepublitexte="2016-04-22" datesignatexte="2016-03-07" id="JORFTEXT000032439361" naturetexte="DECISION" nortexte="AFSB1610277S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 mars 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032439371" datedebut="2999-01-01" datepublitexte="2016-04-22" datesignatexte="2016-03-07" id="JORFTEXT000032439371" naturetexte="DECISION" nortexte="AFSB1610280S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 mars 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032439381" datedebut="2999-01-01" datepublitexte="2016-04-22" datesignatexte="2016-03-07" id="JORFTEXT000032439381" naturetexte="DECISION" nortexte="AFSB1610281S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 mars 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032439391" datedebut="2999-01-01" datepublitexte="2016-04-22" datesignatexte="2016-03-07" id="JORFTEXT000032439391" naturetexte="DECISION" nortexte="AFSB1610283S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 mars 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032439402" datedebut="2999-01-01" datepublitexte="2016-04-22" datesignatexte="2016-03-07" id="JORFTEXT000032439402" naturetexte="DECISION" nortexte="AFSB1610285S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 mars 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033189714" datedebut="2999-01-01" datepublitexte="2016-10-05" datesignatexte="2016-05-20" id="JORFTEXT000033189714" naturetexte="DECISION" nortexte="AFSB1627429S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 20 mai 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033189725" datedebut="2999-01-01" datepublitexte="2016-10-05" datesignatexte="2016-05-20" id="JORFTEXT000033189725" naturetexte="DECISION" nortexte="AFSB1627435S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 20 mai 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033189736" datedebut="2999-01-01" datepublitexte="2016-10-05" datesignatexte="2016-05-20" id="JORFTEXT000033189736" naturetexte="DECISION" nortexte="AFSB1627442S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 20 mai 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033189653" datedebut="2999-01-01" datepublitexte="2016-10-05" datesignatexte="2016-05-09" id="JORFTEXT000033189653" naturetexte="DECISION" nortexte="AFSB1627405S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 9 mai 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033189669" datedebut="2999-01-01" datepublitexte="2016-10-05" datesignatexte="2016-05-09" id="JORFTEXT000033189669" naturetexte="DECISION" nortexte="AFSB1627423S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 9 mai 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033189693" datedebut="2999-01-01" datepublitexte="2016-10-05" datesignatexte="2016-05-09" id="JORFTEXT000033189693" naturetexte="DECISION" nortexte="AFSB1627432S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 9 mai 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033189703" datedebut="2999-01-01" datepublitexte="2016-10-05" datesignatexte="2016-05-09" id="JORFTEXT000033189703" naturetexte="DECISION" nortexte="AFSB1627439S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 9 mai 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033193094" datedebut="2999-01-01" datepublitexte="2016-10-06" datesignatexte="2016-06-23" id="JORFTEXT000033193094" naturetexte="DECISION" nortexte="AFSB1627674S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 23 juin 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033193110" datedebut="2999-01-01" datepublitexte="2016-10-06" datesignatexte="2016-06-23" id="JORFTEXT000033193110" naturetexte="DECISION" nortexte="AFSB1627700S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 23 juin 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033234615" datedebut="2999-01-01" datepublitexte="2016-10-14" datesignatexte="2016-05-09" id="JORFTEXT000033234615" naturetexte="DECISION" nortexte="AFSB1628557S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 9 mai 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033419053" datedebut="2999-01-01" datepublitexte="2016-11-19" datesignatexte="2016-10-17" id="JORFARTI000033419054" naturetexte="DECISION" nortexte="CSCL1629903X" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 17 octobre 2016 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033440835" datedebut="2999-01-01" datepublitexte="2016-11-22" datesignatexte="2016-10-10" id="JORFTEXT000033440835" naturetexte="DECISION" nortexte="AFSB1633046S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 10 octobre 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034015514" datedebut="2999-01-01" datepublitexte="2017-02-09" datesignatexte="2016-12-21" id="JORFTEXT000034015514" naturetexte="DECISION" nortexte="AFSB1703295S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 21 décembre 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034015493" datedebut="2999-01-01" datepublitexte="2017-02-09" datesignatexte="2016-11-07" id="JORFTEXT000034015493" naturetexte="DECISION" nortexte="AFSB1703306S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 novembre 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034015504" datedebut="2999-01-01" datepublitexte="2017-02-09" datesignatexte="2016-11-07" id="JORFTEXT000034015504" naturetexte="DECISION" nortexte="AFSB1703309S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 novembre 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034968527" datedebut="2999-01-01" datepublitexte="2017-06-20" datesignatexte="2017-02-01" id="JORFTEXT000034968527" naturetexte="DECISION" nortexte="SSAB1716764S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 1er février 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034968516" datedebut="2999-01-01" datepublitexte="2017-06-20" datesignatexte="2016-12-21" id="JORFTEXT000034968516" naturetexte="DECISION" nortexte="SSAB1716756S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 21 décembre 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034968538" datedebut="2999-01-01" datepublitexte="2017-06-20" datesignatexte="2017-03-28" id="JORFTEXT000034968538" naturetexte="DECISION" nortexte="SSAB1716773S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 28 mars 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034968560" datedebut="2999-01-01" datepublitexte="2017-06-20" datesignatexte="2017-03-28" id="JORFTEXT000034968560" naturetexte="DECISION" nortexte="SSAB1716778S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 28 mars 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034968570" datedebut="2999-01-01" datepublitexte="2017-06-20" datesignatexte="2017-03-28" id="JORFTEXT000034968570" naturetexte="DECISION" nortexte="SSAB1716780S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 28 mars 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035450720" datedebut="2999-01-01" datepublitexte="2017-08-24" datesignatexte="2017-07-13" id="JORFTEXT000035450720" naturetexte="DECISION" nortexte="SSAB1723902S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 13 juillet 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035450709" datedebut="2999-01-01" datepublitexte="2017-08-24" datesignatexte="2017-06-23" id="JORFTEXT000035450709" naturetexte="DECISION" nortexte="SSAB1723906S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 23 juin 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036236771" datedebut="2999-01-01" datepublitexte="2017-12-20" datesignatexte="2017-10-30" id="JORFTEXT000036236771" naturetexte="DECISION" nortexte="SSAB1735045S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 30 octobre 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036575052" datedebut="2999-01-01" datepublitexte="2018-02-06" datesignatexte="2017-12-07" id="JORFTEXT000036575052" naturetexte="DECISION" nortexte="SSAB1803235S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 décembre 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036575063" datedebut="2999-01-01" datepublitexte="2018-02-06" datesignatexte="2017-12-07" id="JORFTEXT000036575063" naturetexte="DECISION" nortexte="SSAB1803244S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 7 décembre 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036589906" datedebut="2999-01-01" datepublitexte="2018-02-10" datesignatexte="2017-12-20" id="JORFTEXT000036589906" naturetexte="DECISION" nortexte="SSAB1803340S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 20 décembre 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036589915" datedebut="2999-01-01" datepublitexte="2018-02-10" datesignatexte="2017-12-20" id="JORFTEXT000036589915" naturetexte="DECISION" nortexte="SSAB1803344S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 20 décembre 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036589926" datedebut="2999-01-01" datepublitexte="2018-02-10" datesignatexte="2017-12-20" id="JORFTEXT000036589926" naturetexte="DECISION" nortexte="SSAB1803357S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 20 décembre 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036589940" datedebut="2999-01-01" datepublitexte="2018-02-10" datesignatexte="2017-12-20" id="JORFTEXT000036589940" naturetexte="DECISION" nortexte="SSAB1803352S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 20 décembre 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036589951" datedebut="2999-01-01" datepublitexte="2018-02-10" datesignatexte="2017-12-20" id="JORFTEXT000036589951" naturetexte="DECISION" nortexte="SSAB1803354S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 20 décembre 2017, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036794500" datedebut="2999-01-01" datepublitexte="2018-04-13" datesignatexte="2018-02-06" id="JORFTEXT000036794500" naturetexte="DECISION" nortexte="SSAB1809895S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 6 février 2018, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000037330540" datedebut="2999-01-01" datepublitexte="2018-08-24" datesignatexte="2018-07-11" id="JORFTEXT000037330540" naturetexte="DECISION" nortexte="SSAB1822734S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 juillet 2018, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000037330551" datedebut="2999-01-01" datepublitexte="2018-08-24" datesignatexte="2018-07-11" id="JORFTEXT000037330551" naturetexte="DECISION" nortexte="SSAB1822736S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 juillet 2018, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000037330560" datedebut="2999-01-01" datepublitexte="2018-08-24" datesignatexte="2018-07-11" id="JORFTEXT000037330560" naturetexte="DECISION" nortexte="SSAB1822737S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 juillet 2018, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000037330571" datedebut="2999-01-01" datepublitexte="2018-08-24" datesignatexte="2018-07-11" id="JORFTEXT000037330571" naturetexte="DECISION" nortexte="SSAB1822745S" num="" numtexte="" sens="cible" typelien="CITATION">Décision du 11 juillet 2018, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000037642030" datedebut="2999-01-01" datepublitexte="2018-11-25" datesignatexte="2999-01-01" id="JORFARTI000037642031" naturetexte="AVIS" nortexte="CDHX1831903V" num="" numtexte="" sens="cible" typelien="CITATION">Avis - art., v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2011-07-09" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024325489" naturetexte="CODE" nortexte="" num="L2141-1" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L2141-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2017-01-14" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000033862982" naturetexte="CODE" nortexte="" num="L2141-11-1" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L2141-11-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2011-07-09" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024325625" naturetexte="CODE" nortexte="" num="L2151-6" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L2151-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2000-06-22" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687518" naturetexte="CODE" nortexte="" num="L2211-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. L2211-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2000-06-22" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687518" naturetexte="CODE" nortexte="" num="L2211-1" numtexte="" sens="cible" typelien="PILOTE_SUIVEUR">Code de la santé publique - art. L2211-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2008-05-25" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000018846432" naturetexte="CODE" nortexte="" num="R2141-14" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R2141-14 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2016-03-07" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000032173073" naturetexte="CODE" nortexte="" num="R2141-15" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R2141-15 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2012-04-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000025681559" naturetexte="CODE" nortexte="" num="R2151-13" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R2151-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2012-04-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000025681572" naturetexte="CODE" nortexte="" num="R2151-18" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R2151-18 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datedebut="1973-11-23" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006648377" naturetexte="CODE" nortexte="" num="L341-5" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L341-5 (Ab)</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 1803-03-08</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Loi 1803-03-08 promulguée le 18 mars 1803</LIEN>
+</LIENS>
+</ARTICLE>

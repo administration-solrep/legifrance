@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006433094</ID>
+<ANCIEN_ID>ACAXXXXXXXX5X00883AAXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/30/LEGIARTI000006433094.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006433093</CID>
+<NUM>883</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="2672">42949</TECH_ORDRE>
+<DATE_DEBUT>2007-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006433093</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006090271" debut="1803-04-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006090271">Livre III : Des différentes manières dont on acquiert la propriété</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117929" debut="1803-04-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117929">Titre Ier : Des successions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136288" debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136288">Chapitre VIII : Du partage.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006150543" debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150543">Section 4 : Des effets du partage et de la garantie des lots</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre III : Des différentes manières dont on acquiert la propriété</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre Ier : Des successions</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre VIII : Du partage.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 4 : Des effets du partage et de la garantie des lots</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1977-07-01" etat="MODIFIE" fin="2007-01-01" id="LEGIARTI000006433093" num="883" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006433094" num="883" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Chaque cohéritier est censé avoir succédé seul et immédiatement à tous les effets compris dans son lot, ou à lui échus sur licitation, et n'avoir jamais eu la propriété des autres effets de la succession.<p/>
+<p/>   Il en est de même des biens qui lui sont advenus par tout autre acte ayant pour effet de faire cesser l'indivision. Il n'est pas distingué selon que l'acte fait cesser l'indivision en tout ou partie, à l'égard de certains biens ou de certains héritiers seulement.<p/>
+<p/>   Toutefois, les actes valablement accomplis soit en vertu d'un mandat des coïndivisaires, soit en vertu d'une autorisation judiciaire, conservent leurs effets quelle que soit, lors du partage, l'attribution des biens qui en ont fait l'objet.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029574297" datedebut="2999-01-01" datepublitexte="2014-10-14" datesignatexte="2014-10-09" id="JORFTEXT000029574297" naturetexte="DECISION" nortexte="CSCL1423966S" num="" numtexte="2014-701 DC" sens="cible" typelien="CITATION">DÉCISION n°2014-701 DC du 9 octobre 2014, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datedebut="1992-07-03" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006279516" naturetexte="CODE" nortexte="" num="L613-30" numtexte="" sens="cible" typelien="CITATION">Code de la propriété intellectuelle - art. L613-30 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datedebut="2014-10-15" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000029594354" naturetexte="CODE" nortexte="" num="L143-4" numtexte="" sens="cible" typelien="CITATION">Code rural et de la pêche maritime - art. L143-4 (V)</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 1803-04-19</LIEN>
+<LIEN cidtexte="JORFTEXT000000313972" datedebut="1990-01-25" datepublitexte="1962-08-10" datesignatexte="1962-08-08" id="LEGIARTI000006600070" naturetexte="LOI" nortexte="" num="7" numtexte="62-933" sens="cible" typelien="CITATION">Loi n°62-933 du 8 août 1962 - art. 7 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000878026" datedebut="1968-02-04" datepublitexte="1967-01-04" datesignatexte="1967-01-03" id="LEGIARTI000006878367" naturetexte="LOI" nortexte="" num="56" numtexte="67-5" sens="cible" typelien="CITATION">Loi n°67-5 du 3 janvier 1967 - art. 56 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000317285" datedebut="1979-07-01" datepublitexte="1968-01-03" datesignatexte="1968-01-02" id="LEGIARTI000006281127" naturetexte="LOI" nortexte="" num="42" numtexte="68-1" sens="cible" typelien="CITATION">Loi n°68-1 du 2 janvier 1968 - art. 42 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000637158" datedebut="2007-01-01" datepublitexte="2006-06-24" datesignatexte="2006-06-23" id="LEGIARTI000006284837" naturetexte="LOI" nortexte="JUSX0500024L" num="3" numtexte="2006-728" sens="source" typelien="MODIFICATION">Loi n°2006-728 du 23 juin 2006 - art. 3 () JORF 24 juin 2006 en vigueur le 1er janvier 2007</LIEN>
+</LIENS>
+</ARTICLE>

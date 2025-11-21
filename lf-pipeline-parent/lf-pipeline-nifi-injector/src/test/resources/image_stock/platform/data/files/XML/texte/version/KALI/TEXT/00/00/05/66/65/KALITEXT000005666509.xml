@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>KALITEXT000005666509</ID>
+<ANCIEN_ID>K4Y95009</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>texte/version/KALI/TEXT/00/00/05/66/65/KALITEXT000005666509.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>KALITEXT000005666509</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR>SOCT0612140A</NOR>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">2006-10-19</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2006-10-29</DERNIERE_MODIFICATION>
+<ORIGINE_PUBLI numero_bo=""/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635560" nature="IDCC" numero="2336" titreSCT="Textes Extensions"/>
+</CONTENEURS_STRUCTURE>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>5</NATURE_ORDRE>
+<TITRE>ARRETE du 19 octobre 2006</TITRE>
+<TITREFULL>Arrêté portant extension d'un accord conclu dans le cadre de la convention collective nationale des organismes gestionnaires de foyers et services pour jeunes travailleurs (n° 2336).  JORF 29 octobre 2006.</TITREFULL>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<LIBELLE_EXTENSION/>
+<LIBELLE_ELARGISSEMENT/>
+<NUM_VERSION/>
+<ETAT>VIGUEUR</ETAT>
+<RENVOI>
+<CONTENU/>
+</RENVOI>
+<DATE_DEBUT>2006-10-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<MCS_TXT>
+<MC>Précarité</MC>
+<MC>insertion</MC>
+<MC>apprentissage</MC>
+<MC>alternance</MC>
+<MC>décohabitation</MC>
+<MC>demandeurs d'emploi</MC>
+</MCS_TXT>
+<MCS_APPELLATION/>
+<LIENS/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>   Le ministre de l'emploi, de la cohésion sociale et du logement,<p/>
+    Vu les articles L. 133-1 et suivants du code du travail ;<p/>
+    Vu l'arrêté du 9 février 2004 et les arrêtés successifs, notamment celui du 30 mai 2006, portant extension de la convention collective nationale des organismes gestionnaires de foyers et services pour jeunes travailleurs du 16 juillet 2003, complétée par trois annexes ;<p/>
+    Vu l'accord n° 5 du 15 mars 2005, relatif à la formation professionnelle, conclu dans le cadre de la convention collective nationale susvisée ;<p/>
+    Vu la demande d'extension présentée par les organisations signataires ;<p/>
+    Vu l'avis publié au Journal officiel du 11 mars 2006 ;<p/>
+    Vu les avis recueillis au cours de l'enquête ;<p/>
+    Vu l'avis motivé de la Commission nationale de la négociation collective (sous-commission des conventions et accords), rendu en séance du 6 octobre 2006,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<FAIT_A>
+<CONTENU/>
+</FAIT_A>
+<SIGNPATRON>
+<CONTENU/>
+</SIGNPATRON>
+<SIGNSYNDIC>
+<CONTENU/>
+</SIGNSYNDIC>
+<ORGADHERE>
+<CONTENU/>
+</ORGADHERE>
+<ORGDENONCE>
+<CONTENU/>
+</ORGDENONCE>
+<SIGNEXT>
+<CONTENU/>
+</SIGNEXT>
+<EXECUTION>
+<CONTENU/>
+</EXECUTION>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='dashboard form-page')}">
+  <!-- Suppression du tag body (th:remove)  -->
+    <body th:remove="tag">
+      <div class="content">
+        <div class="main-col">
+          <h1>[[#{user.account.confirm.title}]]</h1>
+          <div id="confirm"
+          class="alert alert-success">
+          <span aria-hidden="true" class="icon"></span>
+          <div class="alert-content">
+            [(#{user.account.confirm.message})]
+            <strong>[[${user.email}]]</strong>
+          </div>
+        </div>
+        </div>
+      </div>
+  </body>
+</html>

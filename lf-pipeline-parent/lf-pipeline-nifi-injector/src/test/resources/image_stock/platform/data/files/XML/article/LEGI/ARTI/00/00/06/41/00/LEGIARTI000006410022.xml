@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006410022</ID>
+<ANCIEN_ID>PAIHKXXXXXX010AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/00/LEGIARTI000006410022.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006410022</CID>
+<NUM>10</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="10">42949</TECH_ORDRE>
+<DATE_DEBUT>2006-07-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000791139" date_publi="2006-07-19" date_renseignee="T" date_signature="2006-07-04" mesure_nominative="F" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nature_ordre="5" nor="DEFP0600823A" num="" num_parution_jo="0165">
+<TITRE_TXT c_titre_court="Arrêté du 4 juillet 2006" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000791139">Arrêté du 4 juillet 2006 fixant les modalités de la consultation du personnel organisée en vue de déterminer la représentativité des organisations syndicales appelées à désigner des représentants au comité technique paritaire central de l'Office national des anciens combattants et victimes de guerre</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 juillet 2006" debut="2006-07-19" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006054050">Arrêté du 4 juillet 2006 fixant les modalités de la consultation du personnel organisée en vue de déterminer la représentativité des organisations syndicales appelées à désigner des représentants au comité technique paritaire central de l'Office national des anciens combattants et victimes de guerre.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089124" debut="2006-07-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089124">VI  - Recensement, dépouillement et résultats du scrutin.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>VI  - Recensement, dépouillement et résultats du scrutin.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2006-07-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006410022" num="10" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Le recensement, le dépouillement et la proclamation des résultats ont lieu dans les conditions suivantes :<p/>
+<p/>   Au fur et à mesure de la réception des votes par correspondance, le président du bureau central place, sans les ouvrir, les enveloppes n° 3 dans une urne réservée à cet effet, distincte de l'urne destinée à recueillir les suffrages exprimés par les agents ayant voté directement au bureau de vote central.<p/>
+<p/>   A l'issue du scrutin, le président du bureau central vide l'urne contenant les votes par correspondance, ouvre les enveloppes n° 3 puis les enveloppes n° 2 et fait émarger sur la liste électorale le nom de chaque agent votant. Il dépose au fur et à mesure les enveloppes n° 1 dans l'urne contenant déjà les suffrages exprimés par les agents ayant voté directement au bureau de vote central.<p/>
+<p/>   Cependant le président du bureau de vote met à part sans les ouvrir les enveloppes émanant d'électeurs qui auraient pris part au vote directement. Dans ce cas, le vote par correspondance n'est pas pris en compte. De même sont mises à part sans être ouvertes et sont annexées au procès-verbal les enveloppes n° 2 sur lesquelles ne figurent pas le nom et la signature du votant ou sur lesquelles le nom est illisible, les enveloppes n° 2 multiples parvenues sous la signature d'un même agent, les enveloppes n° 1 parvenues en nombre multiple sous une même enveloppe et les enveloppes n° 1 portant une mention ou un signe distinctif.<p/>
+<p/>   Le bureau de vote central procède à la constatation du nombre de votants à partir des émargements portés sur la liste électorale.<p/>
+<p/>   Si le nombre de votants est inférieur à la moitié du nombre des personnels appelés à voter, il n'est pas procédé au dépouillement du scrutin et un second scrutin est organisé. Dans le cas contraire, il est procédé au dépouillement du scrutin.<p/>
+<p/>   Sont considérés comme nuls les suffrages exprimés par :<p/>
+<p/>   - des bulletins non conformes au modèle fourni par l'administration ;<p/>
+<p/>   - des bulletins comportant des surcharges ou des ratures ;<p/>
+<p/>   - des bulletins multiples émanant de différentes organisations syndicales.<p/>
+<p/>   Sont considérés comme valablement exprimés et comptent pour un seul vote les bulletins multiples émanant d'une même organisation syndicale.<p/>
+<p/>   Le bureau de vote central établit un procès-verbal des opérations de vote dans lequel sont consignées les opérations de recensement des votes par correspondance ; il détermine le nombre de voix obtenu par chaque organisation syndicale et proclame les résultats de la consultation.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

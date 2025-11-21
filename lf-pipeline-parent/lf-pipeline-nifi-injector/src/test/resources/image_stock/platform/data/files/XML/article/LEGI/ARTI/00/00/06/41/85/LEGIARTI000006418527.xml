@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006418527</ID>
+<ANCIEN_ID>PCAXXXXXXXX1X432L14AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/85/LEGIARTI000006418527.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006418526</CID>
+<NUM>432-14</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="25">85898</TECH_ORDRE>
+<DATE_DEBUT>1995-02-09</DATE_DEBUT>
+<DATE_FIN>2002-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006418526</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117602" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117602">Livre IV : Des crimes et délits contre la nation, l'Etat et la paix publique</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136046" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136046">Titre III : Des atteintes à l'autorité de l'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149848" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149848">Chapitre II : Des atteintes à l'administration publique commises par des personnes exerçant une fonction publique</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165364" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165364">Section 3 : Des manquements au devoir de probité</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006181777" debut="1995-02-09" etat="MODIFIE" fin="2016-12-11" id="LEGISCTA000006181777">Paragraphe 4 : Des atteintes à la liberté d'accès et à l'égalité des candidats dans les marchés publics et les délégations de service public</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006181777" debut="2016-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000033611466">Paragraphe 4 : Des atteintes à la liberté d'accès et à l'égalité des candidats dans les marchés publics et les contrats de concession</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie législative</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre IV : Des crimes et délits contre la nation, l'Etat et la paix publique</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre III : Des atteintes à l'autorité de l'Etat</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre II : Des atteintes à l'administration publique commises par des personnes exerçant une fonction publique</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 3 : Des manquements au devoir de probité</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Paragraphe 4 : Des atteintes à la liberté d'accès et à l'égalité des candidats dans les marchés publics et les délégations de service public</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="1995-02-09" id="LEGIARTI000006418526" num="432-14" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-02-09" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006418527" num="432-14" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2013-12-08" id="LEGIARTI000006418528" num="432-14" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-12-08" etat="MODIFIE" fin="2016-12-11" id="LEGIARTI000028311959" num="432-14" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033611461" num="432-14" ordre="" origine="LEGI" version="5.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Est puni de deux ans d'emprisonnement et de 200 000 F d'amende le fait par une personne dépositaire de l'autorité publique ou chargée d'une mission de service public ou investie d'un mandat électif public ou exerçant les fonctions de représentant, administrateur ou agent de l'Etat, des collectivités territoriales, des établissements publics, des sociétés d'économie mixte d'intérêt national chargées d'une mission de service public et des sociétés d'économie mixte locales ou par toute personne agissant pour le compte de l'une de celles susmentionnées de procurer ou de tenter de procurer à autrui un avantage injustifié par un acte contraire aux dispositions législatives ou réglementaires ayant pour objet de garantir la liberté d'accès et l'égalité des candidats dans les marchés publics et les délégations de service public.<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000352316" datedebut="1994-03-01" datepublitexte="1991-01-05" datesignatexte="1991-01-03" id="LEGIARTI000006204488" naturetexte="LOI" nortexte="ECOX9000061L" num="5" numtexte="91-3" sens="cible" typelien="CITATION">Loi n° 91-3 du 3 janvier 1991 - art. 5 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000352316" datedebut="1994-03-01" datepublitexte="1991-01-05" datesignatexte="1991-01-03" id="LEGIARTI000006204492" naturetexte="LOI" nortexte="ECOX9000061L" num="7" numtexte="91-3" sens="cible" typelien="CITATION">Loi n° 91-3 du 3 janvier 1991 - art. 7 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000722860" datedebut="2999-01-01" datepublitexte="1992-07-23" datesignatexte="1992-07-22" id="JORFTEXT000000722860" naturetexte="LOI" nortexte="JUSX9100041L" num="" numtexte="92-686" sens="source" typelien="CODIFICATION">Loi 92-686 1992-07-22</LIEN>
+<LIEN cidtexte="JORFTEXT000000722860" datedebut="2999-01-01" datepublitexte="1992-07-23" datesignatexte="1992-07-22" id="JORFTEXT000000722860" naturetexte="LOI" nortexte="JUSX9100041L" num="" numtexte="92-686" sens="source" typelien="SPEC_APPLI">Loi 92-686 1992-07-22 art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datedebut="2999-01-01" datepublitexte="1992-12-23" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="SPEC_APPLI">Loi 92-1336 1992-12-16 art. 373</LIEN>
+<LIEN cidtexte="JORFTEXT000000350927" datedebut="1995-02-09" datepublitexte="1995-02-09" datesignatexte="1995-02-08" id="LEGIARTI000006355571" naturetexte="LOI" nortexte="INTX9400551L" num="10" numtexte="95-127" sens="source" typelien="MODIFICATION">Loi n°95-127 du 8 février 1995 - art. 10 () JORF 9 février 1995</LIEN>
+<LIEN cidtexte="JORFTEXT000000371690" datedebut="1995-08-06" datepublitexte="1995-08-06" datesignatexte="1995-08-03" id="LEGIARTI000006492670" naturetexte="LOI" nortexte="JUSX9500089L" num="25" numtexte="95-884" sens="cible" typelien="CITATION">Loi n°95-884 du 3 août 1995 - art. 25 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000021044751" datedebut="2999-01-01" datepublitexte="2009-09-18" datesignatexte="2009-09-07" id="JORFARTI000021044752" naturetexte="CIRCULAIRE" nortexte="ECEM0917498C" num="" numtexte="" sens="cible" typelien="CITATION">Circulaire du 7 septembre 2009 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032149571" datedebut="2999-01-01" datepublitexte="2016-03-04" datesignatexte="2999-01-01" id="JORFARTI000032149742" naturetexte="RAPPORT" nortexte="HATX1605287P" num="" numtexte="" sens="cible" typelien="CITATION">Rapport - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035317699" datedebut="2999-01-01" datepublitexte="2017-07-30" datesignatexte="2999-01-01" id="JORFARTI000035317794" naturetexte="ARRETE" nortexte="AMFP1722206X" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035933506" datedebut="2999-01-01" datepublitexte="2017-10-31" datesignatexte="2017-10-19" id="JORFARTI000035933598" naturetexte="DECISION" nortexte="MNEX1729892S" num="" numtexte="16 quinquies" sens="cible" typelien="CITATION">Décision n°16 quinquies du 19 octobre 2017 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036246476" datedebut="2999-01-01" datepublitexte="2017-12-22" datesignatexte="2999-01-01" id="JORFARTI000036246477" naturetexte="AVIS" nortexte="CPAZ1735744V" num="" numtexte="" sens="cible" typelien="CITATION">Avis divers - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036565081" datedebut="2999-01-01" datepublitexte="2018-02-02" datesignatexte="2018-01-31" id="JORFTEXT000036565081" naturetexte="DECISION" nortexte="CSAC1803199S" num="" numtexte="2018-13" sens="cible" typelien="CITATION">Décision n°2018-13 du 31 janvier 2018, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000038048096" datedebut="2999-01-01" datepublitexte="2019-01-24" datesignatexte="2999-01-01" id="JORFARTI000038048196" naturetexte="ARRETE" nortexte="AMFP1901678X" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté - art., v. init.</LIEN>
+</LIENS>
+</ARTICLE>

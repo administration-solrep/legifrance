@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section III : Mesures particulières</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1982-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163119</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180081" debut="1982-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGISCTA000006180081" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180081.xml">1° : Avis à tiers détenteur</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180081" debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036365793" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/36/36/57/LEGISCTA000036365793.xml">1° : Saisie administrative à tiers détenteur</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000033790049" debut="2017-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGISCTA000033790049" isParent="F" niv="6" ordre="64423" url="/LEGI/SCTA/00/00/33/79/00/LEGISCTA000033790049.xml">1° bis : Avis de saisie en matière de contributions indirectes </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000033790049" debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036365787" isParent="F" niv="6" ordre="64423" url="/LEGI/SCTA/00/00/36/36/57/LEGISCTA000036365787.xml">1° bis : Saisie administrative à tiers détenteur en matière de contributions indirectes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180080" debut="1982-01-01" etat="ABROGE" fin="1992-07-04" id="LEGISCTA000006180080" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180080.xml">Avis à tiers détenteur.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180082" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180082" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180082.xml">2° : Rémunérations du travail</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180083" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180083" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180083.xml">3° : Obligations des dépositaires publics de fonds</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180084" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180084" isParent="F" niv="6" ordre="214745" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180084.xml">4° : Responsabilité des dirigeants et gérants de sociétés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180113" debut="1982-01-01" etat="ABROGE" fin="1993-08-18" id="LEGISCTA000006180113" isParent="F" niv="6" ordre="257694" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180113.xml">Vente de fonds de commerce.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180134" debut="1993-08-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180134" isParent="F" niv="6" ordre="300643" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180134.xml">5° : Vente de fonds de commerce</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180085" debut="1982-01-01" etat="ABROGE" fin="2006-01-01" id="LEGISCTA000006180085" isParent="F" niv="6" ordre="343592" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180085.xml">6° : Liquidation des biens.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180087" debut="1994-09-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180087" isParent="F" niv="6" ordre="386541" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180087.xml">7° : Liquidation judiciaire</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180086" debut="1986-01-01" etat="ABROGE" fin="1994-09-02" id="LEGISCTA000006180086" isParent="F" niv="6" ordre="429490" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180086.xml">Liquidation judiciaire.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180114" debut="1986-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180114" isParent="F" niv="6" ordre="472439" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180114.xml">8° : Procédure accélérée</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180088" debut="1987-07-09" etat="ABROGE" fin="2005-01-01" id="LEGISCTA000006180088" isParent="F" niv="6" ordre="515388" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180088.xml">9° : Contrainte par corps.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180115" debut="1984-07-24" etat="ABROGE" fin="1994-09-02" id="LEGISCTA000006180115" isParent="F" niv="6" ordre="558337" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180115.xml">Contrainte par corps.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180089" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180089" isParent="F" niv="6" ordre="601286" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180089.xml">10° : Taxes sur le chiffre d'affaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000020615000" debut="2009-05-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000020628114" isParent="F" niv="6" ordre="1074042466" url="/LEGI/SCTA/00/00/20/62/81/LEGISCTA000020628114.xml">11° : Créances de l'Etat faisant l'objet d'un titre de perception visé à l'article L. 252 A</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026142315" debut="2011-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026142315" isParent="F" niv="6" ordre="1610763056" url="/LEGI/SCTA/00/00/26/14/23/LEGISCTA000026142315.xml">12° Entrepreneur individuel à responsabilité limitée</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069583" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Livre des procédures fiscales" debut="1938-06-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069583">Livre des procédures fiscales</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084350" debut="1938-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084350">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114549" debut="1938-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114549">Première partie : Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133964" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133964">Titre IV : Le recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147339" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147339">Chapitre premier : Les procédures de recouvrement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

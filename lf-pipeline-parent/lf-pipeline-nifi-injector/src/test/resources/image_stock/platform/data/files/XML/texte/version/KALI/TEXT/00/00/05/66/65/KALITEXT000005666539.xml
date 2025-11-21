@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>KALITEXT000005666539</ID>
+<ANCIEN_ID>KTH92008</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>texte/version/KALI/TEXT/00/00/05/66/65/KALITEXT000005666539.xml</URL>
+<NATURE>AVENANT</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>KALITEXT000005666539</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR>ASET0150758M</NOR>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">2001-07-04</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2004-07-23</DERNIERE_MODIFICATION>
+<ORIGINE_PUBLI numero_bo=""/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>50</NATURE_ORDRE>
+<TITRE>Salaires</TITRE>
+<TITREFULL>Avenant du 4 juillet 2001 relatif aux salaires</TITREFULL>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<LIBELLE_EXTENSION/>
+<LIBELLE_ELARGISSEMENT/>
+<NUM_VERSION/>
+<ETAT>ABROGE</ETAT>
+<RENVOI>
+<CONTENU/>
+</RENVOI>
+<DATE_DEBUT>2001-07-04</DATE_DEBUT>
+<DATE_FIN>2004-07-23</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<MCS_APPELLATION/>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Avenant 2001-07-04 BO conventions collectives 2001-38</LIEN>
+</LIENS>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<FAIT_A>
+<CONTENU/>
+</FAIT_A>
+<SIGNPATRON>
+<CONTENU>   Organisation patronale signataire :<p/>
+    Le syndicat national des sociétés d'assistance (SNSA), 21, rue de Châteaudun, 75447 Paris Cedex 9,<p/>
+</CONTENU>
+</SIGNPATRON>
+<SIGNSYNDIC>
+<CONTENU>   Syndicats de salariés signataires :<p/>
+    Le SNAETAM CFE-CGC ;<p/>
+    La fédération des services CFDT,<p/>
+</CONTENU>
+</SIGNSYNDIC>
+<ORGADHERE>
+<CONTENU/>
+</ORGADHERE>
+<ORGDENONCE>
+<CONTENU/>
+</ORGDENONCE>
+<SIGNEXT>
+<CONTENU/>
+</SIGNEXT>
+<EXECUTION>
+<CONTENU/>
+</EXECUTION>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

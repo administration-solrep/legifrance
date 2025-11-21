@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006415016</ID>
+<ANCIEN_ID>PBHRHXXXXXX009AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/50/LEGIARTI000006415016.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006415016</CID>
+<NUM>9</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="17">386541</TECH_ORDRE>
+<DATE_DEBUT>2006-12-31</DATE_DEBUT>
+<DATE_FIN>2013-04-06</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000646649" date_publi="2006-12-31" date_renseignee="T" date_signature="2006-12-23" mesure_nominative="F" ministere="MINISTERE DE LA FONCTION PUBLIQUE" nature="DECRET" nature_ordre="4" nor="FPPA0600168D" num="2006-1827" num_parution_jo="0303">
+<TITRE_TXT c_titre_court="Décret n°2006-1827 du 23 décembre 2006" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000646649">Décret n° 2006-1827 du 23 décembre 2006 relatif aux règles du classement d'échelon consécutif à la nomination dans certains corps de catégorie A de la fonction publique de l'Etat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2006-1827 du 23 décembre 2006" debut="2006-12-31" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006055190">Décret n°2006-1827 du 23 décembre 2006 relatif aux règles du classement d'échelon consécutif à la nomination dans certains corps de catégorie A de la fonction publique de l'Etat.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089461" debut="2006-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089461">TITRE Ier : DISPOSITIONS GÉNÉRALES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>TITRE Ier : DISPOSITIONS GÉNÉRALES.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-12-31" etat="MODIFIE" fin="2013-04-06" id="LEGIARTI000006415016" num="9" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-04-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027274045" num="9" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Les personnes qui justifient de l'exercice d'une ou plusieurs activités professionnelles accomplies sous un régime juridique autre que celui d'agent public, dans des fonctions et domaines d'activité susceptibles d'être rapprochés de ceux dans lesquels exercent les membres du corps dans lequel ils sont nommés, sont classées à un échelon déterminé en prenant en compte, dans la limite de sept années, la moitié de cette durée totale d'activité professionnelle.<p/>
+<p/>   Un arrêté du ministre chargé de la fonction publique et du ministre intéressé fixe la liste des professions prises en compte et les conditions d'application du présent article. Cet arrêté est pris par le seul ministre chargé de la fonction publique pour les corps relevant du décret n° 98-188 du 19 mars 1998 fixant les dispositions statutaires applicables aux corps de chargés d'études documentaires et du décret n° 2005-1215 du 26 septembre 2005 portant dispositions statutaires communes applicables aux corps des attachés d'administration et à certains corps analogues.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684697" datedebut="2017-01-01" datepublitexte="1989-10-19" datesignatexte="1989-10-18" id="LEGIARTI000034060280" naturetexte="DECRET" nortexte="DEFP8901695D" num="8" numtexte="89-750" sens="cible" typelien="CITATION">Décret n°89-750 du 18 octobre 1989 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000388059" datedebut="2999-01-01" datepublitexte="1998-03-20" datesignatexte="1998-03-19" id="JORFTEXT000000388059" naturetexte="DECRET" nortexte="FPPA9700198D" num="" numtexte="98-188" sens="source" typelien="CITATION">Décret 98-188 1998-03-19</LIEN>
+<LIEN cidtexte="JORFTEXT000000605410" datedebut="2999-01-01" datepublitexte="2005-09-28" datesignatexte="2005-09-26" id="JORFTEXT000000605410" naturetexte="DECRET" nortexte="FPPA0500078D" num="" numtexte="2005-1215" sens="source" typelien="CITATION">Décret 2005-1215 2005-09-26</LIEN>
+<LIEN cidtexte="JORFTEXT000000648017" datedebut="2007-04-15" datepublitexte="2007-04-15" datesignatexte="2007-03-30" id="LEGIARTI000006262779" naturetexte="ARRETE" nortexte="FPPA0700026A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 30 mars 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000648016" datedebut="2007-08-09" datepublitexte="2007-04-15" datesignatexte="2007-03-30" id="LEGIARTI000024808064" naturetexte="ARRETE" nortexte="FPPA0700025A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 30 mars 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000464848" datedebut="2007-07-13" datepublitexte="2007-07-12" datesignatexte="2007-06-21" id="LEGIARTI000019430237" naturetexte="ARRETE" nortexte="MCCB0758412A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 juin 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000645277" datedebut="2007-07-13" datepublitexte="2007-07-12" datesignatexte="2007-06-21" id="LEGIARTI000019430241" naturetexte="ARRETE" nortexte="MCCB0758409A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 juin 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000645117" datedebut="2007-07-13" datepublitexte="2007-07-12" datesignatexte="2007-06-21" id="LEGIARTI000019430246" naturetexte="ARRETE" nortexte="MCCB0758411A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 juin 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000464848" datedebut="2007-07-13" datepublitexte="2007-07-12" datesignatexte="2007-06-21" id="LEGIARTI000019430239" naturetexte="ARRETE" nortexte="MCCB0758412A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 juin 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000645277" datedebut="2007-07-13" datepublitexte="2007-07-12" datesignatexte="2007-06-21" id="LEGIARTI000019430242" naturetexte="ARRETE" nortexte="MCCB0758409A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 juin 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000645117" datedebut="2007-07-13" datepublitexte="2007-07-12" datesignatexte="2007-06-21" id="LEGIARTI000019430245" naturetexte="ARRETE" nortexte="MCCB0758411A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 juin 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000616275" datedebut="2007-07-29" datepublitexte="2007-07-28" datesignatexte="2007-06-29" id="LEGIARTI000019429855" naturetexte="ARRETE" nortexte="ECEP0757014A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 29 juin 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000428600" datedebut="2007-07-29" datepublitexte="2007-07-28" datesignatexte="2007-06-29" id="LEGIARTI000019429936" naturetexte="ARRETE" nortexte="ECEP0756992A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 29 juin 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000616275" datedebut="2007-07-29" datepublitexte="2007-07-28" datesignatexte="2007-06-29" id="LEGIARTI000019429854" naturetexte="ARRETE" nortexte="ECEP0757014A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 29 juin 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000428600" datedebut="2007-07-29" datepublitexte="2007-07-28" datesignatexte="2007-06-29" id="LEGIARTI000019429937" naturetexte="ARRETE" nortexte="ECEP0756992A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 29 juin 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000796105" datedebut="2007-08-24" datepublitexte="2007-08-23" datesignatexte="2007-08-10" id="LEGIARTI000019498144" naturetexte="ARRETE" nortexte="DEFH0753381A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 10 août 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000796105" datedebut="2007-08-24" datepublitexte="2007-08-23" datesignatexte="2007-08-10" id="LEGIARTI000019498145" naturetexte="ARRETE" nortexte="DEFH0753381A" num="2." numtexte="" sens="cible" typelien="CITATION">Arrêté du 10 août 2007 - art. 2. (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000252139" datedebut="2007-08-29" datepublitexte="2007-08-28" datesignatexte="2007-08-13" id="LEGIARTI000019490781" naturetexte="ARRETE" nortexte="SJSG0763221A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 13 août 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000252139" datedebut="2007-08-29" datepublitexte="2007-08-28" datesignatexte="2007-08-13" id="LEGIARTI000019490779" naturetexte="ARRETE" nortexte="SJSG0763221A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 13 août 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000823621" datedebut="2007-09-06" datepublitexte="2007-09-05" datesignatexte="2007-08-28" id="LEGIARTI000019474395" naturetexte="ARRETE" nortexte="MAEA0763916A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 28 août 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000823621" datedebut="2007-09-06" datepublitexte="2007-09-05" datesignatexte="2007-08-28" id="LEGIARTI000019474396" naturetexte="ARRETE" nortexte="MAEA0763916A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 28 août 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018122597" datedebut="2008-02-16" datepublitexte="2008-02-15" datesignatexte="2007-12-14" id="LEGIARTI000018123080" naturetexte="ARRETE" nortexte="ECEP0768449A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 14 décembre 2007 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018122597" datedebut="2008-02-16" datepublitexte="2008-02-15" datesignatexte="2007-12-14" id="LEGIARTI000018123082" naturetexte="ARRETE" nortexte="ECEP0768449A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 14 décembre 2007 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018193758" datedebut="2008-03-01" datepublitexte="2008-02-29" datesignatexte="2008-02-20" id="LEGIARTI000019500360" naturetexte="ARRETE" nortexte="IOCA0801911A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 20 février 2008 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018193758" datedebut="2008-03-01" datepublitexte="2008-02-29" datesignatexte="2008-02-20" id="LEGIARTI000019500363" naturetexte="ARRETE" nortexte="IOCA0801911A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 20 février 2008 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018838045" datedebut="2008-05-25" datepublitexte="2008-05-24" datesignatexte="2008-05-07" id="LEGIARTI000018840628" naturetexte="ARRETE" nortexte="AGRS0804322A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 7 mai 2008 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018838045" datedebut="2008-05-25" datepublitexte="2008-05-24" datesignatexte="2008-05-07" id="LEGIARTI000018840630" naturetexte="ARRETE" nortexte="AGRS0804322A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 7 mai 2008 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019284569" datedebut="2008-08-06" datepublitexte="2008-08-05" datesignatexte="2008-07-23" id="LEGIARTI000019286275" naturetexte="ARRETE" nortexte="ESRH0801493A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 juillet 2008 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019284569" datedebut="2008-08-06" datepublitexte="2008-08-05" datesignatexte="2008-07-23" id="LEGIARTI000019286278" naturetexte="ARRETE" nortexte="ESRH0801493A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 juillet 2008 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019284569" datedebut="2008-08-06" datepublitexte="2008-08-05" datesignatexte="2008-07-23" id="LEGIARTI000019286281" naturetexte="ARRETE" nortexte="ESRH0801493A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 juillet 2008 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019595382" datedebut="2008-10-11" datepublitexte="2008-10-10" datesignatexte="2008-09-22" id="LEGIARTI000019598668" naturetexte="ARRETE" nortexte="JUSB0819820A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 22 septembre 2008 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019595382" datedebut="2008-10-11" datepublitexte="2008-10-10" datesignatexte="2008-09-22" id="LEGIARTI000019598664" naturetexte="ARRETE" nortexte="JUSB0819820A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 22 septembre 2008 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019897013" datedebut="2008-12-10" datepublitexte="2008-12-09" datesignatexte="2008-11-28" id="LEGIARTI000019898243" naturetexte="ARRETE" nortexte="JUSF0826462A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 28 novembre 2008 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019897024" datedebut="2008-12-10" datepublitexte="2008-12-09" datesignatexte="2008-11-28" id="LEGIARTI000019898254" naturetexte="ARRETE" nortexte="JUSF0826464A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 28 novembre 2008 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019897013" datedebut="2008-12-10" datepublitexte="2008-12-09" datesignatexte="2008-11-28" id="LEGIARTI000019898246" naturetexte="ARRETE" nortexte="JUSF0826462A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 28 novembre 2008 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019897024" datedebut="2008-12-10" datepublitexte="2008-12-09" datesignatexte="2008-11-28" id="LEGIARTI000019898257" naturetexte="ARRETE" nortexte="JUSF0826464A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 28 novembre 2008 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020337479" datedebut="2009-03-05" datepublitexte="2009-03-04" datesignatexte="2009-02-23" id="LEGIARTI000020338654" naturetexte="ARRETE" nortexte="ECEP0902398A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 février 2009 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020337479" datedebut="2009-03-05" datepublitexte="2009-03-04" datesignatexte="2009-02-23" id="LEGIARTI000020338657" naturetexte="ARRETE" nortexte="ECEP0902398A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 février 2009 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000022443385" datedebut="2010-07-08" datepublitexte="2010-07-07" datesignatexte="2010-06-15" id="LEGIARTI000022446368" naturetexte="ARRETE" nortexte="DEVK1007929A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 15 juin 2010 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000022443385" datedebut="2010-07-08" datepublitexte="2010-07-07" datesignatexte="2010-06-15" id="LEGIARTI000022446370" naturetexte="ARRETE" nortexte="DEVK1007929A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 15 juin 2010 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000024454127" datedebut="2011-08-11" datepublitexte="2011-08-10" datesignatexte="2011-07-29" id="LEGIARTI000024455339" naturetexte="ARRETE" nortexte="BCRP1121163A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 29 juillet 2011 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000024454127" datedebut="2013-06-22" datepublitexte="2011-08-10" datesignatexte="2011-07-29" id="LEGIARTI000027591450" naturetexte="ARRETE" nortexte="BCRP1121163A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 29 juillet 2011 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025411444" datedebut="2012-02-29" datepublitexte="2012-02-28" datesignatexte="2012-02-06" id="LEGIARTI000025412225" naturetexte="ARRETE" nortexte="EFIP1133964A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 6 février 2012 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025411444" datedebut="2012-02-29" datepublitexte="2012-02-28" datesignatexte="2012-02-06" id="LEGIARTI000025412227" naturetexte="ARRETE" nortexte="EFIP1133964A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 6 février 2012 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000027587130" datedebut="2999-01-01" datepublitexte="2013-06-21" datesignatexte="2013-06-11" id="JORFARTI000027587135" naturetexte="ARRETE" nortexte="EFIP1314303A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 11 juin 2013 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032825990" datedebut="2016-07-04" datepublitexte="2016-07-03" datesignatexte="2016-07-01" id="LEGIARTI000032828753" naturetexte="DECRET" nortexte="RDFF1613323D" num="4" numtexte="2016-907" sens="cible" typelien="CITATION">Décret n°2016-907 du 1er juillet 2016 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000034053325" datedebut="2999-01-01" datepublitexte="2017-02-17" datesignatexte="2017-02-15" id="JORFARTI000034053459" naturetexte="DECRET" nortexte="RDFF1631145D" num="34" numtexte="2017-194" sens="cible" typelien="CITATION">Décret n°2017-194 du 15 février 2017 - art. 34, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034053325" datedebut="2017-02-18" datepublitexte="2017-02-17" datesignatexte="2017-02-15" id="LEGIARTI000034054823" naturetexte="DECRET" nortexte="RDFF1631145D" num="56" numtexte="2017-194" sens="cible" typelien="CITATION">Décret n°2017-194 du 15 février 2017 - art. 56</LIEN>
+<LIEN cidtexte="JORFTEXT000034053325" datedebut="2999-01-01" datepublitexte="2017-02-17" datesignatexte="2017-02-15" id="JORFARTI000034053561" naturetexte="DECRET" nortexte="RDFF1631145D" num="76" numtexte="2017-194" sens="cible" typelien="CITATION">Décret n°2017-194 du 15 février 2017 - art. 76, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034053325" datedebut="2017-02-18" datepublitexte="2017-02-17" datesignatexte="2017-02-15" id="LEGIARTI000034054765" naturetexte="DECRET" nortexte="RDFF1631145D" num="9" numtexte="2017-194" sens="cible" typelien="CITATION">Décret n°2017-194 du 15 février 2017 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000034298929" datedebut="2017-03-30" datepublitexte="2017-03-29" datesignatexte="2017-03-27" id="LEGIARTI000034302283" naturetexte="DECRET" nortexte="MCCB1701272D" num="11" numtexte="2017-418" sens="cible" typelien="CITATION">Décret n°2017-418 du 27 mars 2017 - art. 11 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000034330651" datedebut="2999-01-01" datepublitexte="2017-04-02" datesignatexte="2017-03-31" id="JORFARTI000034330724" naturetexte="DECRET" nortexte="INTA1629917D" num="4" numtexte="2017-466" sens="cible" typelien="CITATION">Décret n°2017-466 du 31 mars 2017 - art. 4, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000034455184" datedebut="2017-04-24" datepublitexte="2017-04-23" datesignatexte="2017-04-21" id="LEGIARTI000034460212" naturetexte="DECRET" nortexte="MAEA1705849D" num="5" numtexte="2017-593" sens="cible" typelien="CITATION">Décret n°2017-593 du 21 avril 2017 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000034455856" datedebut="2017-04-24" datepublitexte="2017-04-23" datesignatexte="2017-04-21" id="LEGIARTI000034459530" naturetexte="DECRET" nortexte="AGRS1511440D" num="16" numtexte="2017-607" sens="cible" typelien="CITATION">Décret n°2017-607 du 21 avril 2017 - art. 16 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000035595499" datedebut="2999-01-01" datepublitexte="2017-09-21" datesignatexte="2017-09-19" id="JORFARTI000035595530" naturetexte="DECRET" nortexte="INTC1710617D" num="7" numtexte="2017-1357" sens="cible" typelien="CITATION">Décret n°2017-1357 du 19 septembre 2017 - art. 7, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035600060" datedebut="2999-01-01" datepublitexte="2017-09-22" datesignatexte="2017-09-20" id="JORFARTI000035600087" naturetexte="DECRET" nortexte="INTA1629889D" num="4" numtexte="2017-1365" sens="cible" typelien="CITATION">Décret n°2017-1365 du 20 septembre 2017 - art. 4, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035600219" datedebut="2999-01-01" datepublitexte="2017-09-22" datesignatexte="2017-09-20" id="JORFARTI000035600237" naturetexte="DECRET" nortexte="JUST1719866D" num="2" numtexte="2017-1367" sens="cible" typelien="CITATION">Décret n°2017-1367 du 20 septembre 2017 - art. 2, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035600533" datedebut="2999-01-01" datepublitexte="2017-09-22" datesignatexte="2017-09-20" id="JORFARTI000035600556" naturetexte="DECRET" nortexte="SSAR1712687D" num="4" numtexte="2017-1375" sens="cible" typelien="CITATION">Décret n°2017-1375 du 20 septembre 2017 - art. 4, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035600576" datedebut="2999-01-01" datepublitexte="2017-09-22" datesignatexte="2017-09-20" id="JORFARTI000035600593" naturetexte="DECRET" nortexte="SSAR1713027D" num="1" numtexte="2017-1376" sens="cible" typelien="CITATION">Décret n°2017-1376 du 20 septembre 2017 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035600576" datedebut="2999-01-01" datepublitexte="2017-09-22" datesignatexte="2017-09-20" id="JORFARTI000035600647" naturetexte="DECRET" nortexte="SSAR1713027D" num="10" numtexte="2017-1376" sens="cible" typelien="CITATION">Décret n°2017-1376 du 20 septembre 2017 - art. 10, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035607500" datedebut="2999-01-01" datepublitexte="2017-09-23" datesignatexte="2017-09-21" id="JORFARTI000035607572" naturetexte="DECRET" nortexte="CPAP1708353D" num="4" numtexte="2017-1391" sens="cible" typelien="CITATION">Décret n°2017-1391 du 21 septembre 2017 - art. 4, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035645492" datedebut="2999-01-01" datepublitexte="2017-09-27" datesignatexte="2017-09-25" id="JORFARTI000035645515" naturetexte="DECRET" nortexte="ECOP1707736D" num="4" numtexte="2017-1404" sens="cible" typelien="CITATION">Décret n°2017-1404 du 25 septembre 2017 - art. 4, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035645723" datedebut="2999-01-01" datepublitexte="2017-09-27" datesignatexte="2017-09-25" id="JORFARTI000035645756" naturetexte="DECRET" nortexte="CPAF1708107D" num="7" numtexte="2017-1408" sens="cible" typelien="CITATION">Décret n°2017-1408 du 25 septembre 2017 - art. 7, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000035720946" datedebut="2999-01-01" datepublitexte="2017-10-05" datesignatexte="2017-10-03" id="JORFARTI000035720966" naturetexte="DECRET" nortexte="ECOP1722211D" num="5" numtexte="2017-1437" sens="cible" typelien="CITATION">Décret n°2017-1437 du 3 octobre 2017 - art. 5, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036650244" datedebut="2999-01-01" datepublitexte="2018-02-28" datesignatexte="2018-02-26" id="JORFARTI000036650281" naturetexte="DECRET" nortexte="ECOP1732179D" num="8" numtexte="2018-139" sens="cible" typelien="CITATION">Décret n°2018-139 du 26 février 2018 - art. 8, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036849163" datedebut="2999-01-01" datepublitexte="2018-04-29" datesignatexte="2018-04-27" id="JORFARTI000036849200" naturetexte="DECRET" nortexte="JUST1802142D" num="6" numtexte="2018-316" sens="cible" typelien="CITATION">Décret n°2018-316 du 27 avril 2018 - art. 6, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000037213388" datedebut="2018-07-19" datepublitexte="2018-07-18" datesignatexte="2018-07-16" id="LEGIARTI000037214187" naturetexte="DECRET" nortexte="MICB1813493D" num="12" numtexte="2018-619" sens="cible" typelien="CITATION">Décret n°2018-619 du 16 juillet 2018 - art. 12 (V)</LIEN>
+</LIENS>
+</ARTICLE>

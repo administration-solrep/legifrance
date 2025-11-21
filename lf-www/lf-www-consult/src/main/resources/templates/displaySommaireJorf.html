@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'page-recherche journal-officiel')}">
+<body th:remove="tag">
+    <div class="content">
+      <div class="layout-colonne">
+        <div class="col-left" data-anchor="listResult">
+          <div class="btn-hide">
+            <button type="button" class="hide-col js-hide-col btn"
+              title="Masquer les critères de recherche" data-on="Masquer les critères de recherche"
+              data-off="Affiner votre recherche" aria-expanded="true"
+              aria-controls="col-left-content">
+              <span class="icon" aria-hidden="true"></span> <span class="text">Masquer
+                les critères</span>
+            </button>
+          </div>
+          <div class="col-left-content" id="col-left-content">
+            <div class="search-facet">
+              <form action="javascript:void(0);" id="form_abo_jo" novalidate="novalidate">
+                <fieldset>
+                  <legend class="search-facet-title">
+                    <span class="icon" aria-hidden="true"></span> Affiner la recherche  <span class="hidden-element">La liste des résultats est actualisée sans rechargement de page lors de la sélection d’un critère. Un lien d’accès à la liste des résultats est présent à la fin de chaque catégorie de filtres.</span>
+                  </legend>
+                  <!-- bloc abonnement JO -->
+                  <div th:if="${displayAboJo}" class="search-filter">
+                    <fieldset>
+                      <legend class="search-filter-title js-expandmore">
+                        S'abonner au JO en ligne
+                      </legend>
+                      <div class="search-filter-content js-to_expand expandmore__to_expand email">
+                        <div class="search-filter-content-wrapper">
+                          <div class="search-filter-criterion">
+                            <fieldset style="padding-top: 0!important">
+                              <legend class="search-filter-criterion-title">S'abonner<span class="hidden-element"> au journal officiel en ligne</span></legend>
+                              <label for="email" class="hidden-element">S'abonner au journal officiel en ligne (format : vous@domaine.com) </label>
+                              <input type="email" id="email" autocomplete="email" data-validation="email" title="S'abonner au journal officiel en ligne (format : vous@domaine.com)" data-validation-display-mode="block" placeholder="email@email.fr" class="form-text" name="email"/>
+                              <input type="hidden" th:name="${_csrf.parameterName}" value="valorisé après le chargement de la page"/>
+                              <p><a href="/contenu/pied-de-page/mentions-legales">En savoir plus sur la gestion de vos données et de vos droits</a></p>
+                              <button class="subscribe" type="submit" formaction="/abo_jorf/abonnement" formmethod="post">S'abonner</button>
+                              <button class="unsubscribe" type="submit" formaction="/abo_jorf/desabonnement" formmethod="post">Se désabonner</button>
+                            </fieldset>
+
+                          </div>
+                        </div>
+                      </div>
+                    </fieldset>
+                  </div>
+                </fieldset>
+              </form>
+
+              <form action="javascript:void(0);" id="form_sommaire_jo">
+                <fieldset>
+                  <div class="search-filter print">
+                    <fieldset>
+                      <legend class="search-filter-title js-expandmore">
+                        Rechercher un JO
+                        <span class="tag-filter">
+                          <span class="icon" aria-hidden="true"></span>
+                          <span class="hidden-element">(contient des filtres actifs)</span>
+                        </span>
+                      </legend>
+                      <div class="search-filter-content js-to_expand expandmore__to_expand is-opened">
+                        <div class="search-filter-content-wrapper">
+                          <div class="search-filter-criterion search-filter-criterion-submit search-filter-criteron-jo-date-publication">
+                            <div th:replace="~{fragments/date :: frag (facet=${jorfFacetDatePublicationName}, id='joDatePublication', name='datePubli', value=*{datePubli}, type='ds-range', classAppend='', disabledDate=${joDatePublicationDisabled}, minDate=${joDatePublicationMin}, maxDate=${dateJour}, validationValidators='date_unique_format(dd/mm/yyyy),date_min_jo')}"></div>
+                          </div>
+                          <div class="search-filter-criterion">
+                            <fieldset>
+                              <legend class="search-filter-criterion-title">Derniers JO publiés</legend>
+                              <div class="search-filter-criterion-content">
+                                <div th:replace="~{fragments/dernierJos :: displayLastJos (${lstPrevJo})}"></div>
+                              </div>
+                            </fieldset>
+                          </div>
+                        </div>
+                      </div>
+                    </fieldset>
+                  </div>
+                  <div class="search-filter" th:if="${consult}">
+                    <fieldset>
+                      <legend class="search-filter-title js-expandmore">
+                        Filtres
+                        <span class="tag-filter">
+                          <span class="icon" aria-hidden="true"></span>
+                          <span class="hidden-element">(contient des filtres actifs)</span>
+                        </span>
+                      </legend>
+                      <div class="search-filter-content js-to_expand expandmore__to_expand is-opened-desktop">
+                        <div class="search-filter-content-wrapper">
+                          <div class="search-filter-criterion">
+                            <div th:replace="~{fragments/facette :: frag (${lstTypeText}, ${jorfFacetNatureName}, 'nature', 'is-opened', 'facette-parent', '/liste', false)}"></div>
+                          </div>
+                          <div class="search-filter-criterion">
+                            <div th:replace="~{fragments/facette :: frag (${lstGvt}, ${jorfFacetEmetteurName}, 'emetteur', 'is-opened', 'facette-parent', '/liste', false)}"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </fieldset>
+                  </div>
+                </fieldset>
+              </form>
+              <form id="form_table_year">
+                <div class="search-filter">
+                  <fieldset>
+                    <legend class="search-filter-title js-expandmore">
+                      Tables annuelles (1869 - 2015)
+                      <span class="tag-filter">
+                        <span class="icon" aria-hidden="true"></span>
+                        <span class="hidden-element">(contient des filtres actifs)</span>
+                      </span>
+                    </legend>
+                    <div class="search-filter-content js-to_expand expandmore__to_expand">
+                      <div class="search-filter-content-wrapper">
+                        <div class="search-filter-criterion">
+                          <fieldset>
+                            <legend class="search-filter-criterion-title">Par année / période</legend>
+                            <div class="search-filter-criterion-content">
+                              <div class="date-select">
+                                <div class="field">
+                                  <label for="date-start" class="hidden-element">Année
+                                    de début</label>
+                                  <p class="label">De</p>
+                                  <select id="date-start" name="date-start"
+                                    class="form-select" title="Année de début">
+                                    <option id="startDateDefaultOption" disabled
+                                      th:attr="selected=${startDate==null?'selected':null}" aria-label="Sélectionnez une année de début pour les tables de références">- Sélectionnez -</option>
+                                    <option th:each="year:${joLstTables}"
+                                      th:attr="selected=${startDate!=null && #strings.equals(startDate,#strings.toString(year))?'selected':null}">[[${year}]]</option>
+                                  </select>
+                                </div>
+                                <div class="field">
+                                  <label for="date-end" class="hidden-element">Année
+                                    de fin (choisissez d'abord une année de début)</label>
+                                  <p class="label">À</p>
+                                  <select id="date-end" name="date-end" class="form-select"
+                                    title="Année de fin (choisissez d'abord une année de début)"
+                                    th:attr="disabled=${endDate==null?'disabled':null}">
+                                    <option id="endDateDefaultOption" disabled
+                                      th:attr="selected=${endDate==null?'selected':null}" aria-label="Sélectionnez une année de fin pour les tables de références">- Sélectionnez -</option>
+                                    <option th:each="year:${joLstTables}"
+                                            th:with="selected=${endDate!=null && #strings.equals(endDate,#strings.toString(year))?'selected':null},disabled=${startDate==null or (T(java.lang.Integer).parseInt(year) &gt;= T(java.lang.Integer).parseInt(startDate))?null:'disabled'}"
+                                            th:attr="selected=${selected},disabled=${disabled}">[[${year}]]</option>
+                                  </select>
+                                </div>
+                              </div>
+                              <div>
+                                <a href="#results" class="sr-only sr-only-focusable no-print small">Aller à la liste des résultats de recherche</a>
+                              </div>
+                              <div class="search-reset">
+                                <button th:id="resetTable" class="search-reset-cta" type="button"
+                                  title="Réinitialiser le filtre tables annuelles">
+                                  <span class="icon" aria-hidden="true"></span>
+                                  <span class="text">
+                                    Réinitialiser
+                                    <span class="hidden-element">
+                                      le filtre tables annuelles
+                                    </span>
+                                  </span>
+                                </button>
+                              </div>
+                              <div class="search-confirm">
+                                <button id="searchTableYear" class="search-confirm-cta" type="submit"
+                                  title="Valider le filtre tables annuelles"
+                                  th:attr="disabled=${startDate==null?'disabled':null}">
+                                  <span class="text">
+                                    Valider
+                                    <span class="hidden-element">
+                                      le filtre tables annuelles
+                                    </span>
+                                  </span>
+                                </button>
+                              </div>
+                            </div>
+                          </fieldset>
+                        </div>
+                      </div>
+                    </div>
+                  </fieldset>
+                </div>
+              </form>
+
+              <div class="search-facet-live" aria-live="polite">
+              </div>
+            </div>
+            <div class="btn-hide">
+              <button type="button" class="hide-col js-hide-col-in btn"
+                title="Masquer les critères" aria-expanded="true"
+                aria-controls="col-left-content">
+                <span class="icon" aria-hidden="true"></span> <span class="text">Masquer
+                  les critères</span>
+              </button>
+            </div>
+            <div class="anchor">
+              <a href="#col-left-content" class="sr-only sr-only-focusable no-print small">Revenir au début de la liste des filtres</a>
+            </div>
+          </div>
+        </div>
+        <div class="main-col" id="results">
+          <th:block th:if="${displayMode=='CONSULT'}">
+            <div th:replace="~{fragments/jo :: displayJO (${displayedJO}, ${searchParameter})}"></div>
+          </th:block>
+          <th:block th:if="${displayMode=='JO_RESULT'}">
+            <div
+              th:replace="~{fragments/resultatJo :: listJOResult (${mapJOResults})}"></div>
+          </th:block>
+          <th:block th:if="${displayMode=='TABLE_RESULT'}">
+            <div
+              th:replace="~{fragments/resultatTable :: listTableResult (${lstTableResults})}"></div>
+          </th:block>
+          <th:block th:if="${displayMode=='TOO_MANY_RESULT'}">
+            <div th:replace="~{fragments/tooManyResult :: too_many_result}"></div>
+          </th:block>
+          <th:block th:if="${displayMode=='EMPTY_RESULT'}">
+            <div th:replace="~{fragments/emptyResultJo :: emptyResultJo}"></div>
+          </th:block>
+        </div>
+      </div>
+    </div>
+  <script type="text/javascript">
+
+    function CheckRequest(idInput)
+    {
+      var valId = $(idInput).val();
+      return formValidators.date_multiple_formats.validationFunction(valId, [DEFAULT_DATE_FORMAT, DEFAULT_YEAR_FORMAT, DEFAULT_MONTH_FORMAT]);
+    }
+
+    function errorsMessage(){
+      if(document.getElementById("mainError") != null ){
+        document.getElementById("mainError").remove();
+      }
+      document.getElementById("main").firstChild.insertAdjacentHTML("afterbegin", '<div id="mainError" role="alert" class="alert alert-danger block-input-errors" aria-live="assertive" aria-relevant="additions removals"><span aria-hidden="true" class="icon"></span><div class="alert-content"> La période de publication doit être une date ou une période de date respectant le format "JJ/MM/AAAA > JJ/MM/AAAA"</div></div>');
+    }
+    var urlPeriodeJO = '/jorf/jo/period/';
+    $('.search-filter-criteron-jo-date-publication .input-date').on('keypress', function(event) {
+      if (a11yClick(event)) {
+        // [ALM-842][Mantis-12860] Retrait du focus sur les input de date afin de faire la mise a jour du date range quand on appuye sur entree
+
+        if(!CheckRequest('#joDatePublication_start') || !CheckRequest("#joDatePublication_end")){
+          errorsMessage();
+        }
+        else {
+          blurDate('#joDatePublication_start', '.start-joDatePublication', event);
+          blurDate('#joDatePublication_end', '.end-joDatePublication', event);
+          $('#form_sommaire_jo').attr('action', urlPeriodeJO).submit();
+        }
+      }
+    });
+
+    var joDatePublicationConfirmLink = $('.search-filter-criteron-jo-date-publication .search-confirm-cta');
+    joDatePublicationConfirmLink.removeAttr("onclick");
+    joDatePublicationConfirmLink.on('keypress click touch', function(event) {
+      if (a11yClick(event)) {
+        if(!CheckRequest('#joDatePublication_start') || !CheckRequest("#joDatePublication_end")){
+          errorsMessage();
+        }
+        else {
+          $('#form_sommaire_jo').attr('action', urlPeriodeJO).submit();
+        }
+      }
+    });
+
+    var joDatePublicationResetLink = $('.search-filter-criteron-jo-date-publication .search-reset-cta');
+    joDatePublicationResetLink.removeAttr("onclick");
+    joDatePublicationResetLink.on('keypress click touch', function(event) {
+      if (a11yClick(event)) {
+        $("#joDatePublication").val('');
+        $('#form_sommaire_jo').attr('action', '/jorf/jo/').submit();
+      }
+    });
+
+    $('#searchTableYear').on('keypress click touch', function(event) {
+      if (a11yClick(event)) {
+        $('#form_table_year').attr('action', '/jorf/tb/year/').submit();
+      }
+    });
+
+    $("#resetTable").on('keypress click touch', function(event) {
+      if (a11yClick(event)) {
+        $('#startDateDefaultOption').prop('selected',true);
+        $('#endDateDefaultOption').prop('selected',true);
+        $('#date-end').prop('disabled', true);
+        $('#searchTableYear').prop('disabled', true);
+
+      }
+    });
+
+    $("#date-start").on('change', function(event) {
+      if ($('#date-start').val() !== '') {
+        $('#searchTableYear').prop('disabled', false);
+      }
+    });
+
+  </script>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'publications_officielles';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'jorf';
+
+      //page_category2
+      var pageCategory2 = (document.location.pathname.split("/")[5] === undefined) ? "du_jour" : "a_une_date";
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

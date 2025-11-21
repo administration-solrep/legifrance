@@ -1,0 +1,33 @@
+<th:block th:fragment="article_liens">
+  <h5 th:if="${liensRelatifObject.citePar !=null && !liensRelatifObject.citePar.isEmpty()}">
+    <Strong>[[#{lien.cite.par}]]</Strong>
+  </h5>
+  <ul class="relative-link" th:if="${liensRelatifObject.citePar !=null && !liensRelatifObject.citePar.isEmpty()}">
+    <li th:each="lien : ${liensRelatifObject.citePar}">
+      <a th:href="${lien.constructLink()}" th:if="${lien.id !=null && !lien.id.equals('') && lien.dateVigeur!=null}">[[${lien.name}]]</a>
+      <th:block th:if="${lien.id ==null || lien.id.equals('') || lien.dateVigeur ==null}">
+        [[${lien.name}]]
+      </th:block>
+    </li>
+  </ul>
+  <br th:if="${liensRelatifObject.citePar !=null && !liensRelatifObject.citePar.isEmpty() && liensRelatifObject.cite !=null && !liensRelatifObject.cite.isEmpty()}" />
+  <h5 th:if="${liensRelatifObject.cite !=null && !liensRelatifObject.cite.isEmpty()}">
+    <Strong>[[#{lien.cite}]]</Strong>
+  </h5>
+  <ul class="relative-link" th:if="${liensRelatifObject.cite !=null && !liensRelatifObject.cite.isEmpty()}">
+    <li th:each="lien : ${liensRelatifObject.cite}">
+      <a th:href="${lien.constructLink()}" th:if="${lien.id !=null && !lien.id.equals('') && lien.dateVigeur!=null}">[[${lien.name}]]</a>
+      <th:block th:if="${lien.id ==null || lien.id.equals('') || lien.dateVigeur ==null}">
+        [[${lien.name}]]
+      </th:block>
+    </li>
+  </ul>
+
+  <p th:if="${(liensRelatifObject.cite ==null || liensRelatifObject.cite.isEmpty())
+  && (liensRelatifObject.citePar ==null || liensRelatifObject.citePar.isEmpty())}">
+    Aucun lien
+  </p>
+  <p><a th:href="'#'+${idButton}" class="sr-only sr-only-focusable no-print"
+        th:data-id="${idButton}"
+      onclick="$('#' + this.getAttribute('data-id').click()">Fermer liens relatifs</a></p>
+</th:block>

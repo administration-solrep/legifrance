@@ -1,0 +1,70 @@
+{
+  "_source": ["id","titre","titreLong","num","articlesNum"],
+  "docvalue_fields":["id","titre","titreLong"],
+  "stored_fields":[],
+  "from":0,
+  "size":100,
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "simple_query_string": {
+            "query": "@@@",
+            "fields": [
+              "titreLong.search",
+              "articlesContenu",
+              "articlesNum","num"
+            ],
+            "default_operator": "and"
+          }
+        }
+      ],
+      "should": [
+        {
+          "common": {
+            "titreLong.search": {
+              "query": "@@@",
+              "cutoff_frequency": 0.001
+            }
+          }
+        },
+        {
+          "common": {
+            "articlesContenu": {
+              "query": "@@@",
+              "cutoff_frequency": 0.001
+            }
+          }
+        },
+        {
+          "common": {
+            "articlesNum": {
+              "query": "@@@",
+              "cutoff_frequency": 0.001
+            }
+          }
+        },
+        {
+          "match_phrase": {
+            "titreLong.search": "@@@"
+          }
+        },
+        {
+          "match_phrase": {
+            "articlesContenu": "@@@"
+          }
+        },
+        {
+          "match_phrase": {
+            "articlesNum": "@@@"
+          }
+        }
+      ]
+    }
+  },
+  "highlight": {
+    "fields": {
+      "*": {}
+    }
+  }
+}

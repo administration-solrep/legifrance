@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+    <div class="head-code-page">
+
+        <h1 th:class="${lodaText.title!=null && #strings.length(lodaText.title)<200}?main-title:main-title-light" th:utext="${lodaText.title}">Code de la consommation</h1>
+        <p class="info-maj" th:remove="${lodaText.modifDate==null}?all">
+          <span class="icon" aria-hidden="true"></span>
+          Dernière mise à jour des données de ce code : [[${lodaText.modifDate}]]
+        </p>
+        <div class="sup-icon-after">
+        <a class="dl-maj"
+        style="font-size:14px; padding:0px; border: none; background-color:transparent"
+        target="_blank"
+        rel="noopener noreferrer nofollow"
+        th:remove="${(#calendars.format(#calendars.createNow(),'yyyy-MM-dd')!=date AND date != null)}?all"
+        th:href="${'/download/pdf/legiOrKali?id='+lodaText.attachmentName+'&size='+lodaText.attachmentSize+'&pathToFile='+lodaText.attachmentPath+'&title='+lodaText.title}"
+        th:title="'Télécharger (PDF - ' + ${lodaText.attachmentSize}+')'"
+        th:if="${!#strings.isEmpty(lodaText.attachmentName) && !#strings.isEmpty(lodaText.attachmentPath) && !#strings.isEmpty(lodaText.attachmentSize) }">
+        <span class="icon" aria-hidden="true" style="underline:false;">
+        </span>
+        Télécharger le code à la date du : [[${#calendars.format(#calendars.createNow(), 'dd MMM yyyy')}]]</a>
+        </div>
+        <p th:remove="${lodaText.nor==null}?all">NOR : [[${lodaText.nor}]]</p>
+        <p th:remove="${lodaText.eli==null} ? all" class="word-break-all">ELI : [[${lodaText.eli}]]</p>
+        <p th:remove="${lodaText.alias==null} ? all" class="word-break-all">Alias : [[${lodaText.alias}]]</p>
+
+        <div class="small-search-block" role="search">
+          <fieldset>
+            <legend class="hidden-element" id="codeSearchInfo">Recherche simple dans le code</legend>
+            <label for="small-search" class="hidden-element">[[#{code.sommaire.recherche}]]</label>
+            <input id="small-search"
+              type="text" class="text-input"
+              th:placeholder="#{code.sommaire.recherche}">
+
+            <p class="nbResult" role="status"></p>
+            <div class="form-radio" role="radiogroup">
+
+              <input name="search" class="form-radio-input" type="radio" id="searchInSectionCode" checked />
+              <label class="form-radio-label" for="searchInSectionCode">Rechercher dans le sommaire du code</label>
+
+              <input name="search" class="form-radio-input" type="radio" id="searchInAllCode"/>
+              <label class="form-radio-label" for="searchInAllCode">Rechercher dans tout le code</label>
+            </div>
+            <input type="hidden" th:value="${lodaText.titleHash}" id="codeTitleInput"/>
+            <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire"
+              id="reset-link-sommaire" href="javascript:void(0)">Réinitialiser</a>
+            <button type="submit" class="form-submit search" id="recherche-sommaire">
+              <span aria-hidden="true" class="icon"></span> <span
+                class="hidden-element">Valider la recherche</span>
+            </button>
+          </fieldset>
+        </div>
+
+        <th:block th:with="isNavigationDate= true">
+          <div class="loda" th:insert="~{fragments/chronolegi :: chrono}"></div>
+        </th:block>
+      </div>
+
+    <h2 class="vigor-title" th:if="${!''.equals(jurisState)}">Version [[${jurisState}]]</h2>
+        <h2 class="vigor-title" th:if="${notFindContent}">[[#{no.content.find}]]</h2>
+
+    <th:block th:if="${chronolegiObject!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+    <div class="page-content" th:if="${lodaText.lstSubParts != null && !lodaText.lstSubParts.isEmpty()}">
+      <div class="see-abrogated">
+        <input type="checkbox" name="seeAbrogated" id="seeAbrogatedSummary"
+            onclick="javascript:showHideAbrogated($('#seeAbrogatedSummary').is(':checked'), this.getAttribute('data-id'))"
+            th:checked="${lodaText.isTextAbroge()}" th:title="#{code.seeabrogated}" th:data-id="${lodaText.cid}"/>
+        <label for="seeAbrogatedSummary">[[#{code.seeabrogated}]]</label>
+      </div>
+            <div data-anchor="topAnchor"></div>
+
+      <button type="button" class="toggle-sommary js-toggle-sommary"
+        data-on="Tout replier" data-off="Tout déplier" aria-expanded="true">Tout replier</button>
+
+            <div th:remove="${lodaText.visa==null} ? all"
+                th:utext="${lodaText.visa}"></div>
+
+      <ul
+        class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element with-border"
+        data-on="Replier" data-off="Déplier"
+        th:remove="${lodaText.lstSubParts == null or lodaText.lstSubParts.isEmpty()}?all" id="liste-sommaire">
+        <li
+          th:replace="~{fragments/sectionCodeSum :: listSections(${lodaText.lstSubParts}, true, 1, ${highlight}, ${isCurrentDate}, ${searchParameter})}"></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'droit_national';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'codes';
+
+      //page_category2
+      pageCategory2 = 'sommaire';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

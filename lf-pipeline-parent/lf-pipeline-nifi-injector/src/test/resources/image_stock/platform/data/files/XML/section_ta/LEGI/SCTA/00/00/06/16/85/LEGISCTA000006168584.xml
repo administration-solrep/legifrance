@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 7 : Règlement de financement.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-01-01</DATE_DEBUT>
+<DATE_FIN>2007-03-25</DATE_FIN>
+<CID>LEGISCTA000006168584</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-01-01" etat="MODIFIE" fin="2007-03-25" id="LEGIARTI000006596685" num="D717-68" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-01-01" etat="MODIFIE" fin="2007-03-25" id="LEGIARTI000006596687" num="D717-69" ordre="85898" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" etat_juridique="MODIFIE" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006098287" debut="1979-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006121479" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006121479">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138444" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138444">Titre Ier : Réglementation du travail salarié</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006152670" debut="2005-04-22" etat="MODIFIE" fin="2008-05-01" id="LEGISCTA000006152670">Chapitre VII : Services de santé au travail</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006152670" debut="2008-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000018334719">Chapitre VII : Santé et sécurité au travail</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

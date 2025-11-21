@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419743</ID>
+<ANCIEN_ID>PCEAAXXXXXX033AAXXXXXXAE</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/97/LEGIARTI000006419743.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419739</CID>
+<NUM>33</NUM>
+<VERSION_ART>6.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="102">2013322289</TECH_ORDRE>
+<DATE_DEBUT>2000-06-16</DATE_DEBUT>
+<DATE_FIN>2002-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006419742</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_renseignee="T" date_signature="1881-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089707" debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089707">CHAPITRE IV : DES CRIMES ET DELITS COMMIS PAR LA VOIE DE LA PRESSE OU PAR TOUT AUTRE MOYEN DE PUBLICATION</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117637" debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117637">Paragraphe 3 : Délits contre les personnes.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>CHAPITRE IV : DES CRIMES ET DELITS COMMIS PAR LA VOIE DE LA PRESSE OU PAR TOUT AUTRE MOYEN DE PUBLICATION</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Paragraphe 3 : Délits contre les personnes.</TITRE_TM_CV>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1972-07-02" id="LEGIARTI000030743307" num="33" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1972-07-02" etat="MODIFIE" fin="1977-12-31" id="LEGIARTI000006419739" num="33" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1977-12-31" etat="MODIFIE" fin="1990-07-14" id="LEGIARTI000006419740" num="33" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-07-14" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006419741" num="33" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-06-16" id="LEGIARTI000006419742" num="33" ordre="" origine="LEGI" version="5.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419743" num="33" ordre="" origine="LEGI" version="6.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2004-12-31" id="LEGIARTI000006419744" num="33" ordre="" origine="LEGI" version="7.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-12-31" etat="MODIFIE" fin="2012-08-08" id="LEGIARTI000006419745" num="33" ordre="" origine="LEGI" version="8.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-08-08" etat="MODIFIE" fin="2017-01-29" id="LEGIARTI000026268337" num="33" ordre="" origine="LEGI" version="9.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-01-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033975085" num="33" ordre="" origine="LEGI" version="10.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   L'injure commise par les mêmes moyens envers les corps ou les personnes désignés par les articles 30 et 31 de la présente loi sera punie d'une amende de 80.000 F.<p/>
+<p/>   L'injure commise de la même manière envers les particuliers, lorsqu'elle n'aura pas été précédée de provocations, sera punie d'une amende de 80.000 F.<p/>
+<p/>   Sera punie de six mois d'emprisonnement et de 150.000 F d'amende l'injure commise, dans les conditions prévues à l'alinéa précédent, envers une personne ou un groupe de personnes à raison de leur origine ou de leur appartenance ou de leur non-appartenance à une ethnie, une nation, une race ou une religion déterminée.<p/>
+<p/>   En cas de condamnation pour l'un des faits prévus par l'alinéa précédent, le tribunal pourra en outre ordonner :<p/>
+<p/>   1° L'affichage ou la diffusion de la décision prononcée dans les conditions prévues par l'article 131-35 du code pénal.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi 1881-07-29 art. 30, art. 31</LIEN>
+<LIEN cidtexte="JORFTEXT000000193176" datedebut="1996-03-31" datepublitexte="1996-03-31" datesignatexte="1996-03-28" id="LEGIARTI000006495418" naturetexte="ORDONNANCE" nortexte="JUSX9500191R" num="13" numtexte="96-267" sens="source" typelien="SPEC_APPLI">Ordonnance n°96-267 du 28 mars 1996 - art. 13 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000765204" datedebut="2000-06-16" datepublitexte="2000-06-16" datesignatexte="2000-06-15" id="LEGIARTI000006493404" naturetexte="LOI" nortexte="JUSX9800048L" num="90" numtexte="2000-516" sens="source" typelien="MODIFICATION">Loi n°2000-516 du 15 juin 2000 - art. 90 () JORF 16 juin 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000779239" datedebut="2002-08-09" datepublitexte="2002-08-09" datesignatexte="2002-08-06" id="LEGIARTI000006493625" naturetexte="LOI" nortexte="JUSX0200109L" num="14" numtexte="2002-1062" sens="cible" typelien="CITATION">Loi n° 2002-1062 du 6 août 2002 - art. 14 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025450991" datedebut="2012-03-09" datepublitexte="2012-03-08" datesignatexte="2012-03-07" id="LEGIARTI000025452439" naturetexte="LOI" nortexte="JUSX1135559L" num="unique." numtexte="2012-326" sens="cible" typelien="CITATION">LOI n°2012-326
+ du 7 mars 2012 - art. unique. (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2017-01-29" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000033975343" naturetexte="CODE" nortexte="" num="132-77" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 132-77 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1994-03-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006417308" naturetexte="CODE" nortexte="" num="131-35" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 131-35 (M)</LIEN>
+</LIENS>
+</ARTICLE>

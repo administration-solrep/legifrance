@@ -1,0 +1,167 @@
+<th:block th:fragment="pageContent(textObject, cid, dereferenced)">
+
+  <div class="main-col">
+    <h1 th:class="${#strings.length(textObject.title)<200}?main-title:main-title-light" th:utext="${textObject.title}"></h1>
+        <div class="frame-block">
+            <div class="left-col">
+              <ul class="picto-list">
+                <li th:if="${textObject.domaine != null and !#strings.isEmpty(textObject.domaine)}">
+                  <strong>[[#{circulaire.domaines.label}]]</strong>
+                  <span th:utext="' '+${textObject.domaine}">[[${textObject.domaine}]]</span>
+                </li>
+                <li th:if="${textObject.dateSignature != null}">
+                  <strong>[[#{circulaire.date.signature.label}]]</strong>
+                  [[${#dates.format(textObject.dateSignature,'dd/MM/yyyy')}]]
+                </li>
+                <li th:if="${textObject.dateDepot != null}">
+                  <strong>[[#{circulaire.date.depot.label}]]</strong>
+                  [[${#dates.format(textObject.dateDepot,'dd/MM/yyyy')}]]
+                </li>
+                <li th:if="${textObject.opposable != null && 'O'.equals(textObject.opposable) && textObject.dateOpposabilite != null}">
+                  <strong>[[#{circulaire.date.opposabilite.label}]]</strong>
+                  [[${#dates.format(textObject.dateOpposabilite,'dd/MM/yyyy')}]]
+                </li>
+                <li th:if="${textObject.ministereDepot != null and !#strings.isEmpty(textObject.ministereDepot)}">
+                  <strong>[[#{circulaire.ministere.depot.label}]]</strong>
+                  <span th:utext="' '+${textObject.ministereDepot}">[[${textObject.ministereDepot}]]</span>
+                </li>
+                <li th:if="${textObject.autreMinistere != null and !#strings.isEmpty(textObject.autreMinistere)}">
+                  <strong>[[#{circulaire.ministere.autre.label}]]</strong>
+                  <span th:utext="' '+${textObject.autreMinistere}">[[${textObject.autreMinistere}]]</span>
+                </li>
+              </ul>
+            </div>
+            <div class="right-col">
+              <a target="_blank" rel="noopener noreferrer nofollow" th:href="${'/download/pdf/circ?id='+textObject.id}" class="doc-download" th:title="#{document.download.consult} + ' (PDF - ' + ${textObject.documentInfos} + ', nouvelle fenêtre)'">
+                <span>
+                  [[#{document.download.consult}]]
+                  <span class="info-doc">PDF - [[${textObject.documentInfos}]]</span>
+                </span>
+              </a>
+            </div>
+            <ul class="button-expand picto-list" th:if="${textObject.opposable != null && 'O'.equals(textObject.opposable)}">
+            <li>
+              <div>
+                <button class="button-div" type="button" aria-expanded="false">
+                  <span class="icon" aria-hidden=true></span>
+                  Circulaire opposable
+                </button>
+              </div>
+            <div class="js-child texte">
+              [[#{circulaire.opposable.text.label}]]
+              </div>
+            </li>
+          </ul>
+    </div>
+
+    <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+        <div class="content-page">
+            <th:block th:if="${textObject.resume != null and !#strings.isEmpty(textObject.resume)}">
+              <h2>[[#{circulaire.resume.label}]]</h2>
+              <p th:utext="${textObject.resume}" >[[${textObject.resume}]]</p>
+            </th:block>
+    </div>
+    <th:block th:if="${textObject.nota != null and !#strings.isEmpty(textObject.nota)}">
+      <div class="content-page">
+        <h2>[[#{circulaire.nota.label}]]</h2>
+      </div>
+      <div class="frame-block">
+        <ul class="picto-list">
+          <li>
+            <span th:utext="' '+${textObject.nota}">[[${textObject.nota}]]</span>
+          </li>
+        </ul>
+      </div>
+    </th:block>
+    <div class="content-page">
+            <th:block th:if="${textObject.nbAnnexe != null}">
+              <h2>[[#{circulaire.annexe.label}]]</h2>
+              <p>[[${textObject.nbAnnexe}]] annexe(s)</p>
+            </th:block>
+    </div>
+        <div class="frame-block list">
+            <ul class="picto-list" style="width:100%">
+              <li th:if="${textObject.nor != null and !#strings.isEmpty(textObject.nor)}" >
+                <strong>[[#{circulaire.nor.label}]]</strong>
+                <span th:utext="' '+${textObject.nor}">[[${textObject.nor}]]</span>
+              </li>
+              <li th:if="${textObject.numInterne != null and !#strings.isEmpty(textObject.numInterne)}">
+                <strong>[[#{circulaire.num.interne.label}]]</strong>
+                <span th:utext="' '+${textObject.numInterne}">[[${textObject.numInterne}]]</span>
+              </li>
+              <li th:if="${textObject.cerfa != null and !#strings.isEmpty(textObject.cerfa)}">
+                <strong>[[#{circulaire.cerfa.label}]]</strong>
+                <span th:utext="' '+${textObject.cerfa}">[[${textObject.cerfa}]]</span>
+              </li>
+              <li th:if="${textObject.refPubli != null and !#strings.isEmpty(textObject.refPubli)}">
+                [[#{circulaire.publication.ref.label}]]<br/>
+                <span th:utext="' '+${textObject.refPubli}">[[${textObject.refPubli}]]</span>
+              </li>
+            </ul>
+    </div>
+        <div class="content-page">
+            <th:block th:if="${textObject.auteur != null and !#strings.isEmpty(textObject.auteur)}">
+              <h2>[[#{circulaire.auteur.label}]]</h2>
+              <p th:utext="${textObject.auteur}">[[${textObject.auteur}]]</p>
+          </th:block>
+            <th:block th:if="${textObject.destinataires != null and !#strings.isEmpty(textObject.destinataires)}">
+              <h2>[[#{circulaire.destinataires.label}]]</h2>
+              <p th:utext="${textObject.destinataires}">[[${textObject.destinataires}]]</p>
+            </th:block>
+            <th:block th:if="${textObject.signataire != null and !#strings.isEmpty(textObject.signataire)}">
+              <h2>[[#{circulaire.signataire.label}]]</h2>
+              <p th:utext="${textObject.signataire}">[[${textObject.signataire}]]</p>
+            </th:block>
+            <th:block th:if="${textObject.categorie != null and  !textObject.categorie.isEmpty()}">
+              <h2>[[#{circulaire.categories.label}]]</h2>
+              <ul class="picto-list">
+                <li th:each="categorie : ${textObject.categorie}">
+                  <span th:utext="${categorie}"> [[${categorie}]]</span>
+                </li>
+              </ul>
+          </th:block>
+          <th:block th:if="${textObject.typeService != null and textObject.typeGouvernement != null}">
+              <h2>[[#{circulaire.types.label}]]</h2>
+              <ul class="picto-list">
+                <li>
+                  <strong>[[#{circulaire.type.service.label}]]</strong>
+                  <span th:utext="' '+${textObject.typeService}">[[${textObject.typeService}]]</span>
+                </li>
+                <li>
+                  <strong>[[#{circulaire.type.gouv.label}]]</strong>
+                  <span th:utext="' '+${textObject.typeGouvernement}">[[${textObject.typeGouvernement}]]</span>
+                </li>
+              </ul>
+            </th:block>
+            <th:block th:if="${textObject.textRef != null and !textObject.textRef.isEmpty()}">
+              <h2>[[#{circulaire.text.refs.label}]]</h2>
+              <ul class="picto-list">
+                <li th:each="ref : ${textObject.textRef}">
+                  <a th:href="${ref.url}" th:remove="${ref.url == null} ? tag : null" th:utext="${ref.texteReference}" >[[${ref.texteReference}]]</a>
+                </li>
+              </ul>
+            </th:block>
+            <th:block th:if="${textObject.remplace!= null and !#strings.isEmpty(textObject.remplace)}">
+        <h2>[[#{circulaire.non.applicable.label}]]</h2>
+              <p th:utext="${textObject.remplace}">[[${textObject.remplace}]]</p>
+            </th:block>
+            <th:block th:if="${textObject.dateMiseAppli!= null}">
+              <h2>[[#{circulaire.date.application.label}]]</h2>
+              <p>[[${#dates.format(textObject.dateMiseAppli,'dd/MM/yyyy')}]]</p>
+            </th:block>
+            <th:block th:if="${textObject.motsClefs!= null and !textObject.motsClefs.isEmpty()}">
+              <h2>[[#{circulaire.mots.clefs.label}]]</h2>
+              <ul class="links-categories">
+                <li th:each="motcle : ${textObject.motsClefs}">
+                  <span class="marker" th:utext="${motcle}">[[${motcle}]]</span>
+                </li>
+              </ul>
+            </th:block>
+            <th:block th:if="${textObject.autresMotsCles != null and !#strings.isEmpty(textObject.autresMotsCles)}">
+              <h2>[[#{circulaire.autres.mots.clefs.label}]]</h2>
+              <p th:utext="${textObject.autresMotsCles}">[[${textObject.autresMotsCles}]]</p>
+            </th:block>
+    </div>
+  </div>
+
+</th:block>

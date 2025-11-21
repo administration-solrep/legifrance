@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org" >
+
+<th:block th:fragment="combo_recherche (id,hidden)">
+
+  <th:block th:if="${hidden=='false'}">
+    <div class="form-check">
+                  <input class="form-check-input" th:id="${id}+'all-site'" type="checkbox" name="tab_selection" value="all" th:checked="${tab_selection==null or tab_selection.contains('all')}" onclick="chgAction('all')"> <label
+                    class="form-check-label" th:for="${id}+'all-site'">Tous les contenus</label>
+                </div>
+
+                <fieldset class="form-group">
+                  <legend>Droit national</legend>
+                  <div class="colonne">
+<!-- 										<div class="form-check"> -->
+<!-- 											<input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-constitution'" type="checkbox" name="tab_selection" value="UNKNOWN"> <label -->
+<!-- 												class="form-check-label" th:for="${id}+'checkbox-constitution'">Constitution</label> -->
+<!-- 										</div> -->
+                    <div class="form-check">
+                      <input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-codes'" type="checkbox" name="tab_selection" value="code" th:checked="${tab_selection!=null and tab_selection.contains('code')}" onclick="chgAction('')"> <label
+                        class="form-check-label" th:for="${id}+'checkbox-codes'">Codes</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-lois'" type="checkbox" name="tab_selection" value="lawarticledecree" th:checked="${tab_selection!=null and tab_selection.contains('lawarticledecree')}" onclick="chgAction('')"> <label
+                        class="form-check-label" th:for="${id}+'checkbox-lois'">Lois, décrets, arrêtés</label>
+                    </div>
+<!-- 										<div class="form-check"> -->
+<!-- 											<input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-circulaire'" type="checkbox" name="tab_selection" value="UNKNOWN"> <label -->
+<!-- 												class="form-check-label" th:for="${id}+'checkbox-circulaire'">Circulaires et instructions</label> -->
+<!-- 										</div> -->
+                    <div class="form-check">
+                      <input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-accords'" type="checkbox" name="tab_selection" value="kali" th:checked="${tab_selection!=null and tab_selection.contains('kali')}" onclick="chgAction('')"> <label
+                        class="form-check-label" th:for="${id}+'checkbox-accords'">Accords collectifs</label>
+                    </div>
+                  </div>
+                  <div class="colonne">
+                    <div class="form-check">
+                      <input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-jusrisprudence'" type="checkbox" name="tab_selection" value="cetat|constit|juri" th:checked="${tab_selection!=null and tab_selection.contains('cetat|constit|juri')}" onclick="chgAction('')"> <label
+                        class="form-check-label" th:for="${id}+'checkbox-jusrisprudence'">Jurisprudence</label>
+                    </div>
+<!-- 										<div class="form-check"> -->
+<!-- 											<input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-debats'" type="checkbox" name="tab_selection" value="UNKNOWN"> <label -->
+<!-- 												class="form-check-label" th:for="${id}+'checkbox-debats'">Débats parlementaires</label> -->
+<!-- 										</div> -->
+<!-- 										<div class="form-check"> -->
+<!-- 											<input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-transpositions'" type="checkbox" name="tab_selection" value="UNKNOWN"> <label -->
+<!-- 												class="form-check-label" th:for="${id}+'checkbox-transpositions'">Mesures de transposition</label> -->
+<!-- 										</div> -->
+                  </div>
+                </fieldset>
+                <div class="colonne">
+                  <fieldset class="form-group">
+                    <legend>Publications officielles</legend>
+
+<!-- 										<div class="form-check"> -->
+<!-- 											<input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-BOCC'" type="checkbox" name="tab_selection" value="UNKNOWN"> <label -->
+<!-- 												class="form-check-label" th:for="${id}+'checkbox-BOCC'">BOCC</label> -->
+<!-- 										</div> -->
+                    <div class="form-check">
+                      <input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-JORF'" type="checkbox" name="tab_selection" value="jorf" th:checked="${tab_selection!=null and tab_selection.contains('jorf')}" onclick="chgAction('')"> <label
+                        class="form-check-label" th:for="${id}+'checkbox-JORF'" onclick="chgAction()">JORF</label>
+                    </div>
+                  </fieldset>
+                </div>
+                <div class="colonne js-last-item">
+                  <fieldset class="form-group">
+                    <legend>Autorités indépendantes</legend>
+
+                    <div class="form-check">
+                      <input class="form-check-input" data-autoclose="true" th:id="${id}+'checkbox-CNIL'" type="checkbox" name="tab_selection" value="cnil" th:checked="${tab_selection!=null and tab_selection.contains('cnil')}" onclick="chgAction('')"> <label
+                        class="form-check-label" th:for="${id}+'checkbox-CNIL'">CNIL</label>
+                    </div>
+                  </fieldset>
+                </div>
+      </th:block>
+      </th:block>
+</html>

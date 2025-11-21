@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>III. : Commerce et artisanat</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2999-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163169</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317767" num="130" ordre="42949" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018687845" date_publi="1989-12-30" date_renseignee="T" date_signature="1989-12-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="ECOX8900115L" num="89-935" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 89-935 du 29 décembre 1989 de finances pour 1990" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000018687845">Loi n° 89-935 du 29 décembre 1989 de finances pour 1990</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 89-935 du 29 décembre 1989" debut="1989-12-30" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069133">Loi n° 89-935 du 29 décembre 1989 de finances pour 1990 (1)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084520" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084520">Deuxième partie : Moyens des services et dispositions spéciales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114687" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114687">Titre II : Dispositions permanentes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134058" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134058">B. : Autres mesures</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147445" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006147445">Industrie et aménagement du territoire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

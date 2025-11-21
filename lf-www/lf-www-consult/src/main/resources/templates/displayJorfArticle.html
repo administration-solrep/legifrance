@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+          <div class="head-code-page">
+        <h1 th:class="${#strings.length(jorfText.title)<200}?main-title:main-title-light" th:text="${jorfText.title}">Code de la consommation</h1>
+
+              <span th:remove="${jorfText.nor==null}?all">NOR : [[${jorfText.nor}]]<br/></span>
+              <span th:remove="${articleDetail.idEli==null} ? all" class="word-break-all">ELI : [[${articleDetail.idEli}]]<br/></span>
+              <span th:remove="${articleDetail.idEliAlias==null} ? all" class="word-break-all">Alias : [[${articleDetail.idEliAlias}]]<br/></span>
+              <span th:remove="${jorfText.jorfText==null} ? all" class="word-break-all"><a th:href="${jorfText.jorfUrl}" th:remove="${jorfText.jorfUrl==''} ? tag">[[${jorfText.jorfText}]]<br/></a></span>
+              <span th:remove="${jorfText.textNumber==null} ? all">Texte n° [[${jorfText.textNumber}]]<br/></span>
+
+        <div class="small-search-block" role="search">
+          <fieldset>
+            <legend class="hidden-element" id="jorfSearchInfo">Recherche simple dans le code</legend>
+            <label for="small-search-noeud" class="hidden-element">[[#{jorf.noeud.recherche}]]</label>
+            <input id="small-search-noeud"
+              type="text" class="text-input"
+              th:placeholder="#{jorf.noeud.recherche}">
+
+            <p class="nbResult" role="status"></p>
+            <div class="form-radio" role="radiogroup">
+
+              <input name="search" class="form-radio-input" type="text" id="searchInSectionCode"/>
+            </div>
+            <input type="hidden" th:value="${jorfText.titleHash}" id="jorfTitleInput"/>
+            <button type="submit" class="form-submit search" id="recherche-noeud">
+              <span aria-hidden="true" class="icon"></span> <span
+                class="hidden-element">Valider la recherche</span>
+            </button>
+            <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire"
+              id="reset-link-noeud" href="javascript:void(0)">Réinitialiser</a>
+          </fieldset>
+        </div>
+          </div>
+
+          <th:block th:if="${jorfText.title!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+          <p class="vigor-title">Version initiale</p>
+
+          <div class="page-content folding-element">
+
+            <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element decalScrollBar" id="liste-sommaire-noeud" th:if="${jorfText != null && jorfText.lstSubParts != null and !jorfText.lstSubParts.isEmpty()}">
+                <li>
+                  <h1 class="summary-header" role="presentation">
+                      <a th:text="${jorfText.title}" th:href="${'/jorf/id/' + jorfText.cid}">Code de la consommation</a>
+                    </h1>
+                </li>
+            </ul>
+
+      <div class="summary-box">
+              <a class="summary-link closed"
+          th:if="${jorfText.lstSubParts!=null && !jorfText.lstSubParts.isEmpty() && !jorfText.subPartsContainsOnlyArticle()}"
+          href=""
+          id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          onkeypress="javascript:buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire');javascript:buildSummaryOnClick();return false;"
+          data-off="Naviguer dans le sommaire"
+          data-on="Replier le sommaire"
+          th:isSummaryLoaded="0">
+          Naviguer dans le sommaire
+        </a>
+
+        <div th:replace="~{fragments/sommaireJorfArticle :: sommaire_jorf_arti(${sommaireJorfText})}"></div>
+      </div>
+
+            <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}">
+            <ul th:replace="~{fragments/article :: displayArticle(${article}, ${jorfText.cid}, '-1', false, ${searchParameter})}"></ul>
+          </div>
+        </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'publications_officielles';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'jorf';
+
+      //page_category2
+      pageCategory2 = 'texte';
+
+      //page_category3
+      pageCategory3 = 'article';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('page_category3', pageCategory3);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+
+    // Pour le chargement du sommaire d'un texte JORF a la demande.
+    function buildSummaryOnClick(){
+      var data = {
+        cid: /*[[${cid}]]*/,
+        textCid : /*[[${textCid}]]*/,
+        summaryFund : /*[[${summaryFund}]]*/
+      };
+      buildSummary(data);
+    }
+  </script>
+</body>
+</html>

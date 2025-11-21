@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <nav role="navigation" aria-label="pagination" th:fragment="pagination (id)" th:with="pageData=${tabForm}">
+    <ul class="pager type-ajax">
+      <li class="pager-previous txt-link" th:if="${beginPage<pageData.page and pageData.page<=endPage}">
+        <a href="#" role="button"
+        title="Page précédente"
+            th:data-id="${id}">Précédent</a>
+      </li>
+      <li class="pager-item" th:if="${beginPage>1}">
+        <a href="#" role="button"
+            th:data-id="${id}" data-num="1"
+        title="Page 1"><span>1</span>
+        </a>
+      </li>
+      <li class="pager-ellipsis" th:if="${nbTotalPages>5 and beginPage>2}" aria-hidden="true"><span></span></li>
+      <li class="pager-item"
+        th:each="i : ${#numbers.sequence(beginPage,endPage)}"
+        th:classappend="${pageData.page==i or page==i} ? current">
+        <span th:if="${(pageData.page==i or page==i)}" class="hidden-element">Page </span>
+        <a href="#" role="button"
+        th:remove="${pageData.page==i}?tag"
+            th:data-id="${id}" th:data-num="${i}"
+        title="Page N" th:title="'Page '+${i}"><span>[[${i}]]</span></a>
+        <span th:if="${pageData.page==i or page==i}" class="hidden-element"> (active)</span>
+      </li>
+      <li class="pager-ellipsis" th:if="${nbTotalPages>5 and endPage<nbTotalPages-1}" aria-hidden="true"><span></span></li>
+      <li class="pager-item" th:if="${nbTotalPages>endPage and nbTotalPages>1}">
+        <a href="#" role="button"
+            th:data-id="${id}" th:data-num="${nbTotalPages}"
+        th:title="'Page '+${nbTotalPages}"><span
+          th:text="${nbTotalPages}"></span>
+        </a>
+      </li>
+      <li class="pager-next txt-link" th:if="${beginPage<=pageData.page and pageData.page<endPage}">
+        <a href="#" role="button"
+            th:data-id="${id}"
+        title="Page suivante"
+        >Suivant</a>
+      </li>
+    </ul>
+  </nav>
+</body>
+</html>

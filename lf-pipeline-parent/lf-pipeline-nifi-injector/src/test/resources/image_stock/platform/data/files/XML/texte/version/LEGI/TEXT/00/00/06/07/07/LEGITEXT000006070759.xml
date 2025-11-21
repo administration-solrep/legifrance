@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070759</ID>
+<ANCIEN_ID>PCHER</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/07/LEGITEXT000006070759.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006070759</CID>
+<NUM>61-62</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1961-01-18</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1969-06-21</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>4</NATURE_ORDRE>
+<TITRE>Décret n°61-62 du 18 janvier 1961</TITRE>
+<TITREFULL>Décret n°61-62 du 18 janvier 1961 portant règlement d'administration publique pour l'application des articles 19 à 22 du code de l'industrie cinématographique.</TITREFULL>
+<NUM_VERSION>61-62</NUM_VERSION>
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>1961-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000531243" datedebut="1990-02-25" datepublitexte="1990-02-25" datesignatexte="1990-02-23" id="LEGIARTI000006423929" naturetexte="DECRET" nortexte="MCCK9000064D" num="23" numtexte="90-174" sens="cible" typelien="CITATION">Décret n°90-174 du 23 février 1990 - art. 23 (Ab)</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>Le Premier ministre,<p/>
+ Sur le rapport du ministre de l'information, du ministre d'Etat chargé du Sahara, des départements d'outre-mer et des territoires d'outre-mer, du ministre d'Etat chargé des affaires algériennes, du garde des sceaux, ministre de la justice, du ministre des affaires étrangères, du ministre de l'intérieur, du ministre des armées, du ministre des finances et des affaires économiques, du ministre de l'éducation nationale et du ministre de la santé publique et de la population.<p/>
+ Vu le code de l'industrie cinématographique, et notamment ses articles 19 à 22 ;<p/>
+ Le conseil d'Etat entendu.<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Le Premier ministre : Michel DEBRE.<p/>
+ Le ministre de l'information, Louis TERRINOIRE.<p/>
+ Le ministre d'Etat, Robert LECOURT.<p/>
+ Le ministre d'Etat chargé des affaires algériennes, Louis JOXE.<p/>
+ Le garde des sceaux, ministre de la justice, Edmond MICHELET.<p/>
+ Le ministre des affaires étrangères, Maurice COUVE DE MURVILLE.<p/>
+ Le ministre de l'intérieur, Pierre CHATENET.<p/>
+ Le ministre des armées, Pierre MESSMER.<p/>
+ Le ministre des finances et des affaires économiques, Wilfrid BAUMGARTNER.<p/>
+ Le ministre délégué auprès du Premier ministre, ministre de l'éducation nationale par intérim, Pierre GUILLAUMAT.<p/>
+ Le ministre de la santé publique et de la population, Bernard CHENOT.<p/>
+ Le secrétaire d'Etat aux relations avec les Etats de la Communauté, Jean FOYER.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

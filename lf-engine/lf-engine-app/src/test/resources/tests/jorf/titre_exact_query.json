@@ -1,0 +1,16 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "TITLE",
+        "criteres": [
+          {
+            "valeur": "ingénieur des ponts et chaussées",
+            "typeRecherche": "EXACTE"
+          }
+        ]
+      }
+    ]
+  },
+  "fond" : "JORF"
+}

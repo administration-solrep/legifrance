@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>CHAPITRE II : Contrôle budgétaire.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1994-12-06</DATE_DEBUT>
+<DATE_FIN>2009-01-01</DATE_FIN>
+<CID>LEGISCTA000006164129</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1994-12-06" etat="MODIFIE" fin="1996-02-24" id="LEGIARTI000006357460" num="L242-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-02-24" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000006357461" num="L242-1" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-01-01" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000019704741" num="L242-1" ordre="85898" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033263565" num="L242-1" ordre="85898" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1994-12-06" etat="TRANSFERE" fin="2009-01-01" id="LEGIARTI000006357462" num="L242-2" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033263659" num="L242-2" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033246404" num="L242-3" ordre="1073806247" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="MODIFIE" fin="2017-08-10" id="LEGIARTI000033246449" num="L242-4" ordre="1610644947" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-08-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035391349" num="L242-4" ordre="1610644947" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033246462" num="L242-5" ordre="1879064297" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033246653" num="L242-6" ordre="2013273972" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033246550" num="L242-7" ordre="2080378809" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033246556" num="L242-8" ordre="2113931228" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085909" debut="1994-12-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085909">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115526" debut="1994-12-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115526">LIVRE II : Les chambres régionales et territoriales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134845" debut="1994-12-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134845">PREMIERE PARTIE : Les chambres régionales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148668" debut="1994-12-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148668">TITRE IV : Procédure</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000019699735" datedebut="2008-10-30" datepublitexte="2008-10-29" datesignatexte="2008-10-28" id="LEGIARTI000019701359" naturetexte="LOI" nortexte="PRMX0805088L" num="25" numtexte="2008-1091" sens="source" typelien="TRANSFERT">LOI n°2008-1091 du 28 octobre 2008 - art. 25</LIEN>
+</LIENS>
+</SECTION_TA>

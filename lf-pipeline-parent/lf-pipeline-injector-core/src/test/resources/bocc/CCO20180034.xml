@@ -1,0 +1,941 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PARUTION_JO_BOCC SYSTEM "BOCC_COMPLET2.2.dtd">
+<PARUTION_JO_BOCC dateparution="08092018" numparution="20180034">
+	<TRA>
+		<AVENANTS_ACCORDS>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340001</NOJO>
+					<NUM_ANN>1</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0001.pdf</NOM_HTML>
+					<ENTETE_TITRE>Architecture (entreprises [Languedoc-Roussillon])</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>15 février 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 15 février 2018 relatif à la valeur du point au 1er janvier 2018 (Languedoc-Roussillon)</TEXTE_TITRE>
+					<NOR>ASET1850800M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3062</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2332</IDCC>
+									<TIT_CONV>Entreprises d'architecture
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340002</NOJO>
+					<NUM_ANN>2</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0002.pdf</NOM_HTML>
+					<ENTETE_TITRE>Architecture (entreprises [Picardie])</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>15 février 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 15 février 2018 relatif à la valeur du point au 1er janvier 2018 (Picardie)</TEXTE_TITRE>
+					<NOR>ASET1850802M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3062</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2332</IDCC>
+									<TIT_CONV>Entreprises d'architecture
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340003</NOJO>
+					<NUM_ANN>3</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0003.pdf</NOM_HTML>
+					<ENTETE_TITRE>Assistance (sociétés)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>40</TEXTE_NUMERO>
+					<TEXTE_DATE>28 février 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 40 du 28 février 2018 relatif aux frais de déplacement concernant les salariés participant aux réunions CPPNI ou préparatoires</TEXTE_TITRE>
+					<NOR>ASET1850768M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3279</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1801</IDCC>
+									<TIT_CONV>Sociétés d'assistance
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340004</NOJO>
+					<NUM_ANN>4</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0004.pdf</NOM_HTML>
+					<ENTETE_TITRE>Assistance (sociétés)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>41</TEXTE_NUMERO>
+					<TEXTE_DATE>28 février 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 41 du 28 février 2018 relatif aux rémunérations</TEXTE_TITRE>
+					<NOR>ASET1850769M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3279</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1801</IDCC>
+									<TIT_CONV>Sociétés d'assistance
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340005</NOJO>
+					<NUM_ANN>5</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0005.pdf</NOM_HTML>
+					<ENTETE_TITRE>Audiovisuel (électronique et équipement ménager)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>14 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 14 mars 2018 relatif au métier de concepteur(trice) vendeur(se) cuisine</TEXTE_TITRE>
+					<NOR>ASET1850771M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3076</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1686</IDCC>
+									<TIT_CONV>Commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340006</NOJO>
+					<NUM_ANN>6</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0006.pdf</NOM_HTML>
+					<ENTETE_TITRE>Audiovisuel (électronique et équipement ménager)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>14 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 14 mars 2018 relatif à la participation</TEXTE_TITRE>
+					<NOR>ASET1850798M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3076</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1686</IDCC>
+									<TIT_CONV>Commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340007</NOJO>
+					<NUM_ANN>7</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0007.pdf</NOM_HTML>
+					<ENTETE_TITRE>Automobile (services)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>24 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord paritaire national du 24 mai 2018 relatif au dialogue social</TEXTE_TITRE>
+					<NOR>ASET1850782M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3034</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1090</IDCC>
+									<TIT_CONV>Services de l'automobile (commerce et réparation de l'automobile, du cycle et du motocycle, activités connexes, contrôle technique automobile, formation des conducteurs)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340008</NOJO>
+					<NUM_ANN>8</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0008.pdf</NOM_HTML>
+					<ENTETE_TITRE>Autoroutes (sociétés concessionnaires ou exploitantes)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>19 avril 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 19 avril 2018 relatif à la diversité et à l'égalité des chances</TEXTE_TITRE>
+					<NOR>ASET1850804M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3336</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2583</IDCC>
+									<TIT_CONV>Sociétés concessionnaires ou exploitantes d'autoroutes ou d'ouvrages routiers
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340009</NOJO>
+					<NUM_ANN>9</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0009.pdf</NOM_HTML>
+					<ENTETE_TITRE>Carrières et matériaux (industries [Midi-Pyrénées, ouvriers, ETAM])</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>3 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 3 mai 2018 relatif aux salaires minimaux pour l'année 2018 (Midi-Pyrénées)</TEXTE_TITRE>
+					<NOR>ASET1850791M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3081</NUM_BROC>
+							<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Industries de carrières et de matériaux</SECTEUR>
+								<CONVENTION>
+									<IDCC>87</IDCC>
+									<TIT_CONV>Ouvriers
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>135</IDCC>
+									<TIT_CONV>Employés, techniciens et agents de maîtrise
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340010</NOJO>
+					<NUM_ANN>10</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0010.pdf</NOM_HTML>
+					<ENTETE_TITRE>Contrat de sécurisation professionnelle (Mayotte)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>17 juillet 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 17 juillet 2018 relatif à la mise en œuvre du contrat de sécurisation professionnelle à Mayotte</TEXTE_TITRE>
+					<NOR>ASET1850773M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Accord interprofessionnel</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<TIT_CONV>Contrat de sécurisation professionnelle (mayotte)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340011</NOJO>
+					<NUM_ANN>11</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0011.pdf</NOM_HTML>
+					<ENTETE_TITRE>Création et événement (entreprises techniques)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>12 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 12 mars 2018 relatif à la mise en place, au rôle et au fonctionnement de la CPPNI</TEXTE_TITRE>
+					<NOR>ASET1850797M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3355</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2717</IDCC>
+									<TIT_CONV>Entreprises techniques au service de la création et de l'événement
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340012</NOJO>
+					<NUM_ANN>12</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0012.pdf</NOM_HTML>
+					<ENTETE_TITRE>Enseignement privé indépendant</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>41</TEXTE_NUMERO>
+					<TEXTE_DATE>7 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 41 du 7 mars 2018 portant modifications du financement du paritarisme</TEXTE_TITRE>
+					<NOR>ASET1850799M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3351</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2691</IDCC>
+									<TIT_CONV>Enseignement privé indépendant
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340013</NOJO>
+					<NUM_ANN>13</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0013.pdf</NOM_HTML>
+					<ENTETE_TITRE>Habillement (succursales)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>23 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 23 mai 2018 relatif à la mise en place d'une commission paritaire permanente de négociation, d'interprétation et de conciliation</TEXTE_TITRE>
+					<NOR>ASET1850772M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3065</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>675</IDCC>
+									<TIT_CONV>Maisons à succursales de vente au détail d'habillement
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340014</NOJO>
+					<NUM_ANN>14</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0014.pdf</NOM_HTML>
+					<ENTETE_TITRE>Habitat (PACT et ARIM)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>13 décembre 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 13 décembre 2017 relatif aux salaires minima au 1er janvier 2018</TEXTE_TITRE>
+					<NOR>ASET1850789M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3221</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1278</IDCC>
+									<TIT_CONV>Personnels PACT et ARIM (centres pour la protection, l'amélioration et la conservation de l'habitat et associations pour la restauration immobilière)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340015</NOJO>
+					<NUM_ANN>15</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0015.pdf</NOM_HTML>
+					<ENTETE_TITRE>Habitat (PACT et ARIM)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>13 décembre 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 13 décembre 2017 portant modification des dispositions relatives à l'indemnité de licenciement, aux congés exceptionnels et au départ en retraite</TEXTE_TITRE>
+					<NOR>ASET1850790M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3221</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1278</IDCC>
+									<TIT_CONV>Personnels PACT et ARIM (centres pour la protection, l'amélioration et la conservation de l'habitat et associations pour la restauration immobilière)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340016</NOJO>
+					<NUM_ANN>16</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0016.pdf</NOM_HTML>
+					<ENTETE_TITRE>Laitière (industrie)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>3</TEXTE_NUMERO>
+					<TEXTE_DATE>2 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 3 du 2 mai 2018 à l'annexe I quater de la convention collective relative à la prime d'ancienneté</TEXTE_TITRE>
+					<NOR>ASET1850778M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3124</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>112</IDCC>
+									<TIT_CONV>Industrie laitière
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340017</NOJO>
+					<NUM_ANN>17</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0017.pdf</NOM_HTML>
+					<ENTETE_TITRE>Laitière (industrie)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>21</TEXTE_NUMERO>
+					<TEXTE_DATE>2 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 21 du 2 mai 2018 à l'annexe I ter de la convention collective relative aux rémunérations annuelles minimales applicables à l'encadrement bénéficiant d'un forfait annuel</TEXTE_TITRE>
+					<NOR>ASET1850777M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3124</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>112</IDCC>
+									<TIT_CONV>Industrie laitière
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340018</NOJO>
+					<NUM_ANN>18</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0018.pdf</NOM_HTML>
+					<ENTETE_TITRE>Laitière (industrie)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>36</TEXTE_NUMERO>
+					<TEXTE_DATE>2 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 36 du 2 mai 2018 à l'annexe I bis de la convention collective relative aux rémunérations annuelles minimales au 1er juin 2018</TEXTE_TITRE>
+					<NOR>ASET1850776M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3124</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>112</IDCC>
+									<TIT_CONV>Industrie laitière
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340019</NOJO>
+					<NUM_ANN>19</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0019.pdf</NOM_HTML>
+					<ENTETE_TITRE>Laitière (industrie)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>48</TEXTE_NUMERO>
+					<TEXTE_DATE>2 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 48 du 2 mai 2018 à l'annexe I de la convention collective relative aux salaires minima mensuels conventionnels</TEXTE_TITRE>
+					<NOR>ASET1850775M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3124</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>112</IDCC>
+									<TIT_CONV>Industrie laitière
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340020</NOJO>
+					<NUM_ANN>20</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0020.pdf</NOM_HTML>
+					<ENTETE_TITRE>Maroquinerie (industries)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>26 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 26 mars 2018 Relatif à l'affectation d'une partie des fonds de professionnalisation aux CFA</TEXTE_TITRE>
+					<NOR>ASET1850795M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3157</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2528</IDCC>
+									<TIT_CONV>Industries de la maroquinerie, articles de voyage, chasse-sellerie, gainerie, bracelets en cuir
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340021</NOJO>
+					<NUM_ANN>21</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0021.pdf</NOM_HTML>
+					<ENTETE_TITRE>Médico-techniques (négoce et prestations de services)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>4</TEXTE_NUMERO>
+					<TEXTE_DATE>15 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 4 du 15 mars 2018 modifiant l'avenant n° 3 du 19 novembre 2015 à l'accord du 4 juin 2009 relatif au régime de prévoyance</TEXTE_TITRE>
+					<NOR>ASET1850801M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3286</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1982</IDCC>
+									<TIT_CONV>Négoce et prestations de services dans les domaines médico-techniques
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340022</NOJO>
+					<NUM_ANN>22</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0022.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Allier)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>30 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 30 mars 2018 relatif aux taux effectifs garantis annuels, à la valeur du point, aux rémunérations minimales hiérarchiques et à la prime de panier pour l'année 2018</TEXTE_TITRE>
+					<NOR>ASET1850774M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective départementale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>898</IDCC>
+									<TIT_CONV>Industries métallurgiques, mécaniques, électriques, connexes et similaires (Allier)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>21 juillet 1976</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340023</NOJO>
+					<NUM_ANN>23</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0023.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Bouches-du-Rhône et Alpes-de-Haute-Provence)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>27 avril 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 27 avril 2018 relatif aux taux garantis annuels pour l'année 2018 et aux rémunérations minimales hiérarchiques au 1er juillet 2018</TEXTE_TITRE>
+					<NOR>ASET1850792M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3344</NUM_BROC>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2630</IDCC>
+									<TIT_CONV>Métallurgie (Bouches-du-Rhône et Alpes-de-Haute-Provence)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340024</NOJO>
+					<NUM_ANN>24</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0024.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Loire-Atlantique)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>18 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 18 mai 2018 relatif aux rémunérations annuelles garanties et aux rémunérations minimales hiérarchiques pour l'année 2018</TEXTE_TITRE>
+					<NOR>ASET1850783M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective départementale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1369</IDCC>
+									<TIT_CONV>Industries métallurgiques, électriques, électroniques et connexes (Loire-Atlantique)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>29 avril 1985</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340025</NOJO>
+					<NUM_ANN>25</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0025.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Oise)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>28 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 28 mai 2018 relatif aux garanties annuelles de rémunération pour l'année 2018</TEXTE_TITRE>
+					<NOR>ASET1850793M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3360</NUM_BROC>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2700</IDCC>
+									<TIT_CONV>Industries métallurgiques, mécaniques et connexes (Oise)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340026</NOJO>
+					<NUM_ANN>26</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0026.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Oise)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>28 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 28 mai 2018 relatif aux rémunérations minimales hiérarchiques et aux primes au 1er juillet 2018</TEXTE_TITRE>
+					<NOR>ASET1850794M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3360</NUM_BROC>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2700</IDCC>
+									<TIT_CONV>Industries métallurgiques, mécaniques et connexes (Oise)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340027</NOJO>
+					<NUM_ANN>27</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0027.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Saône-et-Loire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>23 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 23 mai 2018 relatif aux rémunérations annuelles garanties, aux rémunérations minimales hiérarchiques et aux primes pour l'année 2018</TEXTE_TITRE>
+					<NOR>ASET1850786M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1564</IDCC>
+									<TIT_CONV>Industries de la métallurgie (Saône-et-Loire)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>23 octobre 1989</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340028</NOJO>
+					<NUM_ANN>28</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0028.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Thiers)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>81</TEXTE_NUMERO>
+					<TEXTE_DATE>30 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 81 du 30 mars 2018 relatif aux taux effectifs garantis annuels pour l'année 2018</TEXTE_TITRE>
+					<NOR>ASET1850781M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective d'arrondissement</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1007</IDCC>
+									<TIT_CONV>Industries métallurgiques, mécaniques, connexes et similaires (Thiers)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>11 avril 1979</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340029</NOJO>
+					<NUM_ANN>29</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0029.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Thiers)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>82</TEXTE_NUMERO>
+					<TEXTE_DATE>30 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 82 du 30 mars 2018 relatif au barème des rémunérations minimales hiérarchiques</TEXTE_TITRE>
+					<NOR>ASET1850784M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective d'arrondissement</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1007</IDCC>
+									<TIT_CONV>Industries métallurgiques, mécaniques, connexes et similaires (Thiers)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>11 avril 1979</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340030</NOJO>
+					<NUM_ANN>30</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0030.pdf</NOM_HTML>
+					<ENTETE_TITRE>Métallurgie (Thiers [travailleurs à domicile])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>83</TEXTE_NUMERO>
+					<TEXTE_DATE>30 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 83 du 30 mars 2018 relatif aux salaires des travailleurs à domicile au 1er juin 2018</TEXTE_TITRE>
+					<NOR>ASET1850785M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective d'arrondissement</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1007</IDCC>
+									<TIT_CONV>Industries métallurgiques, mécaniques, connexes et similaires (Thiers)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>11 avril 1979</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340031</NOJO>
+					<NUM_ANN>31</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0031.pdf</NOM_HTML>
+					<ENTETE_TITRE>Optique-lunetterie de détail</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>5 avril 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 5 avril 2018 relatif à la création d'une commission paritaire permanente de négociation et d'interprétation</TEXTE_TITRE>
+					<NOR>ASET1850796M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3084</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1431</IDCC>
+									<TIT_CONV>Optique-lunetterie de détail
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340032</NOJO>
+					<NUM_ANN>32</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0032.pdf</NOM_HTML>
+					<ENTETE_TITRE>Pharmacie d'officine</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>26 mars 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 26 mars 2018 à l'accord du 3 décembre 1997 relatif au développement du paritarisme et au financement de la négociation collective</TEXTE_TITRE>
+					<NOR>ASET1850803M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3052</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1996</IDCC>
+									<TIT_CONV>Pharmacie d'officine
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340033</NOJO>
+					<NUM_ANN>33</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0033.pdf</NOM_HTML>
+					<ENTETE_TITRE>Taxis</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>16 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 16 mai 2018 relatif à la mise en place de la commission paritaire permanente de négociation et d'interprétation</TEXTE_TITRE>
+					<NOR>ASET1850787M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2219</IDCC>
+									<TIT_CONV>Taxis
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO201800340034</NOJO>
+					<NUM_ANN>34</NUM_ANN>
+					<NOM_HTML>boc_20180034_0000_0034.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transport aérien (personnel au sol)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>93</TEXTE_NUMERO>
+					<TEXTE_DATE>16 mai 2018</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 93 du 16 mai 2018 relatif aux salaires minima 2018</TEXTE_TITRE>
+					<NOR>ASET1850788M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3177</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>275</IDCC>
+									<TIT_CONV>Transport aérien (personnel au sol)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+		</AVENANTS_ACCORDS>
+	</TRA>
+</PARUTION_JO_BOCC>

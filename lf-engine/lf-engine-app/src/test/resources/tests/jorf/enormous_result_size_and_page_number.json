@@ -1,0 +1,19 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "TITLE",
+        "criteres": [
+          {
+            "proximite": 2,
+            "valeur": "coin",
+            "typeRecherche": "UN_DES_MOTS"
+          }
+        ]
+      }
+    ],
+    "pageNumber": 9238734,
+    "pageSize": 474838
+  },
+  "fond" : "JORF"
+}

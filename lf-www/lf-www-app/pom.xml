@@ -1,0 +1,90 @@
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://maven.apache.org/POM/4.0.0"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-parent</artifactId>
+    <version>${revision}</version>
+  </parent>
+
+  <artifactId>lf-www-app</artifactId>
+  <packaging>war</packaging>
+
+  <name>lf-www-app</name>
+  <description>lf-www-app</description>
+
+  <dependencies>
+    <!-- project dependencies -->
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-core</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-search</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-cms</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-consult</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-list</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-user</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-security</artifactId>
+    </dependency>
+    <!-- Use for conditionnal logback configuration -->
+    <dependency>
+      <groupId>org.codehaus.janino</groupId>
+      <artifactId>janino</artifactId>
+    </dependency>
+  </dependencies>
+
+
+  <build>
+    <plugins>
+
+      <!-- Spring boot maven plugin -->
+      <plugin>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-maven-plugin</artifactId>
+        <configuration>
+          <addResources>true</addResources>
+          <excludeDevtools>false</excludeDevtools>
+        </configuration>
+        <executions>
+          <execution>
+            <!-- Spring Boot Actuator displays build-related information if a META-INF/build-info.properties file is present -->
+            <goals>
+              <goal>build-info</goal>
+            </goals>
+            <configuration>
+              <additionalProperties>
+                <encoding.source>${project.build.sourceEncoding}</encoding.source>
+                <encoding.reporting>${project.reporting.outputEncoding}</encoding.reporting>
+                <java.version>${maven.compiler.release}</java.version>
+              </additionalProperties>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+
+
+    </plugins>
+  </build>
+
+
+
+</project>

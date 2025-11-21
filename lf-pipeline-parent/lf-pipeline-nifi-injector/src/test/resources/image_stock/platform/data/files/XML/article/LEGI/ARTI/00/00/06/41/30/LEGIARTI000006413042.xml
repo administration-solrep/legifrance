@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006413042</ID>
+<ANCIEN_ID>PBHCXXXXXXX010AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/30/LEGIARTI000006413042.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006413042</CID>
+<NUM>10</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="14">42949</TECH_ORDRE>
+<DATE_DEBUT>2005-01-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000337492" date_publi="1984-06-29" date_renseignee="T" date_signature="1984-06-28" mesure_nominative="F" ministere="" nature="DECRET" nature_ordre="4" nor="" num="84-510" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°84-510 du 28 juin 1984" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000337492">Décret n°84-510 du 28 juin 1984 relatif au Centre national d'études spatiales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°84-510 du 28 juin 1984" debut="1984-06-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006064527">Décret n°84-510 du 28 juin 1984 relatif au Centre national d'études spatiales.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089184" debut="1996-04-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089184">Titre II : Dispositions administratives et financières.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Titre II : Dispositions administratives et financières.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2005-01-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006413042" num="10" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Un commissaire du gouvernement, désigné par arrêté des ministres exerçant la tutelle du centre, est placé auprès du Centre national d'études spatiales. Il peut à tout moment se faire communiquer toutes pièces, documents ou archives et procéder ou faire procéder à toute vérification. En cas d'empêchement, il peut se faire représenter aux séances du conseil d'administration par un fonctionnaire placé sous son autorité et nommément désigné.<p/>
+<p/>   Il informe les ministres intéressés des questions figurant à l'ordre du jour du conseil d'administration et des délibérations adoptées.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000558934" datedebut="1996-04-12" datepublitexte="1996-04-12" datesignatexte="1996-04-10" id="LEGIARTI000006542237" naturetexte="DECRET" nortexte="MIPC9600061D" num="4" numtexte="96-308" sens="source" typelien="MODIFICATION">Décret n°96-308 du 10 avril 1996 - art. 4 () JORF 12 avril 1996</LIEN>
+<LIEN cidtexte="JORFTEXT000000447981" datedebut="2005-01-26" datepublitexte="2005-01-26" datesignatexte="2005-01-25" id="LEGIARTI000006238058" naturetexte="DECRET" nortexte="MENT0500009D" num="1" numtexte="2005-45" sens="source" typelien="MODIFICATION">Décret n°2005-45 du 25 janvier 2005 - art. 1 () JORF 26 janvier 2005</LIEN>
+</LIENS>
+</ARTICLE>

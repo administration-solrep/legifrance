@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='dashboard form-page')}">
+<body th:remove="tag">
+  <div class="main-col">
+    <div class="head-code-page">
+    <div class="actions center-align">
+      <p>Les champs obligatoires doivent être renseignés pour valider le formulaire. Merci de saisir ces informations afin de pouvoir valider votre demande.</p><br>
+      <p>Pour accéder à nouveau au formulaire, veuillez suivre ce lien : <a href="/contact/message">formulaire de contact</a></p><br><br>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

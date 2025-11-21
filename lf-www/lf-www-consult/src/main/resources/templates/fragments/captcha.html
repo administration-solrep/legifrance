@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="captcha(captchaChallenge, state)" class="legifrance-captcha">
+<form class="legifrance-captcha-form">
+  <fieldset style="padding: 0!important">
+    <div th:if="${state=='EXPIRED'}" class="alert alert-danger">
+      <span aria-hidden="true" class="icon"></span>
+      <p>[(#{download.protected.expire})]</p>
+    </div>
+    <legend class="captcha-header" style="margin-bottom: 1em">Veuillez répondre en chiffres à la question suivante :</legend>
+    <div class="lf-captcha-line">
+      <div th:if="${captchaChallenge.firstTerm=='?'}" class="lf-captcha-sum" id="captcha"><input type="text" name="captcha" class="lf-captcha-input" maxlength="2" required aria-labelledby="captcha"><span class="hidden-element">chiffre à saisir</span>  +  <span>[[${captchaChallenge.secondTerm}]]</span>  =  <span>[[${captchaChallenge.sum}]]</span></div>
+      <div th:if="${captchaChallenge.secondTerm=='?'}" class="lf-captcha-sum" id="captcha"><span>[[${captchaChallenge.firstTerm}]]</span>  +  <input type="text" name="captcha" class="lf-captcha-input" maxlength="2" required aria-labelledby="captcha"><span class="hidden-element">chiffre à saisir</span>  =  <span>[[${captchaChallenge.sum}]]</span></div>
+      <div th:if="${captchaChallenge.sum=='?'}" class="lf-captcha-sum" id="captcha"><span>[[${captchaChallenge.firstTerm}]]</span>  +  <span>[[${captchaChallenge.secondTerm}]]</span>  =  <input type="text" name="captcha" class="lf-captcha-input" maxlength="2" required aria-labelledby="captcha"><span class="hidden-element">chiffre à saisir</span></div>
+      <input type="submit" value="Soumettre" class="captcha-submit">
+    </div>
+  </fieldset>
+</form>
+</div>
+</body>
+</html>

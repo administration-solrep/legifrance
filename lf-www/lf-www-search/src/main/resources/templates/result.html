@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='page-recherche', __${query==null?'noTopButton=''noTopButton''':''}__)}">
+<body th:remove="tag">
+    <div th:if="${tabSelected != null}" th:replace="~{fragments/__${tabSelected.getResultPageName()}__ :: content (${__${tabSelected.getResultListVarName()}__},${__${tabSelected.getResultFilterVarName()}__},${tabSelected.getTabName()},${__${tabSelected.getResultNumberVarArticleName()}__}, __${searchField}__)}"></div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+
+    // Mettre à jour le titre de la page
+    managePageTitle();
+
+    (function(){
+      //pagegroup
+      pageGroup = 'recherche';
+
+      // Récupération de l'onglet sélectionné.
+      tabSelected = /*[[${tabSelected.getTabName()}]]*/;
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = '';
+
+      //page_category2
+      pageCategory2 = '';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [];
+
+      switch (tabSelected) {
+        case 'jufi':
+          pageCategory2 = 'Financiere';
+          break;
+        case 'juri':
+          pageCategory2 = 'Judiciaire';
+          break;
+        case 'cetat':
+          pageCategory2 = 'Administrative';
+          break;
+        case 'constit':
+          pageCategory2 = 'Constitutionnelle';
+          break;
+      }
+
+      if (pageCategory2 != '') {
+        pageCategory1 = 'jurisprudence';
+        pageCategory3 = 'liste';
+      }
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      if (pageCategory2 != '') {
+        window.EA_datalayer.push('page_category1', pageCategory1);
+        window.EA_datalayer.push('page_category2', pageCategory2);
+        window.EA_datalayer.push('page_category3', pageCategory3);
+      }
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,171 @@
+<div id="advancedSearchFilterLAW" class="search-advanced-precise"
+  xmlns:th="http://www.thymeleaf.org" th:fragment="rechercheAvanceeLAW">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par type de texte
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${lawDecreeFacetNatureName},'lodaFacetteNature','Par nature de texte',${lodaNatureFacet},true)}"></div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par état juridique
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${lawDecreeFacetTextLegalStatusName},'lodaFacetteEtatTexte','État juridique des textes',${lodaTexteFacet},true)}"></div>
+
+            </div>
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${lawDecreeFacetArticleLegalStatusName},'lodaFacetteEtatArticle','État juridique des articles dans les textes',${lodaArticleFacet},true)}"></div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par date
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de signature</legend>
+
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${lawDecreeFacetDateSignatureName},'lodaSearchdateSignature','Date ou période de signature','ds-range',${dateSignature})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de signature">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          signature</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+              </fieldset>
+            </div>
+
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de publication</legend>
+
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${lawDecreeFacetDatePublicationName},'lodaSearchdatePublication','Date ou période de publication','ds-range',${datePublication})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de publication">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          publication</span>
+                      </span>
+                    </button>
+                  </div>
+
+                </div>
+
+              </fieldset>
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par référence précise
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte ('NOR','searchLodaNor',${lawDecreeFacetNorName},${numNor})}"></div>
+
+            </div>
+
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte ('Numéro de texte','searchLodaNumTexte',${lawDecreeFacetNumTexteName},${numTexte})}"></div>
+            </div>
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte (${'Numéro d''article'},'searchLodaNumArticle',${lawDecreeFacetNumArticleName},${numArticle})}"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+
+  </fieldset>
+</div>

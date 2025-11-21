@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="liste_resultat (resultList, tabName)">
+    <div class="loader" th:remove="${resultList!=null}?all"></div>
+
+    <article class="result-item item-for-liste-idcc"
+      th:each="result : ${resultList}">
+
+      <h2 class="title-result-item"
+        th:classappend="${result.titre.length() > 485 ? ' typo-xxs':''}"
+        style="max-width: 80%">
+        <div>
+          <span aria-hidden="true" class="title-icon"></span>
+        </div>
+        <div>
+          <a th:href="${url}" class="title-convention"
+             th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.urlCurVersion,searchParameter)}"
+            th:remove="${result.urlCurVersion == null}?tag"
+            th:id="id+${result.cid}">[[${result.titre}]]</a>
+          <span class="tag tag-for-list">[[${result.getEtatStr()}]]</span>
+          <th:block th:if="${!#strings.isEmpty(result.descriptionFusionHtml)}">
+            <div class="listcc-descriptionfusion" th:utext="${result.descriptionFusionHtml!=null?result.descriptionFusionHtml.replace('<p></p>','<br/>'):''}">
+            </div>
+          </th:block>
+        </div>
+      </h2>
+      <div class="code-title-convention-container"
+        th:classappend="${#strings.isEmpty(result.fileName) && #strings.isEmpty(result.filePath) && #strings.isEmpty(result.fileSize) } ? code-title-convention-containerAlign">
+        <div class="h4 code-title-convention"
+          th:remove="${result.numIDCC == null or ''.equals(result.numIDCC)}?all">
+          IDCC [[${result.numIDCC}]]
+        </div>
+      </div>
+      <div class="picto-download picto-downloadCenter "
+        th:if="${!#strings.isEmpty(result.fileName) && !#strings.isEmpty(result.filePath) && !#strings.isEmpty(result.fileSize) }">
+        <a target="_blank" rel="noopener noreferrer nofollow" th:href="${url}"
+           th:with="url = ${'/download/pdf/legiOrKali?id='+result.fileName+'&size='+result.fileSize+'&pathToFile='+result.filePath+'&title='+result.titre}"
+          th:title="'Télécharger (PDF - ' + ${result.fileSize}+')'"
+          style="margin: auto; font-size: 20px;margin-right: 10px;"> </a>
+      </div>
+    </article>
+    <th:block th:if="${resultList!=null && resultList.size() ==0}">
+      <div class="container-pager"
+        th:insert="~{fragments/emptyPage :: emptyPage"}></div>
+    </th:block>
+    <th:block th:if="${resultList!=null}">
+      <div class="container-pager"
+        th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

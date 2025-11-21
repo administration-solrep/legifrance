@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>fr.gouv.lf.rmi</groupId>
+  <artifactId>lf-rmi-parent</artifactId>
+  <packaging>pom</packaging>
+  <version>${revision}</version>
+
+  <name>rmi-parent</name>
+  <description>Legifrance RMI sources</description>
+
+  <properties>
+    <maven.compiler.source>21</maven.compiler.source>
+    <maven.compiler.target>21</maven.compiler.target>
+    <maven.compiler.release>21</maven.compiler.release>
+    <revision>2.8.1-SNAPSHOT</revision>
+  </properties>
+
+  <modules>
+    <module>lf-rmi-server</module>
+    <module>lf-rmi-api</module>
+    <module>lf-rmi-client-lf</module>
+    <module>lf-rmi-client-mail</module>
+    <module>lf-abo-jo-scripts</module>
+  </modules>
+
+  <!-- Deployment repo DILA Nexus -->
+  <distributionManagement>
+    <!-- Releases deployment repo for DILA Nexus (credentials must be set in .m2 settings file) -->
+    <repository>
+      <id>nexus-releases</id>
+      <name>Nexus: Release</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-releases/</url>
+    </repository>
+    <!-- Snapshots deployment repo for DILA Nexus (credentials must be set in .m2 settings file) -->
+    <snapshotRepository>
+      <id>nexus-snapshots</id>
+      <name>Nexus: Snapshots</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-snapshots/</url>
+    </snapshotRepository>
+  </distributionManagement>
+
+  <repositories>
+    <repository>
+      <id>nexus-releases</id>
+      <name>Nexus: Release</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-releases/</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+    <repository>
+      <id>nexus-snapshots</id>
+      <name>Nexus: Snapshots</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-snapshots/</url>
+      <releases>
+        <enabled>false</enabled>
+      </releases>
+      <snapshots>
+        <enabled>true</enabled>
+      </snapshots>
+    </repository>
+  </repositories>
+
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>fr.gouv.lf.rmi</groupId>
+        <artifactId>lf-rmi-server</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>fr.gouv.lf.rmi</groupId>
+        <artifactId>lf-rmi-api</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>fr.gouv.lf.rmi</groupId>
+        <artifactId>lf-rmi-client-lf</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>fr.gouv.lf.rmi</groupId>
+        <artifactId>lf-rmi-client-mail</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>flatten-maven-plugin</artifactId>
+        <version>1.1.0</version>
+        <configuration>
+          <updatePomFile>true</updatePomFile>
+          <flattenMode>resolveCiFriendliesOnly</flattenMode>
+        </configuration>
+        <executions>
+          <execution>
+            <id>flatten</id>
+            <phase>process-resources</phase>
+            <goals>
+              <goal>flatten</goal>
+            </goals>
+          </execution>
+          <execution>
+            <id>flatten.clean</id>
+            <phase>clean</phase>
+            <goals>
+              <goal>clean</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+
+</project>

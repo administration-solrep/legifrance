@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="debatParlementairePager">
+    <div class="head-filter">
+      <p class="nb-result">[[${nbResults}]] résultat(s) trouvé(s)</p>
+        <label class="hidden-element" for="taillePageDebatParlementaire">Nombre de résultats par page</label>
+        <select class="form-select" name="pageSize" id="taillePageDebatParlementaire" onChange="changePageSize('taillePageDebatParlementaire')" title="Nombre de résultats par page - chargement automatique :">
+          <option value="10" th:selected="${pageSize==10}?selected">Afficher 10 résultats par page</option>
+          <option value="25" th:selected="${pageSize==25}?selected">Afficher 25 résultats par page</option>
+          <option value="50" th:selected="${pageSize==50}?selected">Afficher 50 résultats par page</option>
+          <option value="100" th:selected="${pageSize==100}?selected">Afficher 100 résultats par page</option>
+        </select>
+
+    </div>
+  </div>
+</body>
+</html>

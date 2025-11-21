@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre VIII : Dispositions relatives aux chevaux, mulets et voitures nécessaires à la mobilisation.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1877-07-03</DATE_DEBUT>
+<DATE_FIN>2004-12-21</DATE_FIN>
+<CID>LEGISCTA000006085371</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1921-04-30" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339964" num="36" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339965" num="37" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339966" num="38" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1877-07-03" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339967" num="39" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339970" num="40" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339971" num="41" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1877-08-02" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339972" num="42" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1877-07-03" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339973" num="43" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339974" num="44" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339975" num="45" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339976" num="46" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339977" num="47" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339978" num="48" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1939-07-20" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339979" num="49" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1877-07-03" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339981" num="50" ordre="644235" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339982" num="51" ordre="687184" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339983" num="51 bis" ordre="730133" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1906-03-27" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339984" num="52" ordre="773082" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1877-07-03" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339985" num="53" ordre="816031" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070166" date_publi="2999-01-01" date_renseignee="T" date_signature="1877-07-03" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 3 juillet 1877" debut="1877-07-03" etat_juridique="ABROGE" fin="2007-04-24" id_txt="LEGITEXT000006070166">Loi du 3 juillet 1877 relative aux réquisitions militaires.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

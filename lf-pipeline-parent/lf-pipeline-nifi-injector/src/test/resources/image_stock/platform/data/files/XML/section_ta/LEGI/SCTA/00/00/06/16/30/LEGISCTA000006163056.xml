@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>6 : Infractions aux règles de facturation</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2006-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163056</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2006-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006313721" num="1737" ordre="42949" origine="LEGI" version="4.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084265" debut="1969-12-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114518" debut="1977-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114518">Chapitre II : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133936" debut="1977-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133936">Section I : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147255" debut="2005-12-08" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147255">B : Sanctions fiscales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

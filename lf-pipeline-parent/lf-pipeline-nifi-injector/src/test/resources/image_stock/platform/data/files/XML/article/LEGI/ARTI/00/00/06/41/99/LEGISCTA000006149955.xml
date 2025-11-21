@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 1 : De la perte de la nationalité française</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1993-07-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006149955</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419958" num="23" ordre="3904" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419970" num="23-1" ordre="7808" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="MODIFIE" fin="1998-09-01" id="LEGIARTI000006420044" num="23-2" ordre="11712" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1998-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006420045" num="23-2" ordre="11712" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1993-07-23" etat="MODIFIE" fin="1998-09-01" id="LEGIARTI000006420065" num="23-3" ordre="15616" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1998-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006420066" num="23-3" ordre="15616" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419983" num="23-4" ordre="19520" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="MODIFIE" fin="1998-09-01" id="LEGIARTI000006420081" num="23-5" ordre="23424" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1998-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006420082" num="23-5" ordre="23424" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419993" num="23-6" ordre="27328" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006420004" num="23-7" ordre="31232" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006420016" num="23-8" ordre="35136" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006420024" num="23-9" ordre="39040" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117612" debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117612">Titre Ier bis : De la nationalité française</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136084" debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136084">Chapitre IV : De la perte, de la déchéance et de la réintégration dans la nationalité française</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

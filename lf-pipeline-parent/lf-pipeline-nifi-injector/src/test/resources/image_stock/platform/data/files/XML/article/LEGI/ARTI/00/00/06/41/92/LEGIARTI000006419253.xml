@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419253</ID>
+<ANCIEN_ID>ABIAAXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/92/LEGIARTI000006419253.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419252</CID>
+<NUM>1</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="2">85898</TECH_ORDRE>
+<DATE_DEBUT>2004-03-13</DATE_DEBUT>
+<DATE_FIN>2006-03-31</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006419252</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070720" date_publi="2999-01-01" date_renseignee="T" date_signature="1986-10-16" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 16 octobre 1986" debut="1986-11-08" etat_juridique="ABROGE" fin="2006-03-31" id_txt="LEGITEXT000006070720">Arrêté du 16 octobre 1986 fixant le programme et les modalités de l'examen d'aptitude à la profession d'administrateur judiciaire</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-11-08" etat="MODIFIE" fin="2004-03-13" id="LEGIARTI000006419252" num="1" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-03-13" etat="ABROGE" fin="2006-03-31" id="LEGIARTI000006419253" num="1" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   L'examen d'aptitude à la profession d'administrateur judiciaire est organisé au moins une fois par an.<p/>
+<p/>   Les dates et lieux des épreuves sont fixés par le garde des sceaux, ministre de la justice, et publiés quatre mois avant la date de la première épreuve, au Journal officiel de la République française.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2004-02-26 art. 1 JORF 13 mars 2004</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2006-03-22 art. 11 JORF 31 mars 2006</LIEN>
+</LIENS>
+</ARTICLE>

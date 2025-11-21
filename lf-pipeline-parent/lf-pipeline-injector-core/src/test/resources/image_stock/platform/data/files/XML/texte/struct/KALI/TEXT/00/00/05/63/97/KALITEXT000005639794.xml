@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTEKALI>
+<META>
+<META_COMMUN>
+<ID>KALITEXT000005639794</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>texte/struct/KALI/TEXT/00/00/05/63/97/KALITEXT000005639794.xml</URL>
+<NATURE>PROTOCOLE D'ACCORD</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>KALITEXT000005639794</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR>ASET9850478M</NOR>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1998-08-18</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2008-01-31</DERNIERE_MODIFICATION>
+<ORIGINE_PUBLI numero_bo=""/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635888" nature="IDCC" numero="1436" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_TXT debut="1999-06-01" fin="2008-01-31" id="KALITEXT000005639794" num="" ordre="" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALIARTI000005765723" num="préambule" ordre="42949" origine="KALI" version="1.0"/>
+<LIEN_SECTION_TA cid="KALISCTA000005689700" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689700" isParent="F" niv="1" ordre="85898" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689700.xml">Régime juridique et champ d'application.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005689701" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689701" isParent="F" niv="1" ordre="128847" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689701.xml">Durée de l'accord et date d'entrée en application.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005689702" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689702" isParent="T" niv="1" ordre="171796" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689702.xml">Dispositions communes à toutes les catégories de personnel permanent (1)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005689703" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689703" isParent="F" niv="1" ordre="214745" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689703.xml">Lissage des rémunérations.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005689704" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689704" isParent="F" niv="1" ordre="257694" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689704.xml">Dispositions relatives au personnel permanent posté.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005689705" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689705" isParent="F" niv="1" ordre="300643" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689705.xml">Productions d'intercampagne.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005689706" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689706" isParent="F" niv="1" ordre="343592" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689706.xml">Dispositions particulières au personnel : à la journée hors encadrement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005689707" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689707" isParent="F" niv="1" ordre="386541" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689707.xml">Dispositions particulières au personnel d'encadrement au forfait.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005689708" debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALISCTA000005689708" isParent="F" niv="1" ordre="429490" url="/KALI/SCTA/00/00/05/68/97/KALISCTA000005689708.xml">Congés, repos, ralentissement d'activité.</LIEN_SECTION_TA>
+<LIEN_ART debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALIARTI000005765733" num="10" ordre="472439" origine="KALI" version="1.0"/>
+<LIEN_ART debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALIARTI000005765736" num="11" ordre="515388" origine="KALI" version="1.0"/>
+<LIEN_ART debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALIARTI000005765737" num="" ordre="558337" origine="KALI" version="1.0"/>
+<LIEN_ART debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALIARTI000005765738" num="" ordre="601286" origine="KALI" version="1.0"/>
+<LIEN_ART debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALIARTI000005765739" num="" ordre="644235" origine="KALI" version="1.0"/>
+<LIEN_ART debut="1999-06-01" etat="PERIME" fin="2008-01-31" id="KALIARTI000005765740" num="" ordre="687184" origine="KALI" version="1.0"/>
+</STRUCT>
+</TEXTEKALI>

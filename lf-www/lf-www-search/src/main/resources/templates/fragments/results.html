@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+  <div th:fragment="liste_resultat (resultList, tabName, typePagination , searchedTxt, pageInfo )">
+    <div class="loader" th:remove="${resultList!=null}?all"></div>
+    <article class="result-item" th:each="result,iter : ${resultList}" th:id="id-result-item-+${iter.index}">
+      <th:block th:if="${result.titles!=null and result.titles.size() > 0}">
+
+        <h2 class="title-result-item" th:data-id="${result.titles[0].cid}"
+          th:classappend="${(result.titles[0].title!=null && result.titles[0].title.length() > 485 ? ' typo-xxs':'')}"
+          th:remove="${#lists.isEmpty(result.titles)}?all">
+          <span class="counter" th:if="${iter.index != null && pageInfo != null}" th:utext="|${(pageInfo.curPage == 1)?(iter.index +1):((pageInfo.curPage-1) * pageInfo.pageSize + iter.index+1)}.|" > </span>
+          <span aria-hidden="true" class="title-icon chevron"></span> <a
+            th:utext="${result.titles[0].title}"
+            th:remove="${!result.hasUrl()} ? tag"
+            th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.url,searchParameter)}"
+            th:href="|${url}|"
+            onclick="eulerianClick(this, 'resultatRecherche')"
+            th:id="id+${result.titles[0].cid}">
+            Titre du code </a>
+        </h2>
+      </th:block>
+      <th:block th:if="${result.descriptionFusionHtml!=null}">
+        <div class="complementaire-titre">
+          <h2 class="title-result-item" th:data-id="${result.descriptionFusionHtml}"
+            th:classappend="${(result.descriptionFusionHtml.length() > 499 ? ' typo-xxs':'')}">
+            <span aria-hidden="true" class="chevron"></span> <div
+              th:utext="${result.descriptionFusionHtml}"
+              th:remove="${!result.hasUrl()} ? tag">
+              Description de fusion </div>
+          </h2>
+        </div>
+      </th:block>
+      <ul class="links-versions" th:remove="${tabName!= 'lois' and tabName!= 'jorf' } ? all">
+        <li th:remove="${result.urlInitVersion == null} ? all">
+          <a th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.urlInitVersion,searchParameter)}"
+            th:href="|${url}|"
+          onclick="eulerianClick(this, 'RechTCVI')"
+          th:id="vi+${result.titles[0].cid}">Version initiale</a>
+        </li>
+        <li	th:if="${#strings.equals(result.origin,'LEGI')}"
+          th:remove="${result.urlCurVersion == '' or result.urlCurVersion == null or tabName!= 'lois'} ? all">
+          <a th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.urlCurVersion,searchParameter)}"
+            th:href="|${url}|"
+          onclick="eulerianClick(this, 'RechTCVC')"
+          th:id="vc+${result.titles[0].cid}">Version consolidée</a>
+        </li>
+        <li th:if="${#strings.equals(result.origin,'JORF') && result.additionalResult.get('JorfConfiguration')!=null && result.additionalResult.get('JorfConfiguration').id==result.titles[0].cid}"
+          th:remove="${result.urlCurVersion == '' or result.urlCurVersion == null} ? all">
+          <a th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.urlCurVersion,searchParameter)}"
+            th:href="|${url}|"
+          onclick="eulerianClick(this, 'RechTCVC')"
+          th:id="vc+${result.titles[0].cid}">Version consolidée</a>
+        </li>
+      </ul>
+      <ul class="links-versions"
+        th:remove="${tabName != 'jorf' or result.jorfText==null} ? all">
+        <li><a th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.jorfUrl,searchParameter)}"
+          th:href="|${url}|"
+          th:remove="${result.jorfUrl} == '' ? tag"
+          th:text="${result.jorfText}"
+          th:id="v+${result.titles[0].cid}"></a></li>
+      </ul>
+      <th:block th:if="${!#lists.isEmpty(result.dossiersLegislatifs)}">
+        <ul th:replace="~{fragments/listeDossiersLegislatifs :: listeDossierLegi (${result.dossiersLegislatifs}, 'results')}">
+        </ul>
+      </th:block>
+
+      <div th:if="${result.text} == null"
+        th:each="content : ${result.content}"
+        class="search-content-item-container">
+        <h3 class="title-result-item" th:data-id="${content.id}"
+          th:classappend="${result.hasUrl()} ? link: ''"
+          th:remove="(${content.title} == null or ${content.title} == '')  ? all">
+          <a class="link" th:utext="${content.title}"
+            th:remove="${! content.hasUrl()} ? tag"
+            th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(content.url,searchParameter)}"
+            th:href="|${url}|"
+            th:id="section+${content.id}">
+            Titre de section </a>
+        </h3>
+        <div class="content" th:each="snip : ${content.snippet}">
+          <th:block th:if="${snip.searchFieldName!=null}">
+            <p>
+          </th:block>
+          <span th:class="${snip.searchFieldName!=null}?'name-result-item'">
+            <th:block th:if="${snip.searchFieldName==null}">
+              <h3 th:classappend="article-result-item" th:if="${content.id} == ''">
+                <a class="name-result-item" th:utext="${snip.title}"
+                  th:data-id="${snip.id}" th:remove="${! snip.hasUrl()} ? tag"
+                  th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(snip.url,searchParameter)}"
+                  th:href="|${url}|"
+                  th:id="art+${snip.id}"> Nom de l'article </a>
+              <p
+                th:if="${snip.origin!=null and snip.origin.toString().equals('LEGI') and snip.jurisState!=null and !snip.jurisState.equals('')}"
+                th:text="${snip.jurisState}" class="tag">Information de
+                vigueur</p>
+              </h3>
+              <h3 th:classappend="article-result-item" th:if="${content.id} != ''">
+                <a class="name-result-item" th:utext="${snip.title}"
+                  th:data-id="${snip.id}" th:remove="${! snip.hasUrl()} ? tag"
+                  th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(snip.url,searchParameter)}"
+                  th:href="|${url}|"
+                  th:id="art+${snip.id}"> Nom de l'article </a>
+              <p
+                th:if="${snip.origin!=null and snip.origin.toString().equals('LEGI') and snip.jurisState!=null and !snip.jurisState.equals('')}"
+                th:text="${snip.jurisState}" class="tag">Information de
+                vigueur</p>
+              </h3>
+            </th:block> <th:block th:if="${snip.searchFieldName!=null}">
+              [[${snip.searchFieldName}]]
+            </th:block>
+          </span>
+          <th:block th:if="${snip.searchFieldName!=null}">
+            </p>
+          </th:block>
+          <div class="teaser">
+            <blockquote th:each="teaser : ${snip.values}">[(${teaser})]</blockquote>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="content" th:if="${result.text} != null">
+        <div class="teaser">
+          <p>
+            <strong>Contenu du texte : </strong>
+          </p>
+          <blockquote th:utext="${result.text}">Texte</blockquote>
+        </div>
+
+        <th:block th:each="content : ${result.content}">
+          <th:block th:each="snip : ${content.snippet}">
+            <div class="teaser" th:each="teaser : ${snip.values}">
+              <p>
+                <strong>[[${snip.searchFieldName}]] : </strong>
+              </p>
+              <blockquote>[(${teaser})]</blockquote>
+            </div>
+          </th:block>
+        </th:block>
+      </div>
+
+      <div class="pdc_taser" th:remove="${(tabName!= 'juri') || (searchJuriForm!=null && #strings.isEmpty(searchJuriForm.pdcArbo)) || (searchJuriForm!=null && #strings.isEmpty(searchJuriForm.pdcCheckbox)) || ((result.resumePrincipal.size()==0) && (result.autreResume.size()==0)) } ? all">
+        <p><strong>Plan de classement : </strong></p>
+        <th:block th:remove="${!result.checkIfElementMatchValue(searchJuriForm.pdcArbo)} ? all">
+          <blockquote th:each="elem : ${result.resumePrincipal}" th:remove="${!result.checkIfElementContainsValue(elem, searchJuriForm.pdcArbo)} ? all" th:utext="${elem.replace('-','&rsaquo;')}">Texte</blockquote>
+          <blockquote th:each="elem : ${result.autreResume}" th:remove="${!result.checkIfElementContainsValue(elem, searchJuriForm.pdcArbo)} ? all" th:utext="${elem.replace('-','&rsaquo;')}">Texte</blockquote>
+        </th:block>
+        <th:block th:remove="${result.checkIfElementMatchValue(searchJuriForm.pdcArbo)} ? all">
+          <blockquote th:remove="${result.resumePrincipal.isEmpty()} ? all" th:each="elem : ${result.resumePrincipal}" th:utext="${elem.replace('-','&rsaquo;')}">Texte</blockquote>
+          <blockquote th:remove="${result.autreResume.isEmpty()} ? all" th:each="elem : ${result.autreResume}" th:utext="${elem.replace('-','&rsaquo;')}">Texte</blockquote>
+        </th:block>
+      </div>
+      <div class="pdc_taser" th:remove="${(tabName!= 'cetat') || (searchCetatForm!=null && #strings.isEmpty(searchCetatForm.pdcArbo)) || (searchCetatForm!=null && #strings.isEmpty(searchCetatForm.pdcCheckbox)) || ((result.resumePrincipal.size()==0) && (result.autreResume.size()==0)) } ? all">
+        <p><strong>Plan de classement : </strong></p>
+        <th:block th:remove="${!result.checkIfElementMatchValue(searchCetatForm.pdcArbo)} ? all">
+          <blockquote th:each="elem : ${result.resumePrincipal}" th:remove="${!result.checkIfElementContainsValue(elem, searchCetatForm.pdcArbo)} ? all" th:utext="${elem.replace('-','&rsaquo;')}">Texte</blockquote>
+          <blockquote th:each="elem : ${result.autreResume}" th:remove="${!result.checkIfElementContainsValue(elem, searchCetatForm.pdcArbo)} ? all" th:utext="${elem.replace('-','&rsaquo;')}">Texte</blockquote>
+        </th:block>
+        <th:block th:remove="${result.checkIfElementMatchValue(searchCetatForm.pdcArbo)} ? all">
+          <blockquote th:remove="${result.resumePrincipal.isEmpty()} ? all" th:each="elem : ${result.resumePrincipal}" th:utext="${elem.replace('-','&rsaquo;')}">Texte</blockquote>
+          <blockquote th:remove="${result.autreResume.isEmpty()} ? all" th:each="elem : ${result.autreResume}" th:utext="${elem.replace('-','&rsaquo;')}">Texte</blockquote>
+        </th:block>
+      </div>
+
+      <div class="search-content-item-container"
+        th:if="${(result.getOrigin()!=null) && result.hasMoreArticle() && !typePagination.toString().equals('ARTICLE')}">
+          <div class="content seeAllArticles">
+            <div class="seeAll" th:if="${'LEGI'.equals(result.getOrigin().toString())}">
+              <a th:href="${result.moreArticleUrl('__${pageSize}__' , '__${#strings.replace(query.toStringValue(), '''', '''''')}__' , '__${'date'.equals(tabForm.typeRecherche)?tabForm.dateVersion:'null'}__', searchParameter)}">Voir tous les articles</a>
+            </div>
+            <div class="seeAll" th:if="${!'LEGI'.equals(result.getOrigin().toString())}">
+              <a th:href="${result.moreArticleUrl('__${pageSize}__' , '__${#strings.replace(query.toStringValue(), '''', '''''')}__' , '', searchParameter)}">Voir tous les articles</a>
+            </div>
+          </div>
+      </div>
+
+      <div class="content" th:if="${result.getOrigin() != null && 'CNIL'.equals(result.getOrigin().toString()) && result.num != null}" th:utext="'<strong>N° de délibération</strong> : '+${result.num} ">
+
+      </div>
+      <div class="content" th:if="${result.getOrigin() != null && 'CNIL'.equals(result.getOrigin().toString()) && result.nor != null}" th:utext="'<strong>NOR</strong> : '+${result.nor}">
+
+      </div>
+    </article>
+    <th:block th:if="${resultList!=null && resultList.size() ==0}">
+      <div class="container-pager" th:insert="~{fragments/emptyPage :: emptyPage}"></div>
+    </th:block>
+    <th:block th:if="${resultList!=null}">
+      <div class="container-pager"
+        th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

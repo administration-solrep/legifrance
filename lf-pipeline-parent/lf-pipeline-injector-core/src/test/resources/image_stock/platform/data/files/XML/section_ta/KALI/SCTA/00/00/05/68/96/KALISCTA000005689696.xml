@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Formation professionnelle continue</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1994-03-30</DATE_DEBUT>
+<DATE_FIN>2008-01-31</DATE_FIN>
+<CID>KALISCTA000005689696</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635888" nature="IDCC" numero="1436" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="1994-03-30" etat="PERIME" fin="2008-01-31" id="KALIARTI000005765719" num="2" ordre="42949" origine="KALI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005689666" date_publi="2999-01-01" date_renseignee="T" date_signature="1994-03-30" mesure_nominative="F" ministere="" nature="ACCORD" nature_ordre="50" nor="ASET9450391M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Accord relatif à la formation professionnelle" debut="1994-03-30" etat_juridique="PERIME" fin="2008-01-31" id_txt="KALITEXT000005689666">Accord relatif à la formation professionnelle Accord du 30 mars 1994</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635888" date_publi="1986-10-01" etat="PERIME" nature="IDCC" num="1436" numero="0000000000001436" origine="KALI" titre="Convention collective nationale de travail en sucrerie, en sucrerie-distillerie et en raffinerie du 1er  octobre 1986. CETTE CONVENTION A ETE REMPLACEE PAR UN NOUVEAU TEXTE EN DATE DU 31 JANVIER 2008 (IDCC 2728) " url="conteneur/KALI/CONT/00/00/05/63/58/KALICONT000005635888.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

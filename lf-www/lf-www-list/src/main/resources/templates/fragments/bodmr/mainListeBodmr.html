@@ -1,0 +1,25 @@
+<div class="main-col"
+  th:fragment="contenu_principal (resultList, nbResults, id, tooManyResult)"
+  th:object="${searchBodmrForm}"
+  th:id="main_+${id}">
+
+  <h1 class="main-title">
+    Bulletin officiel des décorations, médailles et récompenses
+  </h1>
+
+  <div th:replace="~{fragments/resultHeader :: entete_recherche (${nbResults}, ${id}, ${searchBodmrForm})}">
+  </div>
+
+  <div th:if="${tooManyResult== true}"
+    th:insert="~{fragments/tooManyResult :: too_many_result}">
+  </div>
+
+  <div th:if="${nbResults &gt; 0 && tooManyResult == false}"
+    th:insert="~{fragments/bodmr/resultsListeBodmr :: liste_resultat (${resultList},${id})}">
+  </div>
+
+  <div th:if="${nbResults == 0 && tooManyResult == false}"
+    th:insert="~{fragments/bodmr/emptyResultsListBodmr :: empty_result}">
+  </div>
+
+</div>

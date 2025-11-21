@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'home')}">
+
+<body>
+  <h2 th:text="#{welcome}">Hello</h2>
+  <p th:text="'Hello, ' + ${name} + '!'" />
+</body>
+
+</html>

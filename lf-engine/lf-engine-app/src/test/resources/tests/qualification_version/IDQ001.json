@@ -1,0 +1,40 @@
+{
+    "recherche": {
+                              "champs": [{
+                                              "typeChamp": "ALL",
+                                              "criteres": [{
+                                                              "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+                                                              "valeur": "2016",
+                                                              "proximite": null,
+                                                              "criteres": null,
+                                                              "operateur": "OU"
+                                              }],
+                                              "operateur": "OU"
+                              },
+                              {
+                                              "typeChamp": "ALL",
+                                              "criteres": [{
+                                                              "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+                                                              "valeur": "2015",
+                                                              "proximite": null,
+                                                              "criteres": null,
+                                                              "operateur": "OU"
+                                              }],
+                                              "operateur": "OU"
+                              }],
+                              "filtres": [
+                              {
+                                              "facette": "DATE_VERSION",
+                                              "valeurs": null,
+                                              "multiValeurs": null,
+                                              "dates": null,
+                                              "singleDate": 1543190400000
+                              }],
+                              "pageNumber": 1,
+                              "pageSize": 10,
+                              "sort": null,
+                              "operateur": "OU",
+                              "typePagination": "DEFAUT"
+                },
+                "fond": "LODA_DATE"
+}

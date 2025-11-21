@@ -1,0 +1,53 @@
+<div th:fragment="detailNoeudArticle(revisionObject, idComplement, isInContext)"
+  class="modal-dialog chronolegi timeline-modal" role="document"
+  th:remove="${modalLoaded}?tag">
+  <div class="modal-content">
+    <div class="print-page" role="presentation">
+      <div class="modal-header">
+        <button class="btn-inverse btn-close" type="button"
+          data-dismiss="modal" title="Fermer" aria-describedby="Chronolegi">
+          <span aria-hidden="true">&times;</span> <span class="sr-only">Fermer</span>
+        </button>
+        <div class="title-popin title-popin-div" id="Chronolegi">
+          [[${revisionObject.chronolegi.title}]] <span
+            th:if="${revisionObject.chronolegi.subTitle!=null}" class="subtitle-popin">Modifications
+            pour : &laquo; [[${revisionObject.chronolegi.subTitle}]] &raquo;</span>
+        </div>
+      </div>
+      <div>
+        <div class="modal-body">
+
+          <div th:replace="~{fragments/chronolegiDetailArticle :: detailArticle(${revisionObject.chronolegi}, ${revisionObject.id}, ${revisionObject.idArticle},${idComplement},${isInContext})}" ></div>
+
+          <ul class="list-section"
+            th:remove="${(revisionObject.codification==null || revisionObject.codification.isEmpty())}?all">
+            <li>
+              <h5 class="title-section">[[#{revision.codification}]]</h5>
+              <ul>
+                <li th:each="articleModif : ${revisionObject.codification}" th:with="first=true">
+                  <div class="text-section">
+                    <div class="edit" th:if="${articleModif.title!=null && !articleModif.title.isEmpty()}">
+                      <th:block th:if="${articleModif.determineSiLienDefiniPourURL()}">
+                        [[${T(fr.gouv.lf.commons.core.enums.ModificationType).CODIFICATION.getActionTextInverse()}]]
+                        <a th:href="${articleModif.calculLienPourChrono()}">
+                          [[${articleModif.title}]]
+                        </a>
+                      </th:block>
+                      <th:block th:if="${!articleModif.determineSiLienDefiniPourURL()}">
+                        [[${articleModif.calculTitlePourID()}]]
+                      </th:block>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="loader"
+            th:unless="${revisionObject.chronolegi.getRegroupement() !=null && !revisionObject.chronolegi.getRegroupement().isEmpty()}">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DOSSIER_LEGISLATIF>
+<META>
+<META_COMMUN>
+<ID>JORFDOLE000017760476</ID>
+<ANCIEN_ID/>
+<ORIGINE>JORF</ORIGINE>
+<URL>dossiers_legislatifs/JORF/DOLE/00/00/17/76/04/JORFDOLE000017760476.xml</URL>
+<NATURE/>
+</META_COMMUN>
+<META_DOSSIER_LEGISLATIF>
+<ID_TEXTE_1>JORFTEXT000000234155</ID_TEXTE_1>
+<ID_TEXTE_2/>
+<ID_TEXTE_3/>
+<ID_TEXTE_4/>
+<ID_TEXTE_5/>
+<TITRE>Loi n° 2002-1578 du 30 décembre 2002 modifiant l'article 43 de la loi n° 84-610 du 16 juillet 1984</TITRE>
+<TYPE>LOI_PUBLIEE</TYPE>
+<DATE_CREATION>2002-12-30</DATE_CREATION>
+<DATE_DERNIERE_MODIFICATION>2008-01-31</DATE_DERNIERE_MODIFICATION>
+<LEGISLATURE>
+<NUMERO>12</NUMERO>
+<DATE_DEBUT>2002-06-19</DATE_DEBUT>
+<DATE_FIN>2007-06-19</DATE_FIN>
+<LIBELLE>XIIème législature</LIBELLE>
+</LEGISLATURE>
+</META_DOSSIER_LEGISLATIF>
+</META>
+<CONTENU>
+<LIBELLE_TEXTE_1>Loi n° 2002-1578 du 30 décembre 2002 modifiant l'article 43 de la loi n° 84-610 du 16 juillet 1984</LIBELLE_TEXTE_1>
+<LIBELLE_TEXTE_2/>
+<LIBELLE_TEXTE_3/>
+<LIBELLE_TEXTE_4/>
+<LIBELLE_TEXTE_5/>
+<ECHEANCIER/>
+<EXPOSE_MOTIF/>
+<CONTENU_DOSSIER_1/>
+<CONTENU_DOSSIER_2/>
+<CONTENU_DOSSIER_3/>
+<CONTENU_DOSSIER_4/>
+<CONTENU_DOSSIER_5/>
+<ARBORESCENCE>
+<LIEN id="1198849343631" libelle=" Proposition de loi" lien="http://www.senat.fr/leg/ppl02-028.html"/>
+<LIEN id="1198849343632" libelle=" Proposition de loi adoptée en 1ère lecture par le Sénat le 12 novembre 2002" lien="http://www.senat.fr/leg/tas02-028.html"/>
+<LIEN id="1198849343633" libelle=" Proposition de loi adoptée en 1ère lecture par l'Assemblée nationale 18 décembre 2002" lien="http://www.assemblee-nationale.fr/12/ta/ta0053.asp"> </LIEN>
+<NIVEAU id="1198849343622" libelle="Dossiers législatifs">
+<NIVEAU id="1198849343623" libelle="Assemblée nationale">
+<LIEN id="1198849343634" libelle=" Dossier législatif de l'Assemblée nationale" lien="http://www.assemblee-nationale.fr/12/dossiers/activites_sportives.asp#pion"/>
+</NIVEAU>
+<NIVEAU id="1198849343624" libelle="Sénat">
+<LIEN id="1198849343635" libelle=" Dossier législatif du Sénat" lien="http://www.senat.fr/dossierleg/ppl02-028.html"/>
+</NIVEAU>
+</NIVEAU>
+<NIVEAU id="1198849343625" libelle="Documents préparatoires">
+<LIEN id="1198849343636" libelle=" Rapport n° 45 de M. Bernard Murat" lien="http://www.senat.fr/rap/l02-045/l02-045.html"/>
+<LIEN id="1198849343637" libelle=" Rapport n° 465 de M. Bernard Depierre" lien="http://www.assemblee-nationale.fr/12/rapports/r0465.asp"/>
+</NIVEAU>
+<NIVEAU id="1198849343626" libelle="Débats parlementaires">
+<NIVEAU id="1198849343629" libelle="Sénat (1ère lecture)">
+<LIEN id="1198849343639" libelle="Compte rendu intégral de la séance du 12 novembre 2002" lien="http://www.senat.fr/seances/s200211/s20021112/st20021112000.html"> : discussion générale, discussion de l'art unique, vote sur l'ensemble</LIEN>
+</NIVEAU>
+<NIVEAU id="1198849343627" libelle="Assemblée nationale (1ère lecture)">
+<NIVEAU id="1198849343628" libelle="Compte rendu intégral des séances du 18 décembre 2002 :">
+<LIEN id="1198849343638" libelle="2ème séance du 18 décembre 2002" lien="http://www.assemblee-nationale.fr/12/cri/2002-2003/20030109.asp#PG10"> : discussion générale, discussion de l'art unique</LIEN>
+</NIVEAU>
+</NIVEAU>
+</NIVEAU>
+</ARBORESCENCE>
+</CONTENU>
+</DOSSIER_LEGISLATIF>

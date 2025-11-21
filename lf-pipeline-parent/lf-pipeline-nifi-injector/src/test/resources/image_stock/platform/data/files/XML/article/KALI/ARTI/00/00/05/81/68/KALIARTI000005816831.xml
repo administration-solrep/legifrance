@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816831</ID>
+<ANCIEN_ID>KTHBWXXXXXX00001XAAXSXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816831.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816831</CID>
+<NUM/>
+<TITRE>Lettre d'adhésion de la FS-CFDT à l'accord du 20 juillet 2005 relatif à la formation professionnelle</TITRE>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2006-04-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666521" date_publi="2999-01-01" date_renseignee="T" date_signature="2006-04-10" mesure_nominative="F" ministere="" nature="Adhésion par lettre" nature_ordre="50" nor="ASET0650948M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Lettre d'adhésion de la FS-CFDT à l'accord du 20 juillet 2005 relatif à la formation professionnelle" debut="2006-04-10" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="KALITEXT000005666521">Adhésion par lettre du 10 avril 2006 de la FS-CFDT à l'accord du 20 juillet 2005 relatif à la formation professionnelle </TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2006-04-10" etat="VIGUEUR" fin="2999-01-01" id="KALIARTI000005816831" num="" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>Pantin, le 10 avril 2006.<p/>
+<p/>   Le syndicat CFDT des choix, des actes, fédération des services, au président de la SNSA, 8-14, avenue des Frères-Lumière, 94366 Bry-sur-Marne Cedex.<p/>
+<p/>   Monsieur le président,<p/>
+<p/>   Nous vous informons adhérer, à compter de ce jour, à l'accord du 20 juillet 2005 ayant pour objet " la réforme de la formation professionnelle " dans la branche des sociétés d'assistance.<p/>
+<p/>   Veuillez agréer, monsieur le président, l'assurance de nos salutations distinguées.<p/> Le secrétaire fédéral.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000005666465" datedebut="1994-04-13" datepublitexte="2999-01-01" datesignatexte="1994-04-13" id="KALITEXT000005666465" naturetexte="Convention collective nationale " nortexte="ASET9450489M" num="" numtexte="" sens="source" typelien="RATTACHEMENT">1801</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Lettre d'adhésion 2006-04-10 BO conventions collectives 2006-35</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Sociétés d'assistance</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3279</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

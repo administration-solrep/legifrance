@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout (~{::body},'home')}">
+
+  <body>
+
+    <h2 th:text="#{welcome}">Welcome</h2>
+    <div class="row">
+      Lorem Ipsum dolor sit Amet
+    </div>
+
+
+  <h2>Internationalisation</h2>
+  <p data-th-text="#{welcome}">Dummy text for welcome</p>
+  <p>This is an example for i12n text #{welcome}=<span data-th-text="#{welcome}"></span></p>
+
+
+  </body>
+
+</html>

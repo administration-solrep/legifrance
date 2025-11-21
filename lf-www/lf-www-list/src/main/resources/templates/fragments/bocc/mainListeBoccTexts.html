@@ -1,0 +1,25 @@
+<div class="main-col"
+  th:fragment="contenu_principal (listOfBoccAndTexts, nbResults, nbBoccResults, id, tooManyResult, displayTitle)"
+  th:object="${searchBoccTextsForm}"
+  th:id="main_+${id}">
+
+  <h1 class="main-title">
+    [[${displayTitle}]]
+  </h1>
+
+  <div th:replace="~{fragments/resultHeaderBocc :: entete_recherche (${nbResults},${nbBoccResults},${id},${searchBoccTextsForm})}">
+  </div>
+
+  <div th:if="${tooManyResult== true}"
+    th:insert="~{fragments/tooManyResult :: too_many_result}">
+  </div>
+
+  <div th:if="${nbResults &gt; 0 && tooManyResult == false}"
+    th:insert="~{fragments/bocc/resultsListeBoccTexts :: liste_resultat (${listOfBoccAndTexts},${id})}">
+  </div>
+
+  <div th:if="${nbResults == 0 && tooManyResult == false}"
+    th:insert="~{fragments/bocc/emptyResultsListBocc :: empty_result}">
+  </div>
+
+</div>

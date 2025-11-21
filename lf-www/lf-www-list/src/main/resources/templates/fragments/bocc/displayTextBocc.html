@@ -1,0 +1,14 @@
+<div class="content item-for-liste-idcc"
+  th:fragment="liste_resultat (textBocc, id)">
+  <h4 class="title-icon" style="width: 85%">[[${textBocc.title}]]</h4>
+  <div th:if="!${#strings.isEmpty(textBocc.attachmentPdf)}">
+    <a class="doc-download doc-small doc-small-bocc" target="_blank"
+      rel="noopener noreferrer nofollow"
+      th:href="${'/download/pdf/debat?id=5'}"
+      th:title="'Consulter & télécharger le fichier'"
+      style="margin: auto; font-size: 0.8em;"><span
+      style="padding: 2px 0px 0px 2px;"> Télécharger le texte <span
+        class="info-doc">PDF, [[${textBocc.displaySize}]]</span>
+    </span> </a>
+  </div>
+</div>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+    <ul class="derniers-jo" th:fragment="displayLastJos(listeDerniersJo)"
+      th:remove="${listeDerniersJo == null or listeDerniersJo.isEmpty()}?'all'">
+
+      <th:block th:each="jo : ${listeDerniersJo}">
+      <li>
+        <span class="icon" aria-hidden="true"></span>
+        <a
+          th:href="'/jorf/jo/'+${jo.formattedPublicationYear()}+'/'+${jo.formattedPublicationMonth()}+'/'+${jo.formattedPublicationDay()}+'/'+${jo.num}"
+          th:utext="${jo.title.replace('du','<br/>du')}" th:data-title="${jo.title}"
+          onclick="eulerianClick(this.getAttribute('data-title'), 'dernierJo')">[[${jo.title}]]</a>
+      </li>
+      </th:block>
+    </ul>
+</body>
+</html>

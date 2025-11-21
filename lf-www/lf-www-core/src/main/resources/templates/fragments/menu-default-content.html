@@ -1,0 +1,22 @@
+<li th:each="menu : ${menuFirstLevel}" class="menu-item expanded" th:class="${menu.classStyle}">
+  <a th:href="${menu.urlAcces}" th:title="${menu.altText}"
+      th:attrappend="${menu.hasChildren()}?role='button'" th:classappend="${menu.urlAcces=='javascript:void(0);' && !menu.hasChildren()} ? 'disable-menu'">
+    <span th:utext="${menu.resourceLabel}">Menu</span>
+  </a>
+  <ul class="sub-menu level-two" th:remove="${!menu.hasChildren()}?all">
+    <li class="menu-item expanded" th:class="${submenu.classStyle}"
+        th:each="submenu : ${menu.getAllChildren()}">
+      <a  th:title="${submenu.altText}"
+          th:href="${submenu.urlAcces}" th:text="${submenu.resourceLabel}"
+          th:classappend="${submenu.urlAcces=='javascript:void(0);' && !submenu.hasChildren()} ? 'disable-menu'">Sous menu</a>
+      <ul class="sub-menu level-three" th:remove="${!submenu.hasChildren()}?all">
+        <li th:each="subsubmenu : ${submenu.getAllChildren()}" class="menu-item"
+            th:class="${subsubmenu.classStyle}">
+          <a th:title="${subsubmenu.altText}"
+              th:href="${subsubmenu.urlAcces}" th:text="${subsubmenu.resourceLabel}"
+              th:classappend="${subsubmenu.urlAcces=='javascript:void(0);'} ? 'disable-menu'">Sous menu</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</li>

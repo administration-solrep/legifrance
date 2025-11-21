@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : Contrôle de la Caisse des dépôts et consignations</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006164165</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034608247" num="R131-6" ordre="21474" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034608243" num="R131-7" ordre="32211" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034873852" num="R131-8" ordre="38922" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034874143" num="R131-9" ordre="40935" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034875084" num="R131-10" ordre="41773" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034875203" num="R131-11" ordre="42109" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034608237" num="R131-12" ordre="42277" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034648615" num="R131-13" ordre="42613" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358231" num="R131-14" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034608223" num="R131-14" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358232" num="R131-15" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034608252" num="R131-15" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358233" num="R131-16" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034608260" num="R131-16" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358234" num="R131-17" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034608218" num="R131-17" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358235" num="R131-18" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358236" num="R131-19" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358238" num="R131-20" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358239" num="R131-21" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358240" num="R131-22" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358241" num="R131-23" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006358242" num="R131-24" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000006358243" num="R131-25" ordre="357913941" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000027262363" num="R131-25" ordre="357913941" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115552" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115552">LIVRE Ier : La Cour des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134868" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134868">TITRE III : Compétences et attributions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148694" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148694">CHAPITRE Ier : Compétences juridictionnelles</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

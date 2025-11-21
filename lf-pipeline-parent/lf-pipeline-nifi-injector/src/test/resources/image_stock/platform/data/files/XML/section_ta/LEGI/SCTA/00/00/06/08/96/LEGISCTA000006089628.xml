@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre 5 : Dispositions transitoires et finales.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-10-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006089628</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416782" num="18" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416783" num="19" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416784" num="20" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416785" num="21" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416786" num="22" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416787" num="23" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006268075" num="24" ordre="1073870670" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000823430" date_publi="2007-09-12" date_renseignee="T" date_signature="2007-09-10" mesure_nominative="F" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'EMPLOI" nature="DECRET" nature_ordre="4" nor="ECEI0754237D" num="2007-1329" num_parution_jo="0211">
+<TITRE_TXT c_titre_court="Décret n°2007-1329 du 10 septembre 2007" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000823430">Décret n° 2007-1329 du 10 septembre 2007 relatif aux dispositions statutaires applicables au corps des cadres supérieurs de La Poste</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-1329 du 10 septembre 2007" debut="2007-10-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006056935">Décret n°2007-1329 du 10 septembre 2007 relatif aux dispositions statutaires applicables au corps des cadres supérieurs de La Poste.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

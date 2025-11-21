@@ -1,0 +1,29 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "UN_DES_MOTS",
+            "valeur": "ministre",
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "ARTICLE_LEGAL_STATUS",
+        "valeurs": [
+          "VIGUEUR"
+        ]
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "operateur": "ET"
+  },
+  "fond": "CODE_ETAT"
+}

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006079082</ID>
+<ANCIEN_ID>PQIFF</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/90/LEGITEXT000006079082.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000173772</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ACVC9200015A</NOR>
+<DATE_PUBLI>1992-04-28</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1992-04-21</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2004-12-03</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>5</NATURE_ORDRE>
+<TITRE>Arrêté du 21 avril 1992</TITRE>
+<TITREFULL>Arrêté du 21 avril 1992 portant création d'une commission consultative pour l'attribution de subventions par le secrétariat d'Etat aux anciens combattants et victimes de guerre</TITREFULL>
+<NUM_VERSION/>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1992-04-28</DATE_DEBUT>
+<DATE_FIN>2004-12-03</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2004-11-30 art. 9 JORF 3 décembre 2004</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000173772</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le secrétaire d'Etat aux anciens combattants et victimes de guerre,<p/>
+<p/>   Vu le décret n° 92-231 du 12 mars 1992 relatif à l'organisation de l'administration centrale du secrétariat d'Etat aux anciens combattants et victimes de guerre,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Pour le secrétaire d'Etat et par délégation :<p/>
+ Le directeur du cabinet,<p/>
+ J.-G. DE CHALVRON<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js" dir="ltr" th:fragment="layout (template, templateClass)" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title>[[#{layout.legifrance.title}]][[${breadcrumbText==''?'':' - '+breadcrumbText}]]</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Légifrance">
+    <meta name="author" content="">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="_csrf" content="${_csrf.token}"/>
+    <meta name="_csrf_header" content="${_csrf.headerName}"/>
+    <link rel="Shortcut icon" type="image/x-icon" href="/resources/images/favicon.ico">
+    <link rel="icon" sizes="16x16 32x32 48x48 64x64" href="/resources/images/favicon.ico">
+    <link rel="apple-touch-icon" href="/resources/images/favicon-152.png">
+<!--  		Optional: IE10 Tile.  -->
+    <meta name="msapplication-TileColor" content="#FFFFFF">
+    <meta name="msapplication-TileImage" content="/resources/images/favicon-144.png">
+<!-- 		Optional: ipads, androids, iphones, ... -->
+    <link rel="apple-touch-icon" sizes="152x152" href="/resources/images/favicon-152.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/resources/images/favicon-144.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/resources/images/favicon-120.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/resources/images/favicon-114.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/resources/images/favicon-72.png">
+    <link rel="apple-touch-icon" href="/resources/images/favicon-57.png">
+
+
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <link rel="stylesheet" type="text/css" href="/resources/css/legifrance.css" />
+
+    <!-- Gestion du onboarding -->
+      <script type="text/javascript">displayOnboarding = [[${displayOnboarding}]];</script>
+
+    <!-- Gestion du popin -->
+    <script type="text/javascript">displayPopinSatisfaction = [[${displayPopinSatisfaction}]];</script>
+    <script type="text/javascript">displayPopinSatisfactionTimer = [[${displayPopinSatisfactionTimer}]];</script>
+
+    <!-- Gestion des cookies -->
+    <script src="/webjars/jquery/jquery.min.js"></script>
+    <script src="/webjars/bootstrap/js/bootstrap.min.js"></script>
+    <script src="/webjars/js-cookie/js.cookie.js"></script>
+
+    <script src="/resources/scripts/vendors/jquery.easy-autocomplete.js"></script>
+    <script src="/resources/scripts/vendors/datepicker.min.js"></script>
+
+    <script type="text/javascript" src="/resources/scripts/vendors/intro.js"></script>
+    <script type="text/javascript" src="/resources/scripts/legifrance.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="/resources/css/vendors/tarteaucitron.css" />
+    <script type="text/javascript" src="/resources/scripts/tarteaucitron/tarteaucitron.js"></script>
+
+    <script type="text/javascript">
+      (function(e,a){var i=e.length,y=5381,k='script',s=window,v=document,o=v.createElement(k);for(;i;){i-=1;y=(y*33)^e.charCodeAt(i)}y='_EA_'+(y>>>=0);
+      (function(e,a,s,y){s[a]=s[a]||function(){(s[y]=s[y]||[]).push(arguments);s[y].eah=e;};}(e,a,s,y));
+      i=new Date/1E7|0;o.ea=y;y=i%26;o.async=1;o.src='//'+e+'/'+String.fromCharCode(97+y,122-y,65+y)+(i%1E3)+'.js?2';
+      s=v.getElementsByTagName(k)[0];s.parentNode.insertBefore(o,s);})
+      ('[[${trackingDomain}]]','EA_push');
+    </script>
+
+    <!--<script th:inline="javascript" th:remove="${hotjar==null || #strings.isEmpty(hotjar)}? all">
+    /*<![CDATA[*/
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:/*[[${hotjar}]]*/,hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    /*]]>*/
+    </script>  -->
+  </head>
+
+  <body class="page-recherche" th:class="${templateClass}">
+    <div id="scrollable-area">
+
+      <noscript>
+        <p class="js-off">Javascript est desactivé dans votre navigateur.</p>
+      </noscript>
+
+      <!--[if lt IE 8]>
+      <div class="browsehappy">
+        <div class="container">
+          <p>Savez-vous que votre navigateur est obsolète ?</p>
+          <p>Pour naviguer de la manière la plus satisfaisante sur le Web, nous vous recommandons de procéder à une <a href="http://windows.microsoft.com/fr-fr/internet-explorer/download-ie">mise à jour de votre navigateur</a>.
+            <br>Vous pouvez aussi <a href="http://browsehappy.com/">essayer d’autres navigateurs web populaires</a>.
+          </p>
+        </div>
+      </div>
+      <![endif]-->
+
+      <header role="banner">
+        <div class="header-top">
+          <div class="container">
+            <div class="header-minimal">
+            <ul class="logos">
+              <li>
+                <img class="logo-rf"
+                alt="République Française. Liberté, Égalité, Fraternité."
+                th:src="${cmsContentPath + '/logo-simplifie-rf'}" />
+              </li>
+              <li >
+                <a href="/">
+                  <span>
+                    <img class="logo-legifrance"
+                    alt="Accueil Légifrance.fr - le service public de la diffusion du droit"
+                    th:src="${cmsContentPath + '/logo-simplifie'}"/>
+                  </span>
+                </a>
+              </li>
+            </ul>
+            <th:block th:if="${(sig!=null and sig=='VALIDATED') or #strings.isEmpty(sig)}">
+            <a rel="nofollow" th:if="${file != null && !file.isSecuredByCaptcha() && !file.isWithName() && !#strings.isEmpty(file.id)}"
+               th:with="url = ${'/download/file/'+file.id+'/'+file.origine}"
+               th:data-origine="${file.origine}"
+               th:href="${url}" class="doc-download" onclick="eulerianClick(this, this.getAttribute('data-origine'))">
+              <span>Télécharger le PDF<span th:if="${!#strings.isEmpty(file.displaySize)}" class="info-doc">PDF - [[${file.displaySize}]]</span></span>
+            </a>
+            </th:block>
+            <a rel="nofollow" th:if="${file != null && !file.isSecuredByCaptcha() && file.isWithName() && !#strings.isEmpty(file.id)}"
+                th:with="url = ${'/download/file/pdf/'+file.id+'/'+file.origine}"
+               th:data-origine="${file.origine}"
+               th:href="${url}" class="doc-download" onclick="eulerianClick(this, this.getAttribute('data-origine'))">
+              <span>Télécharger le PDF<span th:if="${!#strings.isEmpty(file.displaySize)}" class="info-doc">PDF - [[${file.displaySize}]]</span></span>
+            </a>
+            <a rel="nofollow" th:if="${file != null && file.isSecuredByCaptcha() && !#strings.isEmpty(token)}"
+               th:with="url = ${'/download/secure/file/'+token}"
+               th:data-origine="${file.origine}"
+               th:href="${url}" class="doc-download" onclick="eulerianClick(this, this.getAttribute('data-origine'))">
+              <span>Télécharger le PDF<span th:if="${!#strings.isEmpty(file.displaySize)}" class="info-doc">PDF - [[${file.displaySize}]]</span></span>
+            </a>
+            </div>
+          </div>
+        </div>
+        <div class="header-bottom">
+          <div class="content">
+            <div th:insert="~{fragments/breadcrumb :: filAriane (${breadcrumbList})}">Fil d'ariane</div>
+          </div>
+        </div>
+        <div class="general-search-block">
+          <div class="container">
+            <th:block th:if="${sig!=null and sig=='VALIDATED'}">
+              <p class="info-pdf">Le fichier affiché ci-dessous est déclaré valide et conforme à l'original par signature du serveur.</p>
+            </th:block>
+            <th:block th:if="${sig!=null and sig=='ERROR'}">
+              <p class="error-pdf">La conformité de ce document n'a pas pu être assurée par notre serveur. Code d'erreur :[[${sigError}]]</p>
+            </th:block>
+          </div>
+        </div>
+      </header>
+
+      <main role="main" id="main" class="main">
+        <div class="container main-container">
+          <div th:replace="${template}"></div>
+          <a th:if="${noTopButton == null}" class="back-top" href="#top"><span class="hidden-element" th:text="#{layout.goBackToTop}">Retourner
+          en haut de page</span></a>
+        </div>
+      </main>
+
+      <div id="idCookiesModal" class="cookiesModal">
+        <form class="cookiesModal-content">
+          <span class="cookiesModalBtnClose" title="Fermer">×</span>
+          <div class="cookiesContainer">
+            <p class="cookiesModalTitre"><span id="cookiesModalName">Cookies</span> est désactivé.</p>
+            <p>Autorisez le dépot de cookies pour accéder à cette fonctionnalité</p>
+
+            <div class="clearfix">
+              <button type="button" class="cookiesAcceptBtn">Autoriser</button>
+              <button type="button" class="cookiesPersonaliseBtn">Personnaliser</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <footer role="contentinfo">
+        <esi:include th:src="${cmsContentPath + '/pied-de-page'}"/>
+      </footer>
+
+    </div>
+
+
+    <script type="text/javascript">
+            (tarteaucitron.job = tarteaucitron.job || []).push('eulerian');
+    </script>
+
+  </body>
+</html>

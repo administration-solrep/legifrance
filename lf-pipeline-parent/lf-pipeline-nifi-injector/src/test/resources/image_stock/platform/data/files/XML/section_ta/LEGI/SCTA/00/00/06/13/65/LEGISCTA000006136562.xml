@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre II : De la distribution du prix.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-01-01</DATE_DEBUT>
+<DATE_FIN>2012-06-01</DATE_FIN>
+<CID>LEGISCTA000006136562</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-01-01" etat="ABROGE" fin="2012-06-01" id="LEGIARTI000006447198" num="2214" ordre="536870911" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="ABROGE" fin="2012-06-01" id="LEGIARTI000006447207" num="2215" ordre="1073741822" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-01-01" etat="ABROGE" fin="2012-06-01" id="LEGIARTI000006447216" num="2216" ordre="1610612733" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006090271" debut="1803-04-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006090271">Livre III : Des différentes manières dont on acquiert la propriété</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118496" debut="2007-01-01" etat="ABROGE" fin="2012-06-01" id="LEGISCTA000006118496">Titre XIX : De la saisie et de la distribution du prix de vente de l'immeuble</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025009816" datedebut="2012-06-01" datepublitexte="2011-12-20" datesignatexte="2011-12-19" id="LEGIARTI000025024671" naturetexte="ORDONNANCE" nortexte="JUSC1105458R" num="4" numtexte="2011-1895" sens="cible" typelien="ABROGE">Ordonnance n°2011-1895
+ du 19 décembre 2011 - art. 4 (V)</LIEN>
+</LIENS>
+</SECTION_TA>

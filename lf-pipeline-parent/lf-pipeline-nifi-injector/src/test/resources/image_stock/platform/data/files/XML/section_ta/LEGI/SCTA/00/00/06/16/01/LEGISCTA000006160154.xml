@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Paragraphe 1 : Des consignataires de navires </TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1969-06-22</DATE_DEBUT>
+<DATE_FIN>2016-12-30</DATE_FIN>
+<CID>LEGISCTA000006160154</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1969-06-22" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000006867445" num="16" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1969-06-22" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000006867446" num="17" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1969-06-22" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000006867447" num="18" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1969-06-22" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000006867448" num="19" ordre="171796" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000335397" date_publi="1969-06-22" date_renseignee="T" date_signature="1969-06-19" mesure_nominative="F" ministere="" nature="DECRET" nature_ordre="4" nor="" num="69-679" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 69-679 du 19 juin 1969" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000335397">Décret n° 69-679 du 19 juin 1969 relatif à l'armement et aux ventes maritimes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°69-679 du 19 juin 1969" debut="1969-06-22" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006061671">Décret n°69-679 du 19 juin 1969 relatif à l'armement et aux ventes maritimes.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006110591" debut="1969-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006110591">Titre Ier : De l'armement</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006130398" debut="1969-06-22" etat="ABROGE" fin="2016-12-30" id="LEGISCTA000006130398">Chapitre III : Des auxiliaires de l'armement</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006144707" debut="1969-06-22" etat="ABROGE" fin="2016-12-30" id="LEGISCTA000006144707">Section I : Des consignataires</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033740739" datedebut="2016-12-30" datepublitexte="2016-12-29" datesignatexte="2016-12-28" id="LEGIARTI000033742104" naturetexte="DECRET" nortexte="DEVK1525391D" num="4" numtexte="2016-1893" sens="cible" typelien="ABROGE">Décret n°2016-1893 du 28 décembre 2016 - art. 4 (V)</LIEN>
+</LIENS>
+</SECTION_TA>

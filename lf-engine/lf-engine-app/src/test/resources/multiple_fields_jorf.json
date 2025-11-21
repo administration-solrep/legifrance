@@ -1,0 +1,28 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "TITLE",
+        "criteres":[
+          {
+            "typeRecherche": "EXACTE",
+            "valeur": "coin",
+            "proximite": 2
+          }
+        ]
+      },
+      {
+        "typeChamp": "NUM",
+        "criteres":[
+          {
+            "typeRecherche": "UN_DES_MOTS",
+            "valeur": "couac",
+            "proximite": 3
+          }
+        ]
+      }
+    ],
+    "operateur": "OU"
+  },
+  "fond" : "JORF"
+}

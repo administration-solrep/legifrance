@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Retraite - Prévoyance</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1982-03-22</DATE_DEBUT>
+<DATE_FIN>2013-10-16</DATE_FIN>
+<CID>KALISCTA000005744993</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000035144028" nature="TI" numero="" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="1982-03-22" etat="REMPLACE" fin="1988-10-06" id="KALIARTI000005817249" num="110" ordre="42949" origine="KALI" version="1.0"/>
+<LIEN_ART debut="1988-10-06" etat="REMPLACE" fin="1996-10-31" id="KALIARTI000005817250" num="110" ordre="85898" origine="KALI" version="2.0"/>
+<LIEN_ART debut="1996-10-31" etat="REMPLACE" fin="2001-07-05" id="KALIARTI000005817251" num="110" ordre="128847" origine="KALI" version="3.0"/>
+<LIEN_ART debut="2001-07-05" etat="ABROGE" fin="2017-07-09" id="KALIARTI000005817252" num="110" ordre="171796" origine="KALI" version="4.0"/>
+<LIEN_ART debut="2013-10-16" etat="ABROGE" fin="2017-07-09" id="KALIARTI000028533064" num="110" ordre="171796" origine="KALI" version="5.0"/>
+<LIEN_SECTION_TA cid="KALISCTA000005760135" debut="1982-03-22" etat="ABROGE" fin="2017-07-09" id="KALISCTA000005760135" isParent="F" niv="3" ordre="214745" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760135.xml">Annexe I Grille de salaire et d'avancement des directeurs</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760154" debut="1982-03-22" etat="ABROGE" fin="2017-07-09" id="KALISCTA000005760154" isParent="F" niv="3" ordre="300643" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760154.xml">Annexe II Grille de salaire et d'avancement des adjoints de direction</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760159" debut="1982-03-22" etat="ABROGE" fin="2017-07-09" id="KALISCTA000005760159" isParent="F" niv="3" ordre="429490" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760159.xml">Annexe III Grille de salaire et d'avancement des adjoints de direction chargés de l'animation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760160" debut="1982-03-22" etat="ABROGE" fin="2017-07-09" id="KALISCTA000005760160" isParent="F" niv="3" ordre="515388" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760160.xml">Annexe IV Grille de salaire et d'avancement des adjoints de direction chargés de l'animation de position 1</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666529" date_publi="2999-01-01" date_renseignee="T" date_signature="1982-03-22" mesure_nominative="F" ministere="" nature="Accord professionnel" nature_ordre="50" nor="ASET0450683M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Statut du personnel des associations chargées de la gestion des CFA du bâtiment" debut="1982-03-22" etat_juridique="ABROGE" fin="2017-07-09" id_txt="KALITEXT000005666529">Accord professionnel  du 22 mars 1982 relatif au statut du personnel des associations chargées de la gestion des CFA du bâtiment</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709955" debut="1982-03-22" etat="ABROGE" fin="2017-07-09" id="KALISCTA000005709955">TITRE Ier : Personnel de direction</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000035144028" date_publi="1982-03-22" etat="ABROGE" nature="TI" num="" numero="" origine="KALI" titre="Accord professionnel  du 22 mars 1982 relatif au statut du personnel des associations chargées de la gestion des CFA du bâtiment" url="conteneur/KALI/CONT/00/00/35/14/40/KALICONT000035144028.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

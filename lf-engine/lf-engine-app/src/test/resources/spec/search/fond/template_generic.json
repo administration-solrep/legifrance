@@ -1,0 +1,21 @@
+{
+  "fond": "%s",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "%s",
+        "criteres": [
+          {
+            "valeur": "%s",
+            "typeRecherche": "%s"
+          }
+        ]
+      }
+    ],
+    "filtres" : [
+
+    ],
+    "pageSize": "%s",
+    "operateur": "ET"
+  }
+}

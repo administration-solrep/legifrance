@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006410001</ID>
+<ANCIEN_ID>PAIHHXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/00/LEGIARTI000006410001.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006410001</CID>
+<NUM>7</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="17">171796</TECH_ORDRE>
+<DATE_DEBUT>2006-03-26</DATE_DEBUT>
+<DATE_FIN>2008-08-23</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000637069" date_publi="2006-03-26" date_renseignee="T" date_signature="2006-03-21" mesure_nominative="F" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nature_ordre="5" nor="DEFP0600342A" num="" num_parution_jo="0073">
+<TITRE_TXT c_titre_court="Arrêté du 21 mars 2006" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000637069">Arrêté du 21 mars 2006 relatif à l'organisation et au fonctionnement des lycées de la défense</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 mars 2006" debut="2006-03-26" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006053472">Arrêté du 21 mars 2006 relatif à l'organisation et au fonctionnement des lycées de la défense.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089116" debut="2006-03-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089116">TITRE II : ADMISSION DANS LES LYCÉES DE LA DÉFENSE.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>TITRE II : ADMISSION DANS LES LYCÉES DE LA DÉFENSE.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-26" etat="MODIFIE" fin="2008-08-23" id="LEGIARTI000006410001" num="7" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-08-23" etat="MODIFIE" fin="2014-10-17" id="LEGIARTI000019374457" num="7" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-10-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029602723" num="7" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   I. - Les conditions d'âge pour l'admission dans les classes du premier cycle de l'enseignement du second degré des lycées de la défense sont précisées par instructions ou circulaires.<p/>
+<p/>   II. - Les conditions d'âge pour l'admission du second cycle de l'enseignement du second degré sont les suivantes au 1er janvier de l'année d'admission :<p/>
+<p/>   - pour l'admission en seconde : moins de 17 ans ;<p/>
+<p/>   - pour l'admission en première : moins de 18 ans ;<p/>
+<p/>   - pour l'admission en terminale : moins de 19 ans.<p/>
+<p/>   Sur décision du ministre de la défense, ces âges peuvent être majorés d'un an en faveur :<p/>
+<p/>   - des pupilles de la nation ;<p/>
+<p/>   - des enfants de militaires placés dans une situation familiale particulièrement difficile ;<p/>
+<p/>   - des élèves retardés dans leur scolarité pour raison de santé.<p/>
+<p/>   III. - Les conditions d'âge pour l'admission dans les classes préparatoires sont les suivantes au 1er janvier de l'année d'admission.<p/>
+<p/>   1° Pour l'admission en première année :<p/>
+<p/>   - préparation à l'Ecole polytechnique : moins de 19 ans ;<p/>
+<p/>   - préparation à l'Ecole spéciale militaire de Saint-Cyr : moins de 20 ans ;<p/>
+<p/>   - préparation à l'Ecole navale : moins de 19 ans ;<p/>
+<p/>   - préparation à l'Ecole de l'air (personnel navigant) : moins de 19 ans ;<p/>
+<p/>   - préparation à l'Ecole de l'air (officiers mécaniciens ou des bases de l'air) : moins de 20 ans.<p/>
+<p/>   2° Pour l'admission en seconde année, les âges ci-dessus sont majorés d'un an.<p/>
+<p/>   La limite d'âge des élèves admis au titre de l'aide au recrutement ayant effectué un volontariat dans les armées est majorée d'un temps égal à celui passé effectivement dans l'accomplissement de ce volontariat.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

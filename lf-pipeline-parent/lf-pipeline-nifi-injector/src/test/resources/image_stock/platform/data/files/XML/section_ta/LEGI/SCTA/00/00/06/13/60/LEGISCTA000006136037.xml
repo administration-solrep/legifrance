@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre II : De la responsabilité pénale</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136037</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006149817" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149817" isParent="F" niv="4" ordre="42949" url="/LEGI/SCTA/00/00/06/14/98/LEGISCTA000006149817.xml">Chapitre Ier : Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006149818" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149818" isParent="F" niv="4" ordre="85898" url="/LEGI/SCTA/00/00/06/14/98/LEGISCTA000006149818.xml">Chapitre II : Des causes d'irresponsabilité ou d'atténuation de la responsabilité</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117596" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117596">Livre Ier : Dispositions générales</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030931899" datedebut="2999-01-01" datepublitexte="2015-07-26" datesignatexte="2015-07-24" id="JORFARTI000030931966" naturetexte="LOI" nortexte="PRMX1504410L" num="8" numtexte="2015-912" sens="cible" typelien="CITATION">LOI n°2015-912 du 24 juillet 2015 - art. 8, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029175262" datedebut="2999-01-01" datepublitexte="2014-07-02" datesignatexte="2014-07-01" id="JORFARTI000029175348" naturetexte="LOI" nortexte="DEVX1328530L" num="16" numtexte="2014-742" sens="cible" typelien="CITATION">LOI n°2014-742 du 1er juillet 2014 - art. 16, v. init.</LIEN>
+</LIENS>
+</SECTION_TA>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006433048</ID>
+<ANCIEN_ID>PDIGIXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/30/LEGIARTI000006433048.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006433048</CID>
+<NUM>3</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>PERIME</ETAT>
+<TECH_ORDRE numero="3">128847</TECH_ORDRE>
+<DATE_DEBUT>1997-01-07</DATE_DEBUT>
+<DATE_FIN>2012-07-19</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000380118" date_publi="1997-01-07" date_renseignee="T" date_signature="1996-12-26" mesure_nominative="F" ministere="MINISTERE DE LA POSTE, DES TELECOMMUNICATIONS ET DE L'ESPACE" nature="ARRETE" nature_ordre="5" nor="MIPP9600546A" num="" num_parution_jo="0005">
+<TITRE_TXT c_titre_court="Arrêté du 26 décembre 1996" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000380118">Arrêté du 26 décembre 1996 portant autorisation d'établissement et    d'exploitation, par la Société nationale des chemins de fer français, d'un    réseau indépendant radioélectrique à usage partagé du service mobile    terrestre utilisant des bandes de fréquences désignées à cet effet</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 décembre 1996" debut="1997-01-07" etat_juridique="PERIME" fin="2012-07-19" id_txt="LEGITEXT000005622567">Arrêté du 26 décembre 1996 portant autorisation d'établissement et d'exploitation, par la Société nationale des chemins de fer français, d'un réseau indépendant radioélectrique à usage partagé du service mobile terrestre utilisant des bandes de fréquences désignées à cet effet</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1997-01-07" etat="PERIME" fin="2012-07-19" id="LEGIARTI000006433048" num="3" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   L'arrêté du 7 juin 1993 portant autorisation d'établissement et d'exploitation à la S.N.C.F. d'un réseau indépendant radioélectrique à usage partagé sur la zone de Paris - Ile-de-France est abrogé.<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1993-06-07</LIEN>
+</LIENS>
+</ARTICLE>

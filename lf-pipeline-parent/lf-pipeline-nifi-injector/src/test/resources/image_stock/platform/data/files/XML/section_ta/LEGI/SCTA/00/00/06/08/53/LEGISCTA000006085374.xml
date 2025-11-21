@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre XI : Des réquisitions relatives aux mines de combustibles.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1935-01-21</DATE_DEBUT>
+<DATE_FIN>2004-12-21</DATE_FIN>
+<CID>LEGISCTA000006085374</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1935-01-21" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006339992" num="57" ordre="42949" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070166" date_publi="2999-01-01" date_renseignee="T" date_signature="1877-07-03" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 3 juillet 1877" debut="1877-07-03" etat_juridique="ABROGE" fin="2007-04-24" id_txt="LEGITEXT000006070166">Loi du 3 juillet 1877 relative aux réquisitions militaires.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

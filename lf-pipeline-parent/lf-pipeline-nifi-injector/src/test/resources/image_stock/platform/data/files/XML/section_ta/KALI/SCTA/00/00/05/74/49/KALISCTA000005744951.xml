@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Cadres (5e partie)</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1969-01-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005744951</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760112" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760112" isParent="F" niv="3" ordre="42949" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760112.xml">Définition des cadres</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760113" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760113" isParent="F" niv="3" ordre="85898" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760113.xml">Contrat individuel de travail</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760114" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760114" isParent="F" niv="3" ordre="128847" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760114.xml">Délégués du personnel et membres du comité d'entreprise</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760115" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760115" isParent="F" niv="3" ordre="171796" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760115.xml">Remplacement temporaire</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760116" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760116" isParent="F" niv="3" ordre="214745" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760116.xml">Période d'essai</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760117" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760117" isParent="F" niv="3" ordre="257694" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760117.xml">Maladies et accidents</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760118" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760118" isParent="F" niv="3" ordre="300643" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760118.xml">Remplacement pendant la maladie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760119" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760119" isParent="F" niv="3" ordre="343592" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760119.xml">Congés payés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760120" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760120" isParent="F" niv="3" ordre="386541" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760120.xml">Déplacements</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760121" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760121" isParent="F" niv="3" ordre="429490" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760121.xml">Déplacements de longue durée et changement de résidence</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760122" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760122" isParent="F" niv="3" ordre="472439" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760122.xml">Rémunération</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760123" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760123" isParent="F" niv="3" ordre="515388" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760123.xml">Préavis ou délai de congé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760124" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760124" isParent="F" niv="3" ordre="558337" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760124.xml">Indemnité de licenciement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760125" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760125" isParent="F" niv="3" ordre="601286" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760125.xml">Indemnité de mise à la retraite ou de départ à la retraite</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760126" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760126" isParent="F" niv="3" ordre="644235" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760126.xml">Secret professionnel et clause de non-concurrence</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760127" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760127" isParent="F" niv="3" ordre="687184" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760127.xml">Fusion - Concentration</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666590" date_publi="2999-01-01" date_renseignee="T" date_signature="1969-01-09" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 9 janvier 1969" debut="1969-01-09" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666590">Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971.</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>21-2A</CODE>
+<CODE>21-2B</CODE>
+<CODE>21-2E</CODE>
+<CODE>21-2G</CODE>
+<CODE>21-2L</CODE>
+<CODE>22-1J</CODE>
+<CODE>22-2C</CODE>
+<CODE>25-2G</CODE>
+</CODES_NOMENCLATURES>
+<TM>
+<TITRE_TM cid="KALISCTA000005709959" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005709959">V - Dispositions particulières aux cadres</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

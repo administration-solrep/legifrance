@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre III : Autres voies de recours</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2001-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136502</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006150501" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150501" isParent="F" niv="4" ordre="42949" url="/LEGI/SCTA/00/00/06/15/05/LEGISCTA000006150501.xml">Chapitre Ier : L'opposition</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006150502" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150502" isParent="F" niv="4" ordre="85898" url="/LEGI/SCTA/00/00/06/15/05/LEGISCTA000006150502.xml">Chapitre II : La tierce opposition</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006150503" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150503" isParent="F" niv="4" ordre="128847" url="/LEGI/SCTA/00/00/06/15/05/LEGISCTA000006150503.xml">Chapitre III : Le recours en rectification d'erreur matérielle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006150504" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150504" isParent="F" niv="4" ordre="171796" url="/LEGI/SCTA/00/00/06/15/05/LEGISCTA000006150504.xml">Chapitre IV : Le recours en révision</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006091522" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006091522">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118225" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006118225">Livre VIII : Les voies de recours.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

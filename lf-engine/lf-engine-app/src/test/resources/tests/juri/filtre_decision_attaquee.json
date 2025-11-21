@@ -1,0 +1,11 @@
+{
+    "recherche": {
+        "filtres": [
+            {
+                "facette": "CASSATION_DECISION_ATTAQUEE",
+                "valeurs": ["%s"]
+            }
+        ]
+    },
+    "fond" : "JURI"
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 0I ter : Déductions fiscales ou réductions d'impôt accordées au titre de certains investissements réalisés outre-mer</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1980-06-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006162204</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1994-09-02" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006296825" num="46 quaterdecies A" ordre="42949" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1992-05-20" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006298395" num="46 quaterdecies B" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1992-05-20" etat="PERIME" fin="2009-04-10" id="LEGIARTI000006298396" num="46 quaterdecies BA" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-01-07" etat="MODIFIE" fin="2009-04-10" id="LEGIARTI000006298649" num="46 quaterdecies V" ordre="139584" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-04-10" etat="MODIFIE" fin="2012-04-01" id="LEGIARTI000020520099" num="46 quaterdecies V" ordre="139584" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2012-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025624724" num="46 quaterdecies V" ordre="139584" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2004-01-07" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006299559" num="46 quaterdecies W" ordre="150321" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2010-03-20" id="LEGIARTI000006299560" num="46 quaterdecies W" ordre="150321" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2010-03-20" etat="MODIFIE" fin="2012-04-01" id="LEGIARTI000022006664" num="46 quaterdecies W" ordre="150321" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2012-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025625003" num="46 quaterdecies W" ordre="150321" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2004-01-07" etat="MODIFIE" fin="2009-04-10" id="LEGIARTI000006298650" num="46 quaterdecies X" ordre="161058" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-04-10" etat="MODIFIE" fin="2012-04-01" id="LEGIARTI000020520097" num="46 quaterdecies X" ordre="161058" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2012-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025624730" num="46 quaterdecies X" ordre="161058" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2010-02-13" etat="MODIFIE" fin="2015-07-01" id="LEGIARTI000021819143" num="46 quaterdecies Y" ordre="166427" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-07-01" etat="MODIFIE_MORT_NE" fin="2015-06-29" id="LEGIARTI000030819898" num="46 quaterdecies Y" ordre="166427" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-08-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031107164" num="46 quaterdecies Y" ordre="166427" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1980-06-25" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006298397" num="46 quaterdecies C" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1980-06-25" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006298398" num="46 quaterdecies D" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1997-04-11" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006298399" num="46 quaterdecies DA" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006179448" debut="1994-09-02" etat="ABROGE" fin="1997-04-11" id="LEGISCTA000006179448" isParent="F" niv="6" ordre="300643" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179448.xml">*DOM - TVA*.</LIEN_SECTION_TA>
+<LIEN_ART debut="1997-04-11" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006296830" num="46 quaterdecies E" ordre="343592" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="1986-07-12" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006296832" num="46 quaterdecies F" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1997-04-11" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006296837" num="46 quaterdecies G" ordre="429490" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="1986-07-12" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006296839" num="46 quaterdecies H" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1997-04-11" etat="PERIME" fin="1998-04-22" id="LEGIARTI000006296843" num="46 quaterdecies I" ordre="515388" origine="LEGI" version="4.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe 3, CGIAN3." debut="1967-09-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe 3</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084185" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114428" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133750" debut="1975-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133750">Titre premier : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146816" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146816">Chapitre II : Dispositions communes à l'impôt sur le revenu et à l'impôt sur les sociétés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

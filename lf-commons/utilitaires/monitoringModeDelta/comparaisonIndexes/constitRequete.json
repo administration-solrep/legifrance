@@ -1,0 +1,1 @@
+{"query": {"bool": {"must": [{"term": {"origine": "CONSTIT"}}],"must_not": [],"should": []}},"from": 0,"size": 0,"sort": [],"aggs": {}}

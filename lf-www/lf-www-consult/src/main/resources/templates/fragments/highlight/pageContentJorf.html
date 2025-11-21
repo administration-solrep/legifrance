@@ -1,0 +1,173 @@
+<th:block th:fragment="pageContent(jorfText, dateConsult, fondEnCours, dereferenced, cid, urlNavigation, jurisState, chronolegiObject, anchorTarget, sommaireJorfText, summaryFund, textCid, searchedString, searchParameter)" >
+
+  <div class="main-col">
+          <div class="head-code-page">
+        <h1 th:class="${#strings.length(jorfText.title)<200}?main-title:main-title-light" th:utext="${jorfText.title}">Code de la consommation</h1>
+            <div class="jo-subtitle">
+
+    <div class="top-page-jo">
+              <span th:remove="${jorfText.nor==null}?all" th:utext="'NOR : '+${jorfText.nor}+'<br/>'">NOR : [[${jorfText.nor}]]<br/></span>
+              <span th:remove="${jorfText.eli==null} ? all" th:utext="'ELI : '+${jorfText.eli}+'<br/>'" class="word-break-all">ELI : [[${jorfText.eli}]]<br/></span>
+              <span th:remove="${jorfText.alias==null} ? all" th:utext="'Alias : '+${jorfText.alias}+'<br/>'" class="word-break-all">Alias : [[${jorfText.alias}]]<br/></span>
+              <span th:remove="${jorfText.jorfText==null} ? all" class="word-break-all"><a th:href="${jorfText.jorfUrl}" th:remove="${jorfText.jorfUrl==''} ? tag">[[${jorfText.jorfText}]]<br/></a></span>
+              <span th:remove="${jorfText.textNumber==null} ? all">Texte n° [[${jorfText.textNumber}]]<br/></span>
+        </div>
+        <th:block th:if="${jorfText.jorfFile != null and !jorfText.getJorfFile().isEmpty()}">
+        <div class="top-page-jo-button" th:remove="${jorfText.hasSinglePdf == false} ? all">
+        <a th:if="${!jorfText.isJorfFileJoPat() and !jorfText.getInap()}" target="_blank" rel="noopener noreferrer nofollow" th:href="${'/download/pdf?id='+jorfText.jorfFile.get(0).id}" class="doc-download top-page-jo-download" th:title="'Extrait du Journal officiel électronique authentifié (PDF - ' + ${jorfText.jorfFile.get(0).displaySize} + ', nouvelle fenêtre)'">
+          <span>Extrait du Journal officiel électronique authentifié <span class="info-doc">PDF - [[${jorfText.jorfFile.get(0).displaySize}]]</span>
+          </span>
+        </a>
+        </div>
+        </th:block>
+        </div>
+        <div th:if="${jorfText.appellations!= null && !jorfText.appellations.isEmpty()}"
+          class="bloc-info">
+          <h3>Intitulé(s) non officiel(s)</h3>
+          <ul class="picto-list">
+            <li th:each="appellation:${jorfText.appellations}" th:utext="${appellation}" />
+          </ul>
+        </div>
+        <th:block th:if="${!#lists.isEmpty(jorfText.dossiersLegislatifs)}">
+        <ul th:replace="~{fragments/listeDossiersLegislatifs :: listeDossierLegi (${jorfText.dossiersLegislatifs}, 'consultation')}">
+        </ul>
+        </th:block>
+
+        <div class="small-search-block" role="search">
+        <fieldset>
+          <legend class="hidden-element" id="jorfSearchInfo">Recherche simple dans le code</legend>
+          <label for="small-search-noeud" class="hidden-element">[[#{jorf.noeud.recherche}]]</label>
+          <input id="small-search-noeud"
+            type="text" class="text-input"
+            th:placeholder="#{jorf.noeud.recherche}">
+          <div class="form-radio" role="radiogroup" aria-labelledby="jorfSearchInfo">
+
+            <input name="search" class="form-radio-input" type="text" id="searchInSectionCode"/>
+          </div>
+          <input type="hidden" th:value="${jorfText.titleHash}" id="jorfTitleInput"/>
+          <button type="submit" class="form-submit search" id="recherche-noeud">
+            <span aria-hidden="true" class="icon"></span> <span
+              class="hidden-element">Valider la recherche</span>
+          </button>
+          <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire" id="reset-link-noeud"
+            href="javascript:void(0)">Réinitialiser</a>
+        </fieldset>
+      </div>
+
+            <th:block th:if="${chronolegiObject!=null && chronolegiObject.isAffichable}" th:with="isNavigationDate= true">
+              <div class="loda" th:insert="~{fragments/chronolegi :: chrono}"></div>
+            </th:block>
+          </div>
+
+          <th:block th:if="${chronolegiObject!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+          <p class="vigor-title version" th:remove="${''.equals(jurisState)}?all">Version [[${jurisState}]]</p>
+
+    <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+    <div class="page-content">
+
+      <div class="summary-box">
+        <a class="summary-link closed"
+          th:if="${jorfText.lstSubParts!=null && !jorfText.lstSubParts.isEmpty() && !jorfText.subPartsContainsOnlyArticle()}"
+          href=""
+          id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          onkeypress="javascript:buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire');javascript:buildSummaryOnClick();return false;"
+          data-off="Naviguer dans le sommaire"
+          data-on="Replier le sommaire"
+          th:isSummaryLoaded="0">
+          Naviguer dans le sommaire
+        </a>
+
+        <div th:replace="~{fragments/sommaireJorfText :: sommaire_jorf_text(${sommaireJorfText}, ${dateConsult})}"></div>
+      </div>
+
+      <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}"/>
+
+      <div class="summary-preface"
+        th:remove="${jorfText.notice==null} ? all"
+        th:utext="${jorfText.notice}"></div>
+      <div class="summary-preface" th:remove="${jorfText.visa==null} ? all"
+        th:utext="${jorfText.visa}"></div>
+      <input type="hidden" id="dateConsultation"
+        th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}">
+      <ul
+        class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element"
+        data-on="Replier" data-off="Déplier"
+        th:remove="${jorfText.lstSubParts == null or jorfText.lstSubParts.isEmpty()}?all">
+        <li
+          th:replace="~{fragments/section :: listSections(${jorfText.lstSubParts}, ${jorfText.cid},'', ${searchParameter})}"></li>
+      </ul>
+      <div class="summary-annexe"
+        th:remove="${jorfText.signers==null} ? all"
+        th:utext="${jorfText.signers}"></div>
+
+      <th:block th:if="${jorfText.isComporteLiensSP()}">
+        <div class="tabs-secondary tabs-main" id="spTextButton">
+          <button class="js-tab-secondary tabs__link ajax-load-tab-liens-service-public tab-first-order" tabindex="0" th:id="'tip-tab-liens-sp-'+${jorfText.id}+'-button'" th:data-tip="'tip-tab-liens-sp-'+${jorfText.id}" th:data-textecid="${jorfText.cid}" th:data-context="text" aria-expanded="false" th:aria-describedby="${jorfText.id}" onclick="eulerianClick(this, 'InformationsPratiques')">
+            [[#{article.liens.service.public}]]
+          </button>
+          <div th:id="'tip-tab-liens-sp-'+${jorfText.id}" class="tabs-secondary-content" aria-hidden="true">
+            <div class="hidden-element js-first" tabindex="-1">[[#{article.liens.service.public}]]</div>
+            <div th:id="'tip-tab-liens-sp-'+${jorfText.id}+'-content'" class="loader"></div>
+          </div>
+        </div>
+      </th:block>
+
+      <div class="summary-annexe"
+        th:remove="${jorfText.prepWork==null} ? all"
+        th:utext="${jorfText.prepWork}"></div>
+
+      <th:block
+        th:if="${jorfText.jorfFile != null and !jorfText.getJorfFile().isEmpty() and jorfText.hasSinglePdf}">
+        <a th:if="${!jorfText.isJorfFileJoPat() and !jorfText.getInap()}"
+          target="_blank" rel="noopener noreferrer nofollow"
+          th:href="${'/download/pdf?id='+jorfText.jorfFile.get(0).id}"
+          class="doc-download"
+          th:title="'Extrait du Journal officiel électronique authentifié (PDF - ' + ${jorfText.jorfFile.get(0).displaySize} + ', nouvelle fenêtre)'">
+          <span>Extrait du Journal officiel électronique authentifié <span
+            class="info-doc">PDF -
+              [[${jorfText.jorfFile.get(0).displaySize}]]</span>
+        </span>
+        </a>
+        <th:block
+          th:if="${!jorfText.isJorfFileJoPat() and jorfText.getInap()}">
+          <div class="btn-center">
+            <a rel="nofollow" class="download-link-secure doc-download"
+              role="button" href="javascript:void(0)"
+              th:data-textid="${jorfText.jorfFile.get(0).getDownloadId()}">
+              <span> Accéder à l’espace protégé <span class="info-doc">PDF
+                  - [[${jorfText.jorfFile.get(0).displaySize}]]</span>
+            </span>
+            </a>
+          </div>
+          <div class="secure-download hidden-div"
+            th:id="'secure-download-'+${jorfText.jorfFile.get(0).getDownloadId()}"></div>
+        </th:block>
+
+        <th:block th:if="${jorfText.isJorfFileJoPat()}"
+          th:each="joPat:${jorfText.getJorfFile()}">
+          <th:block th:if="${joPat!=null and joPat.datePubli!=null}">
+            <a rel="nofollow" class="download-link-secure doc-download"
+              role="button" href="javascript:void(0)"
+              th:data-textid="${joPat.getDownloadId()}"> <span>
+                Télécharger le [(${joPat.title})] (version papier numérisée) <span
+                class="info-doc">PDF - [[${joPat.displaySize}]]</span>
+            </span>
+            </a>
+
+            <div class="secure-download hidden-div"
+              th:id="'secure-download-'+${joPat.getDownloadId()}"></div>
+          </th:block>
+        </th:block>
+      </th:block>
+    </div>
+  </div>
+
+</th:block>

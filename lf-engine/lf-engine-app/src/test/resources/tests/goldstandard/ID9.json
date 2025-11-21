@@ -1,0 +1,25 @@
+{
+  "fond": "CODE_ETAT",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "NUM_ARTICLE",
+        "criteres": [
+          {
+            "valeur": "235 ter ZCA",
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP"
+          }
+        ]
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "ARTICLE_LEGAL_STATUS",
+        "valeurs": [
+          "ABROGE"
+        ]
+      }
+    ],
+    "operateur": "ET"
+  }
+}

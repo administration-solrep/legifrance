@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006418280</ID>
+<ANCIEN_ID>PCAXXXXXXXX1X322L06AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/82/LEGIARTI000006418280.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006418279</CID>
+<NUM>322-6</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="1550">257694</TECH_ORDRE>
+<DATE_DEBUT>2002-01-01</DATE_DEBUT>
+<DATE_FIN>2004-03-10</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006418279</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117598" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117598">Livre III : Des crimes et délits contre les biens</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136043" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136043">Titre II : Des autres atteintes aux biens</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149838" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149838">Chapitre II : Des destructions, dégradations et détériorations</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165342" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165342">Section 2 : Des destructions, dégradations et détériorations dangereuses pour les personnes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie législative</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre III : Des crimes et délits contre les biens</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre II : Des autres atteintes aux biens</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre II : Des destructions, dégradations et détériorations</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 2 : Des destructions, dégradations et détériorations dangereuses pour les personnes</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006418279" num="322-6" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2004-03-10" id="LEGIARTI000006418280" num="322-6" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2004-03-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006418281" num="322-6" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La destruction, la dégradation ou la détérioration d'un bien appartenant à autrui par l'effet d'une substance explosive, d'un incendie ou de tout autre moyen de nature à créer un danger pour les personnes est punie de dix ans d'emprisonnement et de 150000 euros d'amende.<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000693187" datedebut="2003-03-19" datepublitexte="1984-07-17" datesignatexte="1984-07-16" id="LEGIARTI000006435280" naturetexte="LOI" nortexte="" num="42-11" numtexte="84-610" sens="cible" typelien="CITATION">Loi n°84-610 du 16 juillet 1984 - art. 42-11 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000359433" datedebut="2999-01-01" datepublitexte="1992-07-23" datesignatexte="1992-07-22" id="JORFTEXT000000359433" naturetexte="LOI" nortexte="JUSX8900011L" num="" numtexte="92-685" sens="source" typelien="CODIFICATION">Loi 92-685 1992-07-22</LIEN>
+<LIEN cidtexte="JORFTEXT000000359433" datedebut="2999-01-01" datepublitexte="1992-07-23" datesignatexte="1992-07-22" id="JORFTEXT000000359433" naturetexte="LOI" nortexte="JUSX8900011L" num="" numtexte="92-685" sens="source" typelien="SPEC_APPLI">Loi 92-685 1992-07-22 art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datedebut="2999-01-01" datepublitexte="1992-12-23" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="SPEC_APPLI">Loi 92-1336 1992-12-16 art. 373</LIEN>
+<LIEN cidtexte="JORFTEXT000000369046" datedebut="2002-01-01" datepublitexte="1995-01-24" datesignatexte="1995-01-21" id="LEGIARTI000006527971" naturetexte="LOI" nortexte="INTX9400063L" num="18" numtexte="95-73" sens="cible" typelien="CITATION">Loi n° 95-73 du 21 janvier 1995 - art. 18 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000219672" datedebut="2002-01-01" datepublitexte="2000-09-22" datesignatexte="2000-09-19" id="LEGIARTI000006716442" naturetexte="ORDONNANCE" nortexte="JUSX0000106R" num="3" numtexte="2000-916" sens="source" typelien="MODIFICATION">Ordonnance n°2000-916 du 19 septembre 2000 - art. 3 (V) JORF 22 septembre 2000 en vigueur le 1er janvier 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000000779239" datedebut="2002-08-09" datepublitexte="2002-08-09" datesignatexte="2002-08-06" id="LEGIARTI000006493625" naturetexte="LOI" nortexte="JUSX0200109L" num="14" numtexte="2002-1062" sens="cible" typelien="CITATION">Loi n° 2002-1062 du 6 août 2002 - art. 14 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000023025853" datedebut="2999-01-01" datepublitexte="2010-11-03" datesignatexte="2010-10-28" id="JORFARTI000023026944" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="L5263-2" numtexte="2010-1307" sens="cible" typelien="CITATION">Ordonnance n° 2010-1307  du 28 octobre 2010 - art. L5263-2, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datedebut="2018-07-15" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037201420" naturetexte="CODE" nortexte="" num="L2121-3" numtexte="" sens="cible" typelien="CITATION">Code de la défense. - art. L2121-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datedebut="2012-05-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000025505174" naturetexte="CODE" nortexte="" num="L211-14" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité intérieure - art. L211-14 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2016-10-31" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000033328567" naturetexte="CODE" nortexte="" num="D147-31" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D147-31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2014-02-21" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000028625140" naturetexte="CODE" nortexte="" num="D49-23" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D49-23 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datedebut="2010-12-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000023080827" naturetexte="CODE" nortexte="" num="L5263-2" numtexte="" sens="cible" typelien="CITATION">Code des transports - art. L5263-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071318" datedebut="2011-03-16" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000023717803" naturetexte="CODE" nortexte="" num="L332-11" numtexte="" sens="cible" typelien="CITATION">Code du sport. - art. L332-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2002-01-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418294" naturetexte="CODE" nortexte="" num="322-10" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1994-03-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418295" naturetexte="CODE" nortexte="" num="322-11" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2016-06-05" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000032654707" naturetexte="CODE" nortexte="" num="322-11-1" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-11-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2012-03-08" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000025450486" naturetexte="CODE" nortexte="" num="322-15" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-15 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2018-09-12" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037398829" naturetexte="CODE" nortexte="" num="322-16" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-16 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2009-05-14" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000020630787" naturetexte="CODE" nortexte="" num="322-17" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-17 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2005-12-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418312" naturetexte="CODE" nortexte="" num="322-18" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-18 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2004-03-10" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418285" naturetexte="CODE" nortexte="" num="322-7" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2017-03-02" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000034114897" naturetexte="CODE" nortexte="" num="322-8" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2002-01-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418291" naturetexte="CODE" nortexte="" num="322-9" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 322-9 (M)</LIEN>
+</LIENS>
+</ARTICLE>

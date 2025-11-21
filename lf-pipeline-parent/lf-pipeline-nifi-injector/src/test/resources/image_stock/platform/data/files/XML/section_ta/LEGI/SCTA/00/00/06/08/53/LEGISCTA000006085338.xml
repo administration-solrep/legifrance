@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section III : Dispositions applicables à la ville et au département de Paris et à la région d'Ile-de-France.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1985-12-03</DATE_DEBUT>
+<DATE_FIN>1996-02-24</DATE_FIN>
+<CID>LEGISCTA000006085338</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1985-12-03" etat="MODIFIE" fin="1994-01-04" id="LEGIARTI000006339390" num="38" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1994-01-04" etat="ABROGE" fin="1996-02-24" id="LEGIARTI000006339391" num="38" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1985-12-03" etat="ABROGE" fin="1996-02-24" id="LEGIARTI000006339392" num="39" ordre="128847" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320895" date_publi="1985-12-03" date_renseignee="T" date_signature="1985-11-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="85-1268" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-1268 du 29 novembre 1985" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000320895">Loi n°85-1268 du 29 novembre 1985 RELATIVE A LA DOTATION GLOBALE DE FONCTIONNEMENT (DGF)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-1268 du 29 novembre 1985" debut="1985-12-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068875">Loi n° 85-1268 du 29 novembre 1985 relative à la dotation globale de fonctionnement.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

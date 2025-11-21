@@ -1,0 +1,91 @@
+<th:block th:fragment="pageContent(sommaireCode, sectionCode, fondEnCours, dateConsult, chronolegiObject, jurisState, consultAbrogated, urlNavigation, notFindContent, dateCode, sctCid, searchedString, summaryFund, isCurrentDate, searchParameter, isSommaireCorrect)">
+
+  <div class="main-col">
+    <div class="head-code-page">
+
+        <div th:class="${sommaireCode != null && #strings.length(sommaireCode.title)<200}?main-title:main-title-light" th:classappend ="main-title-div" th:utext="${sommaireCode.title}">Code de la consommation</div>
+        <p class="info-maj print-invisible" th:remove="${sommaireCode.modifDate==null}?all">
+          <span class="icon" aria-hidden="true"></span>
+          Dernière mise à jour des données de ce code : [[${sommaireCode.modifDate}]]
+        </p>
+
+        <div class="small-search-block" role="search">
+        <fieldset>
+          <legend class="hidden-element" id="codeSearchInfo">Recherche simple dans le code</legend>
+          <label for="small-search-noeud" class="hidden-element">[[#{code.noeud.recherche}]]</label>
+          <input id="small-search-noeud"
+            type="text" class="text-input"
+            th:placeholder="#{code.noeud.recherche}">
+          <button type="submit" class="form-submit search" id="recherche-noeud">
+            <span aria-hidden="true" class="icon"></span> <span
+              class="hidden-element">Valider la recherche</span>
+          </button>
+          <p class="nbResult" role="status"></p>
+          <div class="form-radio" role="radiogroup" aria-labelledby="codeSearchInfo">
+            <input name="search" class="form-radio-input" type="radio" id="searchInSectionCode" checked />
+            <label class="form-radio-label" for="searchInSectionCode">Rechercher dans cette section de code</label>
+
+            <input name="search" class="form-radio-input" type="radio" id="searchInAllCode"/>
+            <label class="form-radio-label" for="searchInAllCode">Rechercher dans tout le code</label>
+          </div>
+          <input type="hidden" th:value="${sommaireCode.titleHash}" id="codeTitleInput"/>
+          <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire" id="reset-link-noeud"
+            href="javascript:void(0)">Réinitialiser</a>
+        </fieldset>
+      </div>
+
+            <th:block th:with="isNavigationDate = true">
+              <div class="loda" th:insert="~{fragments/chronolegi :: chrono}"></div>
+            </th:block>
+    </div>
+
+    <div class="print-only print-title-only" th:utext="${sommaireCode.title.replace('<mark>','').replace('</mark>','')}"></div>
+    <h2 class="vigor-title" th:if="${!''.equals(jurisState)}">Version [[${jurisState}]]</h2>
+    <h2 class="vigor-title" th:if="${notFindContent}">[[#{no.content.find}]]</h2>
+
+    <th:block th:if="${chronolegiObject!=null}">
+      <div id="stickyScrollDefault"></div>
+    </th:block>
+
+    <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+        <div class="page-content">
+            <div class="see-abrogated">
+        <input type="checkbox" name="seeAbrogated" id="seeAbrogatedConsult"
+              onclick="javascript:showHideAbrogated($('#seeAbrogatedConsult').is(':checked'), this.getAttribute('data-id'))"
+              th:title="#{code.seeabrogated}" th:data-id="${sommaireCode.cid}"/>
+        <label for="seeAbrogatedConsult">[[#{code.seeabrogated}]]</label>
+      </div>
+
+      <div class="summary-box">
+              <a class="summary-link closed"
+          th:if="${!notFindContent && sommaireCode.lstSubParts!=null && !sommaireCode.lstSubParts.isEmpty() && isSommaireCorrect}"
+          href=""
+          id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          data-off="Naviguer dans le sommaire du code"
+          data-on="Replier le sommaire du code"
+          onkeypress="javascript:buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire'); javascript:buildSummaryOnClick();return false;"
+          th:isSummaryLoaded="0">
+          Naviguer dans le sommaire du code
+        </a>
+
+        <div th:replace="~{fragments/sommaireCode :: sommaire_code(${sommaireCode}, ${dateConsult}, ${isCurrentDate}, ${isSommaireCorrect})}"></div>
+      </div>
+
+      <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}"/>
+
+      <div class="section-commentaire js-child" th:if="${sectionCode != null && !#strings.isEmpty(sectionCode.getCommentaire())}">[[${sectionCode.commentaire}]] </div>
+        <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element" id="liste-article-noeud" data-on="Replier" data-off="Déplier"
+        th:if="${sectionCode != null}">
+              <li th:replace="~{fragments/section :: listSections(${sectionCode.lstSubParts}, ${sommaireCode.cid},'', ${searchParameter})}"></li>
+            </ul>
+
+            <div class="nota" th:remove="${sommaireCode.nota==null} ? all" th:utext="${sommaireCode.nota}"></div>
+    </div>
+  </div>
+
+</th:block>

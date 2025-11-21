@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 5 : Contradiction à l'opposition.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1993-02-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085306</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1993-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338291" num="16" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1993-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338297" num="17" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1993-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338304" num="18" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1993-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338310" num="19" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1993-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338356" num="20" ordre="214745" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070163" date_publi="2999-01-01" date_renseignee="T" date_signature="1956-01-11" mesure_nominative="F" ministere="" nature="DECRET" nature_ordre="4" nor="" num="56-27" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°56-27 du 11 janvier 1956" debut="1956-01-12" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070163">Décret n°56-27 du 11 janvier 1956 relatif à la procédure à suivre en cas de dépossession de titres au porteur ou de coupons</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Sous-section 4 : Techniciens.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2003-10-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136525</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2003-10-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006452239" num="15" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2003-10-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006452240" num="16" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2003-10-23" etat="ABROGE" fin="2018-12-29" id="LEGIARTI000006452241" num="17" ordre="128847" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000249538" date_publi="2003-10-23" date_renseignee="T" date_signature="2003-10-21" mesure_nominative="F" ministere="MINISTERE DE LA DEFENSE" nature="DECRET" nature_ordre="4" nor="DEFP0301968D" num="2003-1006" num_parution_jo="0246">
+<TITRE_TXT c_titre_court="Décret n° 2003-1006 du 21 octobre 2003" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000249538">Décret n° 2003-1006 du 21 octobre 2003 portant dispositions applicables aux personnels contractuels scientifiques, techniques et administratifs de recherche de l’École polytechnique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2003-1006 du 21 octobre 2003" debut="2003-10-23" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005681540">Décret n°2003-1006 du 21 octobre 2003 portant dispositions applicables aux personnels contractuels scientifiques, techniques et administratifs de recherche de l'Ecole polytechnique.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006091631" debut="2003-10-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006091631">TITRE II : RECRUTEMENT</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118286" debut="2003-10-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006118286">Section 2 : Dispositions particulières</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

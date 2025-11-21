@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre unique</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-03-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006166987</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2008-05-28" id="LEGIARTI000006540367" num="L4221-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-05-28" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000018882581" num="L4221-1" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-08-07" etat="MODIFIE" fin="2015-07-30" id="LEGIARTI000020958016" num="L4221-1" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2015-07-30" etat="MODIFIE" fin="2016-07-22" id="LEGIARTI000030949185" num="L4221-1" ordre="42949" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2016-07-22" etat="MODIFIE" fin="2018-01-19" id="LEGIARTI000032920687" num="L4221-1" ordre="42949" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2018-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036516255" num="L4221-1" ordre="42949" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2018-07-15" id="LEGIARTI000006540368" num="L4221-2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-07-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037200667" num="L4221-2" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2012-03-14" id="LEGIARTI000006540369" num="L4221-3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-03-14" etat="MODIFIE" fin="2016-07-22" id="LEGIARTI000025495510" num="L4221-3" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-07-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032920682" num="L4221-3" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000006540370" num="L4221-4" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-08-07" etat="MODIFIE" fin="2018-07-15" id="LEGIARTI000020958020" num="L4221-4" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2018-07-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037200658" num="L4221-4" ordre="171796" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2015-07-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030947529" num="L4221-4-1" ordre="193270" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2018-07-15" id="LEGIARTI000006540371" num="L4221-5" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-07-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037201383" num="L4221-5" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2018-07-15" id="LEGIARTI000006540372" num="L4221-6" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-07-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037200573" num="L4221-6" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2016-07-22" id="LEGIARTI000006540373" num="L4221-7" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-07-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032920677" num="L4221-7" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000006540374" num="L4221-8" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-08-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020958024" num="L4221-8" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006540375" num="L4221-9" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006540376" num="L4221-10" ordre="429490" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071307" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la défense." debut="2004-12-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006071307">Code de la défense</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006096399" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006096399">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006120662" debut="2007-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006120662">PARTIE 4 : LE PERSONNEL MILITAIRE</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006137722" debut="2007-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006137722">LIVRE II : RÉSERVE MILITAIRE</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006151521" debut="2007-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006151521">TITRE II : VOLONTAIRES POUR SERVIR DANS LA RÉSERVE OPÉRATIONNELLE</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

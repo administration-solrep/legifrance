@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html
+  th:fragment="layout (template, menu)"
+  xmlns:th="http://www.thymeleaf.org" lang="fr">
+
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="">
+
+  <link rel="shortcut icon" type="image/x-icon" th:href="@{/resources/images/favicon.png}">
+
+  <title>LEGIFRANCE Sandbox</title>
+
+  <!-- CSS -->
+
+  <!-- <link rel="stylesheet"	th:href="@{/webjars/bootstrap/css/bootstrap.css}" /> -->
+  <!--<link rel="stylesheet"	th:href="@{/webjars/bootstrap/css/bootstrap-theme.css}" />-->
+  <link rel="stylesheet"	th:href="@{/webjars/font-awesome/css/font-awesome.css}" />
+  <!--<link rel="stylesheet"	th:href="@{/resources/css/theme.css}" />-->
+  <!--<link rel="stylesheet"	th:href="@{/resources/css/legifrance.css}" />-->
+
+</head>
+
+<body>
+  <!-- Insert the header -->
+  <div id="header" th:insert="~{fragments/header :: my-header}"></div>
+
+  <!-- Insert the menu -->
+  <div id="main-menu" th:insert="~{fragments/main-menu :: main-menu}"></div>
+
+  <!-- Insert the content -->
+  <div id="content" th:insert="${template}"></div>
+
+  <!-- Insert the footer -->
+  <div id="footer" th:insert="~{fragments/footer :: my-footer}"></div>
+
+  <!-- JQuery and Bootstrap JS -->
+  <!--
+  <script th:src="@{/webjars/jquery/jquery.min.js}"></script>
+  <script th:src="@{/webjars/jquery-ui/jquery-ui.min.js}"></script>
+  <script th:src="@{/webjars/bootstrap/js/bootstrap.min.js}"></script>
+  -->
+
+</body>
+</html>

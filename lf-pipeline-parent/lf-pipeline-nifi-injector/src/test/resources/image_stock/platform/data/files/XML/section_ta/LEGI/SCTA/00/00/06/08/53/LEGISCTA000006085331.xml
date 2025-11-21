@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section II - De la dotation globale d'équipement.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2999-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085331</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339308" num="12" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339309" num="13" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339310" num="15" ordre="128847" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000692007" date_publi="1983-12-31" date_renseignee="T" date_signature="1983-12-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="83-1186" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°83-1186 du 29 décembre 1983" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000692007">Loi n°83-1186 du 29 décembre 1983 PORTANT MODIFICATION DE DISPOSITIONS RELATIVES AUX RELATIONS FINANCIERES ET AU TRANSFERT DE COMPETENCES ENTRE L'ETAT ET LES COLLECTIVITES LOCALES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-1186 du 29 décembre 1983" debut="1983-12-31" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068782">Loi n° 83-1186 du 29 décembre 1983 portant modification de dispositions relatives aux relations financières et aux transferts de compétences entre l'Etat et les collectivités locales</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,11 @@
+{
+    "recherche": {
+        "filtres": [
+            {
+                "facette": "PREMIER_DEGRE_TYPE_JURIDICTION",
+                "valeurs": ["Tribunal de grande instance de Versailles"]
+            }
+        ]
+    },
+    "fond" : "JURI"
+}

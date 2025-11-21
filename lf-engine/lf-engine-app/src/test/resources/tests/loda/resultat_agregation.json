@@ -1,0 +1,41 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "UN_DES_MOTS",
+            "valeur": "mariage",
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "TEXT_NOM_CODE",
+        "valeurs": []
+      },
+      {
+        "facette": "TEXT_LEGAL_STATUS",
+        "valeurs": [
+          "VIGUEUR",
+          "ABROGE_DIFF"
+        ]
+      },
+      {
+        "facette": "ARTICLE_LEGAL_STATUS",
+        "valeurs": [
+          "VIGUEUR",
+          "ABROGE_DIFF"
+        ]
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "operateur": "ET"
+  },
+  "fond": "CODE_ETAT"
+}

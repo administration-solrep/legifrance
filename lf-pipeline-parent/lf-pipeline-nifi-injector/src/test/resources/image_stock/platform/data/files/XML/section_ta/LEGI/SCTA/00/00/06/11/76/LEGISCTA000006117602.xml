@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Livre IV : Des crimes et délits contre la nation, l'Etat et la paix publique</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1990-09-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006117602</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006136044" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136044" isParent="T" niv="3" ordre="42949" url="/LEGI/SCTA/00/00/06/13/60/LEGISCTA000006136044.xml">Titre Ier : Des atteintes aux intérêts fondamentaux de la nation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006136045" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136045" isParent="T" niv="3" ordre="85898" url="/LEGI/SCTA/00/00/06/13/60/LEGISCTA000006136045.xml">Titre II : Du terrorisme</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006136046" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136046" isParent="T" niv="3" ordre="128847" url="/LEGI/SCTA/00/00/06/13/60/LEGISCTA000006136046.xml">Titre III : Des atteintes à l'autorité de l'Etat</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006136047" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136047" isParent="T" niv="3" ordre="171796" url="/LEGI/SCTA/00/00/06/13/60/LEGISCTA000006136047.xml">Titre IV : Des atteintes à la confiance publique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006136048" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136048" isParent="F" niv="3" ordre="214745" url="/LEGI/SCTA/00/00/06/13/60/LEGISCTA000006136048.xml">Titre V : De la participation à une association de malfaiteurs</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="KALITEXT000023973581" datedebut="2008-01-01" datepublitexte="2999-01-01" datesignatexte="2007-12-17" id="KALIARTI000023973657" naturetexte="Convention collective" nortexte="ASET0850194M" num="30" numtexte="" sens="cible" typelien="CITATION">Personnel des banques de la Martinique - art. 30 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000023973178" datedebut="2007-12-19" datepublitexte="2999-01-01" datesignatexte="2007-12-19" id="KALIARTI000023973254" naturetexte="Convention collective " nortexte="ASET0850230M" num="30" numtexte="" sens="cible" typelien="CITATION">Personnel des banques de la Guadeloupe, de Sain... - art. 30 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000023973395" datedebut="2008-01-01" datepublitexte="2999-01-01" datesignatexte="2007-12-18" id="KALIARTI000023973471" naturetexte="Convention collective" nortexte="ASET0850193M" num="30" numtexte="" sens="cible" typelien="CITATION">Personnel des banques de la Guyane - art. 30 (VNE)</LIEN>
+</LIENS>
+</SECTION_TA>

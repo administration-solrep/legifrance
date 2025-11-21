@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='home', noTopButton='noTopButton')}">
+
+  <body>
+    <div class="content">
+      <div class="main-col">
+        <div class="main-header">
+          <div class="main-header-title">
+            <h1 class="main-title">Une erreur est survenue</h1>
+          <h4>Une erreur inconnue est survenue</h4>
+            <div th:insert="~{fragments/doOnError}"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'erreur';
+
+      //Titre de la page
+      var pageName = 'une_erreur_est_survenue';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('error', '1');
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</html>

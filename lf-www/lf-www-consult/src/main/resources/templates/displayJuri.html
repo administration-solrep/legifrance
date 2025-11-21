@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'consultation-jurisprudence')}">
+<body th:remove="tag">
+  <div class="content">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+
+    <h1 th:class="${#strings.length(textObject.title)<200}?main-title:main-title-light" th:utext="${textObject.title}"></h1>
+
+          <div class="frame-block print-sommaire">
+            <div>
+              <h2 class="title horsAbstract print-black">[[${textObject.juridiction}]] - [[${textObject.formation}]]</h2>
+              <ul>
+                <li th:if="${textObject.provenance != 'CAPP' && !#strings.isEmpty(textObject.num)}" th:utext="'N° de pourvoi : '+${textObject.num}">N° de pourvoi : [[${textObject.num}]]</li>
+                <li th:if="${textObject.provenance == 'CAPP' && !#strings.isEmpty(textObject.num)}" th:utext="'N° de RG : '+${textObject.num}">N° de RG : [[${textObject.num}]]</li>
+                <li th:if="${textObject.ecli != null}" th:utext="${textObject.ecli}" >[[${textObject.ecli}]]</li>
+                <li th:if="${textObject.getPublicationStr() != null}">[[${textObject.getPublicationStr()}]]</li>
+                <li th:if="${textObject.solution != null}" th:utext="'Solution : '+${textObject.solution}">Solution : [[${textObject.solution}]]</li>
+              </ul>
+            </div>
+            <div class="titreLecture">
+              <div class="h2 title horsAbstract print-black">Audience publique du [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(textObject.dateLecture,'EEEE dd MMMM yyyy')}]]</div>
+              <th:block th:if="${textObject.decisionToString() !=null}">
+                <span th:utext="'Décision attaquée : '+${textObject.decisionToString()}">Décision attaquée : [[${textObject.decisionToString()}]]</span>
+                <ul>
+                  <li th:each="lien : ${textObject.liensInterne}">
+                    <a th:href="'/juri/id/'+${lien.id}">[(${lien.title})]</a>
+                  </li>
+                </ul>
+              </th:block>
+            </div>
+          </div>
+          <div class="frame-block print-sommaire" th:if="${textObject.president !=null || textObject.rapporteur !=null || textObject.avocatsGl !=null || textObject.avocats !=null}">
+            <div th:if="${textObject.president !=null}">
+              <th:block>
+          <dl>
+                <dt>Président</dt>
+                <dd th:utext="${textObject.president}">[[${textObject.president}]]</dd>
+          </dl>
+              </th:block>
+            </div>
+            <div th:if="${textObject.rapporteur !=null}">
+              <th:block>
+                <dt >Rapporteur</dt>
+                <dd th:utext="${textObject.rapporteur}">[[${textObject.rapporteur}]]</dd>
+              </th:block>
+            </div>
+            <div th:if="${textObject.avocatsGl !=null}">
+              <th:block>
+                <dt >Avocat général</dt>
+                <dd th:utext="${textObject.avocatsGl}">[[${textObject.avocatsGl}]]</dd>
+              </th:block>
+            </div>
+            <div th:if="${textObject.avocats !=null}">
+              <th:block th:if="${textObject.avocats !=null}">
+                <dt >Avocat(s)</dt>
+                <dd th:utext="${textObject.avocats}">[[${textObject.avocats}]]</dd>
+              </th:block>
+            </div>
+          </div>
+
+          <th:block th:if="${textObject.title!=null}">
+              <div id="stickyScrollDefault"></div>
+          </th:block>
+
+          <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+          <div class="content-page">
+            <h2 class="title">Texte intégral</h2>
+            <div class="intro">
+              <strong>RÉPUBLIQUE FRANCAISE</strong><br>
+              <strong>AU NOM DU PEUPLE FRANCAIS</strong><br><br>
+          </div>
+            <div th:utext="${textObject.html}"></div>
+          </div>
+          <div class="frame-block print-sommaire abstract" th:if="${(textObject.publication !=null && textObject.typePublicationBulletin == 'T' )
+                            || textObject.sommaireNonVide()
+                            || textObject.citationNonVide()
+                            || (textObject.liensExterne !=null && !textObject.liensExterne.isEmpty())}">
+            <h2 class="title">Analyse</h2>
+            <ul class="button-expand">
+              <li th:if="${textObject.publication !=null && textObject.typePublicationBulletin == 'T'}">
+                Publication : [(${textObject.publication})]
+              </li>
+              <li th:if="${!textObject.sommaire.isEmpty()}">
+                <h3>
+                  <button type="button" aria-expanded="false">
+                    <span class="icon" aria-hidden=true></span>
+              Titrages et résumés
+                  </button>
+                </h3>
+                <div class="js-child texte" th:each="sommaire : ${textObject.sommaire}">
+                  [(${sommaire.resumePrincipal})]
+                  <br/>
+                  [(${sommaire.abstrats})]
+                  <br/>
+                  <br/>
+                  [(${sommaire.autreResume})]
+              </div>
+              </li>
+              <li th:if="${textObject.citationNonVide()}">
+                <h3>
+                  <button type="button" aria-expanded="false">
+                    <span class="icon" aria-hidden=true></span>
+                    Précédents jurisprudentiels
+                  </button>
+                </h3>
+                <div class="js-child texte">
+                  [(${textObject.citation})]
+                </div>
+              </li>
+              <li th:if="${textObject.liensExterne !=null && !textObject.liensExterne.isEmpty()}">
+                <h3>
+                  <button type="button" aria-expanded="false">
+                    <span class="icon" aria-hidden=true></span>
+                    Textes appliqués
+                  </button>
+                </h3>
+                <div class="js-child texte">
+                  <ul>
+                    <li th:each="lien : ${textObject.liensExterne}">
+                      [(${lien.title})]
+                    </li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+    </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'droit_national';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'jurisprudence';
+
+      //page_category2
+      pageCategory2 = 'judiciaire';
+
+      //page_category3
+      pageCategory3 = 'texte';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('page_category3', pageCategory3);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

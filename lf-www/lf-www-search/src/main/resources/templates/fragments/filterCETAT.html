@@ -1,0 +1,119 @@
+<div id="advancedSearchFilterCETAT" class="search-advanced-precise"
+  xmlns:th="http://www.thymeleaf.org" th:fragment="rechercheAvanceeCETAT">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+    <div class="search-filter">
+      <fieldset>
+        <div class="search-filter-content-wrapper">
+          <div class="search-filter-criterion">
+            <fieldset>
+              <legend class="search-filter-criterion-title">Date ou période de décision</legend>
+
+              <div class="search-filter-criterion-content">
+                <div th:replace="~{fragments/dateRange :: frag (${cetatFacetDateDecisionName},'dateDecision','Date ou période de décision','ds-range',${dateDecision})}"></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="search-filter-criterion">
+            <fieldset>
+              <legend class="search-filter-criterion-title">Numéro de décision</legend>
+              <div class="search-filter-criterion-content">
+                <div class="search-text">
+                  <label class="hidden-element" for="searchCetatNumeroDecision">Numéro de décision</label>
+                  <input id="searchCetatNumeroDecision" type="text" th:name="${cetatFacetNumeroDecisionName}"
+                      class="form-control" th:value="${numDecision}">
+                </div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="search-filter-criterion">
+            <div th:replace="~{fragments/facettePreciseJuri :: frag (${cetatFacetPublicationRecueilName},'cetatFacettePublication','Recueil Lebon',${cetatFacettePublication},true)}"></div>
+          </div>
+        </div>
+        <div class="search-filter-content-wrapper">
+          <div class="search-filter-criterion">
+            <fieldset>
+              <legend class="search-filter-criterion-title">Date ou période de versement dans la base</legend>
+              <div class="search-filter-criterion-content">
+                <div th:replace="~{fragments/dateRange :: frag (${cetatFacetDateVersementName},'dateVersement','Date ou période de versement dans la base','ds-range',${dateVersement})}"></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="search-filter-criterion">
+            <div th:replace="~{fragments/facettePreciseJuri :: frag (${cetatFacetJuridictionNatureName},'cetatFacetteJuridiction','Nom de la juridiction',${cetatFacetteJuridiction},true)}"></div>
+          </div>
+          <div class="search-filter-criterion">
+            <fieldset>
+              <legend class="search-filter-criterion-title">ECLI</legend>
+              <div class="search-filter-criterion-content">
+                <div class="search-text">
+                  <label class="hidden-element" th:for="searchCetatECLI">ECLI</label>
+                  <input th:id="searchCetatECLI" type="text" th:name="${cetatFacetEcliName}"
+                      class="form-control" th:value="${ecli}">
+                </div>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Plan de classement
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <a class="advancedPdcAccess" th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/ceta/planclassement', '')}"
+                 th:href="${url}">Accéder au plan de classement</a>
+              <button class="js-simple-tooltip picto-info" th:data-simpletooltip-text="#{cetat.planclassement.tooltip}">
+                <span class="icon" aria-hidden="true"></span>
+                <span class="hidden-element">Aide</span>
+              </button>
+            </div>
+            <div class="search-filter-criterion">
+              <div class="search-choice">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                  name="pdcRestreindreArret" id="RestreindreArretPlanClassement"
+                  value="T">
+                  <label class="form-check-label" for="RestreindreArretPlanClassement">Restreindre les résultats aux arrêts présents dans le plan de classement</label>
+                </div>
+              </div>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Chercher dans le plan de classement</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element" for="pdcSearchArbo">Plan de classement</label>
+                    <input id="pdcSearchArbo" th:name="${cetatFacetPdcSearchArbroName}" type="text" th:placeholder="#{juri.planclassement.recherche}"
+                      class="text-input" >
+                  </div>
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                        title="Réinitialiser le critère plan de classement">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère plan de classement</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+  </fieldset>
+</div>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <th:block
+    th:fragment="frag (facet, id, name, value, type, classAppend)">
+    <p class="format-date">
+      Format JJ/MM/AAAA, MM/AAAA ou AAAA
+      <button class="js-simple-tooltip picto-info-jorf-home" data-simpletooltip-text="Les formats MM/AAAA ou AAAA renseigneront automatiquement les 2 champs pour une période d'un mois entier ou d'une année entière.">
+        <span class="icon" aria-hidden="true"></span>
+        <span class="hidden-element">Aide</span>
+      </button>
+    </p>
+    <div
+      th:replace="~{fragments/dateRangeHome :: frag (name=${name}, id=${id}, label=${label}, type=${type}, value=${value}, disabledDate=${disabledDate}, minDate=${minDate}, maxDate=${maxDate}, validationValidators=${validationValidators})}"></div>
+      <button type="submit" class="form-submit search date-jorf-home"
+        aria-describedby="label-recherche search-select-filter-content searchField-control" onclick="eulerianClick(this, 'dateJorfHome')">
+        <span class="label-button-home">Afficher les résultats</span>
+        <span aria-hidden="true" class="icon icon-button-home"></span>
+      </button>
+  </th:block>
+</body>
+</html>

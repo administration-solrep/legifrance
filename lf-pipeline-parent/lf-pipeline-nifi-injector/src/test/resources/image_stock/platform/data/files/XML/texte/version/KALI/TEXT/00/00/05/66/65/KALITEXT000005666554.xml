@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>KALITEXT000005666554</ID>
+<ANCIEN_ID>KTH95003</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>texte/version/KALI/TEXT/00/00/05/66/65/KALITEXT000005666554.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>KALITEXT000005666554</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR>TAST9610598A</NOR>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1996-04-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1996-04-26</DERNIERE_MODIFICATION>
+<ORIGINE_PUBLI numero_bo=""/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Extensions"/>
+</CONTENEURS_STRUCTURE>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>5</NATURE_ORDRE>
+<TITRE>ARRETE du 16 avril 1996</TITRE>
+<TITREFULL>Arrêté portant extension d'un avenant à la convention collective nationale des sociétés d'assistance. JORF 26 avril 1996.</TITREFULL>
+<APPLI_GEO/>
+<CODES_NOMENCLATURES/>
+<LIBELLE_EXTENSION/>
+<LIBELLE_ELARGISSEMENT/>
+<NUM_VERSION/>
+<ETAT>VIGUEUR_NON_ETEN</ETAT>
+<RENVOI>
+<CONTENU/>
+</RENVOI>
+<DATE_DEBUT>1996-04-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<MCS_APPELLATION/>
+<LIENS/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>   Le ministre du travail et des affaires sociales,<p/>
+    Vu les articles L. 133-1 et suivants du code du travail ;<p/>
+    Vu l'arrêté du 8 février 1995 et les arrêtés successifs, notamment l'arrêté du 19 février 1996, portant extension de la convention collective nationale des sociétés d'assistance du 13 avril 1994 et de textes la modifiant ou la complétant ;<p/>
+    Vu l'avenant n° 3 du 15 décembre 1995 (retraite, prévoyance) conclu dans cadre de la convention collective susvisée ;<p/>
+    Vu la demande d'extension formulée par les organisations signataires ;<p/>
+    Vu l'avis publié au Journal officiel du 9 février 1996 ;<p/>
+    Vu les avis recueillis au cours de l'enquête ;<p/>
+    Vu l'avis motivé de la commission nationale de la négociation collective (sous-commission des conventions et accords),<p/>
+ 8ZS   Pour le ministre et par délégation :<p/>
+ Par empêchement du directeur des relations du travail :<p/>
+ Le sous-directeur de la négociation collective,<p/>
+ H. Martin<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<FAIT_A>
+<CONTENU/>
+</FAIT_A>
+<SIGNPATRON>
+<CONTENU/>
+</SIGNPATRON>
+<SIGNSYNDIC>
+<CONTENU/>
+</SIGNSYNDIC>
+<ORGADHERE>
+<CONTENU/>
+</ORGADHERE>
+<ORGDENONCE>
+<CONTENU/>
+</ORGDENONCE>
+<SIGNEXT>
+<CONTENU/>
+</SIGNEXT>
+<EXECUTION>
+<CONTENU/>
+</EXECUTION>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

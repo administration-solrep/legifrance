@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Programme d'activité.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1977-01-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006169048</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615016" num="Annexe III art. 27" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615017" num="Annexe III art. 28" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615019" num="Annexe III art. 29" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615020" num="Annexe III art. 30" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615021" num="Annexe III art. 31" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615022" num="Annexe III art. 32" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615023" num="Annexe III art. 33" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615024" num="Annexe III art. 34" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615025" num="Annexe III art. 35" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615026" num="Annexe III art. 36" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615027" num="Annexe III art. 37" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615028" num="Annexe III art. 38" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615030" num="Annexe III art. 39" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006615031" num="Annexe III art. 40" ordre="601286" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000485639" date_publi="1977-01-18" date_renseignee="T" date_signature="1976-11-29" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 29 novembre 1976" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000485639">Arrêté du 29 novembre 1976 PERMIS FORESTIERS ET VENTES DE COUPES DANS LE DEPARTEMENT DE LA GUYANE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 novembre 1976" debut="1977-01-18" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006071567">Arrêté du 29 novembre 1976 relatif aux permis forestiers et ventes des coupes dans le département de la Guyane</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006099254" debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099254">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006122059" debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006122059">Cahier des clauses générales applicables aux permis d'exploration et d'exploitation forestières et aux ventes de coupes à l'amiable dans le département de la Guyane</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138812" debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138812">Permis forestiers</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153078" debut="1977-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006153078">Dispositions propres aux permis d'exploitation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

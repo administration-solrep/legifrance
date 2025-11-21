@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>II : Exonérations et dégrèvements</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1991-06-24</DATE_DEBUT>
+<DATE_FIN>2011-06-01</DATE_FIN>
+<CID>LEGISCTA000006162679</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1991-06-24" etat="ABROGE" fin="2011-01-01" id="LEGIARTI000006306433" num="1599 ter A" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2014-08-10" id="LEGIARTI000028448689" num="1599 ter A" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-08-10" etat="MODIFIE" fin="2015-06-06" id="LEGIARTI000029355145" num="1599 ter A" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2015-06-06" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000030702033" num="1599 ter A" ordre="42949" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037992168" num="1599 ter A" ordre="42949" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="1991-06-24" etat="ABROGE" fin="2011-01-01" id="LEGIARTI000006306434" num="1599 ter B" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028448726" num="1599 ter B" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000028444345" num="1599 ter C" ordre="107372" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037387206" num="1599 ter C" ordre="107372" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2019-01-01" etat="MODIFIE_MORT_NE" fin="2019-01-01" id="LEGIARTI000037947738" num="1599 ter C" ordre="107372" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1993-08-18" etat="ABROGE" fin="2011-01-01" id="LEGIARTI000006306436" num="1599 ter D" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-01-01" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000028448714" num="1599 ter D" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1997-04-11" etat="MODIFIE" fin="1999-03-31" id="LEGIARTI000006306437" num="1599 ter E" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2008-12-29" id="LEGIARTI000006306439" num="1599 ter E" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2008-12-29" etat="MODIFIE" fin="2009-04-10" id="LEGIARTI000020020045" num="1599 ter E" ordre="214745" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2009-04-10" etat="MODIFIE" fin="2010-01-01" id="LEGIARTI000020548886" num="1599 ter E" ordre="214745" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2010-01-01" etat="ABROGE" fin="2011-01-01" id="LEGIARTI000021642096" num="1599 ter E" ordre="214745" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2015-06-06" id="LEGIARTI000028448706" num="1599 ter E" ordre="214745" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="2015-06-06" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000030702026" num="1599 ter E" ordre="214745" origine="LEGI" version="8.0"/>
+<LIEN_ART debut="1999-03-31" etat="MODIFIE" fin="2005-01-19" id="LEGIARTI000006306438" num="1599 ter E" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2015-06-06" id="LEGIARTI000028444366" num="1599 ter F" ordre="1073849196" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-06-06" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000030702021" num="1599 ter F" ordre="1073849196" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-01-01" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000028444404" num="1599 ter G" ordre="1610666421" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-01-01" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000028444369" num="1599 ter H" ordre="1879075034" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-01-01" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000028444406" num="1599 ter I" ordre="2013279340" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000028444374" num="1599 ter J" ordre="2080381493" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037992158" num="1599 ter J" ordre="2080381493" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000028444378" num="1599 ter K" ordre="2113932570" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037992151" num="1599 ter K" ordre="2113932570" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-01-01" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000028444384" num="1599 ter L" ordre="2130708108" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-01-01" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000028444318" num="1599 ter M" ordre="2139095877" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084232" debut="1952-02-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114497" debut="1967-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114497">Deuxième Partie : Impositions perçues au profit des collectivités locales et de divers organismes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133855" debut="1988-03-02" etat="MODIFIE" fin="2018-06-26" id="LEGISCTA000006133855">Titre II bis : Impositions perçues au profit des régions et de la collectivité territoriale de Corse</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006133855" debut="2018-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000037255498">Titre II bis : Impositions perçues au profit des régions et de la collectivité de Corse</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147079" debut="1989-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147079">Chapitre premier : Impôts directs et taxes assimilées</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

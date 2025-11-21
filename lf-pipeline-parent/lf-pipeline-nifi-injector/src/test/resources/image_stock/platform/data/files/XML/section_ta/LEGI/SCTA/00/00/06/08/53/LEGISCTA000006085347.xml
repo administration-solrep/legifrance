@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>TITRE  Ier : PRINCIPES GÉNÉRAUX.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1991-07-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085347</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1991-07-19" etat="ABROGE" fin="2014-02-23" id="LEGIARTI000006339591" num="1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1991-07-19" etat="ABROGE" fin="2014-02-23" id="LEGIARTI000006339592" num="2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1991-07-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006339593" num="3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1991-07-19" etat="ABROGE" fin="2000-12-14" id="LEGIARTI000006339594" num="4" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339550" num="5" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339551" num="6" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339552" num="7" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339553" num="8" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339554" num="9" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339555" num="10" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339556" num="11" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339557" num="12" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339558" num="13" ordre="558337" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000353814" date_publi="1991-07-19" date_renseignee="T" date_signature="1991-07-13" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="VILX9100057L" num="91-662" num_parution_jo="0167">
+<TITRE_TXT c_titre_court="Loi n° 91-662 du 13 juillet 1991" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000353814">LOI d'orientation pour la ville (n° 91-662 du 13 juillet 1991) (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 91-662 du 13 juillet 1991" debut="1991-07-19" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006077792">Loi n° 91-662 du 13 juillet 1991 d'orientation pour la ville</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<div th:fragment="frag (facette, refGroupe, facettePrefix, ouverture, addClass, soumissionURL, isListe)" th:class="'js-to_expand '+${ouverture}">
+  <fieldset th:id="${refGroupe}">
+    <legend class="search-filter-criterion-title">[[#{__${facettePrefix+'.title'}__}]]</legend>
+    <div class="search-filter-criterion-content">
+      <div class="filter-autocomplete"
+        th:data-autocomplete="${facette.toJson()}" th:data-name="${refGroupe}" data-facette="true" th:data-url="${soumissionURL}" th:data-liste="${isListe}">
+        <div class="form-group">
+          <label th:for="${refGroupe+'-input-facet'}" class="hidden-element">[[#{__${facettePrefix+'.filterLabel'}__}]]</label>
+          <input th:id="${refGroupe+'-input-facet'}" type="text"
+            class="form-control"
+            th:aria-describedby="${'desc-query-filter-type-'+refGroupe}"
+            autocomplete="off">
+        </div>
+        <div class="filter-autocomplete-content"></div>
+      </div>
+      <div>
+        <a href="#results" class="sr-only sr-only-focusable no-print small">Aller à la liste des résultats de recherche</a>
+      </div>
+      <div class="search-reset">
+        <button class="search-reset-cta" type="button"
+          th:title="'Réinitialiser '+#{__${facettePrefix+'.initLabel'}__}">
+          <span class="icon" aria-hidden="true"></span>
+          <span class="text">
+            Réinitialiser
+            <span class="hidden-element">
+              [[#{__${facettePrefix+'.initLabel'}__}]]
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </fieldset>
+</div>
+</html>

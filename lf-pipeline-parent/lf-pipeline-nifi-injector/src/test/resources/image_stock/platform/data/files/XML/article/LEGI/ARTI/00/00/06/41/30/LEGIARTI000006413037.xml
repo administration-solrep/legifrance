@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006413037</ID>
+<ANCIEN_ID>PBHCXXXXXXX005AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/30/LEGIARTI000006413037.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006413037</CID>
+<NUM>5</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="8">214745</TECH_ORDRE>
+<DATE_DEBUT>2005-01-26</DATE_DEBUT>
+<DATE_FIN>2013-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000337492" date_publi="1984-06-29" date_renseignee="T" date_signature="1984-06-28" mesure_nominative="F" ministere="" nature="DECRET" nature_ordre="4" nor="" num="84-510" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°84-510 du 28 juin 1984" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000337492">Décret n°84-510 du 28 juin 1984 relatif au Centre national d'études spatiales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°84-510 du 28 juin 1984" debut="1984-06-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006064527">Décret n°84-510 du 28 juin 1984 relatif au Centre national d'études spatiales.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089183" debut="1996-04-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089183">Titre Ier : Organisation et fonctionnement du centre national d'études spatiales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Titre Ier : Organisation et fonctionnement du centre national d'études spatiales.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-26" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000006413037" num="5" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026617167" num="5" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Les délibérations du conseil d'administration portant sur les objets mentionnés aux 3° et 5° de l'article 4 sont exécutoires dans les conditions prévues par le décret n° 99-575 du 8 juillet 1999 relatif aux modalités d'approbation de certaines décisions financières des établissements publics de l'Etat. <p/>
+<p/>   Les délibérations portant sur les objets mentionnés aux 6°, 8° et 12° de l'article 4 sont exécutoires sauf opposition de l'un des ministres exerçant la tutelle du centre ou du ministre chargé du budget dans le mois suivant la réception du procès-verbal.<p/>
+<p/>   Les délibérations portant sur les objets mentionnés au 10° de l'article 4 sont exécutoires sauf opposition de l'un des ministres exerçant la tutelle du centre ou du ministre chargé de l'économie ou du ministre du budget dans le mois suivant la réception du procès-verbal.<p/>
+<p/>   Les délibérations autres que celles ci-dessus visées sont de plein droit exécutoires si le commissaire du gouvernement prévu à l'article 10 du présent décret n'y a pas fait opposition dans les dix jours qui suivent soit la réunion du conseil s'il y a assisté, soit la réception du procès-verbal de la séance.<p/>
+<p/>   Dans le cas où il forme opposition, le commissaire du Gouvernement en réfère immédiatement aux ministres concernés qui doivent se prononcer dans le délai d'un mois. A défaut de décision expresse dans ce délai, la délibération du conseil d'administration est exécutoire.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret 84-810 1984-06-28 art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000558934" datedebut="1996-04-12" datepublitexte="1996-04-12" datesignatexte="1996-04-10" id="LEGIARTI000006542237" naturetexte="DECRET" nortexte="MIPC9600061D" num="4" numtexte="96-308" sens="source" typelien="MODIFICATION">Décret n°96-308 du 10 avril 1996 - art. 4 () JORF 12 avril 1996</LIEN>
+<LIEN cidtexte="JORFTEXT000000577123" datedebut="2999-01-01" datepublitexte="1999-07-10" datesignatexte="1999-07-08" id="JORFTEXT000000577123" naturetexte="DECRET" nortexte="ECOX9900065D" num="" numtexte="99-575" sens="source" typelien="CITATION">Décret 99-575 1999-07-08</LIEN>
+<LIEN cidtexte="JORFTEXT000000447981" datedebut="2005-01-26" datepublitexte="2005-01-26" datesignatexte="2005-01-25" id="LEGIARTI000006238058" naturetexte="DECRET" nortexte="MENT0500009D" num="1" numtexte="2005-45" sens="source" typelien="MODIFICATION">Décret n°2005-45 du 25 janvier 2005 - art. 1 () JORF 26 janvier 2005</LIEN>
+</LIENS>
+</ARTICLE>

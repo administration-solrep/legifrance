@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419981</ID>
+<ANCIEN_ID>PCEAEXXXXXX031AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/99/LEGIARTI000006419981.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419981</CID>
+<NUM>31</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="41">257694</TECH_ORDRE>
+<DATE_DEBUT>1982-07-30</DATE_DEBUT>
+<DATE_FIN>1983-07-13</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000880222" date_publi="1982-07-30" date_renseignee="T" date_signature="1982-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="82-652" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°82-652 du 29 juillet 1982" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000880222">Loi n°82-652 du 29 juillet 1982 SUR LA COMMUNICATION AUDIOVISUELLE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 82-652 du 29 juillet 1982" debut="1982-07-30" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068759">Loi n° 82-652 du 29 juillet 1982 sur la communication audiovisuelle</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089716" debut="1982-07-30" etat="ABROGE" fin="1986-10-01" id="LEGISCTA000006089716">Titre II : Les institutions de la communication audiovisuelle</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117654" debut="1982-07-30" etat="ABROGE" fin="1986-10-01" id="LEGISCTA000006117654">Chapitre IV : Les comités régionaux de la communication audiovisuelle</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Titre II : Les institutions de la communication audiovisuelle</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre IV : Les comités régionaux de la communication audiovisuelle</TITRE_TM_CV>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-07-30" etat="MODIFIE" fin="1983-07-13" id="LEGIARTI000006419981" num="31" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1983-07-13" etat="ABROGE" fin="1986-10-01" id="LEGIARTI000006419982" num="31" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Les comités régionaux de la communication audiovisuelle comprennent :<p/>
+<p/>   - des représentants des organisations professionnelles représentatives ;<p/>
+<p/>   - des représentants des associations culturelles et d'éducation populaire ;<p/>
+<p/>   - des représentants des associations familiales et sociales et des associations de consommateurs ;<p/>
+<p/>   - des représentants des travailleurs permanents et intermittents de l'audiovisuel ;<p/>
+<p/>   - des représentants, dirigeants et journalistes, des entreprises de communication, notamment des entreprises de la presse écrite, désignés par les organisations professionnelles représentatives ;<p/>
+<p/>   - des représentants du monde culturel et scientifique ;<p/>
+<p/>   - des représentants des grands mouvements spirituels et philosophiques.<p/>
+<p/>   Un décret en Conseil d'Etat en précise le nombre, les conditions de désignation et les règles de fonctionnement.<p/>
+<p/>   Les crédits nécessaires au fonctionnement des comités régionaux de la communication audiovisuelle sont obligatoirement inscrits au budget des collectivités territoriales correspondant à leur ressort. La fonction de membre d'un comité régional de la communication audiovisuelle est bénévole. Elle ne fait l'objet d'aucune rémunération.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880222" datedebut="2999-01-01" datepublitexte="1982-07-30" datesignatexte="1982-07-29" id="JORFTEXT000000880222" naturetexte="LOI" nortexte="" num="" numtexte="82-652" sens="source" typelien="SPEC_APPLI">LOI 82-652 1982-07-29 ART. 99 à 108 : Dispositions transitoires</LIEN>
+</LIENS>
+</ARTICLE>

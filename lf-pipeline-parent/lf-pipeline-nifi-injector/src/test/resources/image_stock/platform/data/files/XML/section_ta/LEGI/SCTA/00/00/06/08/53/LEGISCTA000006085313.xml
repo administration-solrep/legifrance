@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Dispositions diverses et transitoires.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1983-01-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085313</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1983-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338904" num="113" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006274214" num="114" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006274215" num="115" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006274216" num="116" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006274217" num="117" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-23" etat="MODIFIE" fin="1985-01-26" id="LEGIARTI000006338906" num="118" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1986-01-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338908" num="118" ordre="300643" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1985-01-26" etat="MODIFIE" fin="1986-01-10" id="LEGIARTI000006338907" num="118" ordre="343592" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1983-01-09" etat="MODIFIE" fin="1983-07-23" id="LEGIARTI000006338905" num="118" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-01-09" etat="MODIFIE" fin="1983-07-23" id="LEGIARTI000006338909" num="119" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338910" num="119" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1983-01-09" etat="MODIFIE" fin="1983-07-23" id="LEGIARTI000006338911" num="120" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-23" etat="MODIFIE" fin="1985-12-21" id="LEGIARTI000006338912" num="120" ordre="558337" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1985-12-21" etat="MODIFIE" fin="2001-07-13" id="LEGIARTI000006338913" num="120" ordre="601286" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2001-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338914" num="120" ordre="644235" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1983-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338915" num="121" ordre="687184" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338916" num="122" ordre="730133" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338917" num="122 bis" ordre="773082" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338918" num="123" ordre="816031" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320197" date_publi="1983-01-09" date_renseignee="T" date_signature="1983-01-07" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="83-8" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 83-8 du 7 janvier 1983" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000320197">Loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les départements, les régions et l'Etat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-8 du 7 janvier 1983" debut="1983-01-09" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068819">Loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l'Etat *loi Defferre*.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419280</ID>
+<ANCIEN_ID>ACAXXXXXXXX5X00001AAXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/92/LEGIARTI000006419280.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419279</CID>
+<NUM>1</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<DATE_DEBUT>2004-06-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006419279</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089696" debut="1803-03-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089696">Titre préliminaire : De la publication, des effets et de l'application des lois en général</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Titre préliminaire : De la publication, des effets et de l'application des lois en général</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1803-03-15" etat="MODIFIE" fin="2004-06-01" id="LEGIARTI000006419279" num="1" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2004-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419280" num="1" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Les lois et, lorsqu'ils sont publiés au Journal officiel de la République française, les actes administratifs entrent en vigueur à la date qu'ils fixent ou, à défaut, le lendemain de leur publication. Toutefois, l'entrée en vigueur de celles de leurs dispositions dont l'exécution nécessite des mesures d'application est reportée à la date d'entrée en vigueur de ces mesures.<p/>
+<p/>   En cas d'urgence, entrent en vigueur dès leur publication les lois dont le décret de promulgation le prescrit et les actes administratifs pour lesquels le Gouvernement l'ordonne par une disposition spéciale.<p/>
+<p/>   Les dispositions du présent article ne sont pas applicables aux actes individuels.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000435289" datedebut="2004-06-01" datepublitexte="2004-02-21" datesignatexte="2004-02-20" id="LEGIARTI000006228779" naturetexte="ORDONNANCE" nortexte="JUSX0300196R" num="1" numtexte="2004-164" sens="source" typelien="MODIFICATION">Ordonnance n°2004-164 du 20 février 2004 - art. 1 () JORF 21 février 2004 en vigueur le 1er juin 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000000435289" datedebut="2004-06-01" datepublitexte="2004-02-21" datesignatexte="2004-02-20" id="LEGIARTI000006530266" naturetexte="ORDONNANCE" nortexte="JUSX0300196R" num="7" numtexte="2004-164" sens="source" typelien="SPEC_APPLI">Ordonnance n°2004-164 du 20 février 2004 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000017570592" datedebut="2007-11-30" datepublitexte="2007-11-29" datesignatexte="2007-11-28" id="LEGITEXT000017629048" naturetexte="DECRET" nortexte="PRMX0771861D" num="" numtexte="2007-1673" sens="cible" typelien="CITATION">Décret n°2007-1673
+ du 28 novembre 2007 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000017628074" datedebut="2999-01-01" datepublitexte="2007-12-01" datesignatexte="2007-11-30" id="JORFTEXT000017628074" naturetexte="DECRET" nortexte="PRMX0772155D" num="" numtexte="2007-1683" sens="cible" typelien="CITATION">Décret n°2007-1683 du 30 novembre 2007, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000017574566" datedebut="2007-12-06" datepublitexte="2007-12-06" datesignatexte="2007-12-05" id="LEGITEXT000017632099" naturetexte="DECRET" nortexte="PRMX0772586D" num="" numtexte="2007-1708" sens="cible" typelien="CITATION">Décret n°2007-1708
+ du 5 décembre 2007 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000017576442" datedebut="2999-01-01" datepublitexte="2007-12-08" datesignatexte="2007-12-07" id="JORFTEXT000017576442" naturetexte="DECRET" nortexte="PRMX0772960D" num="" numtexte="2007-1721" sens="cible" typelien="CITATION">Décret n°2007-1721 du 7 décembre 2007, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000017639824" datedebut="2999-01-01" datepublitexte="2007-12-11" datesignatexte="2007-12-10" id="JORFTEXT000017639824" naturetexte="DECRET" nortexte="PRMX0773101D" num="" numtexte="2007-1732" sens="cible" typelien="CITATION">Décret n°2007-1732 du 10 décembre 2007, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000017641408" datedebut="2007-12-13" datepublitexte="2007-12-13" datesignatexte="2007-12-12" id="LEGITEXT000017646067" naturetexte="DECRET" nortexte="PRMX0773422D" num="" numtexte="2007-1734" sens="cible" typelien="CITATION">Décret n°2007-1734
+ du 12 décembre 2007 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000017717466" datedebut="2007-12-19" datepublitexte="2007-12-19" datesignatexte="2007-12-18" id="LEGITEXT000017730586" naturetexte="DECRET" nortexte="PRMX0773988D" num="" numtexte="2007-1779" sens="cible" typelien="CITATION">Décret n°2007-1779
+ du 18 décembre 2007 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000017770822" datedebut="2008-01-03" datepublitexte="2008-01-03" datesignatexte="2008-01-02" id="LEGITEXT000017789857" naturetexte="DECRET" nortexte="PRMX0800062D" num="" numtexte="2008-1" sens="cible" typelien="CITATION">Décret n°2008-1 du 2 janvier 2008 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000017881357" datedebut="2008-01-16" datepublitexte="2008-01-16" datesignatexte="2008-01-15" id="LEGITEXT000017984144" naturetexte="DECRET" nortexte="AGRM0761269D" num="" numtexte="2008-46" sens="cible" typelien="CITATION">Décret n°2008-46 du 15 janvier 2008 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019746672" datedebut="2008-11-11" datepublitexte="2008-11-11" datesignatexte="2008-11-10" id="LEGITEXT000019750713" naturetexte="DECRET" nortexte="PRMX0825677D" num="" numtexte="2008-1157" sens="cible" typelien="CITATION">Décret n°2008-1157 du 10 novembre 2008 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019765992" datedebut="2008-11-18" datepublitexte="2008-11-18" datesignatexte="2008-11-17" id="LEGITEXT000019767608" naturetexte="DECRET" nortexte="PRMX0827190D" num="" numtexte="2008-1189" sens="cible" typelien="CITATION">Décret n°2008-1189
+ du 17 novembre 2008 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000019769741" datedebut="2999-01-01" datepublitexte="2008-11-19" datesignatexte="2008-11-18" id="JORFTEXT000019769741" naturetexte="DECRET" nortexte="PRMX0827272D" num="" numtexte="2008-1193" sens="cible" typelien="CITATION">Décret n°2008-1193 du 18 novembre 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019808024" datedebut="2999-01-01" datepublitexte="2008-11-27" datesignatexte="2008-11-26" id="JORFTEXT000019808024" naturetexte="DECRET" nortexte="PRMX0828041D" num="" numtexte="2008-1215" sens="cible" typelien="CITATION">Décret n°2008-1215
+ du 26 novembre 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019934628" datedebut="2999-01-01" datepublitexte="2008-12-16" datesignatexte="2008-12-15" id="JORFTEXT000019934628" naturetexte="DECRET" nortexte="PRMX0830074D" num="" numtexte="2008-1318" sens="cible" typelien="CITATION">Décret n°2008-1318 du 15 décembre 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019937792" datedebut="2999-01-01" datepublitexte="2008-12-17" datesignatexte="2008-12-16" id="JORFTEXT000019937792" naturetexte="DECRET" nortexte="PRMX0830158D" num="" numtexte="2008-1319" sens="cible" typelien="CITATION">Décret n°2008-1319 du 16 décembre 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020020340" datedebut="2009-01-02" datepublitexte="2009-01-01" datesignatexte="2008-12-31" id="LEGITEXT000020083800" naturetexte="DECRET" nortexte="PRMX0831580D" num="" numtexte="2008-1546" sens="cible" typelien="CITATION">Décret n°2008-1546 du 31 décembre 2008 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020020566" datedebut="2009-01-01" datepublitexte="2009-01-01" datesignatexte="2008-12-31" id="LEGITEXT000020080948" naturetexte="DECRET" nortexte="ECEM0831079D" num="" numtexte="2008-1550" sens="cible" typelien="CITATION">Décret n°2008-1550 du 31 décembre 2008 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020020979" datedebut="2009-01-02" datepublitexte="2009-01-01" datesignatexte="2008-12-31" id="LEGITEXT000020083815" naturetexte="DECRET" nortexte="AGRS0827393D" num="" numtexte="2008-1552" sens="cible" typelien="CITATION">Décret n°2008-1552 du 31 décembre 2008 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020398488" datedebut="2999-01-01" datepublitexte="2009-03-17" datesignatexte="2009-03-16" id="JORFTEXT000020398488" naturetexte="DECRET" nortexte="MTSS0905256D" num="" numtexte="2009-292" sens="cible" typelien="CITATION">Décret n°2009-292 du 16 mars 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020477341" datedebut="2999-01-01" datepublitexte="2009-04-03" datesignatexte="2009-04-02" id="JORFTEXT000020477341" naturetexte="DECRET" nortexte="PRMX0907771D" num="" numtexte="2009-367" sens="cible" typelien="CITATION">Décret n°2009-367 du 2 avril 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020521908" datedebut="2999-01-01" datepublitexte="2009-04-16" datesignatexte="2009-04-09" id="JORFARTI000020521909" naturetexte="DECISION" nortexte="CSCX0908392S" num="" numtexte="2009-579 DC" sens="cible" typelien="CITATION">Décision n°2009-579 DC  du 9 avril 2009 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020567279" datedebut="2999-01-01" datepublitexte="2009-05-02" datesignatexte="2009-04-30" id="JORFTEXT000020567279" naturetexte="DECRET" nortexte="PRMX0910039D" num="" numtexte="2009-485" sens="cible" typelien="CITATION">Décret n°2009-485 du 30 avril 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000021282910" datedebut="2999-01-01" datepublitexte="2009-11-18" datesignatexte="2009-11-17" id="JORFTEXT000021282910" naturetexte="DECRET" nortexte="ECEI0921252D" num="" numtexte="2009-1399" sens="cible" typelien="CITATION">Décret n°2009-1399 du 17 novembre 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000021491765" datedebut="2999-01-01" datepublitexte="2009-12-18" datesignatexte="2999-01-01" id="JORFTEXT000021491765" naturetexte="AVIS" nortexte="CETX0930008V" num="" numtexte="" sens="cible" typelien="CITATION">Avis du , v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000021560110" datedebut="2009-12-31" datepublitexte="2009-12-31" datesignatexte="2009-12-30" id="LEGITEXT000021678164" naturetexte="DECRET" nortexte="PRMX0931921D" num="" numtexte="2009-1675" sens="cible" typelien="CITATION">Décret n°2009-1675
+ du 30 décembre 2009 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000022205183" datedebut="2010-05-13" datepublitexte="2010-05-13" datesignatexte="2010-05-12" id="LEGITEXT000022210833" naturetexte="DECRET" nortexte="BCRB1012484D" num="" numtexte="2010-482" sens="cible" typelien="CITATION">Décret n°2010-482 du 12 mai 2010 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000024323353" datedebut="2999-01-01" datepublitexte="2011-07-08" datesignatexte="2011-07-07" id="JORFARTI000024323356" naturetexte="CIRCULAIRE" nortexte="PRMX1118705C" num="" numtexte="" sens="cible" typelien="CITATION">Circulaire du 7 juillet 2011 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000025242128" datedebut="2012-01-31" datepublitexte="2012-01-31" datesignatexte="2012-01-30" id="LEGITEXT000025266511" naturetexte="DECRET" nortexte="MFPF1135318D" num="" numtexte="2012-148" sens="cible" typelien="CITATION">Décret n°2012-148
+ du 30 janvier 2012 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000031360943" datedebut="2999-01-01" datepublitexte="2015-10-25" datesignatexte="2015-10-23" id="JORFARTI000031361547" naturetexte="ORDONNANCE" nortexte="PRMX1516009R" num="L221-3" numtexte="2015-1341" sens="cible" typelien="CITATION">ORDONNANCE n°2015-1341 du 23 octobre 2015 - art. L221-3, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000037132274" datedebut="2018-07-02" datepublitexte="2018-07-01" datesignatexte="2018-06-30" id="LEGITEXT000037140329" naturetexte="DECRET" nortexte="PRMX1818316D" num="" numtexte="2018-556" sens="cible" typelien="CITATION">Décret n°2018-556 du 30 juin 2018 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000037508211" datedebut="2018-10-21" datepublitexte="2018-10-20" datesignatexte="2018-10-19" id="LEGITEXT000037574998" naturetexte="DECRET" nortexte="PRMX1828824D" num="" numtexte="2018-897" sens="cible" typelien="CITATION">Décret n°2018-897 du 19 octobre 2018 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datedebut="2006-03-24" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006450479" naturetexte="CODE" nortexte="" num="2491" numtexte="" sens="cible" typelien="CITATION">Code civil - art. 2491 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000031366350" datedebut="2016-01-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000031367546" naturetexte="CODE" nortexte="" num="L221-3" numtexte="" sens="cible" typelien="CITATION">Code des relations entre le public et l'adminis... - art. L221-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071062" datedebut="1816-11-27" datepublitexte="2999-01-01" datesignatexte="1816-11-27" id="LEGIARTI000006495460" naturetexte="ORDONNANCE" nortexte="" num="2" numtexte="" sens="cible" typelien="CITATION">Ordonnance n°1816-11-27 du 27 novembre 1816 - art. 2 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

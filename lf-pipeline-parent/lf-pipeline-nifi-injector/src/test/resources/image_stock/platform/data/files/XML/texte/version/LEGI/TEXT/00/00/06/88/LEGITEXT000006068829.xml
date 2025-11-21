@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006068829</ID>
+<ANCIEN_ID>AAECB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/06/88/LEGITEXT000006068829.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000501098</CID>
+<NUM>84-148</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1984-03-02</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1984-03-01</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2014-12-22</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>1</NATURE_ORDRE>
+<TITRE>Loi n° 84-148 du 1 mars 1984</TITRE>
+<TITREFULL>Loi n° 84-148 du 1 mars 1984 relative à la prévention et au règlement amiable des difficultés des entreprises</TITREFULL>
+<NUM_VERSION>84-148</NUM_VERSION>
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>1985-01-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS/>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000501098</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Par le Président de la République, François MITTERRAND.<p/>
+ Le Premier ministre, Pierre MAUROY.<p/>
+ Le ministre de l'économie, des finances et du budget, Jacques DELORS.<p/>
+ Le ministre des affaires sociales et de la solidarité nationale, Pierre BEREGOVOY. Le garde des sceaux, ministre de la justice, Robert BADINTER.<p/>
+ Le ministre de l'agriculture, Michel ROCARD.<p/>
+ Le ministre de l'industrie et de la recherche, Laurent FABIUS.<p/>
+ Le ministre du commerce et de l'artisanat, Michel CREPEAU.<p/>
+ Le ministre délégué auprès du ministre des affaires sociales et de la solidarité nationale, chargé de l'emploi, Jack RALITE.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

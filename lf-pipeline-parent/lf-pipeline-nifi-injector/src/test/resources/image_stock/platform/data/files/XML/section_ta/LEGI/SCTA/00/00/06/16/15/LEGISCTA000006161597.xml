@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 5 : Des schémas de développement commercial.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-03-28</DATE_DEBUT>
+<DATE_FIN>2015-02-15</DATE_FIN>
+<CID>LEGISCTA000006161597</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2008-11-26" etat="MODIFIE" fin="2012-03-03" id="LEGIARTI000019799749" num="R751-18" ordre="21474" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2012-03-03" etat="MODIFIE" fin="2013-02-17" id="LEGIARTI000025430493" num="R751-18" ordre="21474" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2013-02-17" etat="ABROGE" fin="2015-02-15" id="LEGIARTI000027088052" num="R751-18" ordre="21474" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2007-03-28" etat="MODIFIE" fin="2008-11-26" id="LEGIARTI000006270462" num="R751-19" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-11-26" etat="ABROGE" fin="2015-02-15" id="LEGIARTI000019799747" num="R751-19" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-28" etat="MODIFIE" fin="2008-11-26" id="LEGIARTI000006270463" num="R751-20" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-11-26" etat="ABROGE" fin="2015-02-15" id="LEGIARTI000019799745" num="R751-20" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-28" etat="ABROGE" fin="2008-11-26" id="LEGIARTI000006270464" num="R751-21" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-28" etat="ABROGE" fin="2008-11-26" id="LEGIARTI000006270465" num="R751-22" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-28" etat="ABROGE" fin="2008-11-26" id="LEGIARTI000006270466" num="R751-23" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-28" etat="ABROGE" fin="2008-11-26" id="LEGIARTI000006270467" num="R751-24" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-28" etat="ABROGE" fin="2008-11-26" id="LEGIARTI000006270468" num="R751-25" ordre="300643" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006083283" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006083283">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006113781" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006113781">LIVRE VII : Des juridictions commerciales et de l'organisation du commerce.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133278" debut="2007-03-28" etat="MODIFIE" fin="2008-11-26" id="LEGISCTA000006133278">TITRE V : De l'équipement commercial.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006133278" debut="2008-11-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000019799789">TITRE V : De l'aménagement commercial.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146300" debut="2007-03-28" etat="MODIFIE" fin="2008-11-26" id="LEGISCTA000006146300">Chapitre Ier : Des commissions d'équipement commercial et des observatoires départementaux d'équipement commercial.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006146300" debut="2008-11-26" etat="MODIFIE" fin="2015-02-15" id="LEGISCTA000019297669">Chapitre Ier : Des commissions d'aménagement commercial et des observatoires départementaux d'équipement commercial.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006146300" debut="2015-02-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030247688">Chapitre Ier : Des commissions d'aménagement commercial</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030235780" datedebut="2015-02-15" datepublitexte="2015-02-14" datesignatexte="2015-02-12" id="LEGIARTI000030236926" naturetexte="DECRET" nortexte="EINI1424091D" num="1" numtexte="2015-165" sens="cible" typelien="ABROGE">DÉCRET n°2015-165 du 12 février 2015 - art. 1</LIEN>
+</LIENS>
+</SECTION_TA>

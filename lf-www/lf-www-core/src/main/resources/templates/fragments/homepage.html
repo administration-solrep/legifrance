@@ -1,0 +1,23 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<div th:fragment="home_page">
+  <div class="container container-home">
+    <div class="content">
+      <div class="layout-colonne home-jorf">
+        <div class="main-col">
+        <div class="title-home">
+            <h2 class ="h2_title-home">
+              <span class="italic">Journal officiel</span><span> de la République française (JORF)</span>
+            </h2>
+        </div>
+            <div th:replace="~{fragments/derniersJosHome :: displayLastJos (${listeDerniersJo})}"></div>
+        </div>
+        <div class="col-right">
+        <form id="form_home_jo" action="/jorf/jo/period/" method="GET">
+          <div th:replace="~{fragments/dateHome :: frag (${jorfFacetDatePublicationName}, 'joDatePublication', 'datePubli', *{datePubli}, 'ds-range', '')}"></div>
+        </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</html>

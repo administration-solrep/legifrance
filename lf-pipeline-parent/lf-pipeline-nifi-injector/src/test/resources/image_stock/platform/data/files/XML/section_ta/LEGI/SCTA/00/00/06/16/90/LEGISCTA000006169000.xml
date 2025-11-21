@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : Exercice.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1992-10-16</DATE_DEBUT>
+<DATE_FIN>2012-07-01</DATE_FIN>
+<CID>LEGISCTA000006169000</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614480" num="L138-3" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614481" num="L138-4" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614482" num="L138-5" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614483" num="L138-6" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614484" num="L138-7" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614485" num="L138-8" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2001-07-13" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614487" num="L138-10" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614488" num="L138-11" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614489" num="L138-12" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614490" num="L138-13" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614491" num="L138-14" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006614492" num="L138-15" ordre="515388" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071556" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier de Mayotte" debut="1992-10-16" etat_juridique="ABROGE" fin="2016-01-01" id_txt="LEGITEXT000006071556">Code forestier de Mayotte</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006099252" debut="1992-10-16" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006099252">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006122045" debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGISCTA000006122045">Livre Ier : Régime forestier</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138775" debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGISCTA000006138775">Titre III : Biens forestiers ou agroforestiers du domaine de l'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153007" debut="1992-10-16" etat="ABROGE" fin="2012-07-01" id="LEGISCTA000006153007">Chapitre VIII : Droits d'usage sur les biens forestiers et agroforestiers de l'Etat</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025213462" datedebut="2012-07-01" datepublitexte="2012-01-27" datesignatexte="2012-01-26" id="LEGIARTI000025243152" naturetexte="ORDONNANCE" nortexte="AGRX1121770R" num="5" numtexte="2012-92" sens="cible" typelien="ABROGE">Ordonnance n°2012-92
+ du 26 janvier 2012 - art. 5</LIEN>
+</LIENS>
+</SECTION_TA>

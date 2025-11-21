@@ -1,0 +1,31 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "UN_DES_MOTS",
+            "valeur": "mariage",
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "TEXT_LEGAL_STATUS",
+        "valeurs": []
+      },
+      {
+        "facette": "ARTICLE_LEGAL_STATUS",
+        "valeurs": []
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "operateur": "ET"
+  },
+  "fond": "LODA_ETAT"
+}

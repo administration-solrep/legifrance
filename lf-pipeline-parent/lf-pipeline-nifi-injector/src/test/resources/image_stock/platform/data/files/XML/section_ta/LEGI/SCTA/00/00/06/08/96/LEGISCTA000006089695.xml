@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Annexes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1999-08-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006089695</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1999-08-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419278" num="Annexe" ordre="42949" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000396445" date_publi="1999-08-22" date_renseignee="T" date_signature="1999-08-16" mesure_nominative="F" ministere="MINISTERE DE LA JUSTICE" nature="ARRETE" nature_ordre="5" nor="JUSC9920510A" num="" num_parution_jo="0194">
+<TITRE_TXT c_titre_court="Arrêté du 16 août 1999" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000396445">Arrêté du 16 août 1999 fixant l'étendue minimale des vérifications à effectuer pour les contrôles des administrateurs judiciaires et des mandataires judiciaires à la liquidation des entreprises</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 août 1999" debut="1999-08-22" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005628418">Arrêté du 16 août 1999 fixant l'étendue minimale des vérifications à effectuer pour les contrôles des administrateurs judiciaires et des mandataires judiciaires à la liquidation des entreprises</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>fr.gouv.lf.commons</groupId>
+  <artifactId>lf-commons-parent</artifactId>
+  <version>${revision}${changelist}</version>
+  <packaging>pom</packaging>
+
+  <name>lf-commons-parent</name>
+  <description>Basic parent pom for Legifrance common libraries</description>
+
+  <properties>
+    <elasticsearch.version>8.19.6</elasticsearch.version>
+    <surefire.plugin.version>2.22.0</surefire.plugin.version>
+    <failsafe.plugin.version>2.22.0</failsafe.plugin.version>
+    <!-- Sonar configuration -->
+    <sonar.plugin.version>3.6.0.1398</sonar.plugin.version>
+    <sonar.jacoco.reportPaths>
+      ${project.build.directory}/coverage-reports/jacoco-ut.exec,${project.build.directory}/coverage-reports/jacoco-it.exec
+    </sonar.jacoco.reportPaths>
+    <sonar.core.codeCoveragePlugin>jacoco</sonar.core.codeCoveragePlugin>
+    <sonar.sources>.</sonar.sources>
+    <sonar.inclusions>src/main/**</sonar.inclusions>
+    <sonar.exclusions>**/*.html,**/vendors/**/*</sonar.exclusions>
+    <sonar.dependencyCheck.htmlReportPath>target/dependency-check-report.html</sonar.dependencyCheck.htmlReportPath>
+    <!-- dependencyCheck configuration -->
+    <dependencyCheck.plugin.version>12.1.8</dependencyCheck.plugin.version>
+    <ossindexAnalyzerEnabled>false</ossindexAnalyzerEnabled>
+    <assemblyAnalyzerEnabled>false</assemblyAnalyzerEnabled>
+    <retireJsAnalyzerEnabled>false</retireJsAnalyzerEnabled>
+    <formats>HTML</formats>
+    <maven-eclipse-plugin.version>2.10</maven-eclipse-plugin.version>
+    <commons-lang3.version>3.19.0</commons-lang3.version>
+    <revision>2.8.1-SNAPSHOT</revision>
+    <!-- Vide, changelist est utiliser pour la génération des packages pour Nifi -->
+    <changelist></changelist>
+  </properties>
+
+  <modules>
+    <module>lf-commons-java</module>
+    <module>lf-commons-spring</module>
+    <module>utilitaires</module>
+  </modules>
+
+  <!-- Deployment repo DILA Nexus -->
+  <distributionManagement>
+    <!-- Releases deployment repo for DILA Nexus (credentials must be set in .m2 settings file) -->
+    <repository>
+      <id>nexus-releases</id>
+      <name>Nexus: Release</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-releases/</url>
+    </repository>
+    <!-- Snapshots deployment repo for DILA Nexus (credentials must be set in .m2 settings file) -->
+    <snapshotRepository>
+      <id>nexus-snapshots</id>
+      <name>Nexus: Snapshots</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-snapshots/</url>
+    </snapshotRepository>
+  </distributionManagement>
+
+  <repositories>
+    <repository>
+      <id>nexus-releases</id>
+      <name>Nexus: Release</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-releases/</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+    <repository>
+      <id>nexus-snapshots</id>
+      <name>Nexus: Snapshots</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-snapshots/</url>
+      <releases>
+        <enabled>false</enabled>
+      </releases>
+      <snapshots>
+        <enabled>true</enabled>
+      </snapshots>
+    </repository>
+  </repositories>
+
+  <!-- Commons available dependencies -->
+  <dependencyManagement>
+    <dependencies>
+      <!-- Elasticsearch -->
+      <dependency>
+        <groupId>co.elastic.clients</groupId>
+        <artifactId>elasticsearch-java</artifactId>
+        <version>${elasticsearch.version}</version>
+      </dependency>
+
+      <!-- Commons -->
+      <dependency>
+        <groupId>commons-io</groupId>
+        <artifactId>commons-io</artifactId>
+        <version>2.19.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-lang3</artifactId>
+        <version>${commons-lang3.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-text</artifactId>
+        <version>1.4</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.springdoc</groupId>
+        <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+        <version>2.8.6</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+
+  <!-- PROFILE Management -->
+  <profiles>
+    <profile>
+      <id>jdk8</id>
+      <properties>
+        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
+        <maven.java.release>8</maven.java.release>
+        <java.version>8</java.version>
+        <changelist>-jdk8</changelist>
+      </properties>
+    </profile>
+    <profile>
+      <id>jdk21</id>
+      <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <maven.compiler.release>21</maven.compiler.release>
+        <maven.java.release>21</maven.java.release>
+        <java.version>21</java.version>
+      </properties>
+      <activation>
+        <activeByDefault>true</activeByDefault>
+      </activation>
+    </profile>
+    <profile>
+      <id>local</id>
+      <properties>
+        <env>local</env>
+      </properties>
+      <activation>
+        <activeByDefault>true</activeByDefault>
+      </activation>
+    </profile>
+  </profiles>
+
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-eclipse-plugin</artifactId>
+          <version>${maven-eclipse-plugin.version}</version>
+          <configuration>
+            <!-- Workaround for http://jira.codehaus.org/browse/MECLIPSE-94 -->
+            <eclipseProjectDir>.</eclipseProjectDir>
+          </configuration>
+        </plugin>
+
+      </plugins>
+    </pluginManagement>
+    <plugins>
+      <!-- eclipse integration for pom -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-eclipse-plugin</artifactId>
+      </plugin>
+      <plugin>
+        <groupId>org.jacoco</groupId>
+        <artifactId>jacoco-maven-plugin</artifactId>
+        <version>0.8.4</version>
+        <configuration>
+          <!-- <append>true</append> -->
+        </configuration>
+        <executions>
+          <!-- The Executions required by unit tests are omitted. -->
+          <!-- Prepares the property pointing to the JaCoCo runtime agent which
+            is passed as VM argument when Maven the Failsafe plugin is executed. -->
+          <execution>
+            <id>pre-unit-test</id>
+            <goals>
+              <goal>prepare-agent</goal>
+            </goals>
+            <configuration>
+              <!-- Sets the path to the file which contains the execution data. -->
+              <destFile>${project.build.directory}/coverage-reports/jacoco-ut.exec</destFile>
+              <!-- Sets the name of the property containing the settings CoCo execution
+                due to missing execution data file. for JaCoCo runtime agent. -->
+              <!-- <propertyName>surefireArgLine</propertyName> -->
+            </configuration>
+          </execution>
+          <execution>
+            <id>post-test-compile</id>
+            <phase>test</phase>
+            <goals>
+              <goal>report</goal>
+            </goals>
+            <configuration>
+              <!-- Sets the path to the file which contains the execution data. -->
+              <dataFile>${project.build.directory}/coverage-reports/jacoco-ut.exec</dataFile>
+              <!-- Sets the output directory for the code coverage report. -->
+              <outputDirectory>${project.reporting.outputDirectory}/jacoco-ut</outputDirectory>
+            </configuration>
+          </execution>
+          <execution>
+            <id>pre-integration-test</id>
+            <phase>pre-integration-test</phase>
+            <goals>
+              <goal>prepare-agent-integration</goal>
+            </goals>
+            <configuration>
+              <!-- Sets the path to the file which contains the execution data. -->
+              <destFile>${project.build.directory}/coverage-reports/jacoco-it.exec</destFile>
+              <!-- Sets the name of the property containing the settings CoCo execution
+                due to missing execution data file. for JaCoCo runtime agent. -->
+              <!-- <propertyName>surefireArgLine</propertyName> -->
+            </configuration>
+          </execution>
+          <execution>
+            <id>post-integration-test</id>
+            <phase>test</phase>
+            <!-- <phase>post-integration-test</phase> -->
+            <goals>
+              <goal>report-integration</goal>
+            </goals>
+            <configuration>
+              <!-- Sets the path to the file which contains the execution data. -->
+              <dataFile>${project.build.directory}/coverage-reports/jacoco-it.exec</dataFile>
+              <!-- Sets the output directory for the code coverage report. -->
+              <outputDirectory>${project.reporting.outputDirectory}/jacoco-it</outputDirectory>
+            </configuration>
+          </execution>
+          <execution>
+            <id>jacoco-site</id>
+            <phase>verify</phase>
+            <goals>
+              <goal>report</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>${surefire.plugin.version}</version>
+        <configuration>
+          <!-- Surcharge de la timezone en CET lors de l'exécution des TUs. -->
+          <argLine>-Duser.timezone=CET</argLine>
+          <!-- Skips unit tests if the value of skip.unit.tests property is true -->
+          <skipTests>${skip.unit.tests}</skipTests>
+          <!-- Surcharge de la timezone UTC pour l'exécution des TUs. -->
+          <argLine>-Duser.timezone=CET</argLine>
+          <!-- Excludes integration tests when unit tests are run. -->
+          <excludes>
+            <exclude>**/*IT*.java</exclude>
+          </excludes>
+        </configuration>
+        <dependencies>
+          <dependency>
+            <groupId>org.ow2.asm</groupId>
+            <artifactId>asm</artifactId>
+            <version>6.1.1</version>
+          </dependency>
+        </dependencies>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-failsafe-plugin</artifactId>
+        <version>${failsafe.plugin.version}</version>
+        <executions>
+          <!-- Ensures that both integration-test and verify goals of the Failsafe Maven plugin are executed. -->
+          <execution>
+            <id>integration-tests</id>
+            <goals>
+              <goal>integration-test</goal>
+              <goal>verify</goal>
+            </goals>
+            <configuration>
+              <skipAfterFailureCount>1</skipAfterFailureCount>
+              <!-- Skips integration tests if the value of skip.integration.tests property is true -->
+              <skipTests>${skip.integration.tests}</skipTests>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <groupId>org.sonarsource.scanner.maven</groupId>
+        <artifactId>sonar-maven-plugin</artifactId>
+        <version>${sonar.plugin.version}</version>
+      </plugin>
+      <plugin>
+        <groupId>org.owasp</groupId>
+        <artifactId>dependency-check-maven</artifactId>
+        <version>${dependencyCheck.plugin.version}</version>
+        <configuration>
+          <nvdApiKey>e7e86771-692c-49e6-8804-727aee2e4793</nvdApiKey>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>flatten-maven-plugin</artifactId>
+        <version>1.1.0</version>
+        <configuration>
+          <updatePomFile>true</updatePomFile>
+          <flattenMode>resolveCiFriendliesOnly</flattenMode>
+        </configuration>
+        <executions>
+          <execution>
+            <id>flatten</id>
+            <phase>process-resources</phase>
+            <goals>
+              <goal>flatten</goal>
+            </goals>
+          </execution>
+          <execution>
+            <id>flatten.clean</id>
+            <phase>clean</phase>
+            <goals>
+              <goal>clean</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+</project>

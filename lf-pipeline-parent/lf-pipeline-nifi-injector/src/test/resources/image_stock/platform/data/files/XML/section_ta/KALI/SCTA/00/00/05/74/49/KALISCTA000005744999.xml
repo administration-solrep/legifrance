@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>3e partie : autres dispositions</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2001-11-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005744999</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760146" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760146" isParent="F" niv="3" ordre="42949" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760146.xml">Personnel d'encadrement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760147" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760147" isParent="F" niv="3" ordre="85898" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760147.xml">Salariés itinérants non cadres</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760148" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760148" isParent="F" niv="3" ordre="128847" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760148.xml">Temps partiel</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760149" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760149" isParent="F" niv="3" ordre="171796" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760149.xml">Repos hebdomadaire</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760150" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760150" isParent="F" niv="3" ordre="214745" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760150.xml">Repos quotidien</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760151" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760151" isParent="F" niv="3" ordre="257694" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760151.xml">Formation professionnelle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760152" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760152" isParent="F" niv="3" ordre="300643" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760152.xml">Mesures destinées à favoriser l'égalité professionnelle entre les hommes et les femmes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005760153" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760153" isParent="F" niv="3" ordre="343592" url="/KALI/SCTA/00/00/05/76/01/KALISCTA000005760153.xml">Application et suivi de l'accord</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666612" date_publi="2999-01-01" date_renseignee="T" date_signature="2001-04-26" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET0150463M" num="125" num_parution_jo="">
+<TITRE_TXT c_titre_court="Avenant n° 125 du 26 avril 2001 relatif à l'emploi et l'ARTT (1)" debut="2001-11-25" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666612">Avenant n° 125 du 26 avril 2001 relatif à l'emploi et l'ARTT</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709981" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005709981">Accord-cadre sur l'emploi, la réduction et l'aménagement du temps de travail</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

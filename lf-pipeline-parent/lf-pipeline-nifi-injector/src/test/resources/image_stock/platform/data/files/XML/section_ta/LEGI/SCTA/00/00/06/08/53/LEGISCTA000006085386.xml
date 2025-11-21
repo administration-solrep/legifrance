@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>TITRE VII : DISPOSITIONS COMMUNES.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1995-02-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085386</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1995-02-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340164" num="87" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2001-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340166" num="88" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1995-02-05" etat="MODIFIE" fin="2001-07-13" id="LEGIARTI000006340165" num="88" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1999-06-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340167" num="89" ordre="171796" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000531809" date_publi="1995-02-05" date_renseignee="T" date_signature="1995-02-04" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="INTX9400057L" num="95-115" num_parution_jo="0031">
+<TITRE_TXT c_titre_court="Loi n° 95-115 du 4 février 1995" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000531809">LOI n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement du territoire (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 95-115 du 4 février 1995" debut="1995-02-05" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005617704">Loi n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement du territoire</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

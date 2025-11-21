@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Champ d'application</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2008-12-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005745916</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635741" nature="IDCC" numero="1922" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="1996-04-11" etat="REMPLACE" fin="2008-12-05" id="KALIARTI000005820837" num="1.1" ordre="42949" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2008-12-05" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000020495225" num="1.1" ordre="42949" origine="KALI" version="2.0"/>
+<LIEN_ART debut="2008-12-05" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005820837" num="1.1" ordre="42949" origine="KALI" 
+version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005668049" date_publi="2999-01-01" date_renseignee="T" date_signature="1996-04-11" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="ASET9650574M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 11 avril 1996" debut="1996-04-11" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005668049">Convention collective nationale de la radiodiffusion du 11 avril 1996 (accord d'étape).  Etendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996.</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>92-2A</CODE>
+</CODES_NOMENCLATURES>
+<TM>
+<TITRE_TM cid="KALISCTA000005711373" debut="1996-04-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005711373">Titre Ier : Dispositions générales</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635741" date_publi="1996-04-11" etat="VIGUEUR_ETEN" nature="IDCC" num="1922" numero="0000000000001922" origine="KALI" titre="Convention collective nationale de la radiodiffusion du 11 avril 1996 (accord d'étape).  Etendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996." url="conteneur/KALI/CONT/00/00/05/63/57/KALICONT000005635741.xml"/>
+</CONTEXTE>
+<LIENS/>
+<NOTA>
+<CONTENU>
+<p>Exemple de contenue des notas section 16. Juste après un exemple de liens vers : <a href="/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&amp;idArticle=LEGIARTI000038610163&amp;dateTexte=&amp;categorieLien=cid" title="Code du travail - art. L3121-38 (V)">article L. 3121-38 du code du travail</a>.</p>
+</CONTENU>
+</NOTA>
+</SECTION_TA>

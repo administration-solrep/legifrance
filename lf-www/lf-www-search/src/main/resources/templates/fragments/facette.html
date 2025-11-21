@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="frag (facette, refGroupe, facettePrefix, ouverture, addClass, soumissionURL, isListe)" th:class="'js-to_expand '+${ouverture}">
+  <fieldset th:id="${refGroupe}">
+    <p class="hidden-element" id="nb_result_hidden" aria-live="polite"></p>
+    <legend class="search-filter-criterion-title">[[#{__${facettePrefix+'.title'}__}]]</legend>
+    <div class="search-filter-criterion-content">
+      <div class="filter-autocomplete"
+        th:data-autocomplete="${facette.toJson()}" th:data-name="${refGroupe}" data-facette="true" th:data-url="${soumissionURL}" th:data-liste="${isListe}">
+        <div class="form-group" th:classappend="${addClass.equals('facette-simple')}?'hidden-element-none':''">
+          <label th:for="${refGroupe+'-input-facet'}" class="hidden-element">[[#{__${facettePrefix+'.filterLabel'}__}]]</label>
+          <input th:id="${refGroupe+'-input-facet'}" type="text"
+            class="form-control"
+            th:aria-describedby="${'desc-query-filter-type-'+refGroupe}"
+            autocomplete="off">
+          <p class="hidden-element" th:id="${'desc-query-filter-type-'+refGroupe}">[[#{__${facettePrefix+'.helpLabel'}__}]]</p>
+        </div>
+        <div class="filter-autocomplete-content" th:classappend="${addClass.equals('facette-simple')}?'facette-simple':''"></div>
+      </div>
+      <div>
+        <a href="#results" class="sr-only sr-only-focusable no-print small">Aller à la liste des résultats de recherche</a>
+      </div>
+      <div class="search-reset">
+        <button class="search-reset-cta" type="button"
+          th:title="'Réinitialiser '+#{__${facettePrefix+'.initLabel'}__}"
+          th:if="${isListe == true}">
+          <span class="icon" aria-hidden="true"></span>
+          <span class="text">
+            Réinitialiser
+            <span class="hidden-element">
+              [[#{__${facettePrefix+'.initLabel'}__}]]
+            </span>
+          </span>
+        </button>
+        <th:block th:if="${isListe == false and facette.toJson().length != 2}">
+          <button class="search-checkall-cta" type="button"
+              th:title="'Cocher l\'ensemble des critères'">
+            <span class="text">
+              Tout cocher
+            </span>
+          </button><span class="search-separator-cta">|</span>
+          <button class="search-reset-cta" type="button"
+              th:title="'Décocher l\'ensemble des critères'">
+            <span class="text">
+              Tout décocher
+            </span>
+          </button>
+        </th:block>
+      </div>
+    </div>
+  </fieldset>
+</div>
+</body>
+</html>

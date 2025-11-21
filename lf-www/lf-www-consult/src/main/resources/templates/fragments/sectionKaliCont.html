@@ -1,0 +1,41 @@
+<li th:fragment="listSections(lst, firstLevel)"
+  th:classappend="${firstLevel == true}? opened : closed"
+  th:each="elem : ${lst}" th:if="${elem.isSection()}" th:attr="data-a=${elem.isAbrogated() ?'true':'false'}">
+  <button th:if="${elem.isSection() && (elem.containsSection() || elem.containsArticle())}" type="button"
+    class="expanded title-link" aria-expanded="true"
+    th:aria-describedby="${elem.id}"
+    th:classappend="${(firstLevel == true? 'opened' : 'closed')+(elem.isAbrogated() ? ' abrogated':'')}">
+    <span class="hidden-element">Replier</span>
+  </button>
+  <a
+  th:if="${elem.isSection() and elem.title != 'Textes Attachés' and elem.title != 'Textes Salaires'}" class="title-link title-texte-idcc" th:href="${elem.url+'&origin=list'+(elem.isAbrogated()?'&isAbrogated=true':'')}"
+  th:id="${elem.id}" th:classappend="${elem.isAbrogated()}?abrogated">[[${elem.title}]] <span class="complement-titre-code"></span><th:block th:if="${elem.isSection() && elem.isAbrogated()}"> (non en vigueur)</th:block></a>
+
+  <label
+  th:if="${elem.isSection() and (elem.title == 'Textes Attachés' or elem.title == 'Textes Salaires')}" class="title-link title-texte-idcc title-other"
+  th:id="${elem.id}" th:classappend="${elem.isAbrogated()}?abrogated">[[${elem.title}]] <span class="complement-titre-code"></span><th:block th:if="${elem.isSection() && elem.isAbrogated()}"> (non en vigueur)</th:block></label>
+
+  <div class="js-child" th:if="${elem.containsArticle()}">
+    <ul class="articles-code js-child" style="display: block;">
+      <th:block th:each="article : ${elem.articles}">
+        <li th:if="${article.isArticle()}">
+          <a th:href="${article.url+'&origin=list'+(elem.isAbrogated()?'&isAbrogated=true':'')}"
+            th:classappend="${article.isAbrogated()} ? abrogated" th:remove="${article.url==null or elem.id==null}?tag"
+            th:if="${article.isArticle()}" th:data-sa="${article.isAbrogated()?'true':'false'}"
+            th:data-na="${article.num.equals('')?'non numéroté':article.num}">[[${#strings.trim((article.getNum().contains('Annexe')?'':'Article ')+article.num)}]]</a>
+        </li>
+      </th:block>
+    </ul>
+    <ul th:if="${elem.containsSection()}" class="js-child"
+      th:remove="${elem.sections == null or elem.sections.isEmpty()}?all">
+      <li
+        th:replace="~{fragments/sectionKaliCont :: listSections(${elem.sections}, true)}"></li>
+    </ul>
+  </div>
+
+  <ul th:if="${!elem.containsArticle()}" class="js-child"
+    th:remove="${elem.sections == null or elem.sections.isEmpty()}?all">
+    <li
+      th:replace="~{fragments/sectionKaliCont :: listSections(${elem.sections}, true)}"></li>
+  </ul>
+</li>

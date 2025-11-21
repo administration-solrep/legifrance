@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006339387</ID>
+<ANCIEN_ID>MCEATXXXXXX036AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/93/LEGIARTI000006339387.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006339385</CID>
+<NUM>36</NUM>
+<VERSION_ART>3.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="25">644235</TECH_ORDRE>
+<DATE_DEBUT>1994-01-04</DATE_DEBUT>
+<DATE_FIN>1996-02-24</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006339386</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320895" date_publi="1985-12-03" date_renseignee="T" date_signature="1985-11-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="85-1268" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-1268 du 29 novembre 1985" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000320895">Loi n°85-1268 du 29 novembre 1985 RELATIVE A LA DOTATION GLOBALE DE FONCTIONNEMENT (DGF)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-1268 du 29 novembre 1985" debut="1985-12-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068875">Loi n° 85-1268 du 29 novembre 1985 relative à la dotation globale de fonctionnement.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085337" debut="1985-12-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085337">Section II : Dispositions applicables à la dotation globale de fonctionnement des départements et des collectivités territoriales de Saint-Pierre-et-Miquelon et de Mayotte.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Section II : Dispositions applicables à la dotation globale de fonctionnement des départements et des collectivités territoriales de Saint-Pierre-et-Miquelon et de Mayotte.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-12-03" etat="MODIFIE" fin="1990-12-02" id="LEGIARTI000006339385" num="36" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-12-02" etat="MODIFIE" fin="1994-01-04" id="LEGIARTI000006339386" num="36" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-01-04" etat="ABROGE" fin="1996-02-24" id="LEGIARTI000006339387" num="36" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La population à prendre en compte pour l'application de la présente section est celle qui résulte des recensements généraux, majorée chaque année des accroissements de population, dans des conditions définies par décret en Conseil d'Etat.<p/>
+<p/>
+<p/>   Cette population est la population totale sans double compte, majorée d'un habitant par résidence secondaire.<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320895" datedebut="1985-12-03" datepublitexte="1985-12-03" datesignatexte="1985-11-29" id="LEGIARTI000006339377" naturetexte="LOI" nortexte="" num="33" numtexte="85-1268" sens="cible" typelien="CITATION">Loi n°85-1268 du 29 novembre 1985 - art. 33 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000559120" datedebut="1996-02-24" datepublitexte="1996-02-24" datesignatexte="1996-02-21" id="LEGIARTI000006340192" naturetexte="LOI" nortexte="INTX9400076L" num="12" numtexte="96-142" sens="source" typelien="ABROGATION">Loi n°96-142 du 21 février 1996 - art. 12 (V) JORF 24 février 1996</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datedebut="1999-12-29" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006391850" naturetexte="CODE" nortexte="" num="L3334-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code général des collectivités territoriales - art. L3334-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datedebut="1996-02-24" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006391848" naturetexte="CODE" nortexte="" num="L3334-2" numtexte="" sens="source" typelien="CONCORDE">Code général des collectivités territoriales - art. L3334-2 (M)</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Loi 85-1268 1985-11-89 art. 43</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Loi 93-1436 1994-01-04 art. 30 JORF 4 janvier 1994</LIEN>
+</LIENS>
+</ARTICLE>

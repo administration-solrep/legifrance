@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="alert(type, message)" th:assert="${!#strings.isEmpty(type)}" class="alert" th:classappend="'alert-' + ${type}" role="alert">
+  <span aria-hidden="true" class="icon"></span>
+
+  <p class="alert-content">
+    <strong>
+      <th:block th:switch="${type}">
+        <th:block th:case="success">Bravo !</th:block>
+        <th:block th:case="warning">Attention !</th:block>
+        <th:block th:case="danger">Erreur :</th:block>
+      </th:block>
+    </strong>
+    [[${message}]]
+  </p>
+</div>
+</body>
+</html>

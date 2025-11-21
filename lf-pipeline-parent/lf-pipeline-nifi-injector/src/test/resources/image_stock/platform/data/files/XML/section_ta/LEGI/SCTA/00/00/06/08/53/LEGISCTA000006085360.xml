@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>TITRE III: DE LA DOTATION DE DÉVELOPPEMENT RURAL.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1994-01-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085360</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1994-01-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006339863" num="32" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339851" num="33" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339852" num="34" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339853" num="35" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339854" num="36" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339855" num="37" ordre="257694" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000363149" date_publi="1994-01-04" date_renseignee="T" date_signature="1993-12-31" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="INTX9300143L" num="93-1436" num_parution_jo="0002">
+<TITRE_TXT c_titre_court="Loi n°93-1436 du 31 décembre 1993" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000363149">LOI no 93-1436 du 31 décembre 1993 portant réforme de la dotation globale de    fonctionnement et modifiant le code des communes et le code général des    impôts (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 93-1436 du 31 décembre 1993" debut="1994-01-04" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006082786">Loi n° 93-1436 du 31 décembre 1993 portant réforme de la dotation globale de fonctionnement et modifiant le code des communes et le code général des impôts</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

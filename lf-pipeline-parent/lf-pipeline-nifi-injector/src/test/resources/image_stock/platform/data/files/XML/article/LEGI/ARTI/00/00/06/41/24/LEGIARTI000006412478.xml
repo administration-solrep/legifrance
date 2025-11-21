@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006412478</ID>
+<ANCIEN_ID>PBAXXXXXXXX5X1324AAAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/24/LEGIARTI000006412478.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006412478</CID>
+<NUM>1324</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="3157">85898</TECH_ORDRE>
+<DATE_DEBUT>1986-10-01</DATE_DEBUT>
+<DATE_FIN>2011-09-03</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089132" debut="1981-09-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089132">Livre III : Dispositions particulières à certaines matières</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117266" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117266">Titre III : Les régimes matrimoniaux - Les successions et les libéralités.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006135966" debut="1986-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006135966">Chapitre II : Les successions et les libéralités</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149775" debut="1986-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149775">Section I : Les mesures conservatoires prises après l'ouverture d'une succession</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165243" debut="1986-10-01" etat="MODIFIE" fin="2011-09-03" id="LEGISCTA000006165243">Sous-section II : Autres mesures conservatoires.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006165243" debut="2011-09-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000024531153">Sous-section II :  L'état descriptif</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre III : Dispositions particulières à certaines matières</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre III : Les régimes matrimoniaux - Les successions et les libéralités.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre II : Les successions et les libéralités</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section I : Les mesures conservatoires prises après l'ouverture d'une succession</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Sous-section II : Autres mesures conservatoires.</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-10-01" etat="MODIFIE" fin="2011-09-03" id="LEGIARTI000006412478" num="1324" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-09-03" etat="MODIFIE" fin="2012-06-01" id="LEGIARTI000024531142" num="1324" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025945370" num="1324" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Un mois après le décès, lorsqu'il n'y a pas de successible connu et si le contrat de location a pris fin, le juge du tribunal d'instance peut autoriser le propriétaire des locaux sur lesquels ont été apposés des scellés ou dans lesquels a été dressé un état descriptif, à faire enlever les meubles et à les faire soit déposer dans un autre lieu, soit cantonner dans une partie du local qui était occupé par le défunt. Les frais d'enlèvement et de conservation des meubles sont avancés par le propriétaire.</p>
+<p>Le greffier en chef assiste au déplacement des meubles et dresse procès-verbal des opérations.</p>
+<p>Si des scellés avaient été apposés, il les lève puis les réappose sur les lieux dans lesquels le juge a autorisé le dépôt ou le cantonnement des meubles.</p>
+<p>Lorsqu'il avait été dressé un état descriptif, le greffier en chef assure la clôture des lieux où sont déposés ou cantonnés les meubles et il conserve les clés au greffe.</p>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datedebut="2999-01-01" datepublitexte="1975-12-09" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret 75-1123 1975-12-05 JORF 9 décembre 1975 rectificatif JORF 27 janvier 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000000880942" datedebut="2999-01-01" datepublitexte="1986-08-13" datesignatexte="1986-07-30" id="JORFTEXT000000880942" naturetexte="DECRET" nortexte="" num="" numtexte="86-951" sens="source" typelien="CREATION">Décret 86-951 1986-07-30 art. 2 et 7 JORF 13 août 1986 en vigueur le 1er octobre 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000025934747" datedebut="2012-06-01" datepublitexte="2012-05-31" datesignatexte="2012-05-30" id="LEGITEXT000025935841" naturetexte="DECRET" nortexte="JUSC1206298D" num="" numtexte="2012-783" sens="cible" typelien="CITATION">Décret n°2012-783
+ du 30 mai 2012 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000032115195" datedebut="2016-02-29" datepublitexte="2016-02-28" datesignatexte="2016-02-26" id="LEGIARTI000032119080" naturetexte="DECRET" nortexte="EINC1521525D" num="" numtexte="2016-230" sens="cible" typelien="CITATION">Décret n°2016-230 du 26 février 2016 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datedebut="2018-03-26" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000036742280" naturetexte="CODE" nortexte="" num="Annexe 4-7" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. Annexe 4-7 (V)</LIEN>
+</LIENS>
+</ARTICLE>

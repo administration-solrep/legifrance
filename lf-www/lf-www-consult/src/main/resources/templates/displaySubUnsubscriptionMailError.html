@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='', noTopButton='noTopButton')}">
+<body th:remove="tag">
+    <div class="content">
+      <div class="main-col" id="subscription-unsubscription-mail-error">
+        <div class="alert alert-danger block-input-errors">
+          <span aria-hidden="true" class="icon"></span>
+          <div class="alert-content">
+            Impossible de valider l’adresse électronique <b>[[${email}]]</b> que vous aviez renseigné.<br/>
+              Veuillez saisir une adresse email valide (ex. : nom@exemple.fr).
+            </div>
+          </div>
+      </div>
+    </div>
+</body>
+</html>

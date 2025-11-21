@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>E. - Cinquième classe.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2002-12-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006169086</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2002-12-31" etat="MODIFIE" fin="2009-05-14" id="LEGIARTI000006615938" num="413 bis" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-05-14" etat="MODIFIE" fin="2014-07-03" id="LEGIARTI000020630544" num="413 bis" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2014-07-03" etat="MODIFIE" fin="2018-10-25" id="LEGIARTI000029188646" num="413 bis" ordre="42949" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2018-10-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037526472" num="413 bis" ordre="42949" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2013-12-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028288630" num="413 ter" ordre="1073763298" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071570" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des douanes" debut="1949-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006071570">Code des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006099277" debut="2002-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099277">Titre XII : Contentieux et recouvrement</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006122136" debut="2002-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006122136">Chapitre VI : Dispositions répressives</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138934" debut="2002-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138934">Section 1 : Classification des infractions douanières et peines principales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153202" debut="2002-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006153202">Paragraphe 2 : Contraventions douanières</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

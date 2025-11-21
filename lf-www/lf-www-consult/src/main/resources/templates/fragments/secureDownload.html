@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="secureDownload(protectedLink, captchaChallenge, id, state)" class="secure-download" th:id="'secure-download-'+${id}">
+  <p class="secure-header">
+    <span class="secure-header-icon" aria-hidden="true"></span>
+    <strong th:if="${!isBodmr}">[[#{download.protected.access}]]</strong>
+    <strong th:if="${isBodmr}">[[#{download.access}]]</strong>
+  </p>
+  <div class="secure-content">
+    <div th:if="${!protectedLink.allowed}" >
+      <th:block th:if="${!protectedLink.failed}">
+        <th:block th:if="${not #strings.isEmpty(protectedLink.error)}" th:insert="${not #strings.isEmpty(protectedLink.error)} ? ~{fragments/alerts/alert :: alert('danger', #{${protectedLink.error}(${protectedLink.remainingAttempts})})} : ~{}" />
+        <th:block th:replace="~{fragments/captcha :: captcha(${captchaChallenge}, ${state})}" />
+      </th:block>
+      <th:block th:if="${protectedLink.failed}" th:insert="~{fragments/alerts/alert :: alert('danger', #{download.protected.no.try})}" />
+    </div>
+    <div th:if="${protectedLink.allowed}" >
+      <p class="secure-message" >[(#{download.protected.question})]</p>
+      <a th:href="${protectedLink.url}" target="_blank"  rel="noopener noreferrer nofollow" title="Télécharger le document (nouvelle fenêtre)">Télécharger le document</a>
+    </div>
+  </div>
+  <div th:if="${!isBodmr}" class="secure-footer">
+    [(#{download.protected.cnil})]
+  </div>
+</div>
+</body>
+</html>

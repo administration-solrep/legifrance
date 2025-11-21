@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>3.4.10</version>
+    <relativePath />
+  </parent>
+
+  <groupId>fr.gouv.lf.commons</groupId>
+  <artifactId>lf-commons-spring</artifactId>
+  <version>${revision}${changelist}</version>
+  <packaging>pom</packaging>
+
+  <name>lf-commons-spring</name>
+  <description>Basic parent pom for Legifrance spring applications</description>
+
+
+  <properties>
+    <java.version>21</java.version>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <maven-compiler-plugin.version>3.8.0</maven-compiler-plugin.version>
+
+    <elasticsearch.version>8.19.6</elasticsearch.version>
+
+    <!-- WEB dependendies -->
+    <webjars-bootstrap.version>4.1.3</webjars-bootstrap.version>
+    <webjars-jquery-ui.version>1.11.4</webjars-jquery-ui.version>
+    <webjars-jquery.version>2.2.4</webjars-jquery.version>
+    <webjars-font-awesome.version>4.7.0</webjars-font-awesome.version>
+    <webjars-js-cookie.version>2.2.0</webjars-js-cookie.version>
+
+    <wro4j.version>1.8.0</wro4j.version>
+    <cobertura.version>2.7</cobertura.version>
+
+    <!-- Sonar configuration -->
+    <sonar.plugin.version>3.6.0.1398</sonar.plugin.version>
+    <sonar.jacoco.reportPaths>
+      ${project.build.directory}/coverage-reports/jacoco-ut.exec,${project.build.directory}/coverage-reports/jacoco-it.exec</sonar.jacoco.reportPaths>
+    <sonar.core.codeCoveragePlugin>jacoco</sonar.core.codeCoveragePlugin>
+    <sonar.sources>.</sonar.sources>
+    <sonar.inclusions>src/main/**</sonar.inclusions>
+    <sonar.exclusions>**/*.html,**/vendors/**/*</sonar.exclusions>
+    <sonar.dependencyCheck.htmlReportPath>target/dependency-check-report.html</sonar.dependencyCheck.htmlReportPath>
+
+    <!-- dependencyCheck configuration -->
+    <dependencyCheck.plugin.version>12.1.8</dependencyCheck.plugin.version>
+    <ossindexAnalyzerEnabled>false</ossindexAnalyzerEnabled>
+    <assemblyAnalyzerEnabled>false</assemblyAnalyzerEnabled>
+    <retireJsAnalyzerEnabled>false</retireJsAnalyzerEnabled>
+    <formats>HTML</formats>
+
+    <revision>2.8.1-SNAPSHOT</revision>
+    <!-- Vide, changelist est utiliser pour la génération des packages pour Nifi -->
+    <changelist></changelist>
+  </properties>
+
+  <modules>
+    <module>addons</module>
+    <module>lf-commons-spring-app</module>
+    <module>lf-commons-spring-web</module>
+  </modules>
+
+  <!-- Deployment repo DILA Nexus -->
+  <distributionManagement>
+    <!-- Releases deployment repo for DILA Nexus (credentials must be set in
+			.m2 settings file) -->
+    <repository>
+      <id>nexus-releases</id>
+      <name>Nexus: Release</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-releases/</url>
+    </repository>
+    <!-- Snapshots deployment repo for DILA Nexus (credentials must be set
+			in .m2 settings file) -->
+    <snapshotRepository>
+      <id>nexus-snapshots</id>
+      <name>Nexus: Snapshots</name>
+      <url>https://sslv-nexus.coexya.lan:8081/repository/ssl-maven-dila-snapshots/</url>
+      <uniqueVersion>false</uniqueVersion>
+    </snapshotRepository>
+  </distributionManagement>
+
+  <dependencyManagement>
+    <dependencies>
+
+      <dependency>
+        <groupId>co.elastic.clients</groupId>
+        <artifactId>elasticsearch-java</artifactId>
+        <version>${elasticsearch.version}</version>
+      </dependency>
+
+      <!-- lf-commons -->
+      <dependency>
+        <groupId>fr.gouv.lf.commons</groupId>
+        <artifactId>lf-commons-core</artifactId>
+        <version>${revision}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>fr.gouv.lf.commons</groupId>
+        <artifactId>lf-commons-http</artifactId>
+        <version>${revision}</version>
+      </dependency>
+
+      <!-- webjars -->
+      <dependency>
+        <groupId>org.webjars</groupId>
+        <artifactId>jquery</artifactId>
+        <version>${webjars-jquery.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.webjars</groupId>
+        <artifactId>jquery-ui</artifactId>
+        <version>${webjars-jquery-ui.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.webjars</groupId>
+        <artifactId>bootstrap</artifactId>
+        <version>${webjars-bootstrap.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.webjars</groupId>
+        <artifactId>font-awesome</artifactId>
+        <version>${webjars-font-awesome.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.webjars</groupId>
+        <artifactId>js-cookie</artifactId>
+        <version>${webjars-js-cookie.version}</version>
+      </dependency>
+
+    </dependencies>
+  </dependencyManagement>
+
+  <dependencies>
+
+    <!-- lf commons -->
+    <dependency>
+      <groupId>fr.gouv.lf.commons</groupId>
+      <artifactId>lf-commons-core</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>fr.gouv.lf.commons</groupId>
+      <artifactId>lf-commons-http</artifactId>
+    </dependency>
+
+
+    <!-- Spring Dependencies -->
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-actuator</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-web</artifactId>
+    </dependency>
+
+
+    <!-- Test dependencies -->
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-test</artifactId>
+      <scope>test</scope>
+      <exclusions>
+        <exclusion>
+          <groupId>org.junit.jupiter</groupId>
+          <artifactId>*</artifactId>
+        </exclusion>
+      </exclusions>
+    </dependency>
+    <dependency>
+      <groupId>org.mockito</groupId>
+      <artifactId>mockito-core</artifactId>
+      <version>3.6.0</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>net.bytebuddy</groupId>
+      <artifactId>byte-buddy</artifactId>
+      <version>1.10.15</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>net.bytebuddy</groupId>
+      <artifactId>byte-buddy-agent</artifactId>
+      <version>1.10.15</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.powermock</groupId>
+      <artifactId>powermock-module-junit4</artifactId>
+      <version>2.0.0-beta.5</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.powermock</groupId>
+      <artifactId>powermock-api-mockito2</artifactId>
+      <version>2.0.0-beta.5</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jsoup</groupId>
+      <artifactId>jsoup</artifactId>
+      <version>1.21.1</version>
+    </dependency>
+
+    <!-- Enable hot swapping -->
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-devtools</artifactId>
+      <scope>runtime</scope>
+    </dependency>
+
+  </dependencies>
+
+  <!-- PROFILE Management -->
+  <profiles>
+    <profile>
+      <id>dev</id>
+      <activation>
+        <activeByDefault>true</activeByDefault>
+      </activation>
+
+      <properties>
+        <downloadSources>true</downloadSources>
+        <downloadJavadocs>true</downloadJavadocs>
+      </properties>
+    </profile>
+
+    <profile>
+      <id>prod</id>
+
+    </profile>
+
+
+    <profile>
+      <id>tomcat</id>
+      <dependencies>
+        <dependency>
+          <groupId>org.springframework.boot</groupId>
+          <artifactId>spring-boot-starter-tomcat</artifactId>
+          <scope>provided</scope>
+        </dependency>
+      </dependencies>
+    </profile>
+
+    <profile>
+      <id>jdk8</id>
+      <properties>
+        <changelist>-jdk8</changelist>
+      </properties>
+    </profile>
+
+  </profiles>
+
+
+  <build>
+    <plugins>
+
+      <!-- eclipse integration for pom -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-eclipse-plugin</artifactId>
+        <configuration>
+          <!-- Workaround for http://jira.codehaus.org/browse/MECLIPSE-94 -->
+          <eclipseProjectDir>.</eclipseProjectDir>
+        </configuration>
+      </plugin>
+
+
+      <!-- Configure Java compiler -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <configuration>
+          <!--<source>${java.version}</source> -->
+          <!--<target>${java.version}</target> -->
+          <release>${maven.java.release}</release>
+        </configuration>
+        <dependencies>
+          <dependency>
+            <groupId>org.ow2.asm</groupId>
+            <artifactId>asm</artifactId>
+            <version>6.1.1</version>
+          </dependency>
+        </dependencies>
+      </plugin>
+      <plugin>
+        <groupId>org.sonarsource.scanner.maven</groupId>
+        <artifactId>sonar-maven-plugin</artifactId>
+        <version>${sonar.plugin.version}</version>
+      </plugin>
+      <plugin>
+        <groupId>org.owasp</groupId>
+        <artifactId>dependency-check-maven</artifactId>
+        <version>${dependencyCheck.plugin.version}</version>
+        <configuration>
+          <nvdApiKey>e7e86771-692c-49e6-8804-727aee2e4793</nvdApiKey>
+        </configuration>
+      </plugin>
+
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>flatten-maven-plugin</artifactId>
+        <version>1.1.0</version>
+        <configuration>
+          <updatePomFile>true</updatePomFile>
+          <flattenMode>resolveCiFriendliesOnly</flattenMode>
+        </configuration>
+        <executions>
+          <execution>
+            <id>flatten</id>
+            <phase>process-resources</phase>
+            <goals>
+              <goal>flatten</goal>
+            </goals>
+          </execution>
+          <execution>
+            <id>flatten.clean</id>
+            <phase>clean</phase>
+            <goals>
+              <goal>clean</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+</project>

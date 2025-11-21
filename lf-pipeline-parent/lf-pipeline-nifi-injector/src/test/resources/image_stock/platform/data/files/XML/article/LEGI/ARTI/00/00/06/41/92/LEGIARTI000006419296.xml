@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419296</ID>
+<ANCIEN_ID>ACAXXXXXXXX5X00016DAXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/92/LEGIARTI000006419296.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419295</CID>
+<NUM>16-3</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="24">214745</TECH_ORDRE>
+<DATE_DEBUT>2000-01-01</DATE_DEBUT>
+<DATE_FIN>2004-08-07</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006419295</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117610" debut="1994-07-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117610">Titre Ier : Des droits civils</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136059" debut="1994-07-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136059">Chapitre II : Du respect du corps humain</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre Ier : Des personnes</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre Ier : Des droits civils</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre II : Du respect du corps humain</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-07-30" etat="MODIFIE" fin="2000-01-01" id="LEGIARTI000006419295" num="16-3" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-01-01" etat="MODIFIE" fin="2004-08-07" id="LEGIARTI000006419296" num="16-3" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2004-08-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419297" num="16-3" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Il ne peut être porté atteinte à l'intégrité du corps humain qu'en cas de nécessité médicale pour la personne.<p/>
+<p/>   Le consentement de l'intéressé doit être recueilli préalablement hors le cas où son état rend nécessaire une intervention thérapeutique à laquelle il n'est pas à même de consentir.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2011-07-09" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024325463" naturetexte="CODE" nortexte="" num="L2131-4-1" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L2131-4-1 (V)</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 1803-03-08</LIEN>
+<LIEN cidtexte="JORFTEXT000000549619" datedebut="2999-01-01" datepublitexte="1994-07-30" datesignatexte="1994-07-29" id="JORFTEXT000000549619" naturetexte="LOI" nortexte="JUSX9400024L" num="" numtexte="94-653" sens="source" typelien="SPEC_APPLI">Loi 94-653 1994-07-29 art. 11 *champ d'application*</LIEN>
+<LIEN cidtexte="JORFTEXT000000198392" datedebut="1999-07-28" datepublitexte="1999-07-28" datesignatexte="1999-07-27" id="LEGIARTI000006758179" naturetexte="LOI" nortexte="MESX9900011L" num="70" numtexte="99-641" sens="source" typelien="MODIFICATION">Loi n°99-641 du 27 juillet 1999 - art. 70 () JORF 28 juillet 1999 en vigueur le 1er janvier 2000</LIEN>
+</LIENS>
+</ARTICLE>

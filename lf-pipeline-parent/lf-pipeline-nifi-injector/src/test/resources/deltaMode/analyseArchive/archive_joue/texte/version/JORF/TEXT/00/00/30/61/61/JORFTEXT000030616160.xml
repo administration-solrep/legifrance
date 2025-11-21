@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>JORFTEXT000030616160</ID>
+<ANCIEN_ID/>
+<ORIGINE>JORF</ORIGINE>
+<URL>texte/version/JORF/TEXT/00/00/30/61/61/JORFTEXT000030616160.xml</URL>
+<NATURE>DIRECTIVE_EURO</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000030616160</CID>
+<NUM>2014-24</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR>32014L0024</NOR>
+<DATE_PUBLI>2014-03-28</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">2014-02-26</DATE_TEXTE>
+<ORIGINE_PUBLI>JOUE L94 du 28 mars 2014</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>65</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>242</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>INITIALE</VERSION_TXT>
+<NATURE_ORDRE>50</NATURE_ORDRE>
+<TITRE>Directive 2014/24/UE du Parlement européen et du Conseil du 26 février 2014</TITRE>
+<TITREFULL>Directive 2014/24/UE du Parlement européen et du Conseil du 26 février 2014 sur la passation des marchés publics et abrogeant la directive 2004/18/CE Texte présentant de l'intérêt pour l'EEE </TITREFULL>
+<NUM_VERSION>2014-24</NUM_VERSION>
+<ETAT/>
+<DATE_DEBUT/>
+<DATE_FIN/>
+<AUTORITE/>
+<MINISTERE/>
+<MCS_TXT>
+<MC>MARCHE PUBLIC</MC>
+<MC>MARCHE DE FOURNITURES</MC>
+<MC>MARCHE DE TRAVAUX</MC>
+<MC>ADJUDICATION DE MARCHE</MC>
+<MC>APPEL D'OFFRES</MC>
+<MC>MARCHE UNIQUE</MC>
+<MC>MARCHE DE SERVICES</MC>
+<MC>PASSATION DE MARCHE</MC>
+<MC>TRANSPOSITION COMPLETE</MC>
+</MCS_TXT>
+<INAP>0</INAP>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000702882" datedebut="" datepublitexte="2004-03-31" datesignatexte="2004-04-30" id="JORFTEXT000000702882" naturetexte="DIRECTIVE_EURO" nortexte="32004L0018" num="" numtexte="2004-18" sens="source" typelien="ABROGE">Directive 2004/18/CE du Parlement européen et du Conseil du 31 mars 2004 , v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029504714" datedebut="" datepublitexte="2014-09-28" datesignatexte="2014-09-26" id="JORFTEXT000029504714" naturetexte="DECRET" nortexte="EINM1412633D" num="" numtexte="2014-1097" sens="cible" typelien="TRANSPOSITION">DÉCRET n°2014-1097 du 26 septembre 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000029926655" datedebut="" datepublitexte="2014-12-21" datesignatexte="2014-12-20" id="JORFTEXT000029926655" naturetexte="LOI" nortexte="EINX1412185L" num="" numtexte="2014-1545" sens="cible" typelien="TRANSPOSITION">LOI n° 2014-1545 du 20 décembre 2014, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000030920376" datedebut="" datepublitexte="2015-07-24" datesignatexte="2015-07-23" id="JORFTEXT000030920376" naturetexte="ORDONNANCE" nortexte="EINM1506103R" num="" numtexte="2015-899" sens="cible" typelien="TRANSPOSITION">ORDONNANCE n° 2015-899 du 23 juillet 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032297358" datedebut="" datepublitexte="2016-03-27" datesignatexte="2999-01-01" id="JORFTEXT000032297358" naturetexte="AVIS" nortexte="EINM1608173V" num="" numtexte="" sens="cible" typelien="TRANSPOSITION">Avis divers, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032297370" datedebut="" datepublitexte="2016-03-27" datesignatexte="2999-01-01" id="JORFTEXT000032297370" naturetexte="AVIS" nortexte="EINM1608199V" num="" numtexte="" sens="cible" typelien="TRANSPOSITION">Avis divers, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032297346" datedebut="" datepublitexte="2016-03-27" datesignatexte="2999-01-01" id="JORFTEXT000032297346" naturetexte="AVIS" nortexte="EINM1608119V" num="" numtexte="" sens="cible" typelien="TRANSPOSITION">Avis divers, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032297352" datedebut="" datepublitexte="2016-03-27" datesignatexte="2999-01-01" id="JORFTEXT000032297352" naturetexte="AVIS" nortexte="EINM1608130V" num="" numtexte="" sens="cible" typelien="TRANSPOSITION">Avis divers, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032297374" datedebut="" datepublitexte="2016-03-27" datesignatexte="2999-01-01" id="JORFTEXT000032297374" naturetexte="AVIS" nortexte="EINM1608208V" num="" numtexte="" sens="cible" typelien="TRANSPOSITION">Avis divers, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032295952" datedebut="" datepublitexte="2016-03-27" datesignatexte="2016-03-25" id="JORFTEXT000032295952" naturetexte="DECRET" nortexte="EINM1600207D" num="" numtexte="2016-360" sens="cible" typelien="TRANSPOSITION">Décret n°2016-360 du 25 mars 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032296743" datedebut="" datepublitexte="2016-03-27" datesignatexte="2016-03-25" id="JORFTEXT000032296743" naturetexte="DECRET" nortexte="EINM1602969D" num="" numtexte="2016-361" sens="cible" typelien="TRANSPOSITION">Décret n°2016-361 du 25 mars 2016, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032320619" datedebut="" datepublitexte="2016-03-31" datesignatexte="2016-03-29" id="JORFTEXT000032320619" naturetexte="ARRETE" nortexte="EINM1600215A" num="" numtexte="" sens="cible" typelien="TRANSPOSITION">Arrêté du 29 mars 2016, v. init.</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS>
+<DOSSIER_LEGISLATIF date_creation="2015-07-24" date_derniere_modification="2016-12-12">JORFDOLE000030927592</DOSSIER_LEGISLATIF>
+</DOSSIERS_LEGISLATIFS>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<CONTENU_ARTICLES/>
+<NOTICE>
+<CONTENU/>
+</NOTICE>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU/>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU>Abrogation de la directive 2004/18/CE à compter du 18-04-2016. 
+La présente directive entre en vigueur le 17-04-2014. Elle est transposée en droit interne par les États membres au plus tard le 18-04-2016. 
+Modification des articles 4 et 13 de la présente directive par le règlement délégué (UE) 2015/2170 de la Commission du 24 novembre 2015 modifiant la directive 2014/24/UE du Parlement européen et du Conseil en ce qui concerne les seuils d'application pour les procédures de passation des marchés (Texte présentant de l'intérêt pour l'EEE) entrant en vigueur le 01-01-2016 ; le règlement délégué (UE) 2017/2365 de la Commission du 18 décembre 2017 modifiant la directive 2014/24/UE du Parlement européen et du Conseil en ce qui concerne les seuils d'application pour les procédures de passation des marchés (JOUE L337 du 19 décembre 2017 p.19). 
+Transposition complète de la présente directive par les textes suivants : Décret n° 2014-1097 du 26 septembre 2014 portant mesures de simplifications applicables aux marchés publics ; ordonnance n° 2015-899 du 23 juillet 2015 relative aux marchés publics : loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises et portant diverses dispositions de simplification et de clarification du droit et des procédures administratives (article 42) ; décret n° 2016-360 du 25 mars 2016 relatif aux marchés publics ; décret n° 2016-361 du 25 mars 2016 relatif aux marchés publics de défense ou de sécurité ; arrêté du 29 mars 2016 fixant la liste des renseignements et des documents pouvant être demandés aux candidats aux marchés publics ; avis relatif à la liste des dispositions internationales en matière de droit environnemental, social et du travail permettant de rejeter une offre comme anormalement basse en matière de marchés publics ; avis relatif à la nature et au contenu des spécifications techniques dans les marchés publics ; avis relatif aux seuils de procédure et à la liste des autorités publiques centrales en droit de la commande publique ; avis relatif à la liste des activités qui sont des travaux en droit de la commande publique ; avis relatif aux contrats de la commande publique ayant pour objet des services sociaux et autres services spécifiques.
+
+</CONTENU>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

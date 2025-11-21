@@ -1,0 +1,15 @@
+{
+  "fond": "%s",
+  "recherche": {
+    "champs": [],
+    "filtres": [
+      {
+        "facette": "%s",
+        "valeurs": [
+          "%s"
+        ]
+      }
+    ],
+    "sort": "DATE_DESC"
+  }
+}

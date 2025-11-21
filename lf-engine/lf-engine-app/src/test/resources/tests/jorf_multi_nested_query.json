@@ -1,0 +1,47 @@
+{
+  "recherche": {
+    "groupes": [
+      {
+        "champs": [
+          {
+            "typeChamp": "TITLE",
+            "type": "UN_DES_MOTS",
+            "valeur": "mon titre"
+          }
+        ],
+        "groupes": [
+          {
+            "champs": [
+              {
+                "typeChamp": "TEXTE",
+                "type": "UN_DES_MOTS",
+                "valeur": "cont 1 "
+              }
+            ],
+            "groupes": [
+              {
+                "champs": [
+                  {
+                    "typeChamp": "TEXTE",
+                    "type": "UN_DES_MOTS",
+                    "valeur": "cont 2 "
+                  }
+                ],
+                "operateur": "ET"
+              }
+            ],
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filters":[
+      {
+        "champ":"nature",
+        "valeurs":["DELIBERATION","DECISION"]
+      }
+    ]
+  },
+  "fond" : "JORF"
+}

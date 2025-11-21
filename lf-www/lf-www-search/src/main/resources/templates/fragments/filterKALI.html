@@ -1,0 +1,278 @@
+<div id="advancedSearchFilterKALI" class="search-advanced-precise"
+  xmlns:th="http://www.thymeleaf.org" th:fragment="rechercheAvanceeKALI">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par état juridique
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${kaliFacetLegalStatusName},'kaliTexteFacet','État juridique des textes',${kaliTexteFacet},true)}"></div>
+
+            </div>
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${kaliFacetArticleLegalStatusName},'kaliArticleFacet','État juridique des articles dans les textes',${kaliArticleFacet},true)}"></div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par activité
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div class="search-filter-criterion-content">
+                  <div th:replace="~{fragments/facettePrecise :: frag (${kaliFacetActiviteName},'kaliActivite','Activité',${kaliActivite},false)}"></div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par question usuelle
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div class="search-filter-criterion-content">
+                  <div th:replace="~{fragments/facettePrecise :: frag (${kaliFacetArticleQuestionUsuelleName},'kaliQuestUsuelle','Questions usuelles',${kaliQuestUsuelle},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par date
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de signature</legend>
+
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${kaliFacetDateSignatureName},'kaliSearchdateSignature','Date ou période de signature','ds-range',${dateSignature})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de signature">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          signature</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+              </fieldset>
+
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de publication</legend>
+
+                <div class="search-filter-criterion-content is-opened">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${kaliFacetDatePublicationName},'kaliSearchdatePublication','Date ou période de publication','ds-range',${datePublication})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de publication">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          publication</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+              </fieldset>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par textes cités
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div class="search-filter-criterion-content">
+                  <div th:replace="~{fragments/facettePrecise :: frag (${kaliFacetNatureTexteCiteName},'kaliTextNatureFacet','Nature de texte',${kaliTextNatureFacet},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte ('Numéro de texte','searchKaliNumTexte',${kaliFacetNumTexteCiteName},${numTexteCite})}"></div>
+
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date de publication</legend>
+
+                <div class="search-filter-criterion-content">
+                    <div
+                      th:replace="~{fragments/dateRange :: frag (${kaliFacetDatePubliTexteCiteName},'kaliSearchDatePubliTexteCite','','ds-unique',${datePubliTexteCite})}"></div>
+
+
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de publication du texte cité">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère date de
+                          publication du texte cité</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par codes cités
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div class="search-filter-criterion-content">
+
+                                <div
+                                  th:replace="~{fragments/facettePrecise :: frag (${kaliFacetNomCodeCiteName},'kaliCodeCite','Nom du code',${kaliCodeCite},true)}"></div>
+                              </div>
+
+
+                        </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte (${'Numéro d''article'},'searchKaliNumArticleCode',${kaliFacetNumArticleCodeCiteName},${numArticleCite})}"></div>
+
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par référence précise
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte ('IDCC','searchKaliIDCC',${kaliFacetIdccName},${idcc})}"></div>
+
+            </div>
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte ('NOR','searchKaliNor',${kaliFacetNorName},${nor})}"></div>
+
+            </div>
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte ('Code NAF ou APE','searchKaliCodeNaf',${kaliFacetCodeNafApeName},${codeNaf})}"></div>
+            </div>
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte ('Numéro de BO','searchKaliNumBo',${kaliFacetNumeroBoName},${numBo})}"></div>
+            </div>
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte (${'Numéro d''article'},'searchKaliNumArticle',${kaliFacetArticleNumeroName},${numArticle})}"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+
+  </fieldset>
+</div>

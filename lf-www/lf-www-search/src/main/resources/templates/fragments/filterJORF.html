@@ -1,0 +1,200 @@
+<div id="advancedSearchFilterJORF" class="search-advanced-precise"
+  xmlns:th="http://www.thymeleaf.org" th:fragment="rechercheAvanceeJORF">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par type de texte
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${jorfFacetNatureName},'jorfFacetteNature','Par nature de texte',${jorfTypoFacet},true)}"></div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par émetteur
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <div
+                th:replace="~{fragments/facettePrecise :: frag (${jorfFacetEmetteurName},'jorfFacetteEmetteur','Autorité',${jorfAutoriteFacet},false)}"></div>
+
+            </div>
+
+            <div class="search-filter-criterion">
+              <div th:replace="~{fragments/filterSimple :: filtreTexte ('Par ministère','searchJorfMin',${jorfFacetMinistereName},${jorfMin})}"></div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par date
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de signature</legend>
+
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${jorfFacetDateSignatureName},'jorfSearchdateSignature','Date ou période de signature','ds-range',${dateSignature})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de signature">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          signature</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+              </fieldset>
+            </div>
+
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de publication</legend>
+
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${jorfFacetDatePublicationName},'jorfSearchdatePublication','Date ou période de publication','ds-range',${datePublication})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère date ou période de publication et recharger la page">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          publication</span>
+                      </span>
+                    </button>
+                  </div>
+
+                </div>
+
+              </fieldset>
+            </div>
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par référence précise
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+
+        <div class="search-filter-content js-to_expand is-opened">
+
+          <div class="search-filter-content-wrapper">
+
+            <div class="search-filter-criterion">
+              <fieldset th:replace="~{fragments/filterSimple :: filtreTexte ('Numéro de NOR','searchJorfNor',${jorfFacetNorName},${numNor})}"></fieldset>
+
+            </div>
+
+            <div class="search-filter-criterion">
+              <fieldset th:replace="~{fragments/filterSimple :: filtreTexte ('Numéro de texte','searchJorfNumTexte',${jorfFacetNumTexteName},${numTexte})}"></fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset th:replace="~{fragments/filterSimple :: filtreTexte (${'Numéro d''article'},'searchJorfNumArticle',${jorfFacetNumArticleName},${numArticle})}"></fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Décoration et délégation de signature</legend>
+
+                <div class="search-filter-criterion-content">
+                  <label for="searchJorfDecoration" class="hidden-element">Décoration et
+                    Délégation de signature</label> <select multiple
+                    class="form-select-multiple" id="searchJorfDecoration"
+                    th:name="${jorfFacetDecorationName}">
+                    <option value="Ordre de la Légion d'honneur"
+                      th:attr="selected=${facetteDecoration!=null and #lists.contains(facetteDecoration,'Ordre de la Légion d''honneur')}">Ordre
+                      de la Légion d'honneur</option>
+                    <option value="Ordre national du Mérite"
+                      th:attr="selected=${facetteDecoration!=null and #lists.contains(facetteDecoration,'Ordre national du Mérite')}">Ordre
+                      national du Mérite</option>
+                    <option value="Médaille militaire"
+                      th:attr="selected=${facetteDecoration!=null and #lists.contains(facetteDecoration,'Médaille militaire')}">Médaille
+                      militaire</option>
+                  </select>
+                  <div class="label-filtre-avance">
+
+                    <label class="form-check-label" for="searchJORFDelegation"><input
+                      type="checkbox" id="searchJORFDelegation"
+                      th:name="${jorfFacetDelegationName}" value="Délégation de signature"
+                      th:attr="checked=${facetteDelegation=='Délégation de signature'}" /><span>Délégation
+                        de signature</span></label>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+
+          </div>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+
+  </fieldset>
+</div>

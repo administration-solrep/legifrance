@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>CHAPITRE II : De la liberté concurrentielle dans le secteur des télécommunications.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2004-06-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006117693</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006421604" num="53" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006421605" num="54" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006421606" num="55" ordre="128847" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000801164" date_publi="2004-06-22" date_renseignee="T" date_signature="2004-06-21" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="ECOX0200175L" num="2004-575" num_parution_jo="0143">
+<TITRE_TXT c_titre_court="Loi n° 2004-575 du 21 juin 2004" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000801164">Loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 2004-575 du 21 juin 2004" debut="2004-06-22" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005789847">Loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (1).</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089782" debut="2004-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089782">TITRE V : DU DÉVELOPPEMENT DES TECHNOLOGIES DE L'INFORMATION ET DE LA COMMUNICATION</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

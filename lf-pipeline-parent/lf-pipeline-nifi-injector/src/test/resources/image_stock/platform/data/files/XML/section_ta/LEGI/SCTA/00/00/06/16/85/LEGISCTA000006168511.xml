@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 1 : Dispositions communes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2005-11-27</DATE_DEBUT>
+<DATE_FIN>2015-10-15</DATE_FIN>
+<CID>LEGISCTA000006168511</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183888" debut="2005-11-27" etat="MODIFIE" fin="2015-10-15" id="LEGISCTA000006183888" isParent="F" niv="6" ordre="268435455" url="/LEGI/SCTA/00/00/06/18/38/LEGISCTA000006183888.xml">Sous-section 1 : Présentation et instruction des demandes.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183888" debut="2015-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031310630" isParent="F" niv="6" ordre="268435455" url="/LEGI/SCTA/00/00/31/31/06/LEGISCTA000031310630.xml">Sous-section 1 : Présentation et instruction des demandes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183495" debut="2007-03-31" etat="ABROGE" fin="2012-12-01" id="LEGISCTA000006183495" isParent="F" niv="6" ordre="536870910" url="/LEGI/SCTA/00/00/06/18/34/LEGISCTA000006183495.xml">Sous-section 2 : Conditions climatiques exceptionnelles, circonstances climatiques particulières et catastrophes naturelles graves.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183495" debut="2015-09-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031149667" isParent="F" niv="6" ordre="536870910" url="/LEGI/SCTA/00/00/31/14/96/LEGISCTA000031149667.xml">Sous-section 2 : Mécanismes financiers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183889" debut="2005-11-27" etat="ABROGE" fin="2007-03-31" id="LEGISCTA000006183889" isParent="F" niv="6" ordre="805306365" url="/LEGI/SCTA/00/00/06/18/38/LEGISCTA000006183889.xml">Sous-section 2 : Conditions climatiques exceptionnelles et circonstances climatiques particulières.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183890" debut="2005-11-27" etat="ABROGE" fin="2015-09-13" id="LEGISCTA000006183890" isParent="F" niv="6" ordre="1073741820" url="/LEGI/SCTA/00/00/06/18/38/LEGISCTA000006183890.xml">Sous-section 3 : Dépassements des superficies et des plafonds budgétaires.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183891" debut="2005-11-27" etat="MODIFIE" fin="2015-10-15" id="LEGISCTA000006183891" isParent="F" niv="6" ordre="1342177275" url="/LEGI/SCTA/00/00/06/18/38/LEGISCTA000006183891.xml">Sous-section 4 : Détermination des taux d'intérêt, montants minimaux et réductions.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183891" debut="2015-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031310649" isParent="F" niv="6" ordre="1342177275" url="/LEGI/SCTA/00/00/31/31/06/LEGISCTA000031310649.xml">Sous-section 3 : Détermination des taux d'intérêt, montants minimaux et réductions</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183892" debut="2005-11-27" etat="ABROGE" fin="2010-12-19" id="LEGISCTA000006183892" isParent="F" niv="6" ordre="1610612730" url="/LEGI/SCTA/00/00/06/18/38/LEGISCTA000006183892.xml">Sous-section 5 : Transfert des superficies éligibles à certains régimes de soutien.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183893" debut="2005-11-27" etat="MODIFIE" fin="2015-10-15" id="LEGISCTA000006183893" isParent="F" niv="6" ordre="1879048185" url="/LEGI/SCTA/00/00/06/18/38/LEGISCTA000006183893.xml">Sous-section 6 : Détermination des superficies.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183893" debut="2015-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031310691" isParent="F" niv="6" ordre="1879048185" url="/LEGI/SCTA/00/00/31/31/06/LEGISCTA000031310691.xml">Sous-section 4 : Détermination des superficies</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183892" debut="2015-10-15" etat="ABROGE" fin="2018-05-19" id="LEGISCTA000031310700" isParent="F" niv="6" ordre="2013265916" url="/LEGI/SCTA/00/00/31/31/07/LEGISCTA000031310700.xml">Sous-section 5 : Agriculteur actif</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" etat_juridique="MODIFIE" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006098287" debut="1979-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006121478" debut="2003-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006121478">Livre VI : Production et marchés</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138434" debut="2003-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138434">Titre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006152638" debut="2004-08-25" etat="MODIFIE" fin="2015-10-15" id="LEGISCTA000006152638">Chapitre V : Régimes de soutien direct dans le cadre de la politique agricole commune</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006152638" debut="2015-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031310634">Chapitre V : Aides de la politique agricole commune</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

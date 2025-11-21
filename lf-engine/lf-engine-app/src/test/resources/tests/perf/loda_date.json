@@ -1,0 +1,39 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "UN_DES_MOTS",
+            "valeur": "mariage",
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "DATE_SIGNATURE",
+        "dates": {
+          "start": "Sep 25, 2015 12:00:00 AM",
+          "end": "Sep 25, 2018 12:00:00 AM"
+        }
+      },
+      {
+        "facette": "NATURE",
+        "valeurs": []
+      },
+      {
+        "facette": "DATE_VERSION",
+        "singleDate": "Sep 25, 2015 12:00:00 AM"
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": "SIGNATURE_DATE_DESC",
+    "operateur": "ET"
+  },
+  "fond": "LODA_DATE"
+}

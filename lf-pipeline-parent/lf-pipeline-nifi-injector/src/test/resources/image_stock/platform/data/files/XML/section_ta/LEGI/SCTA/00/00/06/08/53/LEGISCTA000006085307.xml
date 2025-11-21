@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre II : Des compétences nouvelles des communes, des départements et des régions</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1983-01-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085307</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006115182" debut="1983-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115182" isParent="F" niv="2" ordre="42949" url="/LEGI/SCTA/00/00/06/11/51/LEGISCTA000006115182.xml">Section I : De la planification régionale, du développement économique et de l'aménagement du territoire.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006115183" debut="1983-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115183" isParent="T" niv="2" ordre="85898" url="/LEGI/SCTA/00/00/06/11/51/LEGISCTA000006115183.xml">Section II : De l'urbanisme et de la sauvegarde du patrimoine et des sites</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006115184" debut="1983-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115184" isParent="F" niv="2" ordre="128847" url="/LEGI/SCTA/00/00/06/11/51/LEGISCTA000006115184.xml">Section III : Du logement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006115185" debut="1983-01-09" etat="ABROGE" fin="2000-06-22" id="LEGISCTA000006115185" isParent="F" niv="2" ordre="171796" url="/LEGI/SCTA/00/00/06/11/51/LEGISCTA000006115185.xml">Section IV : De la formation professionnelle et de l'apprentissage.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006115186" debut="1983-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115186" isParent="F" niv="2" ordre="214745" url="/LEGI/SCTA/00/00/06/11/51/LEGISCTA000006115186.xml">Section V : Du transfert à l'Etat des charges supportées par les collectivités territoriales en matière de justice et de police.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320197" date_publi="1983-01-09" date_renseignee="T" date_signature="1983-01-07" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="83-8" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 83-8 du 7 janvier 1983" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000320197">Loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les départements, les régions et l'Etat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-8 du 7 janvier 1983" debut="1983-01-09" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068819">Loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l'Etat *loi Defferre*.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

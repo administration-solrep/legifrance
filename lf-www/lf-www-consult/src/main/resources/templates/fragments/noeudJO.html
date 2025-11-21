@@ -1,0 +1,28 @@
+!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<th:block th:fragment="nodeJO (lstTitle, searchParameter)">
+
+  <div th:each="title : ${lstTitle}" th:data-noeud-jorf="${title.level}">
+
+    <th:block th:utext="${title.preDefinedHtmlLabel()}"></th:block>
+    <th:block th:if="${not #lists.isEmpty(title.lstTextes)}">
+      <ol class="list-num" th:start="${title.lstTextes.get(0).getNumber()}" type="1">
+        <li th:each="text : ${title.lstTextes}" th:id="${text.cid}"
+          th:attr="${'data-' + jorfFacetNatureName}=${text.nature},${'data-' + jorfFacetEmetteurName}=${text.ministry}"
+          th:classappend="${text.number == 0} ? no-sequence"
+          th:value="${text.number}">
+          <a class="jorfLink" th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/jorf/id/'+text.cid,searchParameter)}"
+             th:href="${url}"
+          th:id="id+${text.cid}">[[${text.title}]]</a>
+        </li>
+      </ol>
+    </th:block>
+    <th:block th:if="${not #lists.isEmpty(title.lstSubTitles)}">
+      <div th:replace="~{fragments/noeudJO :: nodeJO (${title.lstSubTitles},${searchParameter})}"></div>
+    </th:block>
+  </div>
+</th:block>
+</body>
+</html>

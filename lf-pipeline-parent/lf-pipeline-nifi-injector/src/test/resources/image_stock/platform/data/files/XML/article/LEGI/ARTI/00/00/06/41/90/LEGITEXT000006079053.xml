@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006079053</ID>
+<ANCIEN_ID>PGITT</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/90/LEGITEXT000006079053.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000357544</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>MENX9210101A</NOR>
+<DATE_PUBLI>1992-04-15</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1992-04-09</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1994-12-15</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>5</NATURE_ORDRE>
+<TITRE>Arrêté du 9 avril 1992</TITRE>
+<TITREFULL>Arrêté du 9 avril 1992 portant création et organisation d'une inspection générale du patrimoine</TITREFULL>
+<NUM_VERSION/>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1992-04-15</DATE_DEBUT>
+<DATE_FIN>1994-12-15</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1994-12-13 art. 2 JORF 15 décembre 1994</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000357544</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le ministre d'Etat, ministre de l'éducation nationale et de la culture,<p/>
+<p/>   Vu le décret du 13 octobre 1978 portant création de la direction du patrimoine ;<p/>
+<p/>   Vu le décret n° 90-404 du 16 mai 1990 portant statut particulier du corps des conservateurs du patrimoine ;<p/>
+<p/>   Vu le décret n° 90-405 du 16 mai 1990 portant statut particulier du corps des conservateurs généraux du patrimoine ;<p/>
+<p/>   Vu l'arrêté du 11 juillet 1990 modifié relatif à l'organisation et aux attributions de la direction du patrimoine ;<p/>
+<p/>   Vu l'avis du comité technique paritaire de la direction du patrimoine en date du 22 octobre 1991,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>JACK LANG      <p/>
+<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

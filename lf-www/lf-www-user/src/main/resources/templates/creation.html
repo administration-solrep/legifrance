@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='dashboard form-page')}">
+<!-- Suppression du tag body (th:remove)  -->
+<body th:remove="tag">
+  <div class="content">
+    <div class="main-col">
+      <h1>[[#{user.account.create.title}]]</h1>
+      <p class="mention">[(#{user.mandatory.field})]</p>
+      <div class="content">
+        <form id="createForm" name="createForm" method="post"
+          th:action="${T(fr.gouv.lf.www.user.constants.AccountConstants).ACCOUNT_ACTIVATION_URL}">
+          <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
+          <fieldset>
+            <legend>[[#{user.account.create.identifiers.label}]]</legend>
+            <div class="grid">
+              <div class="col">
+                <label for="email">[[#{user.email.label}]] <span
+                    class="mandatory">*</span>
+                </label> <input id="email" name="userEmail" type="text"
+                                autocomplete="off"
+                                th:attr="value=${user.email},placeholder=#{user.email.placeholder},data-label=#{user.email.label}"
+                                aria-required="true" data-validation="required, email"
+                                data-validation-display-mode="block" />
+              </div>
+            </div>
+
+            <div class="grid">
+              <div class="col">
+                <label for="pwd">[[#{user.account.create.identifiers.password}]]
+                  <span class="mandatory">*</span>
+                </label> <input id="pwd" name="password" type="password"
+                                autocomplete="off" oninput="updatePasswordInfo(this.value)"
+                                th:attr="data-label=#{user.account.create.identifiers.password}"
+                                aria-required="true" aria-described-by="passwordInfo"
+                                data-validation="required, password"
+                                data-validation-display-mode="block" />
+                <div id="passwordInfo" class="password-info"></div>
+              </div>
+
+              <div class="col">
+                <label for="confirmPwd">[[#{user.account.create.identifiers.password.confirm}]]
+                  <span class="mandatory">*</span>
+                </label> <input id="confirmPwd" name="confirmPassword" type="password"
+                                autocomplete="off"
+                                th:attr="data-label=#{user.account.create.identifiers.password.confirm}"
+                                aria-required="true" data-validation="required, password"
+                                data-validation-display-mode="block" />
+
+              </div>
+            </div>
+
+          </fieldset>
+
+          <fieldset>
+            <legend>[[#{user.account.create.identity.label}]]</legend>
+            <div class="grid">
+              <div class="col">
+                <label for="lastNameInput">[[#{user.account.create.identity.lastName}]]</label>
+                <input id="lastNameInput" name="lastName" type="text"
+                  aria-required="false" autocomplete="off"
+                  th:value="${user.lastName}" />
+              </div>
+              <div class="col">
+                <label for="firstNameInput">[[#{user.account.create.identity.firstName}]]</label>
+                <input id="firstNameInput" name="firstName" type="text"
+                  aria-required="false" autocomplete="off"
+                  th:value="${user.firstName}" />
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-check">
+            <input id="cgu" name="cgu" aria-required="true" type="checkbox"
+              data-label="C.G.U" data-validation="checkbox_required"
+              data-validation-display-mode="block" /> <label
+              for="cgu">[(#{user.account.create.cgu})]<span
+              class="mandatory">*</span></label>
+          </div>
+
+          <div class="actions center-align">
+            <button class="btn-inverse" type="reset"
+              onclick="window.location.href = '/compte'">[[#{user.button.cancel}]]</button>
+            <button class="btn" type="submit" role="submit" aria-disabled="true" disabled>[[#{user.account.create.button}]]</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

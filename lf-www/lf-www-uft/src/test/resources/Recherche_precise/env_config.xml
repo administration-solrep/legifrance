@@ -1,0 +1,6 @@
+<Environment>
+  <Variable>
+    <Name>URL_ENV</Name>
+    <Value>http://localhost:8000/</Value>
+  </Variable>
+</Environment>

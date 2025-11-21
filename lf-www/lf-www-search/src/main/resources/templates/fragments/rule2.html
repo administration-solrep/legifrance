@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="rule(rule, idLevel, numRegle,withContainer,operator)"
+    th:with="id=${idLevel+'-'+numRegle}" class="one-rule"
+    th:remove="${!withContainer}?tag" th:id="'block-rule-'+${id}">
+
+    <th:block th:if="${withContainer}"
+      th:with="idLevelParent=${#strings.indexOf(idLevel,'block-')>=0? #strings.substringAfter(idLevel,'block-') : idLevel}">
+      <a th:href="'#search-select-and-or-' + ${idLevelParent}"
+        class="search-operator"
+        th:id="'operator-message-'+${idLevelParent}+'-'+${numRegle}"
+        th:data-id-level-parent=${idLevelParent}
+        th:data-num-regle=${numRegle}
+        onkeyup="computeOperatorMessage(this.getAttribute('data-id-level-parent'), this.getAttribute('data-num-regle'))">
+      </a>
+    </th:block>
+
+    <div class="one-rule-wrapper" th:remove="${!withContainer}?tag">
+      <th:block th:if="${numRegle==1}">
+        <div th:replace="~{fragments/searchOperator :: operator(${idLevel},${numRegle},${operator},true)}"></div>
+      </th:block>
+
+      <th:block th:if="${idLevel.matches('^[0].*') || (idLevel.matches('^[1].*') && numRegle==1)}">
+        <div
+          th:replace="~{fragments/searchField :: searchFieldCombo('select-target-group-'+${id},${rule.ruleTarget})}"></div>
+      </th:block>
+      <div class="search-input">
+        <label th:for="'input-search-'+${idLevel}+'-'+${numRegle}"
+          class="hidden-element">[[#{search.text.input}]]</label> <input
+          th:id="'input-search-'+${idLevel}+'-'+${numRegle}"
+          th:placeholder="#{search.text.input}" class="text-input"
+          th:value="${rule.term}"
+          th:data-id-level=${idLevel}
+          th:data-num-regle=${numRegle}
+          onkeyup="validateTroncatureSearchAdvance(this.getAttribute('data-id-level'), this.getAttribute('data-num-regle'))"
+          aria-required="true"
+          data-validation="required"
+          data-validation-display-mode="block"/>
+      </div>
+
+      <div th:replace="~{fragments/searchType :: searchType(${id},${rule})}"></div>
+      <div class="search-remove">
+        <button class="search-remove-cta removeRule"
+          title="Supprimer le critère"
+          th:aria-describedby="'rule-'+${idLevel}+'-label'"
+          th:data-cible="${numRegle>1?'block-rule-'+id : 'group-block-'+idLevel}">
+          <span class="icon" aria-hidden="true"></span> <span class="text">Supprimer
+            <span class="hidden-element">le critère</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+
+<div th:fragment="contenu_principal (resultList, nbResults,id,tooManyResult,nbResultsArti,searchField)" th:id="main_+${id}"
+  class="main-col" th:object="${tabForm}" th:with="searchedTxt=${query.group?.rules?.get(0).term}">
+
+  <input type="hidden" name="typePagination" th:value="${typePagination!=null?typePagination:'DEFAULT'}"/>
+  <div
+    th:replace="~{fragments/resultSearchHeader :: entete_recherche (${nbResults},${id},${tabForm},${nbResultsArti},${searchField})}"></div>
+
+  <div th:if="${tooManyResult== true}"
+    th:insert="~{fragments/tooManyResult :: too_many_result}"></div>
+
+
+
+  <div th:if="${nbResults &gt; 0 and !'all'.equals(id) && tooManyResult == false}"
+    th:insert="~{fragments/results :: liste_resultat (${resultList},${id},${typePagination!=null?typePagination:'DEFAULT'}, ${searchedTxt}, ${pageInfo})}"></div>
+  <div th:if="${nbResults &gt; 0 and 'all'.equals(id) && tooManyResult == false}"
+    th:insert="~{fragments/resultsAll :: liste_resultat_all (${resultList},${id}, ${searchedTxt})}"></div>
+  <div th:if="${nbResults == 0 && tooManyResult == false}"
+    th:insert="~{fragments/emptyResult :: empty_result}"></div>
+</div>

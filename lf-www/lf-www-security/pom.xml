@@ -1,0 +1,43 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>fr.gouv.lf.www</groupId>
+    <artifactId>lf-www-parent</artifactId>
+    <version>${revision}</version>
+  </parent>
+  <artifactId>lf-www-security</artifactId>
+  <name>lf-www-security</name>
+  <description>Module comportant la gestion de la sécurité</description>
+
+  <dependencies>
+    <!-- project dependencies -->
+    <dependency>
+      <groupId>fr.gouv.lf.commons</groupId>
+      <artifactId>lf-commons-core</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>fr.gouv.lf.engine</groupId>
+      <artifactId>lf-engine-api-client</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-core</artifactId>
+    </dependency>
+
+
+    <!-- SPRING dependencies-->
+    <!-- spring security -->
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-security</artifactId>
+    </dependency>
+    <dependency>
+        <groupId>com.nimbusds</groupId>
+        <artifactId>nimbus-jose-jwt</artifactId>
+        <version>10.5</version>
+    </dependency>
+  </dependencies>
+</project>

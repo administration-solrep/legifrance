@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre 1er : Dispositions modifiant le décret n° 93-622 du 27 mars 1993.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006089654</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416947" num="1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416948" num="2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416949" num="3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416950" num="4" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416951" num="5" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416952" num="6" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416954" num="7" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416955" num="8" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416956" num="9" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416957" num="10" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416958" num="11" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416959" num="12" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416960" num="13" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416961" num="14" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416962" num="15" ordre="644235" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416963" num="16" ordre="687184" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000249653" date_publi="2007-10-24" date_renseignee="T" date_signature="2007-10-22" mesure_nominative="F" ministere="MINISTERE DE L'ECOLOGIE, DU DEVELOPPEMENT ET DE L'AMENAGEMENT DURABLES" nature="DECRET" nature_ordre="4" nor="DEVA0758100D" num="2007-1510" num_parution_jo="0247">
+<TITRE_TXT c_titre_court="Décret n°2007-1510 du 22 octobre 2007" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000249653">Décret n° 2007-1510 du 22 octobre 2007 modifiant le décret n° 93-622 du 27 mars 1993 relatif au statut particulier du corps des techniciens supérieurs des études et de l'exploitation de l'aviation civile</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-1510 du 22 octobre 2007" debut="2007-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006057132">Décret n°2007-1510 du 22 octobre 2007 modifiant le décret n° 93-622 du 27 mars 1993 relatif au statut particulier du corps des techniciens supérieurs des études et de l'exploitation de l'aviation civile.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

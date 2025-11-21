@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006410984</ID>
+<ANCIEN_ID>ABHAIXXXXXX021ABXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/09/LEGIARTI000006410984.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006410984</CID>
+<NUM>21 A</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="86">901929</TECH_ORDRE>
+<DATE_DEBUT>2006-12-29</DATE_DEBUT>
+<DATE_FIN>2007-03-27</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000688578" date_publi="1985-12-29" date_renseignee="T" date_signature="1985-12-27" mesure_nominative="F" ministere="" nature="DECRET" nature_ordre="4" nor="" num="85-1389" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°85-1389 du 27 décembre 1985" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000688578">Décret n°85-1389 du 27 décembre 1985 RELATIF AUX ADMINISTRATEURS JUDICIAIRES,MANDATAIRES LIQUIDATEURS ET EXPERTS EN DIAGNOSTIC D'ENTREPRISE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-1389 du 27 décembre 1985" debut="1986-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006064821">Décret n°85-1389 du 27 décembre 1985 relatif aux administrateurs judiciaires, mandataires liquidateurs et experts en diagnostic d'entreprise</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089128" debut="1986-01-01" etat="ABROGE" fin="2007-03-27" id="LEGISCTA000006089128">Titre Ier : les administrateurs judiciaires</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117233" debut="1986-01-01" etat="ABROGE" fin="2007-03-27" id="LEGISCTA000006117233">Chapitre Ier : Etablissement de la liste des administrateurs judiciaires.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006135896" debut="1986-01-01" etat="ABROGE" fin="2007-03-27" id="LEGISCTA000006135896">Section II : Procédure d'inscription sur la liste des administrateurs judiciaires.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Titre Ier : les administrateurs judiciaires</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre Ier : Etablissement de la liste des administrateurs judiciaires.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section II : Procédure d'inscription sur la liste des administrateurs judiciaires.</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-12-29" etat="ABROGE" fin="2007-03-27" id="LEGIARTI000006410984" num="21 A" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p/>   NOTA : Décret 2006-1709 2006-12-23 art 75 : Spécificité d'application.<p/>
+<p/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La demande de retrait de la liste des administrateurs judiciaires est adressée par lettre recommandée avec demande d'avis de réception au secrétaire de la commission. Elle est accompagnée :<p/>
+<p/>   1° D'une attestation du commissaire aux comptes qui assure le contrôle de la comptabilité spéciale de l'administrateur judiciaire certifiant que l'ensemble des comptes de tiers ouverts au nom du professionnel à la Caisse des dépôts et consignations présente un solde nul en comptabilité et que les états de rapprochement bancaire ne font apparaître aucun chèque ou autre moyen de paiement en circulation ;<p/>
+<p/>   2° D'une attestation de la Caisse des dépôts et consignations certifiant que l'ensemble des comptes de tiers en numéraire, effets, valeurs et titres ouverts au nom du professionnel sont clôturés.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000646979" datedebut="2006-12-29" datepublitexte="2006-12-29" datesignatexte="2006-12-23" id="LEGIARTI000006418061" naturetexte="DECRET" nortexte="JUSC0620824D" num="4" numtexte="2006-1709" sens="source" typelien="CREATION">Décret n°2006-1709 du 23 décembre 2006 - art. 4 () JORF 29 décembre 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000820567" datedebut="2007-03-27" datepublitexte="2007-03-27" datesignatexte="2007-03-25" id="LEGIARTI000006261692" naturetexte="DECRET" nortexte="JUSX0600197D" num="3" numtexte="2007-431" sens="source" typelien="ABROGATION">Décret n°2007-431 du 25 mars 2007 - art. 3 (V) JORF 27 mars 2007</LIEN>
+</LIENS>
+</ARTICLE>

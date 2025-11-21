@@ -1,0 +1,240 @@
+<div id="advancedSearchFilterJURI" class="search-advanced-precise"
+  xmlns:th="http://www.thymeleaf.org" th:fragment="rechercheAvanceeJURI">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+    <div class="search-filter">
+      <fieldset>
+        <div class="search-filter-content-wrapper">
+          <div class="search-filter-criterion">
+            <fieldset>
+              <legend class="search-filter-criterion-title">Date ou période de décision</legend>
+              <div class="search-filter-criterion-content">
+                <div th:replace="~{fragments/dateRange :: frag (${juriFacetDateDecisionName},'dateDecision','Date ou période de décision','ds-range',${dateDecision})}"></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="search-filter-criterion">
+            <fieldset>
+              <div class="search-filter-criterion-content">
+                <div th:replace="~{fragments/facettePreciseJuri :: frag (${juriFacetJuridictionJudiciaireName},'facetJuridictionJudiciaire','Juridiction judiciaire',${facetJuridictionJudiciaire},false)}"></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="search-filter-criterion">
+            <fieldset>
+              <legend class="search-filter-criterion-title">Numéro d'affaire</legend>
+              <div class="search-filter-criterion-content">
+                <div class="search-text">
+                  <label class="hidden-element" th:for="searchJuriNumeroAffaire">Numéro d'affaire</label>
+                  <input th:id="searchJuriNumeroAffaire" type="text" placeholder="Ex. : 19-12.959" th:name="${juriFacetNumAffaireName}"
+                    class="form-control" th:value="${numeroAffaire}">
+                </div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="search-filter-criterion">
+            <fieldset>
+              <legend class="search-filter-criterion-title">ECLI</legend>
+              <div class="search-filter-criterion-content">
+                <div class="search-text">
+                  <label class="hidden-element" th:for="searchJuriECLI">ECLI</label>
+                  <input th:id="searchJuriECLI" type="text" placeholder="Ex. : ECLI:FR:CCASS:2021:C200098" th:name="${juriFacetEcliName}"
+                    class="form-control" th:value="${ecli}">
+                </div>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Plan de classement
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <a class="advancedPdcAccess" th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/juri/planclassement', '')}"
+                 th:href="${url}">Accéder au plan de classement</a>
+              <button class="js-simple-tooltip picto-info" th:data-simpletooltip-text="#{juri.planclassement.tooltip}">
+                <span class="icon" aria-hidden="true"></span>
+                <span class="hidden-element">Aide</span>
+              </button>
+            </div>
+            <div class="search-filter-criterion">
+              <div class="search-choice">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                  name="pdcRestreindreArret" id="RestreindreArretPlanClassement"
+                  value="T">
+                  <label class="form-check-label" for="RestreindreArretPlanClassement">Restreindre les résultats aux arrêts présents dans le plan de classement</label>
+                </div>
+              </div>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Chercher dans le plan de classement</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element" for="pdcSearchArbo">Plan de classement</label>
+                    <input id="pdcSearchArbo" type="text" th:name="${juriFacetPdcSearchArbroName}" th:placeholder="#{juri.planclassement.recherche}"
+                        class="text-input">
+                  </div>
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère plan de classement">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                          class="hidden-element">le critère plan de classement</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Cour de cassation
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div th:replace="~{fragments/facettePreciseJuri :: frag (${juriFacetCassationNatureDecisionName},'juriCassationNatureDecision','Nature de la décision',${juriCassationNatureDecision},true)}"></div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div class="search-filter-criterion-content">
+                  <div th:replace="~{fragments/facettePreciseJuri :: frag (${juriFacetCassationTypePublicationName},'cassationTypePublicationBulletin','Publication au bulletin',${cassationTypePublicationBulletin},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Bulletin</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element" th:for="searchJuriNumeroBulletin">Numéro</label>
+                    <input th:id="searchJuriNumeroBulletin" placeholder="Numéro" type="text" th:name="${juriFacetNumBulletinName}"
+                      class="form-control" th:value="${numeroBulletin}">
+                  </div>
+                  <div class="search-text">
+                    <label class="hidden-element" th:for="searchJuriAnneeBulletin">Année</label>
+                    <input th:id="searchJuriAnneeBulletin" type="text" placeholder="Année" th:name="${juriFacetAnneeBulletinName}"
+                      class="form-control" th:value="${anneeBulletin}">
+                  </div>
+                </div>
+                          </fieldset>
+                      </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div th:replace="~{fragments/facettePreciseJuri :: frag (${juriFacetCassationFormationName},'juriCassationFormation','Formation',${juriCassationFormation},true)}"></div>
+              </fieldset>
+            </div>
+          </div>
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou période de décision attaquée</legend>
+                  <div class="search-filter-criterion-content">
+                    <div th:replace="~{fragments/dateRange :: frag (${juriFacetDateDecisionAttaqueeName},'dateDecisionAttaquee','Date ou période de décision attaquée','ds-range',${dateDecisionAttaquee})}"></div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div th:replace="~{fragments/facettePreciseJuri :: frag (${juriFacetCassationDecisionAttaqueeName},'juriCassationDecisionAttaquee','Décision attaquée',${juriCassationDecisionAttaquee},true)}"></div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Lieu de la décision attaquée</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element" th:for="searchJuriLieuDecisionAttaquee">>Lieu de la décision attaquée</label>
+                    <input th:id="searchJuriLieuDecisionAttaquee" type="text" placeholder="Ex. : Bordeaux" th:name="${juriFacetLieuDecisionName}"
+                      class="form-control" th:value="${lieuDecisionAttaquee}">
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Juridictions d'appel
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div class="search-filter-criterion-content">
+                                <div th:replace="~{fragments/facettePreciseJuri :: frag (${juriFacetAppelSiegeAppelName},'juriAppelSiegeAppel','Siège de la cour',${juriAppelSiegeAppel},true)}"></div>
+                            </div>
+                        </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Juridictions du premier degré
+          <span class="tag-filter">
+            <span class="icon" aria-hidden="true"></span>
+            <span class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <div class="search-filter-criterion-content">
+                                <div th:replace="~{fragments/facettePreciseJuri :: frag (${juriFacetPremierDegreTypeJuridictionName},'premierDegreTypeJuridiction','Type de juridiction',${premierDegreTypeJuridiction},true)}"></div>
+                            </div>
+                        </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Siège de la juridiction</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element" th:for="searchJuriSiegeJuridiction">Siège de la juridiction</label>
+                    <input th:id="searchJuriSiegeJuridiction" type="text" placeholder="Ex. : Orléans" th:name="${juriFacetPremierDegreSiegeName}"
+                      class="form-control" th:value="${siegeJuridiction}">
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+  </fieldset>
+</div>

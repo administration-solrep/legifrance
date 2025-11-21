@@ -1,0 +1,23 @@
+{
+    "recherche": {
+        "champs": [
+            {
+                "typeChamp": "ALL",
+                "criteres": [
+                    {
+                        "proximite": 2,
+                        "valeur": "cour",
+                        "typeRecherche": "UN_DES_MOTS"
+                    }
+                ]
+            }
+        ],
+        "filtres": [
+            {
+                "facette": "APPEL_SIEGE_APPEL",
+                "valeurs": ["LYON"]
+            }
+        ]
+    },
+    "fond" : "JURI"
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="yourSearch" th:remove="${query==null}?all"
+    class="search-resume">
+    <h1 class="search-resume-title">Votre recherche</h1>
+    <th:block th:if="${query!=null and query.group!=null}"
+      th:with="search=${query.group}">
+      <th:block th:if="${isAdvancedResult=='true'}">
+        <ul class="search-resume-list">
+          <li class="search-resume-item">
+            <p class="search-resume-rule">
+              <strong th:class="'param-content '+${selectedBase.dataIcon}">
+                <span class="icon" aria-hidden="true"></span> <span>[[#{__${selectedBase.label}__}]]</span>
+              </strong>
+            </p> <input id="tab_selection" type="hidden" name="tab_selection"
+                  th:value="${selectedBase.value}" />
+          </li>
+        </ul>
+      </th:block>
+              <th:block
+                th:if="${((search.groups != null and !search.groups.isEmpty()) or search.rules != null) and isAdvancedResult=='true'}">
+                <input type="hidden" name="query" th:value="${query.toStringValue()}"/>
+                <ul
+                  th:insert="~{fragments/searchGroupSumary :: sumUpGroup(${search}, true)}"></ul>
+              </th:block>
+              <th:block
+            th:if="${search.rules != null and search.rules.size()<2 and isAdvancedResult!='true'}"
+            th:with="myrule=${search.rules.get(0)}">
+            <div th:value="${selectedBase.value}"></div>
+            <div class="search-base">
+              <div class="search-select js-collapsible"
+                data-collapsible-close="true" th:value="${selectedBase.value}">
+                <button id="search-select-filter-field-00"
+                    class="search-select-cta js-collapsible-cta"
+                    aria-expanded="false"
+                    aria-controls="search-select-tip-field-00"
+                    aria-describedby="label-recherche" type="button" data-icon="${selectedBase.icon}" value="${selectedBase.value}">
+                  <span class="text">[[#{__${selectedBase.label}__}]]</span>
+                </button>
+                <div id="search-select-tip-field-00"
+                  class="search-select-content js-collapsible-content"
+                  aria-hidden="true">
+                  <span class="arrow" aria-hidden="true" style="left: 140px;"></span>
+                  <fieldset>
+                    <legend class="hidden-element">Sélectionner un fonds</legend>
+                    <div class="search-choice result-search-field-base">
+                      <th:block
+                          th:each="enumBase : ${T(fr.gouv.lf.www.shared.dto.SearchBase).values()}">
+                        <div class="form-radio">
+                          <input class="form-check-input"
+                              data-autoclose="true"
+                              th:data-icon="${enumBase.dataIcon != null?enumBase.dataIcon:''}"
+                              th:id="'select-filter-field-result-base-'+${enumBase.id}"
+                              type="radio"
+                              name="tab_selection"
+                              th:value="${enumBase.value}"
+                              th:data-url="${enumBase.url.split('/')[2]}"
+                              th:checked="${enumBase.equals(selectedBase)}"
+                              onclick="validateTroncatureSearchAdvancesSltFondAndReloadChamps(this.getAttribute('value'))"/>
+                          <label class="form-check-label fond-recherche"
+                              th:for="'select-filter-field-result-base-'+${enumBase.id}">[[#{__${enumBase.label}__}]]</label>
+                        </div>
+                      </th:block>
+                    </div>
+                  </fieldset>
+                </div>
+              </div>
+              <div class="search-select js-collapsible"
+                data-collapsible-close="true">
+                <button id="search-select-filter-field-01"
+                  class="search-select-cta js-collapsible-cta"
+                  aria-expanded="false"
+                  aria-controls="search-select-tip-field-01"
+                  aria-describedby="label-recherche" type="button" data-icon="">
+                  <span class="text">[[#{__${myrule.ruleTarget.targetLabel}__}]]</span>
+                </button>
+                <div id="search-select-tip-field-01"
+                  class="search-select-content js-collapsible-content"
+                  aria-hidden="true">
+                  <span class="arrow" aria-hidden="true" style="left: 140px;"></span>
+                  <fieldset>
+                    <legend class="hidden-element">Sélectionner un champ</legend>
+                    <div class="search-choice result-search-field"
+                      th:data-base="${selectedBase.value}">
+                      <th:block
+                        th:each="target : ${targetTypes}">
+                        <div class="form-radio">
+                          <input class="form-check-input"
+                            data-autoclose="true"
+                            th:id="'select-filter-field-result-'+${target}"
+                            th:value="${target}"
+                              type="radio"
+                              name="searchField"
+                            th:checked="${target.equals(myrule.ruleTarget)}"
+                                 th:data-id="${id}"
+                            onclick="validateTroncatureSearchAdvancesSltChmp('select-target-group',this.getAttribute('data-id'),this.getAttribute('value'),'false')"
+                              th:data-default-rule="${target == myrule.ruleTarget ? myrule.type : target.getDefaultRule()}">
+                          <label class="form-check-label"
+                            th:for="'select-filter-field-result-'+${target}">[[#{__${target.targetLabel}__}]]</label>
+                        </div>
+                      </th:block>
+                    </div>
+                  </fieldset>
+                </div>
+              </div>
+              <div class="search-input">
+                <label for="query-result" class="hidden-element">[[#{searchbar.cue}]]</label>
+                <input id="query-result" type="text" name="query"
+                  class="text-input" th:placeholder="#{searchbar.cue}"
+                  th:value="${myrule.term.equals('*') ? '' : myrule.term} "
+                  autocomplete="off"
+                  onkeyup="validateTroncatureSearchPreciseQueryResult('')"/>
+              </div>
+              <input type="hidden" name="searchProximity" th:value="${myrule.proximity}"/>
+              <input type="hidden" name="searchType" th:value="${myrule.type}"/>
+            </div>
+            <button type="button" class="form-submit search"
+              id="reload-search-button-fond"
+              title="Relancer la recherche pour mettre à jour les résultats">
+              <span class="text">
+                Relancer la recherche <span class="hidden-element">pour mettre à jour les résultats</span>
+              </span>
+              <span class="icon" aria-hidden="true"></span>
+            </button>
+          </th:block>
+
+
+          <th:block th:if="${(search.groups != null and !search.groups.isEmpty()) or (search.rules !=null and search.rules.size()>1) or (isAdvancedResult!=null && isAdvancedResult == 'true')}">
+            <a href="javascript:void(0)" class="search-resume-modify">
+            <span class="text">Modifier la recherche</span> <span class="icon" aria-hidden="true"></span>
+            </a>
+          </th:block>
+          <input type="hidden" name="isAdvancedResult" th:value="${isAdvancedResult}" aria-hidden="true"/>
+
+      </th:block>
+
+      <th:block th:if="${(query==null or query.group==null) and (isAdvancedResult!=null && isAdvancedResult == 'true')}">
+        <ul class="search-resume-list">
+          <li class="search-resume-item">
+            <p class="search-resume-rule">
+              <strong th:class="'param-content '+${selectedBase.dataIcon}">
+                <span class="icon" aria-hidden="true"></span> <span>[[#{__${selectedBase.label}__}]]</span>
+              </strong>
+            </p> <input type="hidden" name="tab_selection"
+            th:value="${selectedBase.value}" />
+          </li>
+        </ul>
+          <a href="javascript:void(0)" class="search-resume-modify">
+            <span class="text">Modifier la recherche</span> <span class="icon" aria-hidden="true"></span>
+          </a>
+          <input type="hidden" name="isAdvancedResult" th:value="${isAdvancedResult}" aria-hidden="true"/>
+      </th:block>
+      <th:block th:if="${isAdvancedResult != 'true' && query!=null && query.group != null && query.group.rules != null && query.group.groups != null
+        && query.group.rules.size() < 2 && query.group.groups.size() < 1 && tab_selection != 'all'}">
+      <a href="javascript:void(0)" class="search-resume-modify">
+          <span class="text">Passer en recherche avancée</span> <span class="icon" aria-hidden="true"></span>
+        </a>
+        <input type="hidden" name="isAdvancedResult" th:value="${isAdvancedResult}" aria-hidden="true"/>
+      </th:block>
+      <th:block th:if="${isAdvancedResult != 'true' && tab_selection == 'all'}" >
+      <a href="javascript:void(0)" class="search-resume-modify-precise" style="display:none">
+          <span class="text">Affiner la recherche</span> <span class="icon" aria-hidden="true"></span>
+        </a>
+        <input type="hidden" name="isAdvancedResult" th:value="${isAdvancedResult}" aria-hidden="true"/>
+      </th:block>
+      <script th:inline="javascript">
+            /*<![CDATA[*/
+              var resultSearchConfigs = [];
+
+              /*[# th:each="config : ${T(fr.gouv.lf.www.shared.dto.SearchConfig).values()}"]*/
+
+                  var config = {base:/*[[${config.base}]]*/,value:/*[[${config.base.value}]]*/,url:/*[[${config.base.url}]]*/,sort:/*[[${config.base.getLstAvailableSort()}]]*/,defaultTarget:/*[[${config.defaultTarget}]]*/,targets:/*[[${isAdvancedResult!=null && isAdvancedResult == 'true' ?config.stringifyAdvancedTarget():config.stringifyTarget()}]]*/};
+                  resultSearchConfigs.push(config);
+              /*[/]*/
+          /*]]>*/
+        </script>
+    </div>
+
+</body>
+</html>

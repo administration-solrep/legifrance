@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006410146</ID>
+<ANCIEN_ID>PBAXXXXXXXX5X0047AAAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/01/LEGIARTI000006410146.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006410146</CID>
+<NUM>47</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="88">343592</TECH_ORDRE>
+<DATE_DEBUT>1976-01-01</DATE_DEBUT>
+<DATE_FIN>2012-01-23</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089127" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089127">Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117223" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117223">Titre III : La compétence.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006135862" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006135862">Chapitre II : La compétence territoriale.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre III : La compétence.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre II : La compétence territoriale.</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="2012-01-23" id="LEGIARTI000006410146" num="47" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-23" etat="MODIFIE" fin="2017-09-01" id="LEGIARTI000025191414" num="47" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034757114" num="47" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>Lorsqu'un magistrat ou un auxiliaire de justice est partie à un litige qui relève de la compétence d'une juridiction dans le ressort de laquelle celui-ci exerce ses fonctions, le demandeur peut saisir une juridiction située dans un ressort limitrophe. <p/>
+<p/>
+<p/>Le défendeur ou toutes les parties en cause d'appel peuvent également demander le renvoi devant une juridiction choisie dans les mêmes conditions ; il est alors procédé comme il est dit à <a alt="Code de procédure civile - art. 97 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006070716&amp;idArticle=LEGIARTI000006410204&amp;dateTexte=&amp;categorieLien=cid">l'article 97</a>.<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datedebut="2999-01-01" datepublitexte="1975-12-09" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret 75-1123 1975-12-05 JORF 9 décembre 1975 rectificatif JORF 27 janvier 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000029167936" datedebut="2999-01-01" datepublitexte="2014-07-01" datesignatexte="2014-06-30" id="JORFARTI000029168392" naturetexte="DECRET" nortexte="JUSC1406675D" num="119" numtexte="2014-736" sens="cible" typelien="CITATION">DÉCRET n°2014-736 du 30 juin 2014 - art. 119, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datedebut="2014-07-02" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000029174182" naturetexte="CODE" nortexte="" num="R662-3-1" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. R662-3-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datedebut="2012-01-23" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000025191482" naturetexte="CODE" nortexte="" num="771" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 771 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datedebut="1981-05-14" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006410204" naturetexte="CODE" nortexte="" num="97" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 97 (V)</LIEN>
+</LIENS>
+</ARTICLE>

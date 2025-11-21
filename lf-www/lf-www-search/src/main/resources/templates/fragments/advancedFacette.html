@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <fieldset th:fragment="advancedFacette (facettes,id)" class="search-filter advanced-filter" th:id="${id}+'-advanced-filter'">
+      <legend class="search-filter-title js-expandmore">Filtres avancés</legend>
+      <div class="js-to_expand is-opened oc_status facette-content" id="champDateOC">
+        <ul class="select-a11y">
+          <li th:each="facette:${facettes}" th:id="'filtre-'+__${facette.typeField}__">
+            [[#{result.advanced.filter.__${facette.typeField}__}]]
+            <button class="tag-item-supp tag-item-category delete-advanced-filter" th:title="#{result.advanced.filter.__${facette.typeField}__.deleteAll}"
+                    type="button" th:data-type="${facette.typeField}"
+                    onclick="deleteAdvancedFilter('filtre-'+this.getAttribute('data-type'),'jorf-advanced-filter')">
+                    <span class="sr-only">supprimer</span>
+                    <span class="icon-delete" aria-hidden="true"></span>
+            </button>
+            <ul class="list-inline list-selected">
+              <li th:each="data,iter : ${facette.values}" th:id="'filtre-' + ${facette.typeField} + '-' + ${iter.index}">
+                <span th:id="'select-choice-'+${iter.index}" class="tag-item" th:data-value="${data.value.label}">
+                  <input type="hidden" th:name="${facette.typeField}" th:value="${data.key}"/>
+                  [[${data.value.label}]]
+                  <button class="tag-item-supp delete-advanced-filter" title="Supprimer l'élément" type="button"
+                          th:data-type="${facette.typeField}" th:data-index="${iter.index}"
+                          onclick="deleteAdvancedFilter('filtre-'+ this.getAttribute('data-type') + '-' + this.getAttribute('data-index'),'filtre-'+this.getAttribute('data-type'))">
+                    <span class="sr-only">supprimer</span>
+                    <span class="icon-delete" aria-hidden="true"></span>
+                  </button>
+                </span>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+  </fieldset>
+</body>
+</html>

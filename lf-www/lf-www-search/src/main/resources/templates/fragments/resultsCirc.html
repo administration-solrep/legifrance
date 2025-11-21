@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+  <div th:fragment="liste_resultat_circ (resultList, tabName)">
+    <div class="loader" th:remove="${resultList!=null}?all"></div>
+    <article class="result-item" th:each="result : ${resultList}">
+      <div>
+        <th:block
+          th:if="${result.titles!=null and result.titles.size() > 0}">
+          <h2 class="title-result-item" th:data-id="${result.titles[0].cid}"
+          th:classappend="${(result.titles[0].title!=null && result.titles[0].title.length() > 485 ? ' typo-xxs':'')}" >
+            <span aria-hidden="true" class="title-icon"></span> <a
+              th:remove="${!result.hasUrl()} ? tag"
+              th:href="|${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.url,searchParameter)}|"
+              th:id="id+${result.titles[0].cid}">[(${result.titles[0].title})]</a>
+          </h2>
+        </th:block>
+        <div class="content item-for-liste-idcc"
+          th:remove="${result.text==null}?tag">
+          <div class="teaser" th:remove="${result.text==null}?all">
+            <blockquote th:utext="'[...]' + ${result.text}+ '[...]'">Contenu du
+              texte</blockquote>
+          </div>
+
+          <div>
+
+            <a target="_blank" rel="noopener noreferrer nofollow"
+              th:href="'/download/pdf/circ?id='+${result.titles[0].cid}"
+              class="doc-download doc-small" th:title="'Consulter (PDF - ' + ${result.attachmentSize} + ', nouvelle fenêtre)'"
+              style="margin: auto; font-size: 0.9em;"> <span
+              style="padding: 2px 0px 2px 7px;"> Consulter <span
+                class="info-doc">PDF - [[${result.attachmentSize}]]</span>
+            </span>
+
+            </a>
+          </div>
+        </div>
+        <div>
+          <em>NOR : [[${result.nor}]]</em>
+        </div>
+        <div>Date de signature : [[${result.displayedDateTexte()}]] |
+          Date de mise en ligne : [[${result.displayedDatePublication()}]]
+        </div>
+
+      </div>
+    </article>
+    <th:block th:if="${resultList!=null && resultList.size() ==0}">
+      <div class="container-pager" th:insert="~{fragments/emptyPage :: emptyPage}"></div>
+    </th:block>
+    <th:block th:if="${resultList!=null}">
+      <div class="container-pager"
+        th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

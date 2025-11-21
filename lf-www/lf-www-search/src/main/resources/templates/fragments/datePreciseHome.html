@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <th:block th:fragment="date (name,id,label,type,value)">
+    <th:block th:if="${!type.equals('ds-range')}">
+      <div class="search-date home">
+        <div class="date-selector dates ds-unique"
+          th:attr="data-disabled-dates=${disabledDate!=null? disabledDate:''}, data-min-date=${minDate!=null?minDate:''}, data-max-date=${maxDate!=null?maxDate:''}, data-datepicker-label=${'Choisir votre date ('+label+')'}">
+          <label th:for="${id}"
+            th:class="${type.equals('ds-unique-no-label')?'hidden-element':''}">
+            [[${label}]] <span class="hidden-element">(format :
+              JJ/MM/AAAA)</span>
+          </label> <input th:id="${id}" class="input-date home" type="text"
+            placeholder="JJ/MM/AAAA" maxlength="10" th:name="${name}"
+            th:value="${value}"
+            data-validation="date_unique_format(dd/mm/yyyy)"
+            data-validation-display-mode="tooltip">
+        </div>
+      </div>
+    </th:block>
+    <th:block th:if="${type.equals('ds-range')}"
+      th:with="value_start=${!#strings.isEmpty(#strings.substringBefore(value,' > ')) ? #strings.substringBefore(value,' > ') : value},value_end=${!#strings.isEmpty(#strings.substringAfter(value,' > ')) ? #strings.substringAfter(value,' > ') : value}">
+      <div class="search-date home">
+        <div class="date-selector dates ds-unique"
+          th:attr="data-disabled-dates=${disabledDate!=null? disabledDate:''}, data-min-date=${minDate!=null?minDate:''}, data-max-date=${maxDate!=null?maxDate:''}"
+          data-datepicker-label="Choisir la date de début">
+          <label th:for="${id+'_start'}"
+            th:class="${type.equals('ds-range')?'hidden-element':''}">
+            Date de début <span class="hidden-element">Format
+              JJ/MM/AAAA ou MM/AAAA ou AAAA. Les formats MM/AAAA ou AAAA
+              renseigneront automatiquement les 2 champs pour une période d'un
+              mois entier ou d'une année entière.</span>
+          </label> <input th:id="${id+'_start'}" class="input-date home" type="text"
+            placeholder="JJ/MM/AAAA" maxlength="10" th:value="${value_start}"
+                          onkeyup="changeDateRangeEvent(this.getAttribute('data-id'));" th:data-id="${id}"
+            data-validation="date_multiple_formats(dd/mm/yyyy)"
+            data-validation-display-mode="tooltip" />
+        </div>
+      </div>
+      <div class="arrow">
+        <input type="hidden" aria-hidden="true" th:name="${name}"
+          th:id="${id}" th:value="${value}" /> <span class="icon"
+          aria-hidden="true"></span>
+      </div>
+      <div class="search-date home">
+        <div class="date-selector dates ds-unique"
+          th:attr="data-disabled-dates=${disabledDate!=null? disabledDate:''}, data-min-date=${minDate!=null?minDate:''}, data-max-date=${maxDate!=null?maxDate:''}"
+          data-datepicker-label="Choisir la date de fin">
+          <label th:for="${id+'_end'}" class="hidden-element"> Date
+            de fin <span class="hidden-element">Format JJ/MM/AAAA ou
+              MM/AAAA ou AAAA. Les formats MM/AAAA ou AAAA renseigneront
+              automatiquement les 2 champs pour une période d'un mois entier ou
+              d'une année entière.</span>
+          </label> <input th:id="${id+'_end'}" class="input-date home" type="text"
+            placeholder="JJ/MM/AAAA" maxlength="10" th:value="${value_end}"
+                          onkeyup="changeDateRangeEvent(this.getAttribute('data-id'));" th:data-id="${id}"
+            data-validation="date_multiple_formats(dd/mm/yyyy)"
+            th:data-validation-display-mode="tooltip" />
+        </div>
+      </div>
+    </th:block>
+  </th:block>
+</body>
+</html>

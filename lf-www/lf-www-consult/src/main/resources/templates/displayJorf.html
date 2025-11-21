@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:eli="http://data.europa.eu/eli/ontology#"
+    xmlns:th="http://www.thymeleaf.org"
+    th:insert="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+          <div class="head-code-page">
+        <h1 th:class="${#strings.length(jorfText.title)<200}?main-title:main-title-light" th:utext="${jorfText.title}">Code de la consommation</h1>
+            <div class="jo-subtitle">
+
+    <div class="top-page-jo">
+              <span th:remove="${jorfText.nor==null}?all" th:utext="'NOR : '+${jorfText.nor}+'<br/>'">NOR : [[${jorfText.nor}]]<br/></span>
+        <div th:remove="${jorfText.hasLoda==null || jorfText.hasLoda == false} ? all" class="word-break-all"><a th:href="${urlNavigation}" th:remove="${urlNavigation==''} ? tag">Accéder à la version consolidée<br/></a></div>
+              <span th:remove="${jorfText.eli==null} ? all" th:utext="'ELI : '+${jorfText.eli}+'<br/>'" class="word-break-all">ELI : [[${jorfText.eli}]]<br/></span>
+              <span th:remove="${jorfText.alias==null} ? all" th:utext="'Alias : '+${jorfText.alias}+'<br/>'" class="word-break-all">Alias : [[${jorfText.alias}]]<br/></span>
+              <span th:remove="${jorfText.jorfText==null} ? all" class="word-break-all"><a th:href="${jorfText.jorfUrl}" th:remove="${jorfText.jorfUrl==''} ? tag">[[${jorfText.jorfText}]]<br/></a></span>
+              <span th:remove="${jorfText.textNumber==null} ? all">Texte n° [[${jorfText.textNumber}]]<br/></span>
+        </div>
+        <th:block th:if="${jorfText.jorfFile != null and !jorfText.getJorfFile().isEmpty()}">
+        <div class="top-page-jo-button" th:remove="${jorfText.hasSinglePdf == false} ? all">
+        <a th:if="${!jorfText.isJorfFileJoPat() and !jorfText.getInap()}" target="_blank" rel="noopener noreferrer nofollow" th:href="${pagePdf != null} ? '/download/pdf?id='+${jorfText.jorfFile.get(0).id} + '&pagePdf='+ ${pagePdf} : '/download/pdf?id='+${jorfText.jorfFile.get(0).id}" class="doc-download top-page-jo-download" th:title="'Extrait du Journal officiel électronique authentifié (PDF - ' + ${jorfText.jorfFile.get(0).displaySize} + ', nouvelle fenêtre)'">
+          <span>Extrait du Journal officiel électronique authentifié <span class="info-doc">PDF - [[${jorfText.jorfFile.get(0).displaySize}]]</span></span>
+        </a>
+        </div>
+        </th:block>
+        </div>
+        <div th:if="${jorfText.appellations!= null && !jorfText.appellations.isEmpty()}"
+          class="bloc-info">
+        <h3>Intitulé(s) non officiel(s)</h3>
+        <ul class="picto-list">
+          <li th:each="appellation:${jorfText.appellations}" th:utext="${appellation}" />
+        </ul>
+        </div>
+        <th:block th:if="${!#lists.isEmpty(jorfText.dossiersLegislatifs)}">
+        <ul th:replace="~{fragments/listeDossiersLegislatifs :: listeDossierLegi (${jorfText.dossiersLegislatifs}, 'consultation')}">
+        </ul>
+        </th:block>
+
+        <div class="small-search-block" role="search">
+          <fieldset>
+            <legend class="hidden-element" id="jorfSearchInfo">Recherche simple dans le code</legend>
+            <label for="small-search" class="hidden-element">[[#{jorf.sommaire.recherche}]]</label>
+            <input id="small-search"
+              type="text" class="text-input"
+              th:placeholder="#{jorf.sommaire.recherche}">
+
+            <p class="nbResult" role="status"></p>
+            <div class="form-radio" role="radiogroup">
+
+              <input name="search" class="form-radio-input" type="text" id="searchInSectionCode"/>
+            </div>
+            <input type="hidden" th:value="${jorfText.titleHash}" id="jorfTitleInput"/>
+            <button type="submit" class="form-submit search  search-loda-jorf" id="recherche-sommaire">
+              <span aria-hidden="true" class="icon"></span> <span
+                class="hidden-element">Valider la recherche</span>
+            </button>
+            <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire"
+              id="reset-link-sommaire" href="javascript:void(0)">Réinitialiser</a>
+          </fieldset>
+        </div>
+
+            <th:block th:if="${chronolegiObject!=null && chronolegiObject.isAffichable}" th:with="isNavigationDate= true">
+              <div class="loda" th:insert="~{fragments/chronolegi :: chrono}"></div>
+            </th:block>
+          </div>
+
+          <th:block th:if="${chronolegiObject!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+          <p class="vigor-title version" th:remove="${''.equals(jurisState)}?all">Version [[${jurisState}]]</p>
+
+    <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+    <div class="page-content">
+
+      <div class="summary-box">
+        <a class="summary-link closed"
+          th:if="${jorfText.lstSubParts!=null && !jorfText.lstSubParts.isEmpty() && !jorfText.subPartsContainsOnlyArticle()}"
+          href=""
+          id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          onkeypress="buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire');buildSummaryOnClick();return false;"
+          data-off="Naviguer dans le sommaire"
+          data-on="Replier le sommaire"
+          th:isSummaryLoaded="0">
+          Naviguer dans le sommaire
+        </a>
+
+        <div th:replace="~{fragments/sommaireJorfText :: sommaire_jorf_text(${sommaireJorfText}, ${dateConsult})}"></div>
+      </div>
+      <div data-anchor="topAnchor"></div>
+
+      <div class="summary-preface"
+        th:remove="${jorfText.notice==null} ? all"
+        th:utext="${jorfText.notice}"></div>
+      <div class="summary-preface" th:remove="${jorfText.visa==null} ? all"
+        th:utext="${jorfText.visa}"></div>
+      <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}">
+      <input type="hidden" id="pagePdf" th:value="${pagePdf}">
+      <ul
+        class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element"
+        data-on="Replier" data-off="Déplier"
+        th:remove="${jorfText.lstSubParts == null or jorfText.lstSubParts.isEmpty()}?all" id="liste-sommaire">
+        <li
+          th:replace="~{fragments/section :: listSections(${jorfText.lstSubParts}, ${jorfText.cid},'', ${searchParameter})}"></li>
+      </ul>
+      <div class="summary-annexe"
+        th:remove="${jorfText.signers==null} ? all"
+        th:utext="${jorfText.signers}"></div>
+
+      <th:block th:if="${jorfText.isComporteLiensSP()}">
+        <div class="tabs-secondary tabs-main" id="spTextButton">
+          <button class="js-tab-secondary tabs__link ajax-load-tab-liens-service-public tab-first-order" tabindex="0" th:id="'tip-tab-liens-sp-'+${jorfText.id}+'-button'" th:data-tip="'tip-tab-liens-sp-'+${jorfText.id}" th:data-textecid="${jorfText.cid}" th:data-context="text" aria-expanded="false" th:aria-describedby="${jorfText.id}" onclick="eulerianClick(this, 'InformationsPratiques')">
+            [[#{article.liens.service.public}]]
+          </button>
+          <div th:id="'tip-tab-liens-sp-'+${jorfText.id}" class="tabs-secondary-content" aria-hidden="true">
+            <div class="hidden-element js-first" tabindex="-1">[[#{article.liens.service.public}]]</div>
+            <div th:id="'tip-tab-liens-sp-'+${jorfText.id}+'-content'" class="loader"></div>
+          </div>
+        </div>
+      </th:block>
+
+      <div class="summary-annexe"
+        th:remove="${jorfText.prepWork==null} ? all"
+        th:utext="${jorfText.prepWork}"></div>
+
+      <th:block
+        th:if="${jorfText.jorfFile != null and !jorfText.getJorfFile().isEmpty() and jorfText.hasSinglePdf}">
+        <a th:if="${!jorfText.isJorfFileJoPat() and !jorfText.getInap()}"
+          target="_blank" rel="noopener noreferrer nofollow"
+          th:href="${pagePdf != null} ? '/download/pdf?id='+${jorfText.jorfFile.get(0).id} + '&pagePdf='+ ${pagePdf} : '/download/pdf?id='+${jorfText.jorfFile.get(0).id}"
+          class="doc-download"
+          th:title="'Extrait du Journal officiel électronique authentifié (PDF - ' + ${jorfText.jorfFile.get(0).displaySize} + ', nouvelle fenêtre)'">
+          <span>Extrait du Journal officiel électronique authentifié <span
+            class="info-doc">PDF -
+              [[${jorfText.jorfFile.get(0).displaySize}]]</span>
+        </span>
+        </a>
+        <th:block
+          th:if="${!jorfText.isJorfFileJoPat() and jorfText.getInap()}">
+          <div class="btn-center">
+            <a rel="nofollow" class="download-link-secure doc-download"
+              role="button" href="javascript:void(0)"
+              th:data-textid="${jorfText.jorfFile.get(0).getDownloadId()}">
+              <span> Accéder à l’espace protégé <span class="info-doc">PDF
+                  - [[${jorfText.jorfFile.get(0).displaySize}]]</span>
+            </span>
+            </a>
+          </div>
+          <div class="secure-download hidden-div"
+            th:id="'secure-download-'+${jorfText.jorfFile.get(0).getDownloadId()}"></div>
+        </th:block>
+
+        <th:block th:if="${jorfText.isJorfFileJoPat()}"
+          th:each="joPat:${jorfText.getJorfFile()}">
+          <th:block th:if="${joPat!=null and joPat.datePubli!=null}">
+            <a rel="nofollow" class="download-link-secure doc-download"
+              role="button" href="javascript:void(0)"
+              th:data-textid="${joPat.getDownloadId()}"> <span>
+                Télécharger le [(${joPat.title})] (version papier numérisée) <span
+                class="info-doc">PDF - [[${joPat.displaySize}]]</span>
+            </span>
+            </a>
+
+            <div class="secure-download hidden-div"
+              th:id="'secure-download-'+${joPat.getDownloadId()}"></div>
+          </th:block>
+        </th:block>
+      </th:block>
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'publications_officielles';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'jorf';
+
+      //page_category2
+      pageCategory2 = 'texte';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+
+    // Pour le chargement du sommaire d'un texte JORF a la demande.
+    function buildSummaryOnClick(){
+      var data = {
+        cid: /*[[${cid}]]*/,
+        textCid : /*[[${textCid}]]*/,
+        searchedString : /*[[${searchedString}]]*/,
+        summaryFund : /*[[${summaryFund}]]*/
+      };
+      buildSummary(data);
+    }
+  </script>
+
+  <div th:remove="${jorfText.eli==null || eliJo==null} ? all" id="belongs">
+
+    <span th:about="${eliJo}" property="eli:date_document"
+        datatype="xsd:date"
+        th:content="|${formattedDateTexte}|"></span>
+
+    <span th:about="${eliJo}" property="eli:date_publication"
+        datatype="xsd:date"
+        th:content="|${formattedConsultDate}|"></span>
+
+    <span th:about="${eliJo}" property="eli:first_date_entry_in_force"
+        datatype="xsd:date"
+        content="null"></span>
+
+    <span property="eli:id_local"
+        th:content="|${jorfText.nor}|"></span>
+
+    <span th:about="${jorfText.eli} + '/fr'" property="eli:title"
+        typeof="eli:LegalExpression"
+        th:content="|${jorfText.title}|"></span>
+
+    <span property="eli:type_document"
+        th:content="|${jorfText.nature}|"></span>
+
+    <span th:about="${jorfText.eli} + '/fr'" rel="eli:language"
+        resource="http://publications.europa.eu/resource/authority/language/FRA"></span>
+
+    <span th:about="${jorfText.eli} + '/fr/html'" rel="eli:format"
+        resource="http://www.iana.org/assignments/media-types/application/html"></span>
+
+    <span th:about="${jorfText.eli} + '/fr'" rel="eli:realizes"
+        th:resource="${eliJo}"></span>
+
+    <span th:about="${eliJo.substring(1, eliJo.lastIndexOf('/'))}" rel="eli:has_part"
+        th:resource="${eliJo}"
+        typeof="eli:LegalResource" ></span>
+
+    <span th:about="${jorfText.eli} + '/fr'" rel="eli:is_embodied_by"
+        th:resource="${jorfText.eli} + '/fr/html'"
+        typeof="eli:LegalExpression"></span>
+
+    <span th:about="${jorfText.eli} + '/fr/html'" rel="eli:embodies"
+        th:resource="${jorfText.eli} + '/fr'"
+        typeof="eli:Format"></span>
+
+  </div>
+</body>
+</html>

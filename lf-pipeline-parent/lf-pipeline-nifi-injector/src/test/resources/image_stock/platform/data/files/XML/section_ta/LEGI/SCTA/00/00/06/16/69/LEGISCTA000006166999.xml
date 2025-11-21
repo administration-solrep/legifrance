@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre II : Ouvrages de défense des côtes ou de sécurité maritime</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2004-12-21</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006166999</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2004-12-21" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000006540409" num="L5112-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029738470" num="L5112-1" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006540410" num="L5112-2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-12-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006540412" num="L5112-3" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2004-12-21" etat="MODIFIE" fin="2005-12-13" id="LEGIARTI000006540411" num="L5112-3" ordre="171796" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071307" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la défense." debut="2004-12-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006071307">Code de la défense</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006096399" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006096399">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006120663" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006120663">PARTIE 5 : DISPOSITIONS ADMINISTRATIVES ET FINANCIÈRES</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006137724" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006137724">LIVRE Ier : DISPOSITIONS DOMANIALES</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006151532" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006151532">TITRE Ier : SERVITUDES</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

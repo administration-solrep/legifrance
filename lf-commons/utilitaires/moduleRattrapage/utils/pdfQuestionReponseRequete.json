@@ -1,0 +1,1 @@
+{"query": {"bool": {"must": [{"prefix": {"pathToFile": "/ANQUE_SENQUE/"}}],"must_not": [],"should": []}}}

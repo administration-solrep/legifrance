@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<th:block th:fragment="listTableResult(lstTable)">
+
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+
+    <h1 class="main-title">[[${year}]]</h1>
+
+    <article class="result-item" th:each="map : ${lstTable}" >
+      <h2 class="title-result-item">
+        <span class="title-icon" aria-hidden="true"></span>
+        [[${map.key}]]
+      </h2>
+      <div class="content">
+        <ul style="list-style: none;">
+          <li th:each="table : ${map.value}">
+            <span class="picto picto-rf" aria-hidden="true"></span>
+            <a  target="_blank" rel="noopener noreferrer nofollow" th:href="${'/download/pdf?id='+table.fileId}"
+              th:title="${#messages.msg(table.label)} + ' - PDF - ' + ${table.fileSize} + ' - Nouvelle fenêtre'">
+              [[${#messages.msg(table.label)}]] </a> &nbsp; | &nbsp; téléchargement PDF - [[${table.fileSize}]]
+          </li>
+        </ul>
+      </div>
+    </article>
+
+</th:block>
+</html>

@@ -1,0 +1,15 @@
+<div th:fragment="contenu_principal (resultList, nbResults,id,tooManyResult)" th:id="main_+${id}"
+  class="main-col" th:object="${searchAccoForm}">
+  <h1 class="main-title">Accords d'entreprise</h1>
+  <div
+    th:replace="~{fragments/resultHeader :: entete_recherche (${nbResults},${id},${searchAccoForm})}"></div>
+
+  <div th:if="${tooManyResult== true}"
+    th:insert="~{fragments/tooManyResult :: too_many_result}"></div>
+
+  <div th:if="${nbResults &gt; 0 && tooManyResult == false}"
+    th:insert="~{fragments/resultsListeAcco :: liste_resultat (${resultList})}"></div>
+
+  <div th:if="${nbResults == 0 && tooManyResult == false}"
+    th:insert="~{fragments/emptyResultListAcco :: empty_result}"></div>
+</div>

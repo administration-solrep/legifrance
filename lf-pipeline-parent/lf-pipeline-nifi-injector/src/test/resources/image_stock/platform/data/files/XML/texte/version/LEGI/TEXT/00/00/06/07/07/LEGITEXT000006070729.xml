@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070729</ID>
+<ANCIEN_ID>PCFAF</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/07/LEGITEXT000006070729.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006070729</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1944-05-06</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2011-05-19</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>2</NATURE_ORDRE>
+<TITRE>Ordonnance du 6 mai 1944</TITRE>
+<TITREFULL>Ordonnance du 6 mai 1944 relative à la répression des délits de presse.</TITREFULL>
+<NUM_VERSION/>
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>1944-05-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="KALITEXT000028157267" datedebut="2013-07-01" datepublitexte="2999-01-01" datesignatexte="2012-02-03" id="KALIARTI000028157323" naturetexte="Convention collective nationale" nortexte="ASET1250394M" num="4.13" numtexte="" sens="cible" typelien="CITATION">Convention collective nationale des entreprises... - art. 4.13 (VE)</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le Comité français de la Libération nationale,<p/>
+<p/>   Sur le rapport du Commissaire à l'information ;<p/>
+<p/>   Vu l'ordonnance du 3 juin 1943 portant institution du Comité français de la Libération nationale ;<p/>
+<p/>   Vu la loi du 29 juillet 1881 sur la liberté de la presse ;<p/>
+<p/>   Vu le décret du 1er septembre 1939 réprimant la publication d'informations de nature à exercer une influence fâcheuse sur l'esprit de l'armée et de la population ;<p/>
+<p/>   Vu l'ordonnance du 6 mai 1944 relative au régime de la presse en temps de guerre ;<p/>
+<p/>   Le Comité juridique entendu,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Par le Comité français de la Libération nationale :<p/>
+ C. DE GAULLE.<p/>
+ Le Commissaire à l'Information, H. BONNET.<p/>
+ Le Commissaire à la Justice, François de MENTHON.<p/>
+ Le Commissaire à l'Intérieur, Emmanuel D'ASTIER.<p/>
+ Le Commissaire à la Guerre, Anoré DIETHELM.<p/>
+ Le Commissaire à l'Air, Fernand GRENIER.<p/>
+ Le Commissaire à la Marine, Louis JACQUINOT.<p/>
+ Le Commissaire aux Affaires étrangères. MASSIGLI.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

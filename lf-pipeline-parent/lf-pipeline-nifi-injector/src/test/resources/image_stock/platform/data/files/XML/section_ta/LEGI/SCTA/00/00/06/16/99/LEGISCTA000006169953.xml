@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : Autres missions d'intérêt général et autres activités</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2001-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006169953</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2007-02-21" id="LEGIARTI000006645655" num="L141-6" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2007-02-21" id="LEGIARTI000006645657" num="L141-7" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-02-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006645658" num="L141-7" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2005-12-31" etat="MODIFIE" fin="2009-11-01" id="LEGIARTI000006645660" num="L141-8" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-11-01" etat="MODIFIE" fin="2013-01-30" id="LEGIARTI000020861832" num="L141-8" ordre="171796" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2013-01-30" etat="MODIFIE" fin="2014-01-01" id="LEGIARTI000027007524" num="L141-8" ordre="171796" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2014-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027643132" num="L141-8" ordre="171796" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2005-12-31" id="LEGIARTI000006645659" num="L141-8" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006645661" num="L141-9" ordre="257694" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006101336" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101336">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006123830" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006123830">Livre Ier : La monnaie</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006139766" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006139766">Titre IV : La Banque de France</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153970" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006153970">Chapitre Ier : Missions</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

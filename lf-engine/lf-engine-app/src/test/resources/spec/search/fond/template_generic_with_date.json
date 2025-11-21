@@ -1,0 +1,24 @@
+{
+  "fond": "%s",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "%s",
+        "operateur": "ET",
+        "criteres": [
+          {
+            "valeur": "%s",
+            "typeRecherche": "%s",
+            "operateur": "ET"
+          }
+        ]
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "%s",
+        "singleDate": %d
+      }
+    ]
+  }
+}

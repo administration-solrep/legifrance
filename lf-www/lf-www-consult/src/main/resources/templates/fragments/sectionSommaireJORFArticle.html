@@ -1,0 +1,49 @@
+<li th:fragment="listSections(lst, firstLevel)"
+  th:classappend="${(!firstLevel ? elem.calculClassePourArbre() : 'opened') + (elem.jurisState == 'ABROGE' && firstLevel ? elem.calculClassePourArbre() + ' opened' : '') + (elem.isCurrentlySelected() && firstLevel ? ' item-current' :'') }"
+  th:each="elem : ${lst}" th:if="${elem.isSection()}"
+  th:id="${elem.isCurrentlySelected()}? listeSectionCourante" th:attr="data-sa=${elem.jurisState == 'ABROGE' && !elem.isCurrentlySelected()?'true':'false'}">
+  <button th:if="${elem.isSection()}" type="button"
+    class="expanded title-link" th:aria-expanded="${elem.isNoeudCheminSommaire() && ! elem.isCurrentlySelected()? 'true' : 'false'}"
+    th:aria-describedby="${elem.id}"
+    th:classappend="${(elem.isNoeudCheminSommaire() && ! elem.isCurrentlySelected() && !firstLevel?  'opened montrer-noeud' : 'closed cacher-noeud')+(elem.jurisState == 'ABROGE' ? ' abrogated':'')+( firstLevel ?' opened':'')}">
+    <span class="hidden-element" th:text="${elem.isNoeudCheminSommaire() && ! elem.isCurrentlySelected()? 'Replier' : 'Déplier'}">Replier</span>
+  </button>
+
+
+  <span th:if="${elem.isSection()}">
+  <a
+  th:href="'/jorf/id/'+${elem.id}"
+  th:id="${elem.id}" th:class="${elem.isCurrentlySelected()?'title-link section-non-selectionne':'title-link-a'}" style="font-size: 18px;"
+  th:classappend="${elem.jurisState == 'ABROGE'}?abrogated" th:utext="${elem.title}">[[${elem.title}]] <span class="complement-titre-code"></span>
+  <th:block th:if="${elem.isSection() && elem.jurisState == 'ABROGE'}"> (abrogé)</th:block>
+      </a>
+  </span>
+
+
+
+  <div class="js-child" th:if="${elem.containsArticle()}">
+    <ul class="articles-code js-child" th:classappend="${firstLevel}? 'cacher-noeud' :''" >
+      <th:block th:each="article : ${elem.lstSubParts}">
+        <li th:if="${article.isArticle()}">
+          <a
+            th:href="'/jorf/article_jo/'+${article.id}"
+            th:if="${article.isArticle()}"
+            th:classappend="${article.jurisState == 'ABROGE'} ? 'abrogated cacher-noeud'"
+            th:attr="data-sa=${article.jurisState == 'ABROGE'?'true':'false'},data-na=${article.num}">
+            [[(${article.getNum().contains('Annexe')}?'':'Article&nbsp;')+${article.num}]]</a>&nbsp;
+        </li>
+      </th:block>
+    </ul>
+    <ul th:if="${elem.containsSection()}" class="js-child"
+      th:remove="${elem.lstSubParts == null or elem.lstSubParts.isEmpty()}?all">
+      <li
+        th:replace="~{fragments/sectionSommaireJORFArticle :: listSections(${elem.lstSubParts}, false)}"></li>
+    </ul>
+  </div>
+
+  <ul th:if="${!elem.containsArticle()}" class="js-child"
+    th:remove="${elem.lstSubParts == null or elem.lstSubParts.isEmpty()}?all">
+    <li
+      th:replace="~{fragments/sectionSommaireJORFArticle :: listSections(${elem.lstSubParts}, false)}"></li>
+  </ul>
+</li>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div class="search-select js-collapsible" data-collapsible-close="true"
+    th:fragment="searchFieldCombo (id,selectedTarget)" th:id="${id}" th:with="targetToCheck=${selectedTarget==null?T(fr.gouv.lf.commons.core.search.enums.TargetType).ALL:selectedTarget},newId=${id.equals('')?'searchField':id}">
+    <button th:id="${newId}+'-control'"
+      class="search-select-cta js-collapsible-cta btn-cta btn-field-search" aria-expanded="false"
+      th:aria-controls="${newId}+'-tip'"
+      aria-describedby="label-recherche" type="button" th:value="${targetToCheck}" >
+      <span class="text">[[#{__${targetToCheck.targetLabel}__}]]</span>
+    </button>
+    <div th:id="${newId}+'-tip'"
+      class="search-select-content js-collapsible-content"
+      aria-hidden="true">
+      <span class="arrow" aria-hidden="true"></span>
+      <fieldset>
+        <legend class="hidden-element">Sélectionner un champ de recherche</legend>
+        <div class="search-choice">
+          <th:block th:each="target : ${targetTypes}">
+          <div class="form-radio">
+            <input class="form-check-input form-select-search radio-target" data-autoclose="true" th:id="${newId+'-input-'+target}"
+                   th:value="${target}" type="radio" th:name="'searchField'+${id}" th:checked="${target==targetToCheck}?'checked'"
+                   th:data-id="${id}"
+                  onclick="validateTroncatureSearchAdvancesSltChmp('select-target-group', this.getAttribute('data-id'), this.getAttribute('value'),'true')"/>
+            <label class="form-check-label" th:for="${newId+'-input-'+target}" onclick="eulerianClick(this, 'form-check-label')">[[#{__${target.targetLabel}__}]]</label>
+          </div>
+          </th:block>
+        </div>
+      </fieldset>
+    </div>
+  </div>
+</body>
+</html>

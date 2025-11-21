@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006079027</ID>
+<ANCIEN_ID>PGHYI</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/90/LEGITEXT000006079027.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000174431</CID>
+<NUM>92-361</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>INTA9200092D</NOR>
+<DATE_PUBLI>1992-04-03</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1992-03-27</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2007-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>4</NATURE_ORDRE>
+<TITRE>Décret n°92-361 du 27 mars 1992</TITRE>
+<TITREFULL>Décret n°92-361 du 27 mars 1992 portant déconcentration en matière de recrutement et de gestion de certains personnels relevant du ministère de l'intérieur</TITREFULL>
+<NUM_VERSION>92-361</NUM_VERSION>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1992-04-03</DATE_DEBUT>
+<DATE_FIN>2007-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000273380" datedebut="2007-01-01" datepublitexte="2006-12-31" datesignatexte="2006-12-23" id="LEGIARTI000006415253" naturetexte="DECRET" nortexte="INTA0600321D" num="8" numtexte="2006-1780" sens="source" typelien="ABROGATION">Décret 2006-1780 2006-12-23 art. 8 I JORF 31 décembre 2006 en vigueur le 1er janvier 2007</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000174431</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le Premier ministre,<p/>
+<p/>   Sur le rapport du ministre d'Etat, ministre de la fonction publique et de la modernisation de l'administration, du garde des sceaux, ministre de la justice, du ministre de l'intérieur, du ministre des départements et territoires d'outre-mer et du ministre délégué au budget,<p/>
+<p/>   Vu la loi n° 83-634 du 13 juillet 1983 modifiée portant droits et obligations des fonctionnaires, notamment son article 13, ensemble la loi n° 84-16 du 11 janvier 1984 modifiée portant dispositions statutaires relatives à la fonction publique de l'Etat ;<p/>
+<p/>   Vu le décret n° 71-572 du 11 juillet 1971 relatif à la compétence et à l'organisation des secrétariats généraux pour l'administration de la police ;<p/>
+<p/>   Vu le décret n° 82-389 du 10 mai 1982 modifié relatif aux pouvoirs du préfet et à l'action des services et organismes publics de l'Etat dans les départements ;<p/>
+<p/>   Vu le décret n° 82-390 du 10 mai 1982 modifié relatif aux pouvoirs des préfets de région et à l'action des services et organismes publics de l'Etat dans la région et aux décisions de l'Etat en matière d'investissements publics ;<p/>
+<p/>   Vu le décret n° 82-451 du 28 mai 1982 modifié relatif aux commissions administratives paritaires ;<p/>
+<p/>   Vu l'avis du comité technique paritaire ministériel en date du 18 avril 1991 ;<p/>
+<p/>   Vu l'avis du Conseil supérieur des tribunaux administratifs et des cours administratives d'appel en date du 28 mai 1991 ;<p/>
+<p/>   Le Conseil d'Etat entendu,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>ÉDITH CRESSON               Par le Premier ministre :<p/>
+ Le ministre de l'intérieur,<p/>
+ PHILIPPE MARCHAND<p/>
+ Le ministre d'Etat, ministre de l'économie,<p/>
+ des finances et du budget,<p/>
+ PIERRE BÉRÉGOVOY<p/>
+ Le ministre d'Etat, ministre de la fonction publique<p/>
+ et de la modernisation de l'administration,<p/>
+ JEAN-PIERRE SOISSON<p/>
+ Le garde des sceaux, ministre de la justice,<p/>
+ HENRI NALLET<p/>
+ Le ministre des départements et territoires d'outre-mer,<p/>
+ LOUIS LE PENSEC<p/>
+ Le ministre délégué au budget,<p/>
+ MICHEL CHARASSE<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

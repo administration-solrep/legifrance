@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre Ier : La communication au public en ligne.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2004-06-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006117684</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2004-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006421540" num="1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006421542" num="2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006421543" num="3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006421544" num="4" ordre="171796" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000801164" date_publi="2004-06-22" date_renseignee="T" date_signature="2004-06-21" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="ECOX0200175L" num="2004-575" num_parution_jo="0143">
+<TITRE_TXT c_titre_court="Loi n° 2004-575 du 21 juin 2004" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000801164">Loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 2004-575 du 21 juin 2004" debut="2004-06-22" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005789847">Loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (1).</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089778" debut="2004-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089778">TITRE Ier : DE LA LIBERTÉ DE COMMUNICATION EN LIGNE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

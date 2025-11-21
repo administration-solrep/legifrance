@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<body>
+  <div class="search-select js-collapsible" data-collapsible-close="true" th:fragment="searchBaseCombo(id,isAdvanced)" th:with="selectedBase=${tab_selection==null || !isAdvanced?T(fr.gouv.lf.www.shared.dto.SearchBase).ALL:T(fr.gouv.lf.www.shared.dto.SearchBase).getEnumFormValue(tab_selection)}">
+    <button th:id="${id}" class="search-select-cta js-collapsible-cta" aria-expanded="false" aria-controls="search-select-tip-content"
+      aria-describedby="label-recherche" type="button">
+      <span class="icon" aria-hidden="true"></span>
+      <span class="text">[[#{__${selectedBase.label}__}]]</span>
+    </button>
+    <div id="search-select-tip-content" class="search-select-content js-collapsible-content" aria-hidden="true">
+      <span class="arrow" aria-hidden="true"></span>
+      <fieldset>
+        <legend>Sélectionner un fonds</legend>
+        <div class="search-choice">
+          <th:block th:each="enumBase: ${searchBases}">
+        <div class="form-radio" th:classappend="${enumBase.dataIcon != null?enumBase.dataIcon:''}">
+          <input class="form-check-input"
+                 data-autoclose="true"
+                 th:data-icon="${enumBase.dataIcon != null?enumBase.dataIcon:''}"
+                 th:id="${enumBase.id}"
+                 type="radio"
+                 name="tab_selection"
+                 th:value="${enumBase.value}"
+                 th:checked="${enumBase.equals(selectedBase)}"
+                 th:data-value="|${enumBase.value}|"
+                 onclick="validateTroncatureSearchAdvancesSltFond(this.getAttribute('data-value'))" />
+          <label class="form-check-label" th:for="${enumBase.id}" th:data-id="|${enumBase.id}|" onclick="eulerianClick(this, this.getAttribute('data-id'))">
+            <span class="icon" aria-hidden="true"></span>
+            [[#{__${enumBase.label}__}]]
+          </label>
+        </div>
+          </th:block>
+
+        </div>
+      </fieldset>
+    </div>
+    <script th:inline="javascript">
+    /*<![CDATA[*/
+
+      var searchConfigs = [];
+
+      /*[# th:each="config : ${searchConfigs}"]*/
+
+          var config = {base:/*[[${config.base}]]*/,value:/*[[${config.base.value}]]*/,url:/*[[${config.base.url}]]*/,sort:/*[[${config.base.getLstAvailableSort()}]]*/,defaultTarget:/*[[${config.defaultTarget}]]*/,targets:/*[[${isAdvanced?config.stringifyAdvancedTarget():config.stringifyTarget()}]]*/};
+          searchConfigs.push(config);
+      /*[/]*/
+      var typesSearch = [];
+      /*[# th:each="type : ${ruleTypes}"]*/
+
+          var type = {value:/*[[${type}]]*/, proximity:/*[[${type.proximityEnable}]]*/};
+          typesSearch.push(type);
+      /*[/]*/
+
+      var tabTarget = [];
+      /*[# th:each="tab : ${tabs}"]*/
+          var target = {value:/*[[${tab}]]*/,tabName:/*[[${tab.tabName}]]*/};
+          tabTarget.push(target);
+      /*[/]*/
+
+  /*]]>*/
+    </script>
+  </div>
+</body>
+
+</html>

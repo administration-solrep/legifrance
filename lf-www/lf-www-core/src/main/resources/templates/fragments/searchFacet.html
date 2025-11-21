@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<body>
+  <fieldset class="search-precise" th:fragment="searchFacet">
+    <legend class="hidden-element">Affiner la recherche</legend>
+      <div class="search-precise-wrapper">
+        <p class="search-precise-title">
+          <span class="icon" aria-hidden="true"></span> Affiner la recherche
+        </p>
+
+
+        <th:block th:if="${config.isFacetted() and config.getAllFacets()!=null and !config.getAllFacets().isEmpty()}">
+          <th:block th:each="facetDef : ${config.getAllFacets()}">
+
+            <th:block th:if="${'list'.equals(facetDef.type)}">
+              <div class="search-select js-collapsible search-date-range-position"
+                data-collapsible-close="true">
+                <button class="search-select-cta js-collapsible-cta collapse_mini_bar"
+                  aria-expanded="false" th:aria-controls="${facetDef.name+'-tip-prec-search'}"
+                  aria-describedby="label_simpletooltip" type="button" th:data-text="#{__${facetDef.name}__+'.label'}">
+                  <span class="text">[[#{__${facetDef.name}__+'.label'}]]</span>
+                </button>
+                <div th:id="${facetDef.name+'-tip-prec-search'}"
+                  class="search-select-content js-collapsible-content"
+                  aria-hidden="true">
+                  <span class="arrow" aria-hidden="true"></span>
+                  <div th:replace="~{fragments/facettePrecise :: frag (${facetDef.name},${facetDef.id}, #{__${facetDef.name}__+'.label'},  ${__${facetDef.valueName}__},false)}"></div>
+                </div>
+              </div>
+            </th:block>
+            <th:block th:if="${'radio'.equals(facetDef.type)}">
+              <div class="search-select js-collapsible"
+                data-collapsible-close="true">
+                <button class="search-select-cta js-collapsible-cta"
+                  aria-expanded="false" th:aria-controls="${facetDef.name+'-tip-prec-search'}"
+                  aria-describedby="label_simpletooltip" type="button" th:data-text="#{__${facetDef.name}__+'.label'}">
+                  <span class="text">[[#{__${facetDef.name}__+'.label'}]]</span>
+                </button>
+                <div th:id="${facetDef.name+'-tip-prec-search'}"
+                  class="search-select-content js-collapsible-content"
+                  aria-hidden="true">
+                  <span class="arrow" aria-hidden="true"></span>
+                  <div th:replace="~{fragments/radioFacettePrecise :: frag (${facetDef.name},${facetDef.id}, #{__${facetDef.name}__+'.label'},  ${__${facetDef.valueName}__},false)}"></div>
+                </div>
+              </div>
+            </th:block>
+
+            <th:block th:if="${'date'.equals(facetDef.type)}">
+              <div th:replace="~{fragments/datePrecise :: date (${facetDef.name},${facetDef.name+'-prec-search'},#{__${facetDef.name}__+'.label'},${facetDef.additionalClass},${__${facetDef.name}__})}"></div>
+            </th:block>
+
+          </th:block>
+          <div class="search-reset">
+            <button class="search-reset-cta" type="button" th:data-value="${base.value}" onclick="updateFacet(this.getAttribute('data-value'))">
+              <span class="icon" aria-hidden="true"></span> Réinitialiser <span
+                class="hidden-element">les critères d'affinement</span>
+            </button>
+          </div>
+        </th:block>
+
+      </div>
+  </fieldset>
+</body>
+</html>

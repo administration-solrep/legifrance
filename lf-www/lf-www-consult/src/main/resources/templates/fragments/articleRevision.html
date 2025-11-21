@@ -1,0 +1,65 @@
+<th:block th:fragment="article_revision" >
+  <div th:replace="~{fragments/chronolegiDetailArticle :: detailArticle(${revisionObject.chronolegi}, ${revisionObject.id}, ${revisionObject.idArticle},${idComplement},${isInContext})}" ></div>
+  <ul class="list-section"
+  th:remove="${(revisionObject.textesNonConsultables==null || revisionObject.textesNonConsultables.isEmpty())
+                      && (revisionObject.nouveauxTextes==null || revisionObject.nouveauxTextes.isEmpty())
+                      && (revisionObject.anciensTextes==null || revisionObject.anciensTextes.isEmpty())
+                      && (revisionObject.articlesAvecNumeroIdentiqueNouveau==null || revisionObject.articlesAvecNumeroIdentiqueNouveau.isEmpty())
+                      && (revisionObject.articlesAvecNumeroIdentiqueAncien==null || revisionObject.articlesAvecNumeroIdentiqueAncien.isEmpty())
+                      }?tag">
+    <li th:if="${revisionObject.textesNonConsultables!=null && !revisionObject.textesNonConsultables.isEmpty()}">
+      <h5 class="title-section">[[#{revision.textes.textesNonConsultables}]]</h5>
+
+      <div class="text-section">
+        <ul>
+          <li th:each="texteNonConsultable : ${revisionObject.textesNonConsultables}">
+            <p>
+              <span class="tag-state-small">[[${texteNonConsultable.action.actionTextInverse}]]</span>
+              [[${texteNonConsultable.title}]]
+            </p>
+          </li>
+        </ul>
+      </div>
+    </li>
+    <li th:if="${revisionObject.nouveauxTextes!=null && !revisionObject.nouveauxTextes.isEmpty()}">
+      <h5 class="title-section">[[#{revision.textes.nouveaux}]]</h5>
+      <div th:replace="~{fragments/sectionsRevision :: sections(${revisionObject.nouveauxTextes})}"></div>
+    </li>
+    <li th:if="${revisionObject.anciensTextes!=null && !revisionObject.anciensTextes.isEmpty()}">
+      <h5 class="title-section">[[#{revision.textes.anciens}]]</h5>
+      <div th:replace="~{fragments/sectionsRevision :: sections(${revisionObject.anciensTextes})}"></div>
+    </li>
+    <li th:if="${revisionObject.articlesAvecNumeroIdentiqueNouveau!=null && !revisionObject.articlesAvecNumeroIdentiqueNouveau.isEmpty()}">
+      <h5 class="title-section">[[#{revision.numero.identique.suivant}]]</h5>
+      <div th:replace="~{fragments/sectionsRevision :: sections(${revisionObject.articlesAvecNumeroIdentiqueNouveau})}"></div>
+    </li>
+    <li th:if="${revisionObject.articlesAvecNumeroIdentiqueAncien!=null && !revisionObject.articlesAvecNumeroIdentiqueAncien.isEmpty()}">
+      <h5 class="title-section">[[#{revision.numero.identique.precedent}]]</h5>
+      <div th:replace="~{fragments/sectionsRevision :: sections(${revisionObject.articlesAvecNumeroIdentiqueAncien})}"></div>
+    </li>
+    <li th:if="${revisionObject.codification!=null && !revisionObject.codification.isEmpty()}">
+      <h5 class="title-section">[[#{revision.codification}]]</h5>
+      <ul>
+        <li th:each="articleModif : ${revisionObject.codification}" th:with="first=true" id="codification">
+          <div class="text-section">
+            <div class="edit" th:if="${articleModif.title!=null && !articleModif.title.isEmpty()}">
+              <th:block th:if="${articleModif.determineSiLienDefiniPourURL()}">
+              [[${T(fr.gouv.lf.commons.core.enums.ModificationType).CODIFICATION.getActionTextInverse()}]]
+              <a th:href="${articleModif.calculLienPourChrono()}">
+                  [[${articleModif.title}]]
+                </a>
+              </th:block>
+              <th:block th:if="${!articleModif.determineSiLienDefiniPourURL()}">
+                [[${articleModif.calculTitlePourID()}]]
+              </th:block>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </li>
+  </ul>
+  <p><a th:href="'#tip-tab-revision-'+${revisionObject.idArticle}+${idComplement}+'-button'" class="sr-only sr-only-focusable no-print"
+        th:data-id="${revisionObject.idArticle + idComplement}"
+      onclick="$('#tip-tab-revision-' + this.getAttribute('data-id') + '-button').click()">Fermer versions</a></p>
+
+</th:block>

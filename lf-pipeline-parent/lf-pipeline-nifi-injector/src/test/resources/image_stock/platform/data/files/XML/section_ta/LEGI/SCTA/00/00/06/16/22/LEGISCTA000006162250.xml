@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section VI : Obligations des redevables</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1979-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006162250</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1979-07-01" etat="ABROGE" fin="1993-01-01" id="LEGIARTI000006298724" num="95" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-07-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022497174" num="95-0" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-03-31" etat="MODIFIE" fin="2011-02-01" id="LEGIARTI000006298725" num="95" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2011-02-01" etat="MODIFIE" fin="2013-08-16" id="LEGIARTI000023389244" num="95" ordre="85898" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2013-08-16" etat="MODIFIE" fin="2018-06-23" id="LEGIARTI000027846591" num="95" ordre="85898" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2018-06-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037100743" num="95" ordre="85898" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2002-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298728" num="95 A" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-01-01" etat="MODIFIE_MORT_NE" fin="2001-12-31" id="LEGIARTI000006298727" num="95 A" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1997-04-11" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006298726" num="95 A" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-03-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298729" num="95 B" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2006-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298730" num="95 C" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-01-01" etat="MODIFIE" fin="2018-06-23" id="LEGIARTI000030047464" num="95 D" ordre="322117" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-06-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037100763" num="95 D" ordre="322117" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1979-07-01" etat="PERIME" fin="1999-03-31" id="LEGIARTI000006298731" num="96" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006298732" num="96 A" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006179368" debut="1980-10-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179368" isParent="F" niv="6" ordre="429490" url="/LEGI/SCTA/00/00/06/17/93/LEGISCTA000006179368.xml">1° : Entreprises de spectacles</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179369" debut="1980-10-21" etat="ABROGE" fin="1991-06-24" id="LEGISCTA000006179369" isParent="F" niv="6" ordre="472439" url="/LEGI/SCTA/00/00/06/17/93/LEGISCTA000006179369.xml">Entreprises de spectacles.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179370" debut="1991-06-24" etat="MODIFIE" fin="2013-04-27" id="LEGISCTA000006179370" isParent="F" niv="6" ordre="515388" url="/LEGI/SCTA/00/00/06/17/93/LEGISCTA000006179370.xml">2° : Factures transmises par voie télématique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179370" debut="2013-04-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028683318" isParent="F" niv="6" ordre="515388" url="/LEGI/SCTA/00/00/28/68/33/LEGISCTA000028683318.xml">2° : Factures transmises par voie électronique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179449" debut="2001-03-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179449" isParent="F" niv="6" ordre="558337" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179449.xml">3° : Déclaration des échanges de biens entre Etats membres de l'Union européenne</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000022496071" debut="2010-07-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000022497142" isParent="F" niv="6" ordre="579811" url="/LEGI/SCTA/00/00/22/49/71/LEGISCTA000022497142.xml">4° : Déclaration européenne des services</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000023234030" debut="2010-07-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000023234030" isParent="F" niv="6" ordre="590548" url="/LEGI/SCTA/00/00/23/23/40/LEGISCTA000023234030.xml">5° : Demande de remboursement de la taxe sur la valeur ajoutée supportée dans un autre Etat membre de l'Union européenne</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179371" debut="1993-08-18" etat="ABROGE" fin="2002-03-31" id="LEGISCTA000006179371" isParent="F" niv="6" ordre="601286" url="/LEGI/SCTA/00/00/06/17/93/LEGISCTA000006179371.xml">3° Déclaration des échanges de biens entre Etats membres de la Communauté économique européenne.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179372" debut="1993-08-18" etat="ABROGE" fin="1997-04-11" id="LEGISCTA000006179372" isParent="F" niv="6" ordre="644235" url="/LEGI/SCTA/00/00/06/17/93/LEGISCTA000006179372.xml">Déclaration des échanges de biens entre Etats membres de la Communauté économique européenne.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe 3, CGIAN3." debut="1967-09-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe 3</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084185" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114428" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133752" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133752">Titre II : Taxes sur le chiffre d'affaires et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146820" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146820">Chapitre premier : Taxe sur la valeur ajoutée</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+  <body>
+      <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element" data-on="Replier" data-off="Déplier">
+              <li th:fragment="listSections(lst, textCid, idSectionPrefix, searchParameter)" class="opened" th:each="elem,statusSection : ${lst}"  th:attr="data-a=${elem.jurisState == 'ABROGE'?'true':'false'}">
+                <button th:if="${elem.isSection() && !elem.lstSubParts.isEmpty()}" type="button" class="expanded title-link opened" aria-expanded="true" th:aria-describedby="${elem.id+idSectionPrefix+'-'+statusSection.index}"
+        th:id="${'fold_' + elem.id+idSectionPrefix+'-'+statusSection.index}" th:classappend="${elem.jurisState == 'ABROGE'}?abrogated">
+                    <span class="hidden-element">Replier</span>
+                </button>
+
+                <th:block th:if="${displayTree!='false'}">
+                        <h2 th:if="${!elem.containsArticle() && elem.isSection()==true }">
+              <label th:replace="~{fragments/section :: sectionfragment(${elem}, ${idSectionPrefix}, ${statusSection}, ${searchParameter})}"></label>
+                  </h2>
+                  <h3 th:if="${elem.containsArticle()&& displayTree!='false'}">
+                    <label th:replace="~{fragments/section :: sectionfragment(${elem}, ${idSectionPrefix}, ${statusSection}, ${searchParameter})}"></label>
+                  </h3>
+                </th:block>
+
+              <th:block th:if="!${#strings.isEmpty(displayTree)}">
+                  <label th:if="${displayTree=='false}'" th:replace="~{fragments/section :: sectionfragment(${elem}, ${idSectionPrefix}, ${statusSection}, ${searchParameter})}"></label>
+              </th:block>
+
+
+
+
+                <ul th:if="${elem.isArticle()}" th:replace="~{fragments/article :: displayArticle(${elem}, ${textCid}, ${idSectionPrefix+'-'+(statusSection.index+1)}, true, ${searchParameter})}"></ul>
+                <ul th:unless="${elem.isArticle()}" class="js-child" th:remove="${elem.lstSubParts == null or elem.lstSubParts.isEmpty()}?all">
+                  <li th:replace="~{fragments/section :: listSections(${elem.lstSubParts}, ${textCid}, ${idSectionPrefix+'-'+statusSection.index}, ${searchParameter})}"></li>
+                </ul>
+              </li>
+            </ul>
+            <th:block th:fragment="sectionfragment(elem,idSectionPrefix,statusSection, searchParameter)" th:if="${elem!=null && elem.isSection()}">
+              <label th:for="${'fold_' + elem.id+idSectionPrefix+'-'+statusSection.index}"  th:data-anchor="${elem.id}"  th:id="${elem.id+idSectionPrefix+'-'+statusSection.index}" class="title-link" th:classappend="${elem.jurisState == 'ABROGE'}?abrogated">
+          <span th:data-anchor="${elem.cid}" th:utext="${elem.title}">[[${elem.title}]]</span>
+          <th:block th:if="${elem.isSection() && elem.jurisState == 'ABROGE'}"> (abrogé)</th:block>
+          </label>
+          <ul th:if="${!#strings.isEmpty(elem.getCommentaire())}">
+            <li>
+              <div data-a="false" th:class="commentaire-container">
+              <div th:class="commentaire-section">
+                <p>[[${elem.commentaire}]]</p>
+              </div>
+              </div>
+            </li>
+          </ul>
+
+            </th:block>
+
+  </body>
+</html>

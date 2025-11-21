@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 4 : Des experts agréés par le Conseil des ventes volontaires de meubles aux enchères publiques.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-03-27</DATE_DEBUT>
+<DATE_FIN>2012-02-01</DATE_FIN>
+<CID>LEGISCTA000006161500</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-03-27" etat="ABROGE" fin="2012-02-01" id="LEGIARTI000006266272" num="R321-68" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="ABROGE" fin="2012-02-01" id="LEGIARTI000006266291" num="R321-69" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="ABROGE" fin="2012-02-01" id="LEGIARTI000006266292" num="R321-70" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="ABROGE" fin="2012-02-01" id="LEGIARTI000006266293" num="R321-71" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="ABROGE" fin="2012-02-01" id="LEGIARTI000006266294" num="R321-72" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-27" etat="ABROGE" fin="2012-02-01" id="LEGIARTI000006266295" num="R321-73" ordre="257694" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006083283" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006083283">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006113777" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006113777">LIVRE III : De certaines formes de ventes et des clauses d'exclusivité.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133257" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133257">TITRE II : Des ventes aux enchères publiques.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146249" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146249">Chapitre Ier : Des ventes volontaires de meubles aux enchères publiques.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025241034" datedebut="2012-02-01" datepublitexte="2012-01-31" datesignatexte="2012-01-30" id="LEGIARTI000025244051" naturetexte="DECRET" nortexte="JUSC1129963D" num="18" numtexte="2012-120" sens="cible" typelien="ABROGE">Décret n°2012-120
+ du 30 janvier 2012 - art. 18</LIEN>
+</LIENS>
+</SECTION_TA>

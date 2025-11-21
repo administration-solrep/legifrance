@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <th:block th:fragment="listJOResult(mapJo)">
+
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+    <h1 class="main-title hidden-element">Résultat de recherche journal officiel</h1>
+
+
+
+    <div th:replace="~{fragments/joPager :: joPager}"></div>
+
+    <article class="result-item" th:each="map : ${mapJo}" >
+      <h2 class="title-result-item">
+        <span class="title-icon" aria-hidden="true"></span>
+        [[${map.value.formattedPublicationDate() != null ? map.value.formattedPublicationDate() : #dates.format(map.key, 'd MMMM yyyy')}]]
+      </h2>
+      <div class="content" th:each="jo : ${map.value}">
+        <h3 th:text="${jo.title}" class="title-content-result-item"></h3>
+        <ul style="list-style: none;">
+          <li th:remove="${jo.id==null or !jo.id.startsWith('JORFCONT')}?all"><span class="picto picto-summary" aria-hidden="true"></span>
+            <a th:href="'/jorf/jo/id/'+${jo.id}">
+              Sommaire du Journal officiel de la République française. Lois et décrets</a></li>
+          <li th:remove="${jo.num==null or (jo.id!=null and jo.id.startsWith('JORFCONT'))}?all"><span class="picto picto-summary" aria-hidden="true"></span>
+            <a
+            th:href="'/jorf/jo/'+${jo.formattedPublicationYear()}+'/'+${jo.formattedPublicationMonth()}+'/'+${jo.formattedPublicationDay()}+'/'+${jo.num}">
+              Sommaire du Journal officiel de la République française. Lois et décrets</a></li>
+          <li th:remove="${jo.authentPDFFile == null or jo.authentPDFFile.id==null}?all">
+            <span class="picto picto-rf" aria-hidden="true"></span>
+            <a target="_blank" rel="noopener noreferrer nofollow" th:href="${'/download/pdf?id='+jo.authentPDFFile.id}" th:title="'Journal officiel électronique authentifié | téléchargement PDF - ' + ${jo.authentPDFFile.displaySize} + ' (nouvelle fenêtre)'">
+              Journal officiel électronique authentifié </a> &nbsp; | &nbsp; téléchargement PDF - [[${jo.authentPDFFile.displaySize}]]
+          </li>
+          <th:block th:if="${jo.inapPDFFile!=null and jo.inapPDFFile.datePubli!=null}">
+            <li th:id="'jo-'+${#dates.format(jo.inapPDFFile.datePubli,'ddMMyyyy')}">
+              <span class="picto picto-protected" aria-hidden="true"></span>
+              <a rel="nofollow" class="download-link-secure" role="button" href="javascript:void(0)" th:data-textid="${#dates.format(jo.inapPDFFile.datePubli,'ddMMyyyy')}">
+              Extrait du Journal officiel contenant les informations nominatives
+              (accès protégé) </a> &nbsp; | &nbsp; accès protégé - authentification captcha - document certifié - [[${jo.inapPDFFile.displaySize}]]
+              <div class="secure-download hidden-div" th:id="'secure-download-'+${#dates.format(jo.inapPDFFile.datePubli,'ddMMyyyy')}"></div>
+              </li>
+          </th:block>
+          <th:block th:if="${!jo.josPatPDFFileSummaryRepresentation.isEmpty()}" th:each="joPatType:${jo.josPatPDFFileSummaryRepresentation}">
+            <th:block th:if="${joPatType.key.withSummary}" th:each="joPat:${joPatType.value}">
+              <li th:id="'jo-'+${#dates.format(joPat.datePubli,'ddMMyyyy')}">
+                <span class="picto picto-protected" aria-hidden="true"></span>
+                <a rel="nofollow" class="download-link-secure" role="button" href="javascript:void(0)" th:data-textid="${joPat.getDownloadId()}">[(${joPat.title})] (version papier numérisée)</a>
+                &nbsp; | &nbsp; téléchargement PDF - [[${joPat.displaySize}]]
+                <div class="secure-download hidden-div" th:id="'secure-download-'+${joPat.getDownloadId()}"></div>
+              </li>
+            </th:block>
+          </th:block>
+          <li th:remove="${jo.joAnnexPDFFile==null or jo.joAnnexPDFFile.id==null}?all">
+            <span></span>
+            <a target="_blank" rel="noopener noreferrer nofollow" th:href="${'/download/pdf?id='+jo.joAnnexPDFFile.id}" th:title="${jo.joAnnexPDFFile.title} + ' (version papier numérisée) | téléchargement PDF - ' + ${jo.joAnnexPDFFile.displaySize}"> [(${jo.joAnnexPDFFile.title})] (version papier numérisée)</a>
+            &nbsp; | &nbsp; téléchargement PDF - [[${jo.joAnnexPDFFile.displaySize}]]
+          </li>
+        </ul>
+        <th:block th:if="${!jo.josPatPDFFileSummaryRepresentation.isEmpty()}" th:each="joPatType:${jo.josPatPDFFileSummaryRepresentation}">
+                  <h3 th:if="${!joPatType.key.withSummary && joPatType.value.get(0).getSummaryTitle() != jo.title}" th:text="${joPatType.value.get(0).getSummaryTitle()}" class="title-content-result-item"></h3>
+            <ul>
+                    <th:block th:if="${!joPatType.key.withSummary}" th:each="joPat:${joPatType.value}">
+              <li th:id="'jo-'+${#dates.format(joPat.datePubli,'ddMMyyyy')}">
+              <span class="picto picto-protected" aria-hidden="true"></span>
+              <a rel="nofollow" class="download-link-secure" role="button" href="javascript:void(0)" th:data-textid="${joPat.getDownloadId()}">[(${joPat.title})] (version papier numérisée)</a>
+              &nbsp; | &nbsp; téléchargement PDF - [[${joPat.displaySize}]]
+              <div class="secure-download hidden-div" th:id="'secure-download-'+${joPat.getDownloadId()}"></div>
+              </li>
+            </th:block>
+            </ul>
+          </th:block>
+      </div>
+    </article>
+
+    <div th:replace="~{fragments/jsPager ::  pager_js (${beginPage},${endPage},${pageTotal},${page})}"></div>
+  </th:block>
+
+</body>
+</html>

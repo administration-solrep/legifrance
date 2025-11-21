@@ -1,0 +1,35 @@
+<div class="content item-for-liste-idcc"
+  th:fragment="liste_resultat (result, id)">
+  <!-- S'il s'agit d'un BOCC global. -->
+  <h1 class="title-result-item-bocc"
+    th:if="${result.isSearchForGlobalBocc() && !#strings.isEmpty(result.title)}"
+    th:classappend="${result.title.length() > 485 ? ' typo-xxs':''}"
+    style="width: 85%">
+    <span class="title-icon.bocctext" aria-hidden="true">
+    </span>
+    <a class="title-convention"
+      th:remove="${result.title == null}?tag">
+      [[${result.title}]]
+    </a>
+  </h1>
+  <!-- S'il s'agit d'un BOCC unitaire. -->
+  <h5 class="title-icon.bocctext"
+    th:if="${result.isSearchForGlobalAndTextsBocc() && !#strings.isEmpty(result.title)}"
+    style="width: 85%">
+    [[${result.title}]]
+  </h5>
+
+  <!-- Affichage du bouton de consultation/telechargement uniquement
+  si le BOCC cible (global ou unitaire) dispose bien d'un PDF.
+  -->
+  <div th:if="${result.hasPdf()}">
+    <a class="doc-download doc-small doc-small-bocc" target="_blank"
+      rel="noopener noreferrer nofollow"
+      th:href="${'/download/pdf/bocc?id='+result.fileName+'&size='+result.displaySize+'&path='+result.pdfPath+'&title='+result.title}"
+      th:title="'Consulter & télécharger le fichier'"
+      style="margin: auto; font-size: 0.8em;"><span
+      style="padding: 2px 0px 0px 2px;"> [[${result.downloadFileOption}]]<span
+        class="info-doc">PDF, [[${result.displaySize}]]</span>
+    </span> </a>
+  </div>
+</div>

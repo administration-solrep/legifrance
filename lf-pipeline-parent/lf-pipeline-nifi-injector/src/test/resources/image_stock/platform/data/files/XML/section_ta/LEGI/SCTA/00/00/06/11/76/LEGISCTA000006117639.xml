@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Paragraphe 1er : Des personnes responsables de crimes et délits commis par la voie de la presse.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1881-07-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006117639</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1952-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419807" num="42" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1952-03-27" id="LEGIARTI000029784858" num="42" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1952-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419808" num="43" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1952-03-27" id="LEGIARTI000029784889" num="43" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-03-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419809" num="43-1" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1952-03-27" etat="MODIFIE" fin="2016-10-01" id="LEGIARTI000006419810" num="44" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1952-03-27" id="LEGIARTI000029784915" num="44" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032043044" num="44" ordre="171796" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1944-05-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419811" num="45" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1944-05-21" id="LEGIARTI000029784933" num="45" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419812" num="46" ordre="257694" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_renseignee="T" date_signature="1881-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089708" debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089708">CHAPITRE V : DES POURSUITES ET DE LA REPRESSION</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div id="results" th:fragment="entete_recherche (nbResult,id,object)">
+    <div class="quick-search">
+      <p class="nb-result" aria-live="polite"
+        th:text="${nbResult}+' code' + ${nbResult>1?'s':''}">
+        666 résultat(s) trouvé(s) au 12/07/2017 </p>
+
+        <input th:id="page_+${id}" name="page" type="hidden" aria-hidden="true" th:value="${object.page}"/>
+        <div>
+          <label for="quick-search-input">Recherche rapide</label>
+          <input class="form-text ui-autocomplete-input" type="text" name="codeTitle" id="quick-search-input" placeholder="Intitulé du code" autocomplete="off" th:value="${object.searchCodeTitle}">
+          <button id="quick-search-submit" class="form-submit search" type="button" title="Rechercher et mettre à jour la liste de résultats">
+            <span aria-hidden="true" class="icon"></span>
+            <span class="hidden-element">Rechercher</span>
+          </button>
+
+          <script th:inline="javascript">
+          /*<![CDATA[*/
+            var listeCodeName = [];
+              /*[# th:each="value : ${object.getFacettesCodes().getAllLabels()}"]*/
+                  var label = /*[[${value}]]*/;
+                  listeCodeName.push(label);
+              /*[/]*/
+          /*]]>*/
+          </script>
+
+
+
+        </div>
+    </div>
+  </div>
+</body>
+</html>

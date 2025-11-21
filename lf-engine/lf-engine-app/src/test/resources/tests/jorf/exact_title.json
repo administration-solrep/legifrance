@@ -1,0 +1,17 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "TITLE",
+        "criteres": [
+          {
+            "proximite": 2,
+            "valeur": "coin",
+            "typeRecherche": "EXACTE"
+          }
+        ]
+      }
+    ]
+  },
+  "fond" : "JORF"
+}

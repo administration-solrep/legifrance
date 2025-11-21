@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='page-legislatures')}">
+<body th:remove="tag">
+  <div class="main-col">
+    <div class="head-code-page">
+
+      <div th:replace="~{fragments/actionList::pageActions}"></div>
+
+      <h1 class="main-title">Dossiers législatifs</h1>
+
+      <div class="expandmore__to_expand-list-container">
+        <div th:each="legislature : ${legislatures}" class="expandmore__to_expand legislature">
+          <h2 class="js-expandmore">
+            <th:block th:utext="${legislature.libelleToDisplay}"></th:block>
+
+            <th:block th:if="${legislature.dateDebut != null && legislature.dateFin != null}">
+              (du [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(legislature.dateDebut, 'dd MMMM yyyy')}]]
+              au [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(legislature.dateFin, 'dd MMMM yyyy')}]])
+            </th:block>
+
+            <th:block th:if="${legislature.dateDebut != null && legislature.dateFin == null}">
+              (à compter du [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(legislature.dateDebut, 'dd MMMM yyyy')}]])
+            </th:block>
+
+            <th:block th:if="${legislature.dateDebut == null && legislature.dateFin != null}">
+              (jusqu'au [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(legislature.dateFin, 'dd MMMM yyyy')}]])
+            </th:block>
+          </h2>
+          <div class="js-to_expand" th:classappend="${legislatureStat.first}? 'is-opened'">
+            <div th:each="categorieTypes : ${categoriesTypes}" class="legislature-categorie">
+              <h3>[[${categorieTypes.key.libelle}]]</h3>
+              <ul class="legislature-url">
+                <li th:each="type : ${categorieTypes.value}">
+                  <a th:href="@{/liste/dossierslegislatifs/{legislatureId}/(legislatureId=${legislature.id}, type=${type})}">[[${type.listeLibelle}]]</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'autour_de_la_loi';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'dossiers_legislatifs';
+
+      //page_category2
+      pageCategory2 = 'liste'
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

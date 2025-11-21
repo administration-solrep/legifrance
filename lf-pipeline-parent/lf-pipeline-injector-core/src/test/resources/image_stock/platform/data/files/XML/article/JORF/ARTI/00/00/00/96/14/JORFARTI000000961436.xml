@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>JORFARTI000000961436</ID>
+<ANCIEN_ID/>
+<ORIGINE>JORF</ORIGINE>
+<URL>article/JORF/ARTI/00/00/00/96/14/JORFARTI000000961436.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<NUM/>
+<VERSION_ART>INITIALE</VERSION_ART>
+<ETAT/>
+<TECH_ORDRE numero="9">429490</TECH_ORDRE>
+<MCS_ART/>
+<MCS_TXT>
+<MC>LIVRE DES PROCEDURES FISCALES</MC>
+<MC>TAXE</MC>
+<MC>TAXE D'HABITATION</MC>
+<MC>IMPOT</MC>
+<MC>IMPOT DIRECT LOCAL</MC>
+<MC>IMMEUBLE</MC>
+<MC>EVALUATION</MC>
+<MC>REVISION</MC>
+<MC>PROPRIETE BATIE</MC>
+<MC>PROPRIETE</MC>
+<MC>COMMUNICATION AVEC LE PARLEMENT</MC>
+<MC>RAPPORT</MC>
+<MC>PROPRIETE NON BATIE</MC>
+<MC>TAXE DEPARTEMENTALE SUR LE REVENU</MC>
+<MC>COMMISSION DEPARTEMENTALE DES EVALUATIONS CADASTRALES</MC>
+<MC>COMMISSION DEPARTEMENTALE DES IMPOTS DIRECTS LOCAUX</MC>
+<MC>COMITE DE DELIMITATION DES SECTEURS D'EVALUATION</MC>
+<MC>CREATION</MC>
+<MC>COMMISSION COMMUNALE DES IMPOTS DIRECTS</MC>
+<MC>TH</MC>
+<MC>TDR</MC>
+</MCS_TXT>
+<DATE_DEBUT>2999-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<INAP>0</INAP>
+<ID_CONTENEUR>JORFCONT000000004631</ID_CONTENEUR>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000167701" date_publi="1990-08-01" date_renseignee="T" date_signature="1990-07-30" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="ECOX9000072L" num="90-669" num_parution_jo="0176">
+<TITRE_TXT c_titre_court="Loi n°90-669 du 30 juillet 1990" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000167701">LOI no 90-669 du 30 juillet 1990 relative à la révision générale des    évaluations des immeubles retenus pour la détermination des bases des impôts    directs locaux  (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°90-669 du 30 juillet 1990" debut="1990-08-01" etat_juridique="ABROGE" fin="2010-12-30" id_txt="LEGITEXT000006076280">Loi n°90-669 du 30 juillet 1990 relative à la révision générale des évaluations des immeubles retenus pour la détermination des bases des impôts directs locaux (1)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000000961436" num="" ordre="" origine="JORF" version="INITIALE"/>
+</VERSION>
+</VERSIONS>
+<SM>
+<CONTENU/>
+</SM>
+<BLOC_TEXTUEL>
+<CONTENU>  Art. 6. - Il est constitué, au sein de chaque département, des secteurs     d'évaluation distincts pour les immeubles relevant de chacun des trois     premiers groupes.<br/>      Toutefois, pour les immeubles relevant du deuxième groupe et pour certaines     catégories d'immeubles à usage professionnel, il peut n'être constitué qu'un     seul secteur d'évaluation par département.<br/>      Un secteur d'évaluation regroupe les communes ou parties de communes qui,<br/>     dans le département, présentent un marché locatif homogène.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

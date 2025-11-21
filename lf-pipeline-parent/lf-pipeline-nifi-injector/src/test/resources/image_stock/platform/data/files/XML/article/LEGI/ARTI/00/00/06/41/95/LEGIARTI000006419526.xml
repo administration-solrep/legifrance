@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419526</ID>
+<ANCIEN_ID>PCAXXXXXXXX2X625R10AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/95/LEGIARTI000006419526.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419526</CID>
+<NUM>R625-10</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="2984">42949</TECH_ORDRE>
+<DATE_DEBUT>2005-10-22</DATE_DEBUT>
+<DATE_FIN>2018-08-04</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089698" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117618" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117618">Livre VI : Des contraventions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136073" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136073">Titre II : Des contraventions contre les personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149922" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149922">Chapitre V : Des contraventions de la 5e classe contre les personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165426" debut="2005-10-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165426">Section 6 : Des atteintes aux droits de la personne résultant des fichiers ou des traitements informatiques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre VI : Des contraventions</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre II : Des contraventions contre les personnes</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre V : Des contraventions de la 5e classe contre les personnes</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 6 : Des atteintes aux droits de la personne résultant des fichiers ou des traitements informatiques</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-10-22" etat="MODIFIE" fin="2018-08-04" id="LEGIARTI000006419526" num="R625-10" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-08-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037301049" num="R625-10" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque cette information est exigée par la loi, est puni de l'amende prévue pour les contraventions de la 5e classe le fait, pour le responsable d'un traitement automatisé de données à caractère personnel :</p>
+<p/>
+<p>1° De ne pas informer la personne auprès de laquelle sont recueillies des données à caractère personnel la concernant :</p>
+<p/>
+<p>a) De l'identité du responsable du traitement et, le cas échéant, de celle de son représentant ;</p>
+<p/>
+<p>b) De la finalité poursuivie par le traitement auquel les données sont destinées ;</p>
+<p/>
+<p>c) Du caractère obligatoire ou facultatif des réponses ;</p>
+<p/>
+<p>d) Des conséquences éventuelles, à son égard, d'un défaut de réponse ;</p>
+<p/>
+<p>e) Des destinataires ou catégories de destinataires des données ;</p>
+<p/>
+<p>f) De ses droits d'opposition, d'interrogation, d'accès et de rectification ;</p>
+<p/>
+<p>g) Le cas échéant, des transferts de données à caractère personnel envisagés à destination d'un Etat non membre de la Communauté européenne ;</p>
+<p/>
+<p>2° Lorsque les données sont recueillies par voie de questionnaire, de ne pas porter sur le questionnaire les informations relatives :</p>
+<p/>
+<p>a) A l'identité du responsable du traitement et, le cas échéant, à celle de son représentant ;</p>
+<p/>
+<p>b) A la finalité poursuivie par le traitement auquel les données sont destinées ;</p>
+<p/>
+<p>c) Au caractère obligatoire ou facultatif des réponses ;</p>
+<p/>
+<p>d) Aux droits d'opposition, d'interrogation, d'accès et de rectification des personnes auprès desquelles sont recueillies les données ;</p>
+<p/>
+<p>3° De ne pas informer de manière claire et précise toute personne utilisatrice des réseaux de communications électroniques :</p>
+<p/>
+<p>a) De la finalité de toute action tendant à accéder, par voie de transmission électronique, à des informations stockées dans son équipement terminal de connexion ou à inscrire, par la même voie, des informations dans son équipement terminal de connexion ;</p>
+<p/>
+<p>b) Des moyens dont elle dispose pour s'y opposer ;</p>
+<p/>
+<p>4° De ne pas fournir à la personne concernée, lorsque les données à caractère personnel n'ont pas été recueillies auprès d'elle, les informations énumérées au 1° et au 2° dès l'enregistrement des données ou, si une communication des données à des tiers est envisagée, au plus tard lors de la première communication des données.</p>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000729725" datedebut="2999-01-01" datepublitexte="1994-02-26" datesignatexte="1993-03-29" id="JORFTEXT000000729725" naturetexte="DECRET" nortexte="JUSX9300012Z" num="" numtexte="93-726" sens="source" typelien="CODIFICATION">Décret 93-726 1993-03-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000241445" datedebut="2016-12-29" datepublitexte="2005-10-22" datesignatexte="2005-10-20" id="LEGIARTI000033739290" naturetexte="DECRET" nortexte="JUSC0520586D" num="117" numtexte="2005-1309" sens="cible" typelien="CITATION">Décret n°2005-1309 du 20 octobre 2005 - art. 117 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000241445" datedebut="2005-10-22" datepublitexte="2005-10-22" datesignatexte="2005-10-20" id="LEGIARTI000006551808" naturetexte="DECRET" nortexte="JUSC0520586D" num="90" numtexte="2005-1309" sens="cible" typelien="CREE">Décret n°2005-1309 du 20 octobre 2005 - art. 90 (T)</LIEN>
+</LIENS>
+</ARTICLE>

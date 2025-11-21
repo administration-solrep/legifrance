@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+    th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='page-recherche')}">
+<body th:remove="tag">
+    <div class="content">
+        <form class="form-liste" action="/liste/boccTexts"
+            th:id="form_+${id}" th:object="${searchBoccTextsForm}"
+            method="GET">
+            <div class="layout-colonne">
+                <div class="col-left" id="facettesTextsBocc">
+                    <div class="btn-hide">
+                        <button class="hide-col js-hide-col btn" type="button"
+                            title="Masquer les critères de recherche" data-on="Masquer les critères de recherche"
+                            data-off="Affiner votre recherche" aria-expanded="true"
+                            aria-controls="col-left-content">
+                            <span class="icon" aria-hidden="true"> </span> <span class="text">
+                                Masquer les critères </span>
+                        </button>
+                    </div>
+                    <div class="col-left-content" id="col-left-content">
+                        <div class="search-facet">
+                            <fieldset>
+                                <legend class="search-facet-title">
+                                    <span class="icon" aria-hidden="true"></span>
+                                        Affiner la recherche
+                                    <span class="hidden-element">La liste des
+                                        résultats est actualisée sans rechargement de page lors de la
+                                        sélection d’un critère. Un lien d’accès à la liste des
+                                        résultats est présent à la fin de chaque catégorie de filtres.
+                                    </span>
+                                </legend>
+                                <div class="search-filter">
+                                    <fieldset>
+                                        <legend class="search-filter-title js-expandmore">
+                                            Par Emetteur<span class="tag-filter"> <span class="icon"
+                                                aria-hidden="true"></span> <span class="hidden-element">(contient
+                                                    des filtres actifs)</span>
+                                            </span>
+                                        </legend>
+                                        <div class="search-filter-content js-to_expand expandmore__to_expand is-opened">
+                                            <div class="search-filter-content-wrapper">
+                                                <div class="search-filter-criterion search-filter-criterion-submit">
+                                                    <div th:replace="~{fragments/facette :: frag (*{facetteDepartment},'facetteDepartment', 'facetteDepartment', 'is-opened', 'facette-parent', '/liste', false)}">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="search-filter">
+                                    <fieldset>
+                                        <legend class="search-filter-title js-expandmore">
+                                            Par IDCC<span class="tag-filter"> <span class="icon"
+                                                aria-hidden="true"></span> <span class="hidden-element">(contient
+                                                    des filtres actifs)</span>
+                                            </span>
+                                        </legend>
+                                        <div class="search-filter-content js-to_expand expandmore__to_expand is-opened">
+                                            <div class="search-filter-content-wrapper">
+                                                <div class="search-filter-criterion search-filter-criterion-submit">
+                                                    <div th:replace="~{fragments/facette :: frag (*{facetteIdcc}, 'facetteIdcc', 'facetteIdcc', 'is-opened', 'facette-parent', '/liste', false)}">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </fieldset>
+                                </div>
+
+
+                                <div class="search-filter">
+                                    <fieldset>
+                                        <legend class="search-filter-title js-expandmore">
+                                            Par titre du texte<span class="tag-filter"> <span class="icon"
+                                                aria-hidden="true"></span> <span class="hidden-element">(contient
+                                                    des filtres actifs)</span>
+                                            </span>
+                                        </legend>
+                                        <div class="search-filter-content js-to_expand expandmore__to_expand is-opened">
+                                            <div class="search-filter-content-wrapper">
+                                                <div class="search-filter-criterion search-filter-criterion-submit">
+                                                        <div class="search-filter-criterion-content">
+                                                            <div class="search-text">
+                                                                <label class="hidden-element" for="titre_suggest">Par titre du texte</label>
+                                                                <input type="text" class="form-control input-single"
+                                                                    id="titre_suggest"
+                                                                    th:value="${searchBoccTextsForm.titre}"
+                                                                    name="titre_suggest" autocomplete="off">
+                                                            </div>
+                                                            <div>
+                                                                <a href="#results" class="sr-only sr-only-focusable no-print small">Aller à la liste des résultats de recherche</a>
+                                                            </div>
+                                                            <div class="search-reset">
+                                                                <button class="search-reset-cta" type="button"
+                                                                    title="Réinitialiser le critère de recherche"
+                                                                    onclick="reinitFacetteChamp('titre_suggest')">
+                                                                    <span class="icon" aria-hidden="true"></span> <span
+                                                                        class="text">Réinitialiser <span
+                                                                        class="hidden-element">le critère de recherche</span>
+                                                                    </span>
+                                                                </button>
+                                                            </div>
+                                                            <div class="search-confirm">
+                                                                <button class="search-confirm-cta" type="button"
+                                                                    title="Valider le critère de recherche et rafraichir les résultats"
+                                                                    onclick="formFacetteSoumissionValidation(this,'titre_suggest')">
+                                                                    <span class="text">Valider <span class="hidden-element">le critère de recherche et rafraichir les résultats</span></span>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </fieldset>
+                                    </div>
+                            </fieldset>
+                            <div class="search-facet-live" aria-live="polite"></div>
+                        </div>
+                        <div class="btn-hide">
+                            <button type="button" class="hide-col js-hide-col-in btn"
+                                title="Masquer les critères" aria-expanded="true"
+                                aria-controls="col-left-content">
+                                <span class="icon" aria-hidden="true"></span> <span class="text">Masquer
+                                    les critères</span>
+                            </button>
+                        </div>
+                        <div class="anchor">
+                            <a href="#col-left-content" class="sr-only sr-only-focusable no-print small">Revenir au début de la liste des filtres</a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    th:replace="~{fragments/bocc/mainListeBoccTexts :: contenu_principal(${listOfResults}, ${nbResults}, ${nbBoccResults}, ${id}, ${tooManyResult}, ${displayTitle})}">
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <!-- Marquage Eulerian -->
+    <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'publications_officielles';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'bocc';
+
+      //page_category2
+      pageCategory2 = 'textes_bocc';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+
+</html>

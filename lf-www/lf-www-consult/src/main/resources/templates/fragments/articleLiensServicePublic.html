@@ -1,0 +1,14 @@
+<th:block th:fragment="article_liens">
+  <h5 th:if="${liensServicePublicObject.liensSP !=null && !liensServicePublicObject.liensSP.isEmpty()}">
+    <Strong th:if="${liensServicePublicObject.liensSP.size ==1}">[[#{lien.service.public}]]</Strong>
+    <Strong th:if="${liensServicePublicObject.liensSP.size >1}">[[#{liens.service.public}]]</Strong>
+  </h5>
+  <ul class="relative-link" th:if="${liensServicePublicObject.liensSP !=null && !liensServicePublicObject.liensSP.isEmpty()}">
+    <li th:each="lien : ${liensServicePublicObject.liensSP}">
+      <a target="_blank" class="lien-sp-link" th:href="${lien.spUrl}" th:if="${lien.spUrl !=null && !lien.spUrl.equals('')}" th:data-titrelien="${lien.spTitre}" th:data-url="${lien.spUrl}" onclick="eulerianClickLienSp(this, this.getAttribute('data-url')">[[${lien.spTitre}]]</a>
+    </li>
+  </ul>
+
+  <p><a th:href="'#'+${idButtonSP}" class="sr-only sr-only-focusable no-print"
+        th:data-id="${idButtonSP}" onclick="$('#' + this.getAttribute('data-id')).click()">Fermer Informations pratiques</a></p>
+</th:block>

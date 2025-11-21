@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : Conditionnalité des mesures de soutien direct dans le cadre de la politique agricole commune</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2006-02-16</DATE_DEBUT>
+<DATE_FIN>2013-08-19</DATE_FIN>
+<CID>LEGISCTA000006168563</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2013-08-19" etat="MODIFIE" fin="2015-08-29" id="LEGIARTI000027883022" num="D681-4" ordre="6135" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2015-08-29" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000031110649" num="D681-4" ordre="6135" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2013-08-19" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000027883002" num="D681-4-1" ordre="12270" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-08-19" etat="ABROGE" fin="2015-08-29" id="LEGIARTI000027883018" num="D681-4-2" ordre="18405" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-08-19" etat="MODIFIE" fin="2015-08-29" id="LEGIARTI000027883014" num="D681-5" ordre="24540" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-08-29" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000031110632" num="D681-5" ordre="24540" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2013-08-19" etat="MODIFIE" fin="2015-08-29" id="LEGIARTI000027883009" num="D681-6" ordre="30675" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-08-29" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000031110640" num="D681-6" ordre="30675" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2013-08-19" etat="MODIFIE" fin="2015-08-29" id="LEGIARTI000027883005" num="D681-7" ordre="36810" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-08-29" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000031110626" num="D681-7" ordre="36810" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2013-08-19" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000027874235" num="D681-8" ordre="39879" origine="LEGI" version="1.0"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006183604" debut="2006-02-16" etat="MODIFIE" fin="2011-12-22" id="LEGISCTA000006183604" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183604.xml">Sous-section 1 : Bonnes conditions agricoles et environnementales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183604" debut="2011-12-22" etat="ABROGE" fin="2013-08-19" id="LEGISCTA000025003846" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/25/00/38/LEGISCTA000025003846.xml">Sous-section 1 : Bonnes conditions agricoles et environnementales en Guadeloupe, en Guyane, à la Martinique et à La Réunion.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" etat_juridique="MODIFIE" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006098287" debut="1979-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006121478" debut="2003-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006121478">Livre VI : Production et marchés</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138442" debut="2003-09-06" etat="MODIFIE" fin="2016-07-01" id="LEGISCTA000006138442">Titre VIII : Dispositions applicables à l'outre-mer</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006138442" debut="2016-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032716594">Titre VIII : Observatoires</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006152660" debut="2003-09-06" etat="MODIFIE" fin="2013-08-19" id="LEGISCTA000006152660">Chapitre Ier : Dispositions particulières aux départements d'outre-mer.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006152660" debut="2013-08-19" etat="ABROGE" fin="2016-07-01" id="LEGISCTA000027882989">Chapitre Ier : Dispositions particulières à la Guadeloupe, à la Guyane, à la Martinique, à La Réunion, à Mayotte, à Saint-Barthélemy et à Saint-Martin.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

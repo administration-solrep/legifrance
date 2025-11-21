@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 3 : Observatoires départementaux de l'emploi salarié agricole.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2005-04-22</DATE_DEBUT>
+<DATE_FIN>2006-08-06</DATE_FIN>
+<CID>LEGISCTA000006168585</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000022821855" debut="2010-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000022822516" isParent="F" niv="6" ordre="195225786" url="/LEGI/SCTA/00/00/22/82/25/LEGISCTA000022822516.xml">Sous-section 1 : Retour à l'emploi des salariés âgés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000022821903" debut="2010-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000022822520" isParent="F" niv="6" ordre="390451572" url="/LEGI/SCTA/00/00/22/82/25/LEGISCTA000022822520.xml">Sous-section 2 : Contrat emploi-formation agricole.</LIEN_SECTION_TA>
+<LIEN_ART debut="2005-04-22" etat="ABROGE" fin="2006-08-06" id="LEGIARTI000006596690" num="R*718-1" ordre="1171354716" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-04-22" etat="ABROGE" fin="2006-08-06" id="LEGIARTI000006596691" num="D718-2" ordre="1366580502" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-04-22" etat="ABROGE" fin="2006-08-06" id="LEGIARTI000006596692" num="D718-3" ordre="1561806288" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-04-22" etat="ABROGE" fin="2006-08-06" id="LEGIARTI000006596693" num="D718-4" ordre="1757032074" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-04-22" etat="ABROGE" fin="2006-08-06" id="LEGIARTI000006596694" num="D718-5" ordre="1952257860" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" etat_juridique="MODIFIE" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006098287" debut="1979-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006121479" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006121479">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138444" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138444">Titre Ier : Réglementation du travail salarié</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006152671" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006152671">Chapitre VIII : Dispositions diverses</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

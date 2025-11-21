@@ -1,0 +1,20 @@
+<div class="summary-recall scroll-sommaire codeSommaire"
+  th:fragment="sommaire_code (sommaireCode, dateConsult, isCurrentDate, isSommaireCorrect)"
+  id="conteneurSommaire"
+  th:if="${sommaireCode !=null && sommaireCode.lstSubParts!=null && !sommaireCode.lstSubParts.isEmpty() && isSommaireCorrect}">
+
+  <div th:insert="~{fragments/overlay}" id="overlaySummary"></div>
+
+  <ul
+    class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element decalScrollBar print-sommaire"
+    id="liste-sommaire-noeud" data-on="Replier" data-off="Déplier"
+    th:remove="${sommaireCode.lstSubParts == null or sommaireCode.lstSubParts.isEmpty()}?all">
+    <li><div class="summary-header print-invisible"
+        role="presentation">
+        <a th:utext="${sommaireCode.title}" th:href="${'/codes/texte_lc/' + sommaireCode.cid + '/' + #dates.format(dateConsult,'yyyy-MM-dd')}">Code
+          de la consommation</a>
+      </div></li>
+    <li
+      th:replace="~{fragments/sectionCodeNoeud :: listSections(${sommaireCode.lstSubParts}, true, ${isCurrentDate})}"></li>
+  </ul>
+</div>

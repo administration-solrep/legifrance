@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 1 : Règles générales de procédure.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2008-12-27</DATE_FIN>
+<CID>LEGISCTA000006164174</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000006358325" num="R141-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-03-21" id="LEGIARTI000006358326" num="R141-2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-03-21" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000006358327" num="R141-2" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000006358328" num="R141-3" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000006358329" num="R141-4" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000006358330" num="R141-5" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358331" num="R141-6" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-12-27" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000020042640" num="R141-6" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-09-28" etat="ABROGE" fin="2008-12-27" id="LEGIARTI000006358333" num="R141-6-1" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358334" num="R141-7" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-12-27" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000020042644" num="R141-7" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358336" num="R141-8" ordre="429490" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2008-12-27" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000020042647" num="R141-8" ordre="429490" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358335" num="R141-8" ordre="472439" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115552" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115552">LIVRE Ier : La Cour des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134869" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134869">TITRE IV : Procédure</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148700" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148700">CHAPITRE Ier : Règles générales de procédure</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

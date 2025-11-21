@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816891</ID>
+<ANCIEN_ID>KTIAAXXXXXX00009XAAXEXXB</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816891.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816890</CID>
+<NUM>9</NUM>
+<TITRE/>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<TECH_ORDRE numero="21">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>boites rigides ou pliantes</MC>
+<MC>CARTONNAGES POUR LA PHOTO ECHANTILLONNAGE</MC>
+<MC>ARTICLES MOULES EN PATE A PAPIER</MC>
+<MC>MANDRINS, BOBINES, TUBES EN CARTON</MC>
+<MC>vaisselle en carton</MC>
+<MC>CARTONNAGES DE BUREAU, CLASSEMENT, MAGASIN</MC>
+<MC>cartons</MC>
+<MC>boites</MC>
+<MC>emballages protecteurs</MC>
+<MC>BOITES D'EMBALLAGES </MC>
+</MCS_TXT>
+<CALIPSOS/>
+<HISTORIQUE>Modifié par Avenant n° 128 du 23 avril 2003 BO conventions collectives 2003-23 étendu par arrêté du 1er mars 2004 JORF 11 mars 2004.</HISTORIQUE>
+<DATE_DEBUT>2003-04-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666590" date_publi="2999-01-01" date_renseignee="T" date_signature="1969-01-09" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 9 janvier 1969" debut="1969-01-09" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666590">Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971.</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>21-2A</CODE>
+<CODE>21-2B</CODE>
+<CODE>21-2E</CODE>
+<CODE>21-2G</CODE>
+<CODE>21-2L</CODE>
+<CODE>22-1J</CODE>
+<CODE>22-2C</CODE>
+<CODE>25-2G</CODE>
+</CODES_NOMENCLATURES>
+<TM>
+<TITRE_TM cid="KALISCTA000005709944" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005709944">I - Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005744907" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744907">Ouvriers, employés, agents de maîtrise et cadres (1re partie)</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005760047" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760047">Commission paritaire du cartonnage</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="1969-01-01" etat="REMPLACE" fin="2003-04-23" id="KALIARTI000005816890" num="9" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005816891" num="9" ordre="" origine="KALI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le nombre de salariés qui participent à une commission paritaire décidée entre organisations d'employeurs et de salariés est fixé d'un commun accord entre les organisations <i>
+<font color="#000000" size="1">
+<font size="1">signataires</font>
+</font>
+</i> (1).</p>
+<p>Soit par organisation syndicale représentative :</p>
+<p>- 7 + 1 pour les commissions paritaires ;</p>
+<p>- 3 + 1 pour les commissions paritaires de travail.</p>
+<p>Le temps de travail perdu sera payé par l'employeur comme temps de travail effectif.</p>
+<p>Les frais de déplacement indispensables seront remboursés sur justificatifs dans la limite du barème suivant :</p>
+<p>- voyage : sur la base du kilométrage du billet 2e classe SNCF, y compris le cas échéant la réservation afférente au billet ;</p>
+<p>- repas : dans la limite de 6,3 minimum garanti ;</p>
+<p>- hôtel : base 2 étoiles.</p>
+<p>Les salariés seront tenus de se mettre d'accord au moins 48 heures à l'avance avec leur employeur pour leur participation à ces commissions.</p>
+<p>Les participants pourront le cas échéant demander une avance sur frais dans la limite du barème ci-dessus.</p>
+<p>Ces absences autorisées, citées aux articles 8 et 9, n'entraîneront pas de réduction de la durée des congés payés.</p>
+<p>
+<font color="#808080" size="1">
+<i>(1) Terme exclu de l'extension comme étant contraire aux dispositions combinées des articles L. 132-2 et L. 133-1 du code du travail, telles qu'interprétées par la jurisprudence (Cass. soc. 17 septembre 2003, Fédération chimie CGT-FO) (arrêté du 1er mars 2004).</i>
+</font>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Convention collective nationale 1969-01-09 en vigueur le 1er janvier 1969 étendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Industries du cartonnage</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3135</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

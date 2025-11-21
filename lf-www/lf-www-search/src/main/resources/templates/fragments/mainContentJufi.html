@@ -1,0 +1,14 @@
+<div th:fragment="contenu_principal (resultList, nbResults,id,tooManyResult,nbResultsArti,searchField)" th:id="main_+${id}"
+  class="main-col" th:object="${searchJufiForm}" th:with="searchedTxt=${query.group.rules.get(0).term}">
+  <div
+    th:replace="~{fragments/resultSearchHeader :: entete_recherche (${nbResults},${id},${searchJufiForm},${nbResultsArti},${searchField})}"></div>
+
+  <div th:if="${tooManyResult== true}"
+    th:insert="~{fragments/tooManyResult :: too_many_result}"></div>
+
+  <div th:if="${nbResults &gt; 0 && tooManyResult == false}"
+    th:insert="~{fragments/results :: liste_resultat (${resultList},${id},'DEFAULT', ${searchedTxt}, ${pageInfo})}"></div>
+
+  <div th:if="${nbResults == 0 && tooManyResult == false}"
+    th:insert="~{fragments/emptyResult :: empty_result}"></div>
+</div>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000023649513</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/23/64/95/KALIARTI000023649513.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<NUM>9</NUM>
+<TITRE/>
+<VERSION_ART>3.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="18">42949</TECH_ORDRE>
+<MCS_TXT/>
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2009-12-02</DATE_DEBUT>
+<DATE_FIN>2010-04-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005671154" date_publi="2999-01-01" date_renseignee="T" date_signature="1997-12-03" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Dispositions particulières applicables aux cadres" debut="1998-09-08" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005671154">Dispositions particulières applicables aux cadres. Convention collective nationale du 3 décembre 1997</TITRE_TXT>
+<APPLI_GEO/>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM debut="1998-09-08" etat="VIGUEUR_ETEN" fin="2017-10-02" id="KALISCTA000005714855">Contrat de prévoyance</TITRE_TM>
+<TITRE_TM debut="2017-10-02" etat="VIGUEUR_NON_ETEN" fin="2999-01-01" id="KALISCTA000036621582">(Complémentaire de l'article 23 des dispositions générales) Prévoyance</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635528" date_publi="1998-09-08" etat="VIGUEUR_ETEN" nature="IDCC" num="1996" numero="0000000000001996" origine="KALI" titre="Convention collective nationale de la pharmacie d'officine du 3 décembre 1997.  Etendue par arrêté du 13 août 1998 (JO du 8 septembre 1998)." url="conteneur/KALI/CONT/00/00/05/63/55/KALICONT000005635528.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2015-10-01" etat="VIGUEUR_ETEN" fin="2017-10-02" id="KALIARTI000031988715" num="9" ordre="" origine="KALI" version="8.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR_NON_ETEN">
+<LIEN_ART debut="2017-10-02" etat="VIGUEUR_NON_ETEN" fin="2999-01-01" id="KALIARTI000036621580" num="9" ordre="" origine="KALI" version="9.0"/>
+</VERSION>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="1998-09-08" etat="REMPLACE" fin="2008-01-30" id="KALIARTI000005829446" num="9" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-03-01" etat="MODIFIE" fin="2009-12-02" id="KALIARTI000019429461" num="9" ordre="" origine="KALI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-12-02" etat="MODIFIE" fin="2010-04-01" id="KALIARTI000023649513" num="9" ordre="" origine="KALI" version="3.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-04-01" etat="MODIFIE" fin="2011-12-08" id="KALIARTI000023329736" num="9" ordre="" origine="KALI" version="4.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-12-08" etat="MODIFIE" fin="2013-01-01" id="KALIARTI000025527721" num="9" ordre="" origine="KALI" version="5.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-01-01" etat="MODIFIE" fin="2014-01-16" id="KALIARTI000027497573" num="9" ordre="" origine="KALI" version="6.0"/>
+</VERSION>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="2014-01-16" etat="REMPLACE" fin="2015-10-01" id="KALIARTI000029367986" num="9" ordre="" origine="KALI" version="7.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Il est institué, pour les cadres bénéficiaires de la présente convention, un régime de prévoyance couvrant les risques décès, invalidité, maladie, maternité.</p>
+<p>Les agents de maîtrise et les salariés de la pharmacie d'officine dont le coefficient hiérarchique est au moins égal à 330 et qui bénéficiaient à ce titre de la convention collective de retraite et de prévoyance des cadres du 14 mars 1947 (art. 4 bis) seront assimilés aux cadres, pour accéder au régime de prévoyance défini par le présent article.</p>
+<p>2. Le taux de cotisation hors mensualisation pour ce régime de prévoyance est fixé à :</p>
+<p>a) 1 % calculé forfaitairement sur le plafond annuel de la sécurité sociale, dont 0,50 % à la charge de l'employeur et 0,50 % à la charge du salarié, cette cotisation étant affectée à la garantie maladie ;</p>
+<p>8. Si les cadres d'une entreprise bénéficient, à la date de la signature du présent avenant, d'un régime de prévoyance accordant des prestations supérieures à celles du contrat type, l'employeur devra faire en sorte que ces avantages soient maintenus, tant aux cadres en activité qu'à ceux qui seraient ultérieurement embauchés.</p>
+<p>9. Le choix du ou des organismes assureurs ou coassureurs fait l'objet d'un réexamen tous les 5 ans au plus tard par les organisations représentatives signataires de la convention collective nationale de la pharmacie d'officine ou y ayant adhéré, conformément à l'article L. 912-1 du code de la sécurité sociale.</p>
+<p>10. Dans le cas où le contrat type prévu au paragraphe 5 ci-dessus serait dénoncé par les organismes de prévoyance ou par les organisations syndicales ou patronales signataires, ou s'il n'était pas renouvelé lors d'une échéance, les parties signataires s'engagent à se réunir dans les plus brefs délais, en vue d'examiner la possibilité de conclure un nouveau contrat type.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000022425625" datepublitexte="2010-07-05" datesignatexte="2009-12-02" id="KALITEXT000022425625" naturetexte="Accord" nortexte="ASET1050483M" num="" numtexte="" sens="source" typelien="MODIFICATION">Prévoyance des cadres et assimilés (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000022969180" datepublitexte="2010-10-28" datesignatexte="2010-03-17" id="KALIARTI000022969183" naturetexte="Accord" nortexte="ASET1050778M" num="1er" numtexte="" sens="cible" typelien="CITATION">Règlement intérieur du comité de gestion prévoy... - art. 1er (VNE)</LIEN>
+<LIEN cidtexte="JORFTEXT000023175487" datepublitexte="2010-12-08" datesignatexte="2010-12-01" id="JORFARTI000023175534" naturetexte="ARRETE" nortexte="ETST1030663A" num="14" numtexte="" sens="source" typelien="EXTENSION">Arrêté du 1er décembre 2010 - art. 14, v. init.</LIEN>
+<LIEN cidtexte="KALITEXT000025525722" datepublitexte="2012-03-19" datesignatexte="2011-12-08" id="KALIARTI000025525730" naturetexte="Accord" nortexte="ASET1250107M" num="1er" numtexte="" sens="cible" typelien="CITATION">Prévoyance - art. 1er (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000027448915" datepublitexte="2013-05-27" datesignatexte="2012-12-05" id="KALIARTI000027448947" naturetexte="Avenant" nortexte="ASET1350284M" num="10" numtexte="" sens="cible" typelien="CITATION">Régime de prévoyance et frais de soins de santé - art. 10 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000029217672" datepublitexte="2014-07-10" datesignatexte="2014-01-16" id="KALIARTI000029217678" naturetexte="Avenant" nortexte="ASET1450541M" num="1er" numtexte="" sens="cible" typelien="CITATION">Régime de prévoyance et frais de soins de santé - art. 1er (VE)</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Pharmacie d'officine</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3052</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

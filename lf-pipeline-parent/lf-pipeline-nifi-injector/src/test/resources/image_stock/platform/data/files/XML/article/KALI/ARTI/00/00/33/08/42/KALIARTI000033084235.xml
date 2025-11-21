@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000033084235</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/33/08/42/KALIARTI000033084235.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000033084235</CID>
+<NUM>4.3</NUM>
+<TITRE>Fonctionnement de la commission mixte paritaire nationale</TITRE>
+<VERSION_ART>1</VERSION_ART>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<TECH_ORDRE numero="11">4194296</TECH_ORDRE>
+<MCS_TXT>
+<MC>FERROVIAIRE</MC>
+<MC>TRANSPORT</MC>
+</MCS_TXT>
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2016-11-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000033373201" nature="IDCC" numero="3217" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000033084215" date_publi="2999-01-01" date_renseignee="T" date_signature="2016-05-31" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="ASET1650697M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) " debut="2016-11-11" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000033084215">Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) </TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000033084223" debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000033084223">DISPOSITIONS GENERALES</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000033373201" date_publi="2017-07-28" etat="VIGUEUR_ETEN" nature="IDCC" num="3217" numero="0000000000003217" origine="KALI" titre="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (FORMATION PROFESSIONNELLE) (Accord du 6 juin 2017)" url="conteneur/KALI/CONT/00/00/33/37/32/KALICONT000033373201.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084235" num="4.3" ordre="" origine="KALI" version="1"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<br/>a) Désignation</p>
+<p align="left">
+<br/>Les organisations syndicales de salariés représentatives dans le champ d'application de la présente convention collective choisissent librement leurs représentants en CMPN.<br/>Elles notifient au président de la CMPN les noms des personnes qu'elles investissent d'un mandat de représentation pour participer à la CMPN.<br/>L'employeur du représentant concerné en est informé simultanément par l'organisation syndicale de salariés mandante.<br/>Pour justifier de leur participation effective à la réunion de la CMPN, le président de la CMPN remettra aux représentants des organisations syndicales de salariés qui le souhaitent une attestation de présence.</p>
+<p align="center">
+<br/>b) Ordre du jour et convocation</p>
+<p align="left">
+<br/>La convocation officielle et l'ordre du jour sont envoyés par le président de la CMPN au moins 15 jours avant la réunion de la CMPN, par courrier électronique, et, le cas échéant, par courrier postal.<br/>Avant ce délai d'envoi, une organisation syndicale de salariés ou l'organisation professionnelle d'employeurs, représentative dans le champ d'application de la présente convention collective, peut, en application de son droit de saisine, demander par écrit l'ajout d'un point à l'ordre du jour. Cette demande est adressée au président de la CMPN avec copie à l'ensemble des organisations syndicales de salariés et l'organisation professionnelle d'employeurs, représentatives dans le champ d'application de la présente convention collective.</p>
+<p align="center">
+<br/>c) Modalités d'envoi des documents aux membres de la commission mixte paritaire nationale</p>
+<p align="left">
+<br/>Les documents, propositions et projets d'articles ou d'accord sont envoyés à l'ensemble des organisations syndicales de salariés et à l'organisation professionnelle d'employeurs, représentatives dans le champ d'application de la présente convention collective, dès que possible et au plus tard 8 jours avant la réunion de la CMPN, par courrier électronique, et, le cas échéant, par courrier postal.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033368092" datedebut="2999-01-01" datepublitexte="2016-11-11" datesignatexte="2016-11-04" id="JORFARTI000033368096" naturetexte="ARRETE" nortexte="ETST1630917A" num="1" numtexte="" sens="cible" typelien="ETEND">Arrêté du 4 novembre 2016 - art. 1, v. init.</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Branche ferroviaire</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH/>
+<NUMERO_BO>2016-27</NUMERO_BO>
+</ARTICLE>

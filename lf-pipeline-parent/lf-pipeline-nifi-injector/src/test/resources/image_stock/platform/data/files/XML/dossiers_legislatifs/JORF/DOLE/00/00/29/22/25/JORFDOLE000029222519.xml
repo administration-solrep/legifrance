@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DOSSIER_LEGISLATIF>
+<META>
+<META_COMMUN>
+<ID>JORFDOLE000029222519</ID>
+<ANCIEN_ID/>
+<ORIGINE>JORF</ORIGINE>
+<URL>dossiers_legislatifs/JORF/DOLE/00/00/29/22/25/JORFDOLE000029222519.xml</URL>
+<NATURE/>
+</META_COMMUN>
+<META_DOSSIER_LEGISLATIF>
+<ID_TEXTE_1>JORFTEXT000029218284</ID_TEXTE_1>
+<ID_TEXTE_2>JORFTEXT000029218263</ID_TEXTE_2>
+<ID_TEXTE_3>JORFTEXT000030943133</ID_TEXTE_3>
+<ID_TEXTE_4/>
+<ID_TEXTE_5/>
+<TITRE>Ordonnance n° 2014-792 du 10 juillet 2014 portant application de l'article 55 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale</TITRE>
+<TYPE>ORDONNANCE_PUBLIEE</TYPE>
+<DATE_CREATION>2014-07-11</DATE_CREATION>
+<DATE_DERNIERE_MODIFICATION>2015-07-29</DATE_DERNIERE_MODIFICATION>
+<LEGISLATURE>
+<NUMERO>14</NUMERO>
+<DATE_DEBUT>2012-06-26</DATE_DEBUT>
+<DATE_FIN>2017-06-26</DATE_FIN>
+<LIBELLE>XIVème législature</LIBELLE>
+</LEGISLATURE>
+</META_DOSSIER_LEGISLATIF>
+</META>
+<CONTENU>
+<LIBELLE_TEXTE_1>Ordonnance n° 2014-792 du 10 juillet 2014 portant application de l'article 55 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale</LIBELLE_TEXTE_1>
+<LIBELLE_TEXTE_2>Rapport au Président de la République relatif à l'ordonnance n° 2014-792 du 10 juillet 2014portant application de l'article 55 de la loi n°2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale</LIBELLE_TEXTE_2>
+<LIBELLE_TEXTE_3>Ordonnance ratifiée par l'article 31 de la loi n° 2015-917 du 28 juillet 2015 actualisant la programmation militaire pour les années 2015 à 2019 et portant diverses dispositions concernant la défense</LIBELLE_TEXTE_3>
+<LIBELLE_TEXTE_4/>
+<LIBELLE_TEXTE_5/>
+<ECHEANCIER/>
+<EXPOSE_MOTIF/>
+<CONTENU_DOSSIER_1/>
+<CONTENU_DOSSIER_2/>
+<CONTENU_DOSSIER_3/>
+<CONTENU_DOSSIER_4/>
+<CONTENU_DOSSIER_5/>
+<ARBORESCENCE>
+<LIEN id="1405072860142" libelle="Communiqué de presse du Conseil des ministres du 9 juillet 2014" lien="http://www.gouvernement.fr/gouvernement/dispositions-concernant-la-defense-et-la-securite-nationale">Le ministre de la défense a présenté une ordonnance portant application de l’article 55 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale.
+
+L’ordonnance complète les mesures relatives aux ressources humaines déjà prévues par la loi de programmation militaire en permettant l’accès des militaires au dispositif du congé parental dont bénéficient déjà les fonctionnaires civils et en créant un congé spécifique pour les militaires blessés en opérations extérieures.
+
+Par ailleurs, l’ordonnance codifie au sein du code de la défense plusieurs dispositions relatives aux installations et activités nucléaires intéressant la défense (IANID) pour une meilleure lisibilité du droit en la matière. En outre, l’ordonnance porte de nouvelles dispositions étendant l’information du public à de nouvelles catégories d’installations et activités. Ce texte permet également de renforcer le cadre juridique de la protection des sites nucléaires, pour ce qui concerne le stationnement et la circulation à leurs abords.
+
+L’ordonnance prévoit aussi une extension du champ de compétence des bureaux enquêtes accidents du ministère de la défense. Ces derniers, jusqu’à présent compétents pour les accidents de véhicules, le seront désormais pour les accidents de plongée et les accidents de tir ce qui permettra, en parallèle d’une éventuelle enquête judiciaire, de disposer d’une expertise technique permettant que les armées puissent continuer leurs missions dans les meilleures conditions de sécurité possibles.
+
+Enfin, parmi les autres mesures contenues dans l’ordonnance, il convient de relever celles qui permettent de parachever la réforme du régime des importations et exportations des matériels de guerre par l’adaptation en outre-mer du dispositif instauré en métropole par la loi n° 2011-702 du 22 juin 2011 transposant une directive européenne.
+</LIEN>
+<NIVEAU id="1405072584256" libelle="Dossiers législatifs">
+<LIEN id="1438164717277" libelle="Dossier législatif du projet de loi ratifiant l'ordonnance" lien="http://www.legifrance.gouv.fr/affichLoiPreparation.do?idDocument=JORFDOLE000030375693&amp;type=general&amp;typeLoi=proj&amp;legislature=14"/>
+<NIVEAU id="1405072584257" libelle="Assemblée nationale"/>
+<NIVEAU id="1405072584258" libelle="Sénat"/>
+</NIVEAU>
+<NIVEAU id="1405072584259" libelle="Documents préparatoires"/>
+<NIVEAU id="1405072584260" libelle="Débats parlementaires">
+<NIVEAU id="1405072584261" libelle="Assemblée nationale"/>
+<NIVEAU id="1405072584262" libelle="Sénat"/>
+</NIVEAU>
+</ARBORESCENCE>
+</CONTENU>
+</DOSSIER_LEGISLATIF>

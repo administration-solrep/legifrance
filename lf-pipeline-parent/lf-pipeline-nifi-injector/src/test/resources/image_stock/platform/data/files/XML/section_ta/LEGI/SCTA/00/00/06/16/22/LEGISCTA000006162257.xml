@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 1 : Comptoirs de vente.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1994-09-02</DATE_DEBUT>
+<DATE_FIN>2000-03-31</DATE_FIN>
+<CID>LEGISCTA000006162257</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1994-09-02" etat="PERIME" fin="2000-03-31" id="LEGIARTI000006298878" num="111 A" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1994-09-02" etat="PERIME" fin="2000-03-31" id="LEGIARTI000006298879" num="111 B" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1994-09-02" etat="PERIME" fin="2000-03-31" id="LEGIARTI000006298880" num="111 C" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1995-10-27" etat="PERIME" fin="2000-03-31" id="LEGIARTI000006299041" num="111 D" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1994-09-02" etat="PERIME" fin="2000-03-31" id="LEGIARTI000006298881" num="111 E" ordre="214745" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe 3, CGIAN3." debut="1967-09-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe 3</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084185" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114428" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133754" debut="1979-03-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133754">Titre III : Contributions indirectes et taxes diverses</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146830" debut="1994-09-02" etat="ABROGE" fin="2000-03-31" id="LEGISCTA000006146830">Chapitre 0I : Echanges intracommunautaires des alcools, boissons alcooliques et tabacs manufacturés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

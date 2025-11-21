@@ -1,0 +1,43 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+            "valeur": "L221-14",
+            "proximite": null,
+            "criteres": null,
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "NOM_CODE",
+        "valeurs": [
+          "Code des relations entre le public et l'administration"
+        ],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "DATE_VERSION",
+        "valeurs": null,
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": 1540252800000
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": null,
+    "operateur": "ET",
+    "typePagination": null
+  },
+  "fond": "CODE_DATE"
+}

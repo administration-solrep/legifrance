@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='dashboard form-page')}">
+  <!-- Suppression du tag body (th:remove)  -->
+    <body th:remove="tag">
+      <div class="content">
+        <div class="main-col">
+          <h1>[[#{user.dashboard.title}]]</h1>
+        </div>
+      </div>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419559</ID>
+<ANCIEN_ID>PCAXXXXXXXX2X644R03AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/95/LEGIARTI000006419559.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419559</CID>
+<NUM>R644-3</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="3035">42949</TECH_ORDRE>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2010-06-21</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089698" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117618" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117618">Livre VI : Des contraventions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136076" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136076">Titre IV : Des contraventions contre la nation, l'Etat ou la paix publique</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149932" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149932">Chapitre IV : Des contraventions de la 4e classe contre la nation, l'Etat ou la paix publique</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165445" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165445">Section 3 : De la violation des dispositions réglementant les professions exercées dans les lieux publics</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre VI : Des contraventions</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre IV : Des contraventions contre la nation, l'Etat ou la paix publique</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre IV : Des contraventions de la 4e classe contre la nation, l'Etat ou la paix publique</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 3 : De la violation des dispositions réglementant les professions exercées dans les lieux publics</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2010-06-21" id="LEGIARTI000006419559" num="R644-3" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-06-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022375949" num="R644-3" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Le fait, sans autorisation ou déclaration régulière, d'offrir, de mettre en vente ou d'exposer en vue de la vente des marchandises ou d'exercer toute autre profession dans les lieux publics en violation des dispositions réglementaires sur la police de ces lieux est puni de l'amende prévue pour les contraventions de la 4e classe.<p/>
+<p/>   Les personnes coupables de la contravention prévue au présent article encourent également la peine complémentaire de confiscation de la chose qui a servi ou était destinée à commettre l'infraction ou de la chose qui en est le produit.<p/>
+<p/>   Les personnes morales peuvent être déclarées responsables pénalement, dans les conditions prévues par l'article 121-2, de l'infraction définie au présent article.<p/>
+<p/>   Les peines encourues par les personnes morales sont :<p/>
+<p/>   1° L'amende, suivant les modalités prévues par l'article 131-41 ;<p/>
+<p/>   2° La confiscation de la chose qui a servi ou était destinée à commettre l'infraction ou de la chose qui en est le produit.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000177662" datedebut="2999-01-01" datepublitexte="1992-12-23" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="SPEC_APPLI">Loi 92-1336 1992-12-16 art. 373</LIEN>
+<LIEN cidtexte="JORFTEXT000000729725" datedebut="2999-01-01" datepublitexte="1994-02-26" datesignatexte="1993-03-29" id="JORFTEXT000000729725" naturetexte="DECRET" nortexte="JUSX9300012Z" num="" numtexte="93-726" sens="source" typelien="CODIFICATION">Décret 93-726 1993-03-29</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1994-03-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006417202" naturetexte="CODE" nortexte="" num="121-2" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 121-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1994-03-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006417342" naturetexte="CODE" nortexte="" num="131-41" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 131-41 (V)</LIEN>
+</LIENS>
+</ARTICLE>

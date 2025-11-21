@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Sous-section II Mise à disposition.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1984-01-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136507</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="1991-07-27" id="LEGIARTI000006450604" num="41" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1991-07-27" etat="MODIFIE" fin="2007-07-01" id="LEGIARTI000006450605" num="41" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2012-03-14" id="LEGIARTI000006450606" num="41" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2012-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025495562" num="41" ordre="128847" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000006450609" num="42" ordre="171796" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2009-08-07" etat="MODIFIE" fin="2012-03-14" id="LEGIARTI000020958554" num="42" ordre="171796" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2012-03-14" etat="MODIFIE" fin="2016-04-22" id="LEGIARTI000025495545" num="42" ordre="171796" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2016-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032442262" num="42" ordre="171796" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="1991-07-27" etat="MODIFIE" fin="2007-07-01" id="LEGIARTI000006450608" num="42" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="1991-07-27" id="LEGIARTI000006450607" num="42" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450613" num="43" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="2007-07-01" id="LEGIARTI000006450612" num="43" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2010-07-07" id="LEGIARTI000006450614" num="43 bis" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-07-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022446775" num="43 bis" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450616" num="44" ordre="429490" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="2007-07-01" id="LEGIARTI000006450615" num="44" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1987-07-16" etat="MODIFIE" fin="2007-07-01" id="LEGIARTI000006450617" num="44 bis" ordre="515388" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000501099" date_publi="1984-01-12" date_renseignee="T" date_signature="1984-01-11" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="84-16" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 84-16 du 11 janvier 1984" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000501099">Loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l'Etat </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 84-16 du 11 janvier 1984" debut="1984-01-12" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068830">Loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l'Etat (1).</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006091528" debut="1984-01-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006091528">Chapitre V : Positions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118229" debut="1984-01-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006118229">Section I : Activité</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

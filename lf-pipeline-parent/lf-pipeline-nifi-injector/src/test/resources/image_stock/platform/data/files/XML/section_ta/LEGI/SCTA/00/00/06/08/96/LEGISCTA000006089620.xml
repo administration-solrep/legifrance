@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre III : Dispositions communes.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-06-01</DATE_DEBUT>
+<DATE_FIN>2017-02-01</DATE_FIN>
+<CID>LEGISCTA000006089620</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-06-01" etat="ABROGE" fin="2017-02-01" id="LEGIARTI000006416741" num="6" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-06-01" etat="ABROGE" fin="2017-02-01" id="LEGIARTI000006416742" num="7" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-06-01" etat="ABROGE" fin="2017-02-01" id="LEGIARTI000006416743" num="8" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-06-01" etat="ABROGE" fin="2017-02-01" id="LEGIARTI000006416744" num="9" ordre="171796" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000277177" date_publi="2007-05-16" date_renseignee="T" date_signature="2007-05-15" mesure_nominative="F" ministere="MINISTERE DE LA JUSTICE" nature="DECRET" nature_ordre="4" nor="JUSK0752910D" num="2007-931" num_parution_jo="0113">
+<TITRE_TXT c_titre_court="Décret n°2007-931 du 15 mai 2007" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000277177">Décret n° 2007-931 du 15 mai 2007 relatif aux statuts d'emplois de directeur interrégional et de directeur fonctionnel des services pénitentiaires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-931 du 15 mai 2007" debut="2007-06-01" etat_juridique="ABROGE" fin="2017-02-01" id_txt="LEGITEXT000006056400">Décret n°2007-931 du 15 mai 2007 relatif aux statuts d'emplois de directeur interrégional et de directeur fonctionnel des services pénitentiaires.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033936543" datedebut="2017-02-01" datepublitexte="2017-01-29" datesignatexte="2017-01-27" id="LEGIARTI000033959421" naturetexte="DECRET" nortexte="JUST1638092D" num="15" numtexte="2017-99" sens="cible" typelien="ABROGE">Décret n°2017-99 du 27 janvier 2017 - art. 15</LIEN>
+</LIENS>
+</SECTION_TA>

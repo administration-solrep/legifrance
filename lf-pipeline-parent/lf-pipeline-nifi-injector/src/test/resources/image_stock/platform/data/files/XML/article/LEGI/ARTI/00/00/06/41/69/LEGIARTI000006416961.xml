@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006416961</ID>
+<ANCIEN_ID>PBHW3XXXXXX014AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/69/LEGIARTI000006416961.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006416961</CID>
+<NUM>14</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT/>
+<TECH_ORDRE numero="14">601286</TECH_ORDRE>
+<DATE_DEBUT>2999-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>ENTIEREMENT_MODIF</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000249653" date_publi="2007-10-24" date_renseignee="T" date_signature="2007-10-22" mesure_nominative="F" ministere="MINISTERE DE L'ECOLOGIE, DU DEVELOPPEMENT ET DE L'AMENAGEMENT DURABLES" nature="DECRET" nature_ordre="4" nor="DEVA0758100D" num="2007-1510" num_parution_jo="0247">
+<TITRE_TXT c_titre_court="Décret n°2007-1510 du 22 octobre 2007" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000249653">Décret n° 2007-1510 du 22 octobre 2007 modifiant le décret n° 93-622 du 27 mars 1993 relatif au statut particulier du corps des techniciens supérieurs des études et de l'exploitation de l'aviation civile</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-1510 du 22 octobre 2007" debut="2007-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006057132">Décret n°2007-1510 du 22 octobre 2007 modifiant le décret n° 93-622 du 27 mars 1993 relatif au statut particulier du corps des techniciens supérieurs des études et de l'exploitation de l'aviation civile.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089654" debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089654">Chapitre 1er : Dispositions modifiant le décret n° 93-622 du 27 mars 1993.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM/>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006416961" num="14" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Les techniciens supérieurs des études et de l'exploitation de l'aviation civile de classe exceptionnelle sont classés dans leur nouveau grade conformément au tableau ci-après :<p/>
+ Ancienne situation<p/>
+ Echelons<p/>
+ Nouvelle situation<p/>
+ Echelons<p/>
+ 4e échelon<p/>
+ 5e échelon<p/>
+ 3e échelon<p/>
+ 4e échelon<p/>
+ Ancienneté conservée<p/>
+ 3/4 de l'ancienneté acquise<p/>
+ 2e échelon<p/>
+ - plus de 2 ans<p/>
+ 3e échelon<p/>
+ 3/4 de l'ancienneté acquise<p/>
+ - moins de 2 ans<p/>
+ 3e échelon<p/>
+ Sans ancienneté<p/>
+ 1er échelon<p/>
+ 2e échelon<p/>
+ Sans ancienneté<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000544913" datedebut="2999-01-01" datepublitexte="1993-03-28" datesignatexte="1993-03-27" id="JORFTEXT000000544913" naturetexte="DECRET" nortexte="EQUA9300528D" num="" numtexte="93-622" sens="source" typelien="CITATION">Décret 93-622 1993-03-27</LIEN>
+<LIEN cidtexte="JORFTEXT000000249653" datedebut="2999-01-01" datepublitexte="2007-10-24" datesignatexte="2007-10-22" id="JORFTEXT000000249653" naturetexte="DECRET" nortexte="DEVA0758100D" num="" numtexte="2007-1510" sens="source" typelien="CREATION">Décret 2007-1510 2007-10-22 JORF 24 octobre 2007 en vigueur le 1er janvier 2007 rectificatif JORF 27 octobre 2007</LIEN>
+</LIENS>
+</ARTICLE>

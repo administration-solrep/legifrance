@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419203</ID>
+<ANCIEN_ID>PCAXXXXXXXX1X726L11AXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/92/LEGIARTI000006419203.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419200</CID>
+<NUM>726-11</NUM>
+<VERSION_ART>4.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="2571">901929</TECH_ORDRE>
+<DATE_DEBUT>2002-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006419202</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117606" debut="1998-09-04" etat="MODIFIE" fin="2011-04-01" id="LEGISCTA000006117606">Livre VII : Dispositions applicables dans les territoires d'outre-mer, en Nouvelle-Calédonie et à Mayotte.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006117606" debut="2011-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000023785584">Livre VII : Dispositions relatives à l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136062" debut="2001-07-13" etat="MODIFIE" fin="2011-04-01" id="LEGISCTA000006136062">Titre II : Dispositions applicables à Mayotte.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006136062" debut="2011-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000023785582">Titre II : Dispositions particulières au Département de Mayotte</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149900" debut="2001-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149900">Chapitre VI : Adaptation du livre V</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie législative</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre VII : Dispositions applicables dans les territoires d'outre-mer, en Nouvelle-Calédonie et à Mayotte.</TITRE_TM_CV>
+<TITRE_TM_CV>Livre VII : Dispositions relatives à l'outre-mer</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre II : Dispositions applicables à Mayotte.</TITRE_TM_CV>
+<TITRE_TM_CV>Titre II : Dispositions particulières au Département de Mayotte</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre VI : Adaptation du livre V</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-05-01" etat="MODIFIE" fin="1999-03-21" id="LEGIARTI000006419200" num="726-11" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-03-21" etat="MODIFIE" fin="2001-07-13" id="LEGIARTI000006419201" num="726-11" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-13" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419202" num="726-11" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2002-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419203" num="726-11" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'article <a alt="Code pénal - art. 511-20 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006070719&amp;idArticle=LEGIARTI000006418927&amp;dateTexte=&amp;categorieLien=cid">511-20</a> est ainsi rédigé : </p>
+<p/>
+<p>" Art. 511-20.-Le fait de procéder au diagnostic prénatal hors d'un établissement autorisé à cet effet est puni de deux ans d'emprisonnement et de 30 000 euros d'amende. "</p>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000177662" datedebut="2999-01-01" datepublitexte="1992-12-23" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="SPEC_APPLI">Loi 92-1336 1992-12-16 art. 373</LIEN>
+<LIEN cidtexte="JORFTEXT000000193176" datedebut="2999-01-01" datepublitexte="1996-03-31" datesignatexte="1996-03-28" id="JORFTEXT000000193176" naturetexte="ORDONNANCE" nortexte="JUSX9500191R" num="" numtexte="96-267" sens="source" typelien="CODIFICATION">Ordonnance 96-267 1996-03-28</LIEN>
+<LIEN cidtexte="JORFTEXT000000219672" datedebut="2002-01-01" datepublitexte="2000-09-22" datesignatexte="2000-09-19" id="LEGIARTI000006716442" naturetexte="ORDONNANCE" nortexte="JUSX0000106R" num="3" numtexte="2000-916" sens="source" typelien="MODIFICATION">Ordonnance n°2000-916 du 19 septembre 2000 - art. 3 (V) JORF 22 septembre 2000 en vigueur le 1er janvier 2002</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2001-07-07" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687685" naturetexte="CODE" nortexte="" num="L2414-4" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L2414-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2001-07-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687686" naturetexte="CODE" nortexte="" num="L2414-4" numtexte="" sens="cible" typelien="PILOTE_SUIVEUR">Code de la santé publique - art. L2414-4 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2000-06-22" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687689" naturetexte="CODE" nortexte="" num="L2414-5" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L2414-5 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2000-06-22" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687689" naturetexte="CODE" nortexte="" num="L2414-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. L2414-5 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2002-01-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418927" naturetexte="CODE" nortexte="" num="511-20" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 511-20 (V)</LIEN>
+</LIENS>
+</ARTICLE>

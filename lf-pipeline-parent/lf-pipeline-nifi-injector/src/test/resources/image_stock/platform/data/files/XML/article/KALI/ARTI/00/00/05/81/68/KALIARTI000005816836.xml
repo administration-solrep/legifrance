@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816836</ID>
+<ANCIEN_ID>KTH92005XXX00000XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816836.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816836</CID>
+<NUM/>
+<TITRE/>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>SALAIRES</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE/>
+<DATE_DEBUT>1997-11-07</DATE_DEBUT>
+<DATE_FIN>1998-04-10</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666533" date_publi="2999-01-01" date_renseignee="T" date_signature="1997-11-07" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET9750960M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Salaires" debut="1997-11-07" etat_juridique="ABROGE" fin="1998-04-10" id_txt="KALITEXT000005666533">Avenant n° 9 du 7 novembre 1997 relatif aux salaires</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709932" debut="1997-11-07" etat="ABROGE" fin="1998-04-10" id="KALISCTA000005709932">Salaires et primes à compter du 1er janvier 1997 et du 1er novembre 1997</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1997-11-07" etat="ABROGE" fin="1998-04-10" id="KALIARTI000005816836" num="" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   a été conclu, le 7 novembre 1997, le présent avenant, afin de définir, en complément des mesures prises au 1er janvier 1997 en matière de rémunérations, la révision et l'augmentation au 1er novembre 1997 des rémunérations les moins élevées.<p/>
+<p/>Article 1er<p/> Rémunération annuelle garantie (art. 51)<p/>
+<p/>   La rémunération annuelle garantie de la profession, fixée à 82 460 F bruts à compter du 1er janvier 1997, est portée à 87 000 F bruts à compter du 1er novembre 1997.<p/>Article 2<p/> Barème des rémunérations minimales annuelles garanties<p/>
+<p/>   Le barème des rémunérations minimales annuelles garanties, tel que figurant à la suite de l'article 54, est modifié comme suit :<p/>
+<p/>
+<TABLE>
+<TR>
+<TD> </TD>
+<TD>Montants</TD>
+<TD>Montants</TD>
+<TD>Montants</TD>
+</TR>
+<TR>
+<TD> </TD>
+<TD> 1/1/97 </TD>
+<TD>révisés </TD>
+<TD>1/11/97 </TD>
+</TR>
+<TR>
+<TD>A</TD>
+<TD>  82 460</TD>
+<TD>  85 000</TD>
+<TD>  87 000</TD>
+</TR>
+<TR>
+<TD>B</TD>
+<TD>  91 130</TD>
+<TD>  92 500</TD>
+<TD>  92 500</TD>
+</TR>
+<TR>
+<TD>C</TD>
+<TD>  98 320</TD>
+<TD>  99 000</TD>
+<TD>  99 000</TD>
+</TR>
+<TR>
+<TD>D</TD>
+<TD> 107 830</TD>
+<TD>        </TD>
+<TD>        </TD>
+</TR>
+<TR>
+<TD>E</TD>
+<TD> 122 630</TD>
+<TD>        </TD>
+<TD>        </TD>
+</TR>
+<TR>
+<TD>F</TD>
+<TD> 137 420</TD>
+<TD>        </TD>
+<TD>        </TD>
+</TR>
+<TR>
+<TD>G</TD>
+<TD> 158 570</TD>
+<TD>        </TD>
+<TD>        </TD>
+</TR>
+<TR>
+<TD>H</TD>
+<TD> 192 400</TD>
+<TD>        </TD>
+<TD>        </TD>
+</TR>
+<TR>
+<TD>I</TD>
+<TD> 258 980</TD>
+<TD>        </TD>
+<TD>        </TD>
+</TR>
+</TABLE>
+<p/>
+<p/>   Les montants dits " révisés " (respectivement 85 000 F, 92 500 F et 99 000 F pour les niveaux A, B et C) s'appliquent rétroactivement au 1er janvier 1997 à tous les contrats de travail en cours au 1er novembre 1997.Article 3<p/> Personnel salarié à la mission (annexe 3)<p/>
+<p/>   a) Les médecins et infirmiers de transport, compte tenu des spécificités de leur mission, sont rémunérés conformément au barème suivant, à compter du 1er janvier 1997 :<p/> 1. Evacuation sanitaire par avion spécial<p/>
+<p/>   Indemnités de départ<p/> Médecins : 1 057 F<p/> Infirmiers : 718 F <p/>
+<p/>   Taux horaire (temps de travail effectif et temps d'attente et de disponibilité)<p/> Médecins : 62 F<p/> Infirmiers : 46 F <p/> 2. Evacuation sanitaire par avion de ligne<p/> ou autres moyens de transport<p/>
+<p/>   Indemnités de départ<p/> Médecins : 845 F<p/> Infirmiers : 528 F <p/>
+<p/>   Taux horaire (temps de travail effectif et temps d'attente et de disponibilité)<p/> Médecins : 57 F<p/> Infirmiers :  43 F <p/>
+<p/>   b) Tous les autres salariés à la mission ne peuvent percevoir une rémunération inférieure au salaire minimum annuel garanti (pro rata temporis) du niveau A de la classification de la convention collective, soit une rémunération horaire de 47,92 F au 1er janvier 1997, et 50,54 F à compter du 1er novembre 1997, dans les conditions fixées par l'annexe 3.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Avenant n° 9 1997-11-07 BO conventions collectives 97-48, étendu par arrêté du 7 janvier 1998 JORF 16 janvier 1998</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Sociétés d'assistance</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3279</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816833</ID>
+<ANCIEN_ID>KTH92002XXX00000XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816833.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816833</CID>
+<NUM/>
+<TITRE/>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>SALAIRES</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE/>
+<DATE_DEBUT>1995-07-07</DATE_DEBUT>
+<DATE_FIN>1996-03-06</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666525" date_publi="2999-01-01" date_renseignee="T" date_signature="1995-07-07" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Salaires" debut="1995-07-07" etat_juridique="ABROGE" fin="1996-03-06" id_txt="KALITEXT000005666525">Avenant n° 2 du 7 juillet 1995 relatif aux salaires</TITRE_TXT>
+<APPLI_GEO/>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709929" debut="1995-07-07" etat="ABROGE" fin="1996-03-06" id="KALISCTA000005709929">Salaires à compter du 1er avril 1995 (Rémunération d'une mission, personnel salarié à la mission)</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-07-07" etat="ABROGE" fin="1996-03-06" id="KALIARTI000005816833" num="" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>Article unique<p/>
+<p/>   Le point III : " Calcul de la rémunération d'une mission " de l'annexe III : " Personnel salarié à la mission ", est modifié comme suit, à compter du 1er avril 1995 :<p/>
+<p/>   a) La mission effectuée par les médecins et infirmiers de transport se décompose :<p/>
+<p/>   - en temps de travail effectif ;<p/>
+<p/>   - en temps d'attente et de disponibilité pendant lesquels ils restent à la disposition de l'entreprise (non considéré comme du temps de travail effectif).<p/>
+<p/>   Compte tenu de ces éléments et des spécificités du transport sanitaire d'urgence, la durée quotidienne du travail peut atteindre douze heures et ce conformément à l'article D. 212-16 du Code du travail.<p/>
+<p/>   Ils sont rémunérés conformément au barème suivant :<p/>
+<p/>   1. Evacuation sanitaire par avion spécial :<p/> Indemnités de départ<p/> Médecins : 1 018 F<p/> Infirmiers : 692 F <p/>
+<p/>
+<p/> Taux horaire (temps de travail effectif et temps d'attente et de disponibilité) Médecins : 60 F Infirmiers : 44 F <p/>
+<p/>
+<p/>
+<p/>   2. Evacuation sanitaire par avion de ligne ou autres moyens de transport :<p/> Indemnités de départ<p/> Médecins : 814 F<p/> Infirmiers : 509 F<p/>
+<p/>
+<p/> Taux horaire (temps de travail effectif et temps d'attente et de disponibilité)<p/> Médecins : 55 F<p/> Infirmiers : 41 F<p/>
+<p/>
+<p/>
+<p/>   Ces barèmes sont appliqués à tout médecin ou infirmier, qu'il soit salarié à la mission ou en contrat à durée indéterminée, lorsqu'il effectue des missions de transport. Ils sont réexaminés lors de la négociation annuelle.<p/>
+<p/>   b) Tous les autres salariés à la mission ne peuvent percevoir une rémunération inférieure au salaire minimum annuel garanti (pro rata temporis) du niveau A de la classification de la convention collective, soit 46,14 francs.<p/>
+<p/>   c) Les montants définis au présent article s'entendent tous éléments de rémunération inclus. A cette rémunération s'ajoutent exclusivement les majorations relatives au travail effectué le jour du 1er mai ainsi que l'indemnité légale de congés payés.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Avenant n° 2 1995-07-07 BO conventions collectives 95-31 étendu par arrêté du 5 octobre 1995 JORF 14 octobre 1995</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Sociétés d'assistance</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3279</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section II : Exercice des poursuites</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1982-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163118</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="1993-08-18" id="LEGIARTI000006315555" num="L258" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-08-18" etat="MODIFIE" fin="2007-12-22" id="LEGIARTI000006315556" num="L258" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-12-22" etat="MODIFIE" fin="2008-04-03" id="LEGIARTI000017853101" num="L258" ordre="85898" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2008-04-03" etat="ABROGE" fin="2011-10-01" id="LEGIARTI000018570174" num="L258" ordre="85898" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2011-10-01" etat="MODIFIE" fin="2012-06-01" id="LEGIARTI000023376005" num="L258 A" ordre="107372" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025033183" num="L258 A" ordre="107372" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="2011-10-01" id="LEGIARTI000006315558" num="L260" ordre="118109" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2011-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023409472" num="L260" ordre="118109" origine="LEGI" version="2.0"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006180078" debut="1982-01-01" etat="PERIME" fin="2011-01-01" id="LEGISCTA000006180078" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180078.xml">I : Dispositions particulières aux poursuites exercées par les comptables du Trésor</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180079" debut="1982-01-01" etat="ABROGE" fin="1993-08-18" id="LEGISCTA000006180079" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/06/18/00/LEGISCTA000006180079.xml">II : Dispositions particulières aux poursuites exercées par les comptables de la direction générale des impôts.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180112" debut="1993-08-18" etat="PERIME" fin="2011-01-01" id="LEGISCTA000006180112" isParent="F" niv="6" ordre="214745" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180112.xml">II : Dispositions particulières aux poursuites exercées par les comptables de la direction générale des impôts ou de la direction générale des douanes et droits indirects</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069583" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Livre des procédures fiscales" debut="1938-06-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069583">Livre des procédures fiscales</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084350" debut="1938-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084350">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114549" debut="1938-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114549">Première partie : Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133964" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133964">Titre IV : Le recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147339" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147339">Chapitre premier : Les procédures de recouvrement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : De la participation délictueuse à un attroupement.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2014-01-01</DATE_FIN>
+<CID>LEGISCTA000006165409</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2011-07-02" id="LEGIARTI000006419476" num="R431-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2011-07-02" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000024289201" num="R431-1" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1994-03-01" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000006419477" num="R431-2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2011-07-02" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000024287941" num="R431-3" ordre="1073784772" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2011-07-02" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000024287952" num="R431-4" ordre="1610634209" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2011-07-02" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000024287960" num="R431-5" ordre="1879058928" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089698" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117616" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117616">Livre IV : Des crimes et délits contre la nation, l'Etat et la paix publique</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136070" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136070">Titre III : Des atteintes à l'autorité de l'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149916" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149916">Chapitre Ier : Des atteintes à la paix publique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028276865" datedebut="2013-12-07" datepublitexte="2013-12-06" datesignatexte="2013-12-04" id="LEGIARTI000028281569" naturetexte="DECRET" nortexte="INTD1312013D" num="9" numtexte="2013-1113" sens="cible" typelien="ABROGE">Décret n°2013-1113
+ du 4 décembre 2013 - art. 9</LIEN>
+</LIENS>
+</SECTION_TA>

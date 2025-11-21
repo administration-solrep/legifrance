@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006079040</ID>
+<ANCIEN_ID>PEINJ</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/90/LEGITEXT000006079040.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000175690</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>MENZ9200899A</NOR>
+<DATE_PUBLI>1992-04-03</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1992-03-31</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1994-12-30</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>5</NATURE_ORDRE>
+<TITRE>Arrêté du 31 mars 1992</TITRE>
+<TITREFULL>Arrêté du 31 mars 1992 relatif aux titre et diplômes délivrés dans les établissements d'enseignement supérieur au titre des instituts universitaires professionnalisés</TITREFULL>
+<NUM_VERSION/>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1992-04-03</DATE_DEBUT>
+<DATE_FIN>1994-12-30</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1994-12-29 art. 6 JORF 30 décembre 1994</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000175690</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le ministre d'Etat, ministre de l'éducation nationale,<p/>
+<p/>   Vu la loi n° 84-52 du 26 janvier 1984, modifiée, sur l'enseignement supérieur, et notamment ses articles 5, 17, 25 et 54 ;<p/>
+<p/>   Vu le décret n° 71-376 du 13 mai 1971 relatif à l'inscription des étudiants dans les universités et les établissements publics à caractère scientifique et culturel indépendants des universités ;<p/>
+<p/>   Vu le décret n° 84-573 du 5 juillet 1984 relatif aux diplômes nationaux de l'enseignement supérieur ;<p/>
+<p/>   Vu le décret n° 85-906 du 23 août 1985 fixant les conditions de validation des études, expériences professionnelles ou acquis personnels en vue de l'accès aux différents niveaux de l'enseignement supérieur ;<p/>
+<p/>   Vu le décret n° 92-84 duju 23 janvier 1992 portant création du titre d'ingénieur-maître ;<p/>
+<p/>   Vu le décret n° 92-85 du 23 janvier 1992 - portant organisation dans les instituts universitaires professionnalisés des études conduisant à la délivrance du titre d'ingénieur-maître ;<p/>
+<p/>   Vu l'arrêté du 27 février 1973 modifié relatif au diplôme d'études universitaires générales ;<p/>
+<p/>   Vu l'arrêté du 16 janvier 1976 modifié relatif au 2e cycle des études universitaires ;<p/>
+<p/>   Vu l'avis du Conseil national de l'enseignement supérieur et de la recherche,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Pour le ministre et par délégation :<p/>
+ Le directeur des enseignements supérieurs,<p/>
+ D. BLOCH<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

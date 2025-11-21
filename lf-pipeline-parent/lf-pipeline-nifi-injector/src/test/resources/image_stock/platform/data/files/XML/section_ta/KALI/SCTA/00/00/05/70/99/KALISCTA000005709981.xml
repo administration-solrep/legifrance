@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Accord-cadre sur l'emploi, la réduction et l'aménagement du temps de travail</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2001-11-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005709981</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744996" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744996" isParent="F" niv="2" ordre="42949" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744996.xml">Préambule</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744997" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744997" isParent="T" niv="2" ordre="85898" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744997.xml">1re partie : adaptation du temps de travail à la durée légale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744998" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744998" isParent="T" niv="2" ordre="128847" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744998.xml">2e partie: organisation du temps de travail sur l'année </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744999" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744999" isParent="T" niv="2" ordre="171796" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744999.xml">3e partie : autres dispositions</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666612" date_publi="2999-01-01" date_renseignee="T" date_signature="2001-04-26" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET0150463M" num="125" num_parution_jo="">
+<TITRE_TXT c_titre_court="Avenant n° 125 du 26 avril 2001 relatif à l'emploi et l'ARTT (1)" debut="2001-11-25" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666612">Avenant n° 125 du 26 avril 2001 relatif à l'emploi et l'ARTT</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

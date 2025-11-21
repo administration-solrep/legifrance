@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Accord national sur l'emploi, la réduction et l'aménagement du temps de travail</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2001-11-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005709982</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005745000" debut="2001-11-25" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005745000" isParent="T" niv="2" ordre="42949" url="/KALI/SCTA/00/00/05/74/50/KALISCTA000005745000.xml">Entreprises de moins de 50 salariés</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666614" date_publi="2999-01-01" date_renseignee="T" date_signature="2001-04-26" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="" num="125" num_parution_jo="">
+<TITRE_TXT c_titre_court="Avenant n° 125 du 26 avril 2001 relatif à l'emploi et l'ARTT (Entreprises de moins de 50 salariés)" debut="2001-11-25" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666614">Avenant n° 125 du 26 avril 2001 relatif à l'emploi et l'ARTT (Entreprises de moins de 50 salariés)</TITRE_TXT>
+<APPLI_GEO>B REGIONAL ILE-DE-FRANCE, OISE</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

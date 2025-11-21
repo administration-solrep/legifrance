@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Annexes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1996-10-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006090408</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1996-10-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006432644" num="ANNEXE" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-10-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006432645" num="ANNEXE I" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-10-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006432646" num="ANNEXE II" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-10-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006432647" num="ANNEXE III" ordre="171796" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000561775" date_publi="1996-10-06" date_renseignee="T" date_signature="1996-09-11" mesure_nominative="F" ministere="MINISTERE DE LA POSTE, DES TELECOMMUNICATIONS ET DE L'ESPACE" nature="ARRETE" nature_ordre="5" nor="MIPP9600314A" num="" num_parution_jo="0234">
+<TITRE_TXT c_titre_court="Arrêté du 11 septembre 1996" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000561775">Arrêté du 11 septembre 1996 portant autorisation d'établissement et    d'exploitation d'un réseau indépendant radioélectrique à usage partagé du    service mobile terrestre sur des canaux particuliers des bandes de fréquences    UHF et VHF</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 septembre 1996" debut="1996-10-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005621880">Arrêté du 11 septembre 1996 portant autorisation d'établissement et d'exploitation d'un réseau indépendant radioélectrique à usage partagé du service mobile terrestre sur des canaux particuliers des bandes de fréquences UHF et VHF</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 3 : Contrôle de l'apurement administratif des comptes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2017-05-01</DATE_FIN>
+<CID>LEGISCTA000006164167</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034875520" num="D131-18" ordre="26842" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034875721" num="D131-19" ordre="34895" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034875970" num="D131-20" ordre="38922" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034876255" num="D131-21" ordre="40935" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034876795" num="D131-22" ordre="41941" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034876875" num="D131-23" ordre="42445" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358251" num="D131-26" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-12-27" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000020043220" num="D131-26" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000027262367" num="D131-26" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358252" num="D131-27" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-12-27" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000020043228" num="D131-27" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2017-06-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034876933" num="D131-24" ordre="107204" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000006358253" num="D131-28" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2014-11-08" id="LEGIARTI000006358254" num="D131-29" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-11-08" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000029726464" num="D131-29" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2012-11-11" id="LEGIARTI000006358255" num="D131-30" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-11-11" etat="MODIFIE" fin="2014-11-08" id="LEGIARTI000026618152" num="D131-30" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2014-11-08" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000029726472" num="D131-30" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2014-11-08" id="LEGIARTI000006358256" num="D131-31" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-11-08" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000029726481" num="D131-31" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358258" num="D131-32" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-12-27" etat="MODIFIE" fin="2012-11-11" id="LEGIARTI000020043230" num="D131-32" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2012-11-11" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000026618204" num="D131-32" ordre="300643" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000027262515" num="D131-32" ordre="300643" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2015-02-13" id="LEGIARTI000006358259" num="D131-33" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-02-13" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030225098" num="D131-33" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2015-02-13" id="LEGIARTI000006358260" num="D131-34" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-02-13" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030225106" num="D131-34" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358261" num="D131-35" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-12-27" etat="MODIFIE" fin="2013-04-01" id="LEGIARTI000020043233" num="D131-35" ordre="429490" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000027262518" num="D131-35" ordre="429490" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2015-02-13" id="LEGIARTI000006358262" num="D131-36" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-02-13" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030225112" num="D131-36" ordre="472439" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115552" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115552">LIVRE Ier : La Cour des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134868" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134868">TITRE III : Compétences et attributions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148694" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148694">CHAPITRE Ier : Compétences juridictionnelles</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

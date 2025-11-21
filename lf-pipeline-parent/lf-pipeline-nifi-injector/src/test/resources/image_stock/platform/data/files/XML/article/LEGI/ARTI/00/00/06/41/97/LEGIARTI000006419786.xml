@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419786</ID>
+<ANCIEN_ID>PCEAAXXXXXX039AAXXXXXXEA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/97/LEGIARTI000006419786.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419786</CID>
+<NUM>39 quinquies</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="142">2113945320</TECH_ORDRE>
+<DATE_DEBUT>1980-12-24</DATE_DEBUT>
+<DATE_FIN>1994-03-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_renseignee="T" date_signature="1881-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089707" debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089707">CHAPITRE IV : DES CRIMES ET DELITS COMMIS PAR LA VOIE DE LA PRESSE OU PAR TOUT AUTRE MOYEN DE PUBLICATION</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117638" debut="1982-06-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117638">Paragraphe 5 : Publications interdites, immunités de la défense.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006117638" debut="1881-07-29" etat="MODIFIE" fin="1982-06-16" id="LEGISCTA000029783741">Paragraphe 5 : Publications interdites, immunités de la défense.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>CHAPITRE IV : DES CRIMES ET DELITS COMMIS PAR LA VOIE DE LA PRESSE OU PAR TOUT AUTRE MOYEN DE PUBLICATION</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Paragraphe 5 : Publications interdites, immunités de la défense.</TITRE_TM_CV>
+<TITRE_TM_CV>Paragraphe 5 : Publications interdites, immunités de la défense.</TITRE_TM_CV>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-12-24" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006419786" num="39 quinquies" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-06-16" id="LEGIARTI000006419787" num="39 quinquies" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419788" num="39 quinquies" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2002-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419789" num="39 quinquies" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La publication et la diffusion d'informations sur un viol ou un attentat à la pudeur par quelque moyen d'expression que ce soit ne doit en aucun cas mentionner le nom de la victime ou faire état de renseignements pouvant permettre son identification à moins que la victime n'ait donné son accord écrit.<p/>
+<p/>   Toute infraction aux dispositions du présent article sera punie d'une amende de 6.000 F à 20.000 F et d'un emprisonnement de deux mois à deux ans ou de l'une de ces deux peines seulement.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

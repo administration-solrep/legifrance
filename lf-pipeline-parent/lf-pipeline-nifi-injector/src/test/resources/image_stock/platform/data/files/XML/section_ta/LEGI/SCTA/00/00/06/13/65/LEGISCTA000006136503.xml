@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre Ier : Principes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2001-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136503</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2012-09-30" id="LEGIARTI000006450436" num="R911-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-09-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026447086" num="R911-1" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2017-04-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034383802" num="R911-2" ordre="1073763298" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-04-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034383804" num="R911-3" ordre="1610623472" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-04-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034383806" num="R911-4" ordre="1879053559" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-04-08" etat="ABROGE_DIFF" fin="2019-03-01" id="LEGIARTI000034383808" num="R911-5" ordre="2013268603" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2019-03-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000036782955" num="R911-5" ordre="2013268603" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006091522" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006091522">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118226" debut="2001-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006118226">Livre IX : L'exécution des décisions</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

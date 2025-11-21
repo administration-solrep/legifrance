@@ -1,0 +1,54 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+            "valeur": "*",
+            "proximite": null,
+            "criteres": null,
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "TEXT_NATURE",
+        "valeurs": [],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "TEXT_LEGAL_STATUS",
+        "valeurs": [
+          "VIGUEUR",
+          "ABROGE_DIFF"
+        ],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "ARTICLE_LEGAL_STATUS",
+        "valeurs": [
+          "VIGUEUR",
+          "ABROGE_DIFF"
+        ],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": "SIGNATURE_DATE_DESC",
+    "operateur": "ET",
+    "typePagination": "DEFAUT"
+  },
+  "fond": "LODA_ETAT"
+}

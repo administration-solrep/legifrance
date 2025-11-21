@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <th:block th:fragment="frag (name,id,label,type,value)">
+    <div class="search-date-range">
+      <div class="search-date-range-wrapper home">
+        <div th:replace="~{fragments/datePreciseHome :: date (name=${name}, id=${id}, label=${label}, type=${type}, value=${value}, disabledDate=${disabledDate}, minDate=${minDate}, maxDate=${maxDate}, validationValidators=${validationValidators})}"></div>
+      </div>
+    </div>
+  </th:block>
+</body>
+</html>

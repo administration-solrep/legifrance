@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : Dispositions applicables aux locataires (A.A.P.P. et pêcheurs professionnels).</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1993-09-01</DATE_DEBUT>
+<DATE_FIN>1999-01-01</DATE_FIN>
+<CID>LEGISCTA000006160167</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873939" num="ANNEXE , 13" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873940" num="ANNEXE , 14" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873942" num="ANNEXE , 15" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873943" num="ANNEXE , 16" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873944" num="ANNEXE , 17" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873945" num="ANNEXE , 18" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873946" num="ANNEXE , 19" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873947" num="ANNEXE , 20" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006873948" num="ANNEXE , 21" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006177336" debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGISCTA000006177336" isParent="F" niv="5" ordre="429490" url="/LEGI/SCTA/00/00/06/17/73/LEGISCTA000006177336.xml">Paragraphe 1 : Dispositions propres aux associations agréées de pêche et de pisciculture et à leurs membres.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006177337" debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGISCTA000006177337" isParent="F" niv="5" ordre="472439" url="/LEGI/SCTA/00/00/06/17/73/LEGISCTA000006177337.xml">Paragraphe 2 : Dispositions propres aux pêcheurs professionnels locataires.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000714223" date_publi="1993-09-01" date_renseignee="T" date_signature="1993-07-21" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="ENVE9320273A" num="" num_parution_jo="202">
+<TITRE_TXT c_titre_court="Arrêté du 21 juillet 1993" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000714223">Arrêté du 21 juillet 1993 fixant le modèle de cahier des charges pour l'exploitation du droit de pêche de l'Etat dans les eaux mentionnées à l'article L. 235-1 du code rural</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 juillet 1993" debut="1993-09-01" etat_juridique="ABROGE" fin="1999-01-01" id_txt="LEGITEXT000006082589">Arrêté du 21 juillet 1993 fixant le modèle de cahier des charges pour l'exploitation du droit de pêche de l'Etat dans les eaux mentionnées à l'article L. 235-1 du code rural</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006111194" debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGISCTA000006111194">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006130926" debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGISCTA000006130926">CAHIER DES CHARGES POUR L'EXPLOITATION DU DROIT DE PÊCHE DE L'ÉTAT PRÉVU À L'ARTICLE R. 235-9 DU CODE RURAL</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006144780" debut="1993-09-01" etat="ABROGE" fin="1999-01-01" id="LEGISCTA000006144780">CHAPITRE II : Droits et obligations des locataires et des titulaires de licences de pêche aux engins et aux filets</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

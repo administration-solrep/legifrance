@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Paragraphe 2 : De la légitimation par autorité de justice</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1972-08-01</DATE_DEBUT>
+<DATE_FIN>2006-07-01</DATE_FIN>
+<CID>LEGISCTA000006165493</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1972-08-01" etat="MODIFIE" fin="2006-07-01" id="LEGIARTI000006425366" num="333" ordre="153391689" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-08-01" etat="ABROGE" fin="2006-07-01" id="LEGIARTI000006425333" num="333-1" ordre="306783378" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-08-01" etat="ABROGE" fin="2006-07-01" id="LEGIARTI000006425339" num="333-2" ordre="613566756" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-08-01" etat="ABROGE" fin="2006-07-01" id="LEGIARTI000006425345" num="333-3" ordre="920350134" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-08-01" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006425254" num="333-4" ordre="1533916890" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-01-01" etat="ABROGE" fin="2006-07-01" id="LEGIARTI000006425255" num="333-4" ordre="1533916890" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1972-08-01" etat="MODIFIE" fin="1987-07-24" id="LEGIARTI000006425264" num="333-5" ordre="1840700268" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1987-07-24" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006425265" num="333-5" ordre="1840700268" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2003-09-01" etat="MODIFIE_MORT_NE" fin="2003-06-19" id="LEGIARTI000006425266" num="333-5" ordre="1840700268" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2005-01-01" etat="ABROGE" fin="2006-07-01" id="LEGIARTI000006425267" num="333-5" ordre="1840700268" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1972-08-01" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006425274" num="333-6" ordre="1994091957" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-01-01" etat="ABROGE" fin="2006-07-01" id="LEGIARTI000006425275" num="333-6" ordre="1994091957" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117789" debut="1972-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117789">Titre VII : De la filiation</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136186" debut="1972-08-01" etat="ABROGE" fin="2006-07-01" id="LEGISCTA000006136186">Chapitre II : De la filiation légitime.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006150056" debut="1972-08-01" etat="ABROGE" fin="2006-07-01" id="LEGISCTA000006150056">Section 3 : De la légitimation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

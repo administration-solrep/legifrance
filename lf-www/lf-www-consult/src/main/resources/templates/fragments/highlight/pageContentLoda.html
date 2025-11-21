@@ -1,0 +1,125 @@
+<th:block th:fragment="pageContent(lodaText, dateConsult, fondEnCours, cid, dereferenced, urlNavigation, jurisState, chronolegiObject, sommaireLodaText, summaryFund, searchParameter)">
+
+  <div class="main-col">
+    <div class="head-code-page">
+
+      <h1 th:remove="${lodaText.title==null}?all" th:class="${lodaText.title!=null and #strings.length(lodaText.title)<200}?main-title:main-title-light" th:utext="${lodaText.title}">Code de la consommation</h1>
+            <p class="info-maj" th:remove="${lodaText.modifDate==null}?all"><span class="icon" aria-hidden="true"></span>Dernière mise à jour des données de ce texte : [[${lodaText.modifDate}]]</p>
+            <p class="subtitle" th:remove="${lodaText.nor==null}?all" th:utext= "'NOR : '+${lodaText.nor}">NOR : [[${lodaText.nor}]]</p>
+            <p class="subtitle word-break-all" th:remove="${lodaText.eli==null} ? all">ELI : [[${lodaText.eli}]]</p>
+            <p class="subtitle word-break-all" th:remove="${lodaText.alias==null} ? all">Alias : [[${lodaText.alias}]]</p>
+            <p class="info word-break-all" th:remove="${lodaText.jorfText==null} ? all"><a th:href="${lodaText.jorfUrl}" th:remove="${lodaText.jorfUrl==''} ? tag">[[${lodaText.jorfText}]]</a></p>
+        <th:block>
+        <ul class="links-init-version">
+          <li th:remove="${lodaText.urlInitVersion==null} ? all"><a
+          th:href="${lodaText.urlInitVersion}">Accéder à la version initiale</a></li>
+        </ul>
+      </th:block>
+
+      <div th:if="${lodaText.appellations!= null && !lodaText.appellations.isEmpty()}"
+        class="bloc-info">
+        <h3>Intitulé(s) non officiel(s)</h3>
+        <ul class="picto-list">
+          <li th:each="appellation:${lodaText.appellations}" th:utext="${appellation}" />
+        </ul>
+      </div>
+
+      <th:block th:if="${!#lists.isEmpty(lodaText.dossiersLegislatifs)}">
+        <ul th:replace="~{fragments/listeDossiersLegislatifs :: listeDossierLegi (${lodaText.dossiersLegislatifs}, 'consultation')}">
+        </ul>
+      </th:block>
+
+      <div class="small-search-block" role="search">
+        <fieldset>
+          <legend class="hidden-element" id="lodaSearchInfo">Recherche simple dans le code</legend>
+          <label for="small-search-noeud" class="hidden-element">[[#{loda.noeud.recherche}]]</label>
+          <input id="small-search-noeud"
+            type="text" class="text-input"
+            th:placeholder="#{loda.noeud.recherche}">
+          <div class="form-radio" role="radiogroup" aria-labelledby="lodaSearchInfo">
+
+            <input name="search" class="form-radio-input" type="text" id="searchInSectionCode"/>
+          </div>
+          <input type="hidden" th:value="${lodaText.titleHash}" id="lodaTitleInput"/>
+          <button type="submit" class="form-submit search" id="recherche-noeud">
+            <span aria-hidden="true" class="icon"></span> <span
+              class="hidden-element">Valider la recherche</span>
+          </button>
+          <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire" id="reset-link-noeud"
+            href="javascript:void(0)">Réinitialiser</a>
+        </fieldset>
+      </div>
+
+      <th:block th:with="isNavigationDate= true">
+        <div class="loda" th:insert="~{fragments/chronolegi :: chrono}"></div>
+      </th:block>
+
+    </div>
+
+    <th:block th:if="${chronolegiObject!=null}">
+      <div id="stickyScrollDefault"></div>
+    </th:block>
+
+    <div class="vigor-title version" th:remove="${''.equals(jurisState)}?all">Version [[${jurisState}]]</div>
+
+    <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+    <div class="page-content">
+      <div class="see-abrogated">
+        <input type="checkbox" name="seeAbrogated" id="seeAbrogatedLodaConsult"
+            onclick="javascript:showHideAbrogatedLodaJorf($('#seeAbrogatedLodaConsult').is(':checked'), this.getAttribute('data-id')"
+            th:title="#{code.seeabrogated}" th:data-id="${lodaText.cid}"/>
+        <label for="seeAbrogatedLodaConsult">[[#{code.seeabrogated}]]</label>
+      </div>
+
+      <div class="summary-box">
+        <a class="summary-link closed"
+          th:if="${lodaText.lstSubParts!=null && !lodaText.lstSubParts.isEmpty() && !lodaText.subPartsContainsOnlyArticle()}"
+          href="" id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          onkeypress="javascript:buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire');javascript:buildSummaryOnClick();return false;"
+          data-off="Naviguer dans le sommaire" data-on="Replier le sommaire"
+          isSummaryLoaded="0">
+          Naviguer dans le sommaire </a>
+
+        <div class="summary-recall scroll-sommaire lodajorfsommaire"
+          id="conteneurSommaire"
+          th:if="${sommaireLodaText!=null && sommaireLodaText.lstSubParts!=null && !sommaireLodaText.lstSubParts.isEmpty() && !sommaireLodaText.subPartsContainsOnlyArticle()}">
+          <ul
+            class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element decalScrollBar"
+            id="liste-sommaire-noeud" data-on="Replier" data-off="Déplier"
+            th:remove="${sommaireLodaText.lstSubParts == null or sommaireLodaText.lstSubParts.isEmpty()}?all">
+            <li th:replace="~{fragments/sectionSommaire :: listSections(${sommaireLodaText.lstSubParts}, true)}">
+            </li>
+          </ul>
+        </div>
+      </div>
+
+            <div class="nota" th:remove="${lodaText.nota==null} ? all" th:utext="${lodaText.nota}"></div>
+
+            <div class="summary-preface" th:remove="${lodaText.visa==null} ? all" th:utext="${lodaText.visa}"></div>
+            <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}">
+            <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element" data-on="Replier" data-off="Déplier" th:remove="${lodaText.lstSubParts == null or lodaText.lstSubParts.isEmpty()}?all">
+              <li th:replace="~{fragments/section :: listSections(${lodaText.lstSubParts}, ${lodaText.cid},'', ${searchParameter})}"></li>
+            </ul>
+            <div class="summary-annexe" th:remove="${lodaText.signers==null} ? all" th:utext="${lodaText.signers}"></div>
+            <div class="nota" th:remove="${lodaText.nota==null} ? all" th:utext="${lodaText.nota}"></div>
+        <th:block th:if="${lodaText.isComporteLiensSP()}">
+          <div class="tabs-secondary tabs-main" id="spTextButton">
+            <button class="js-tab-secondary tabs__link ajax-load-tab-liens-service-public tab-first-order" tabindex="0" th:id="'tip-tab-liens-sp-'+${lodaText.id}+'-button'" th:data-tip="'tip-tab-liens-sp-'+${lodaText.id}" th:data-textecid="${lodaText.cid}" th:data-context="text" aria-expanded="false" th:aria-describedby="${lodaText.id}" onclick="eulerianClick(this, 'InformationsPratiques')">
+              [[#{article.liens.service.public}]]
+            </button>
+            <div th:id="'tip-tab-liens-sp-'+${lodaText.id}" class="tabs-secondary-content" aria-hidden="true">
+              <div class="hidden-element js-first" tabindex="-1">[[#{article.liens.service.public}]]</div>
+              <div th:id="'tip-tab-liens-sp-'+${lodaText.id}+'-content'" class="loader"></div>
+            </div>
+          </div>
+        </th:block>
+      <div class="summary-annexe" th:remove="${lodaText.prepWork==null} ? all" th:utext="${lodaText.prepWork}"></div>
+    </div>
+  </div>
+
+</th:block>

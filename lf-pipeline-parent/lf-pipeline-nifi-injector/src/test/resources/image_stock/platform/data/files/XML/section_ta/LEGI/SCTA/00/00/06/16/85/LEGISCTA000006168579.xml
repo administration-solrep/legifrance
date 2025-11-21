@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 3 : Organisation et fonctionnement</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2005-04-22</DATE_DEBUT>
+<DATE_FIN>2008-03-13</DATE_FIN>
+<CID>LEGISCTA000006168579</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026091577" debut="2012-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026091580" isParent="F" niv="6" ordre="21474" url="/LEGI/SCTA/00/00/26/09/15/LEGISCTA000026091580.xml">Paragraphe 1 : Echelon national de santé sécurité au travail</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183627" debut="2005-04-22" etat="MODIFIE" fin="2008-03-13" id="LEGISCTA000006183627" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183627.xml">Sous-section 1 : Sections de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183627" debut="2008-03-13" etat="MODIFIE" fin="2008-05-01" id="LEGISCTA000018334585" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334585.xml">Paragraphe 1 : Sections de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183627" debut="2008-05-01" etat="MODIFIE" fin="2012-07-01" id="LEGISCTA000018334586" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334586.xml">Paragraphe 1 : Sections de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183627" debut="2012-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026105685" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/26/10/56/LEGISCTA000026105685.xml">Paragraphe 2 : Sections de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183628" debut="2005-04-22" etat="MODIFIE" fin="2008-03-13" id="LEGISCTA000006183628" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183628.xml">Sous-section 2 : Associations spécialisées de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183628" debut="2008-03-13" etat="MODIFIE" fin="2008-05-01" id="LEGISCTA000018334582" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334582.xml">Paragraphe 2 : Associations spécialisées de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183628" debut="2008-05-01" etat="MODIFIE" fin="2012-07-01" id="LEGISCTA000018334583" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334583.xml">Paragraphe 2 : Associations spécialisées de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183628" debut="2012-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026105683" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/26/10/56/LEGISCTA000026105683.xml">Paragraphe 3 : Associations spécialisées de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183629" debut="2005-04-22" etat="MODIFIE" fin="2008-03-13" id="LEGISCTA000006183629" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183629.xml">Sous-section 3 : Dispositions communes aux sections et associations.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183629" debut="2008-03-13" etat="MODIFIE" fin="2008-05-01" id="LEGISCTA000018334579" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334579.xml">Paragraphe 3 : Dispositions communes aux sections et associations.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183629" debut="2008-05-01" etat="MODIFIE" fin="2012-07-01" id="LEGISCTA000018334580" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334580.xml">Paragraphe 3 : Dispositions communes aux sections et associations.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183629" debut="2012-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026105681" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/26/10/56/LEGISCTA000026105681.xml">Paragraphe 4 : Dispositions communes aux sections et associations.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183630" debut="2005-04-22" etat="MODIFIE" fin="2008-03-13" id="LEGISCTA000006183630" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183630.xml">Sous-section 4 : Service autonome d'entreprise.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183630" debut="2008-03-13" etat="MODIFIE" fin="2008-05-01" id="LEGISCTA000018334576" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334576.xml">Paragraphe 4 : Service autonome d'entreprise.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183630" debut="2008-05-01" etat="MODIFIE" fin="2012-07-01" id="LEGISCTA000018334577" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334577.xml">Paragraphe 4 : Service autonome d'entreprise.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183630" debut="2012-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026105679" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/26/10/56/LEGISCTA000026105679.xml">Paragraphe 5 : Service autonome d'entreprise.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183631" debut="2005-04-22" etat="MODIFIE" fin="2008-03-13" id="LEGISCTA000006183631" isParent="F" niv="6" ordre="214745" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183631.xml">Sous-section 5 : Contrôle des services de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183631" debut="2008-03-13" etat="MODIFIE" fin="2008-05-01" id="LEGISCTA000018334573" isParent="F" niv="6" ordre="214745" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334573.xml">Paragraphe 5 : Contrôle des services de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183631" debut="2008-05-01" etat="MODIFIE" fin="2012-07-01" id="LEGISCTA000018334574" isParent="F" niv="6" ordre="214745" url="/LEGI/SCTA/00/00/18/33/45/LEGISCTA000018334574.xml">Paragraphe 5 : Contrôle des services de santé au travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183631" debut="2012-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026105677" isParent="F" niv="6" ordre="214745" url="/LEGI/SCTA/00/00/26/10/56/LEGISCTA000026105677.xml">Paragraphe 6 : Contrôle des services de santé au travail.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" etat_juridique="MODIFIE" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006098287" debut="1979-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006121479" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006121479">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138444" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138444">Titre Ier : Réglementation du travail salarié</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006152670" debut="2005-04-22" etat="MODIFIE" fin="2008-05-01" id="LEGISCTA000006152670">Chapitre VII : Services de santé au travail</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006152670" debut="2008-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000018334719">Chapitre VII : Santé et sécurité au travail</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

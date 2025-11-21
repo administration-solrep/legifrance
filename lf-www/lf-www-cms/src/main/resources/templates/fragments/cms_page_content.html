@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'dossier-legislatif page-dossiers-legislatifs')}">
+<body th:remove="tag">
+  <esi:include th:src="@{${'/' + resource}}"/>
+
+    <!-- Marquage Eulerian -->
+    <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      var pageGroup = '';
+
+            //page_category1
+      pageCategory1 = 'cms';
+
+      //page_category2
+      pageCategory2 = '';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+            var pageUrl = document.location.pathname;
+            var fond = '';
+      if (pageUrl.includes("/menu/")) {
+          fond = pageUrl.split("/menu/")[1];
+          fond = fond.split("/")[0];
+      } else if (pageUrl.includes("pied-de-page")){
+          fond = 'footer';
+      }
+
+            if (fond != '') {
+                //Attribution des informations de la page en fonction du fond
+                switch (fond) {
+                    case 'droit-national-en-vigueur':
+                    pageGroup = 'droit_national';
+                    pageCategory2 = pageUrl;
+                    pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+                    break;
+
+                    case 'publications-officielles':
+                    pageGroup = 'publications_officielles';
+                    pageCategory2 = pageUrl;
+                    pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+                    break;
+
+                    case 'autour-de-la-loi':
+                    pageGroup = 'autour_de_la_loi';
+                    pageCategory2 = pageUrl;
+                    pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+                    break;
+
+                    case 'droit-et-jurisprudence-de-l-union-europeenne':
+                    pageGroup = 'droit_et_jurisprudence_de_lue';
+                    pageCategory2 = pageUrl;
+                    pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+                    break;
+
+                    case 'droit-international':
+                    pageGroup = 'droit_international';
+                    pageCategory2 = pageUrl;
+                    pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+                    break;
+
+                    case 'footer':
+                    pageGroup = 'footer';
+                    pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+                    break;
+                }
+
+                if (pageGroup != '') {
+                    window.EA_datalayer = [];
+                    // Informations de page :
+                    window.EA_datalayer.push('pagegroup', pageGroup);
+                    window.EA_datalayer.push('page_name', pageName);
+                    window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+                    window.EA_datalayer.push('page_category1', pageCategory1);
+                    if(pageCategory2 != '') {
+                        window.EA_datalayer.push('page_category2', pageCategory2);
+                    }
+                    // Envoi des données :
+                    window.EA_push(window.EA_datalayer);
+                }
+      }
+    })();
+  </script>
+</body>
+</html>

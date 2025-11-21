@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Commission paritaire nationale de l'emploi et de la formation professionnelle (CPNEFP)</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2005-01-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005760004</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635490" nature="IDCC" numero="759" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="2005-01-31" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005816292" num="420" ordre="42949" origine="KALI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666342" date_publi="2999-01-01" date_renseignee="T" date_signature="1974-03-01" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="ASET9351278M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 1 mars 1974" debut="1974-03-02" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666342">Convention collective nationale des pompes funèbres du 1er  mars 1974.  Etendue par arrêté du 17 décembre 1993 JORF 28 janvier 1994.</TITRE_TXT>
+<APPLI_GEO/>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709724" debut="2005-01-31" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005709724">Titre IV. Instances paritaires</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005744691" debut="2005-01-31" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744691">Sous-titre II. Instances paritaires en matière d'emploi et de formation</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635490" date_publi="1974-03-02" etat="VIGUEUR_ETEN" nature="IDCC" num="759" numero="0000000000000759" origine="KALI" titre="Convention collective nationale des pompes funèbres du 1er  mars 1974.  Etendue par arrêté du 17 décembre 1993 JORF 28 janvier 1994." url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635490.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

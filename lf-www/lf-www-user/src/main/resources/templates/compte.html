@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='dashboard form-page')}">
+  <!-- Suppression du tag body (th:remove)  -->
+    <body th:remove="tag">
+      <div class="content">
+        <div class="main-col">
+          <div class="content">
+            <p class="mention">[(#{user.mandatory.field})]</p>
+            <div class="grid">
+              <div class="col">
+            [(${errorMsg})]
+                <form id="createForm" name="createForm" th:action="${T(fr.gouv.lf.www.user.constants.AccountConstants).ACCOUNT_CREATION_URL}" method="post">
+                  <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
+                  <fieldset>
+                    <legend class="tooltip">[[#{user.account.create.label}]]
+                      <span class="js-simple-tooltip picto-info tooltip"
+                            th:attr="data-simpletooltip-text=#{user.account.create.tooltip}"
+                            data-simpletooltip-prefix-class="large"
+                            aria-describedby="label_simpletooltip"
+                            aria-expanded="false">
+                            <span class="icon" aria-hidden="true"></span>
+                            <span class="hidden-element">Aide</span>
+                          </span>
+                      <span class="js-simpletooltip large-simpletooltip"
+                            id="label_simpletooltip"
+                            role="tooltip"
+                            aria-hidden="true">Info champ mot de passe
+                          </span>
+                    </legend>
+
+
+
+
+                    <label for="mailcrea">[[#{user.email.label}]]
+                      <span class="mandatory">*</span>
+                    </label>
+                    <input id="mailcrea"
+                          name="emailForCreation"
+                          type="text"
+                          autocomplete="off"
+                          th:attr="placeholder=#{user.email.placeholder},data-label=#{user.email.label}"
+                          th:value="${mail}"
+                          aria-required="true"
+                          data-validation="required, email"
+                          data-validation-display-mode="block"
+                    />
+                    <div class="actions center-align">
+                      <button class="btn" type="submit">[[#{user.account.create.button}]]</button>
+                    </div>
+                  </fieldset>
+                </form>
+
+              </div>
+
+              <div class="col">
+                <form id="loginForm" name="loginForm" action="/compte/login" method="post">
+                  <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
+                  <fieldset>
+                    <legend>[[#{user.account.connect.label}]]
+                      <span class="js-simple-tooltip picto-info tooltip"
+                            th:attr="data-simpletooltip-text=#{user.account.connect.tooltip}"
+                            data-simpletooltip-prefix-class="large"
+                            aria-describedby="label_simpletooltip"
+                            aria-expanded="false">
+                            <span class="icon" aria-hidden="true"></span>
+                            <span class="hidden-element">Aide</span>
+                          </span>
+                      <span class="js-simpletooltip large-simpletooltip"
+                            id="label_simpletooltip"
+                            role="tooltip"
+                            aria-hidden="true">Info champ mot de passe
+                          </span>
+                    </legend>
+
+                    <div th:if="${loginError}"
+                        id="loginError"
+                        class="alert alert-danger block-input-errors">
+
+                      <span aria-hidden="true" class="icon"></span>
+                      <div class="alert-content">
+                        [(#{user.account.login.error})]
+                      </div>
+                    </div>
+
+                    <label for="mailcon">[[#{user.email.label}]]
+                      <span class="mandatory">*</span>
+                    </label>
+                    <input id="mailcon"
+                          name="email"
+                          type="text"
+                          autocomplete="off"
+                          th:attr="placeholder=#{user.email.placeholder},data-label=#{user.email.label}"
+                          aria-required="true"
+                          th:value="${login}"
+                          data-validation="required, email"
+                          data-validation-display-mode="block"
+                    />
+                    <label for="pwdcon">[[#{user.password.label}]]
+                      <span class="mandatory">*</span>
+                    </label>
+                    <input id="pwdcon"
+                          name="password"
+                          type="password"
+                          aria-required="true"
+                          data-validation="required, password"
+                          data-validation-display-mode="block"
+                          th:attr="data-label=#{user.password.label}"/>
+                    <a href="/account/forgetpassword" th:attr="title=#{user.password.forgotten}">[[#{user.password.forgotten}]]</a>
+
+                    <div class="actions center-align">
+                      <button class="btn" type="submit">[[#{user.account.connect.button}]]</button>
+                    </div>
+                  </fieldset>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  </body>
+</html>

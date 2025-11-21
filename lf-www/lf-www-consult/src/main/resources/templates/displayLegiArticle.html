@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+  <div class="main-col">
+  <div class="head-code-page">
+    <div class="h1" th:classappend="${textMetadata!=null && #strings.length(textMetadata.title)<200}?main-title:main-title-light" th:utext="${textMetadata!=null?textMetadata.title:''}">Code de la consommation</div>
+    <p class="info" th:remove="${textMetadata==null || (textMetadata!=null && textMetadata.jorfText==null)} ? all"><a th:href="${textMetadata.jorfUrl}" th:remove="${textMetadata.jorfUrl==''} ? tag">[[${textMetadata.jorfText}]]</a></p>
+    <div class="small-search-block" role="search">
+        <fieldset th:if="article!=null and textMetadata!=null and searchBlockModel!=null">
+          <label th:for="${searchBlockModel.idInputElement}" class="hidden-element">[[#{${searchBlockModel.labelKeySearchInput}}]]</label>
+          <input th:id="${searchBlockModel.idInputElement}"
+            type="text" class="text-input"
+            th:placeholder="#{${searchBlockModel.labelKeySearchInput}}">
+          <p class="nbResult" role="status"></p>
+          <button type="submit" class="form-submit search" th:id="${searchBlockModel.idButtonElement}">
+            <span aria-hidden="true" class="icon"></span> <span
+              class="hidden-element">Valider la recherche</span>
+          </button>
+          <div th:if="${searchBlockModel.withRadioChoice}" class="form-radio" role="radiogroup">
+            <input name="search" class="form-radio-input" type="radio" id="searchInSectionCode" checked />
+            <label class="form-radio-label" for="searchInSectionCode">Rechercher dans cet article</label>
+            <input name="search" class="form-radio-input" type="radio" id="searchInAllCode"/>
+            <label class="form-radio-label" for="searchInAllCode">Rechercher dans tout le code</label>
+          </div>
+          <input type="hidden" th:value="${sommaire?.titleHash}" th:id="${searchBlockModel.idTitleHashinput}"/>
+          <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire"
+            th:id="${searchBlockModel.idResetlink}" href="javascript:void(0)">Réinitialiser</a>
+        </fieldset>
+      </div>
+      <th:block th:with="isNavigationDate= true">
+        <div class="loda" th:insert="~{fragments/chronolegi :: chrono}"></div>
+      </th:block>
+          </div>
+
+    <h2 class="vigor-title" th:if="${versionText != null && !''.equals(versionText) && versions == null && !notFindContent}">[[${versionText}]]</h2>
+    <h2 class="vigor-title" th:if="${versions != null}">
+      <select class="print-vigor-title-selector" th:disabled="${chronoVersionsSize == 1}" onChange="versionSelected(this, this.value)" th:data-select="${versionSelected}">
+        <option th:each="version : ${versions}" th:class="${version.value.isEndVersion ? 'bold':''}" th:value="${chronoBaseURL}+${version.key}" th:selected="${#strings.contains(version.key,versionSelected)}">
+          [[${version.value.libelle}]]
+        </option>
+        <option class="italic" th:if="${chronoVersionsSize > 5}" value="otherVersion" >Voir plus de versions</option>
+      </select>
+    </h2>
+    <h2 class="vigor-title" th:if="${notFindContent}">[[#{no.content.find}]]</h2>
+
+    <th:block th:if="${chronolegiObject!=null}">
+      <div id="stickyScrollDefault"></div>
+    </th:block>
+
+    <div class="page-content folding-element">
+
+      <th:block th:if="${fondEnCours == 'LODA'}">
+        <ul
+          class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element decalScrollBar"
+          id="liste-sommaire-noeud"
+          th:if="${sommaire != null && sommaire.lstSubParts != null && !sommaire.lstSubParts.isEmpty()}">
+          <li>
+            <h1 class="summary-header" role="presentation">
+              <a th:text="${textTitle}"
+                th:href="${'/loda/id/' + textCid+ '/' + #dates.format(dateConsult, 'yyyy-MM-dd')}">Code
+                de la consommation</a>
+            </h1>
+          </li>
+        </ul>
+
+        <div
+          th:replace="~{fragments/sommaireLodaArticle :: sommaire_loda_arti(${sommaire})}"></div>
+      </th:block>
+
+      <th:block th:if="${fondEnCours == 'CODE'}">
+        <div
+          th:replace="~{fragments/sommaireCode :: sommaire_code(${sommaire}, ${dateConsult}, ${isCurrentDate}, ${isSommaireCorrect})}"></div>
+      </th:block>
+
+      <a class="summary-link closed"
+        th:with="sommaireButtonLabelSuffix=${fondEnCours=='CODE' ? ' du code': ''}"
+        th:if="${!notFindContent && sommaire!=null && sommaire.lstSubParts!=null && !sommaire.lstSubParts.isEmpty() && isSommaireCorrect && fondEnCours == 'LODA' ? !sommaire.subPartsContainsOnlyArticle() : ''}"
+        href=""
+        id="navigationSommaire"
+        th:attr="data-on='Replier le sommaire'+${sommaireButtonLabelSuffix},data-off='Naviguer dans le sommaire'+${sommaireButtonLabelSuffix}"
+        onkeypress="javascript:buildSummaryOnClick();return false;"
+        onclick="eulerianClick(this,'NaviguerDansLeSommaire');javascript:buildSummaryOnClick();return false;"
+        th:isSummaryLoaded="0">
+        Naviguer dans le sommaire[[${sommaireButtonLabelSuffix}]]
+      </a>
+
+      <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}"/>
+
+      <th:block th:if="${fondEnCours == 'CODE' && redirectFromContext!=null}">
+        <div id="info-redirect-from-context" class="alert alert-info-redirect">
+          <span aria-hidden="true" class="icon"></span>
+          <div id="courriel-error" class="alert-content">
+            Le site Légifrance ne peut afficher l'article demandé avec sa section. L'article est affiché seul et sans sommaire.
+          </div>
+        </div>
+      </th:block>
+
+      <div th:replace="${article!=null} ? ~{fragments/singleArticle :: displayArticle(${article}, ${textCid}, '-1', false, ${searchParameter})} : ~{}"></div>
+
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <th:block th:if="${fondEnCours == 'CODE'}">
+    <script th:inline="javascript">
+      (function(){
+        //pagegroup
+        pageGroup = 'droit_national';
+
+        //Titre de la page
+        var pageName = cleanTitleForEulerian(document.title);
+
+        //page_category1
+        pageCategory1 = 'codes';
+
+        //page_category2
+        pageCategory2 = 'article_seul';
+
+        //page_category3
+        pageCategory3 = '';
+
+        //pagelabel
+        pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+        window.EA_datalayer = [];
+        // Informations de page :
+        window.EA_datalayer.push('pagegroup', pageGroup);
+        window.EA_datalayer.push('page_name', pageName);
+        window.EA_datalayer.push('page_category1', pageCategory1);
+        window.EA_datalayer.push('page_category2', pageCategory2);
+        window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+        // Envoi des données :
+        window.EA_push(window.EA_datalayer);
+      })();
+
+      // Pour le chargement du sommaire d'un code a la demande.
+      function buildSummaryOnClick(){
+        var data = {
+          textId : /*[[${article?.id}]]*/,
+          dateCode : /*[[${dateConsult}]]*/,
+          summaryFund : "ARTICLE_PAGE_CODE",
+          isCurrentDate: /*[[${isCurrentDate}]]*/
+        };
+        buildSummary(data);
+      }
+
+    </script>
+  </th:block>
+
+  <th:block th:if="${fondEnCours == 'LODA'}">
+    <script th:inline="javascript">
+      (function(){
+
+      //pagegroup
+          pageGroup = 'droit_national';
+
+          //Titre de la page
+          var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'textes';
+
+      //page_category2
+      pageCategory2 = 'article_seul';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+      })();
+
+      // Pour le chargement du sommaire d'un texte consolide a la demande.
+      function buildSummaryOnClick(){
+        var data = {
+          textId : /*[[${article?.id}]]*/,
+          dateCode : /*[[${dateConsult}]]*/,
+          summaryFund : "ARTICLE_PAGE_LODA",
+          isCurrentDate: /*[[${isCurrentDate}]]*/
+        };
+        buildSummary(data);
+      }
+    </script>
+  </th:block>
+
+</body>
+</html>

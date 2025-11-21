@@ -1,0 +1,25 @@
+<li th:fragment="listSections(lst, firstLevel)"
+  th:classappend="${elem.calculClassePourArbre()}"
+  th:each="elem : ${lst}"
+  th:if="${elem.isSection()}"
+  th:id="${elem.isCurrentlySelected()}? listeSectionCourante"
+  th:attr="data-sa=${elem.jurisState == 'ABROGE' && !elem.isCurrentlySelected()?'true':'false'}">
+    <button class="expanded title-link print-invisible"
+      th:if="${elem.isSection()}" type="button"
+      th:aria-expanded="${elem.isNoeudCheminSommaire() && ! elem.isCurrentlySelected()? 'true' : 'false'}"
+      th:aria-describedby="${elem.id}"
+      th:classappend="${(elem.isNoeudCheminSommaire() ? 'opened montrer-noeud' : 'closed cacher-noeud')+(elem.jurisState == 'ABROGE' ? ' abrogated':'')}">
+      <span class="hidden-element"
+        th:text="${elem.isNoeudCheminSommaire() && ! elem.isCurrentlySelected()? 'Replier' : 'Déplier'}">
+        Replier
+      </span>
+  </button>
+  <a th:classappend="${elem.jurisState == 'ABROGE'}?abrogated"
+  th:if="${elem.isSection() and (elem.isCurrentlySelected() == false)}"
+  th:href="'/codes/section_lc/'+${sommaireCode.cid}+'/'+${elem.cid}+'/'+${#dates.format(dateConsult,'yyyy-MM-dd')}+'/#'+${elem.id}"
+  th:id="${elem.id}" class="title-link">
+    <span class="print-title-summary">[[${elem.title}]]</span><span class="complement-titre-code"></span>
+    <th:block th:if="${elem.isSection() && elem.jurisState == 'ABROGE'}"> (abrogé)</th:block>
+  </a>
+  <li th:replace="~{fragments/sectionCodeNoeudV2 :: listSections(${elem.lstSubParts}, false)}"></li>
+</li>

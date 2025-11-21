@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Programme.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1986-11-08</DATE_DEBUT>
+<DATE_FIN>2006-03-31</DATE_FIN>
+<CID>LEGISCTA000006136055</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1991-10-09" etat="ABROGE" fin="2006-03-31" id="LEGIARTI000006419269" num="Annexe" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1986-11-08" etat="MODIFIE" fin="1991-10-09" id="LEGIARTI000006419268" num="Annexe" ordre="85898" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070720" date_publi="2999-01-01" date_renseignee="T" date_signature="1986-10-16" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 16 octobre 1986" debut="1986-11-08" etat_juridique="ABROGE" fin="2006-03-31" id_txt="LEGITEXT000006070720">Arrêté du 16 octobre 1986 fixant le programme et les modalités de l'examen d'aptitude à la profession d'administrateur judiciaire</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089694" debut="1986-11-08" etat="ABROGE" fin="2006-03-31" id="LEGISCTA000006089694">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117607" debut="1986-11-08" etat="ABROGE" fin="2006-03-31" id="LEGISCTA000006117607">Examen d'aptitude à la profession d'administrateur judiciaire</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

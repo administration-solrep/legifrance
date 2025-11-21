@@ -1,0 +1,22 @@
+<fieldset th:fragment="filtreTexte (label, idChamp, nameChamp, value)"
+  xmlns:th="http://www.thymeleaf.org">
+  <legend class="search-filter-criterion-title">[[${label}]]</legend>
+
+  <div class="search-filter-criterion-content">
+
+    <div class="search-text">
+      <label class="hidden-element" th:for="${idChamp}">[[${label}]]</label>
+      <input th:id="${idChamp}" type="text" th:name="${nameChamp}"
+        class="form-control" th:value="''"/>
+    </div>
+    <div class="search-reset">
+      <button class="search-reset-cta" type="button"
+        th:title="#{__${nameChamp+'.title'}__}">
+        <span class="icon" aria-hidden="true"></span> <span class="text">Réinitialiser
+          <span class="hidden-element">[[#{__${nameChamp+'.help'}__}]]</span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+</fieldset>

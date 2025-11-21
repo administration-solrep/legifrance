@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>PARAGRAPHE IX : USAGE DES VOIES A CIRCULATION SPÉCIALISÉE ET CIRCULATION SUR LES AUTOROUTES.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1960-03-01</DATE_DEBUT>
+<DATE_FIN>2001-06-01</DATE_FIN>
+<CID>LEGISCTA000006160184</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1969-02-08" etat="MODIFIE" fin="1998-09-16" id="LEGIARTI000006875476" num="R43" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1998-09-16" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875477" num="R43" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1969-02-08" etat="MODIFIE" fin="1996-11-10" id="LEGIARTI000006875478" num="R43-1" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-11-10" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875479" num="R43-1" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1999-09-01" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875492" num="R43-2" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1991-09-08" etat="MODIFIE" fin="1999-09-01" id="LEGIARTI000006875491" num="R43-2" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1996-11-10" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875481" num="R43-3" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1985-07-31" etat="MODIFIE" fin="1996-11-10" id="LEGIARTI000006875480" num="R43-3" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1986-03-16" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875482" num="R43-4" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-01" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875484" num="R43-5" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1986-12-11" etat="MODIFIE" fin="1998-05-08" id="LEGIARTI000006875485" num="R43-6" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1998-05-08" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875486" num="R43-6" ordre="515388" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1972-07-01" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875487" num="R43-7" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1960-03-01" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875488" num="R43-8" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-01" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875489" num="R43-9" ordre="644235" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074947" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la route" debut="1954-07-10" etat_juridique="ABROGE" fin="2001-06-01" id_txt="LEGITEXT000006074947">Code de la route (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006111306" debut="1954-07-10" etat="ABROGE" fin="2001-06-01" id="LEGISCTA000006111306">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006131033" debut="1954-07-10" etat="ABROGE" fin="2001-06-01" id="LEGISCTA000006131033">LIVRE Ier : CONDITIONS DE LA CIRCULATION.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006144802" debut="1958-12-16" etat="ABROGE" fin="2001-06-01" id="LEGISCTA000006144802">TITRE Ier : DISPOSITIONS GÉNÉRALES RELATIVES À LA CIRCULATION ROUTIÈRE ET APPLICABLES À TOUS LES USAGERS DE LA ROUTE</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

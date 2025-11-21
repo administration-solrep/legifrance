@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006339380</ID>
+<ANCIEN_ID>MCEATXXXXXX034AAXXXXXXBA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/93/LEGIARTI000006339380.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006339380</CID>
+<NUM>34 bis</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="19">386541</TECH_ORDRE>
+<DATE_DEBUT>1991-05-14</DATE_DEBUT>
+<DATE_FIN>1994-01-04</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320895" date_publi="1985-12-03" date_renseignee="T" date_signature="1985-11-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="85-1268" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-1268 du 29 novembre 1985" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000320895">Loi n°85-1268 du 29 novembre 1985 RELATIVE A LA DOTATION GLOBALE DE FONCTIONNEMENT (DGF)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-1268 du 29 novembre 1985" debut="1985-12-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068875">Loi n° 85-1268 du 29 novembre 1985 relative à la dotation globale de fonctionnement.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085337" debut="1985-12-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085337">Section II : Dispositions applicables à la dotation globale de fonctionnement des départements et des collectivités territoriales de Saint-Pierre-et-Miquelon et de Mayotte.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Section II : Dispositions applicables à la dotation globale de fonctionnement des départements et des collectivités territoriales de Saint-Pierre-et-Miquelon et de Mayotte.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-05-14" etat="MODIFIE" fin="1994-01-04" id="LEGIARTI000006339380" num="34 bis" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-01-04" etat="ABROGE" fin="1996-02-24" id="LEGIARTI000006339381" num="34 bis" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   - I. - A compter de 1992, il est institué un mécanisme de solidarité financière entre des départements contributifs et, d'une part, des départements bénéficiaires au sein de la dotation globale de fonctionnement des départements afin de contribuer à l'amélioration des conditions de vie en milieu rural et, d'autre part, des communes urbaines confrontées à des difficultés particulières de développement social.<p/>
+<p/>
+<p/>   " II. - Bénéficient de cette ressource les départements éligibles à la dotation de fonctionnement minimale des départements au prorata des attributions de ce concours particulier.<p/>
+<p/>
+<p/>   " III. - Contribuent au mécanisme de solidarité financière :<p/>
+<p/>   " 1° Les départements dont le potentiel fiscal par habitant est compris entre le potentiel fiscal moyen national par habitant des départements et le double de cette valeur et dont le rapport entre le nombre de logements sociaux, tels que définis à l'article L. 234-10 du code des communes, et la population du département est inférieur à 10 p. 100. Un prélèvement égal à 15 p. 100 est appliqué à la dotation globale de fonctionnement de l'exercice considéré pour ces départements ;<p/>
+<p/>   " 2° Les départements dont le potentiel fiscal par habitant est supérieur au double du potentiel fiscal moyen national par habitant des départements. Un prélèvement égal à 24 p. 100 est appliqué à la dotation globale de fonctionnement de l'exercice considéré pour ces départements.<p/>
+<p/>   " Le prélèvement ne peut excéder 5 p. 100 du montant des dépenses réelles de fonctionnement du département constatées dans le compte administratif afférent au pénultième exercice.<p/>
+<p/>   " A titre exceptionnel, pour 1992, les taux de 15 p. 100 et de 24 p. 100 sont ramenés respectivement à 10 p. 100 et 16 p. 100. "<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000720100" datedebut="1991-05-14" datepublitexte="1991-05-14" datesignatexte="1991-05-13" id="LEGIARTI000006339543" naturetexte="LOI" nortexte="INTX9100005L" num="18" numtexte="91-429" sens="source" typelien="CREATION">Loi n°91-429 du 13 mai 1991 - art. 18 ()</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datedebut="1977-03-20" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006346169" naturetexte="CODE" nortexte="" num="L234-10" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L234-10 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datedebut="1996-02-24" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006391881" naturetexte="CODE" nortexte="" num="L3334-8" numtexte="" sens="source" typelien="CONCORDE">Code général des collectivités territoriales - art. L3334-8 (M)</LIEN>
+</LIENS>
+</ARTICLE>

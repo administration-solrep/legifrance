@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="liste_resultat (listOfResults, tabName)">
+    <div class="loader" th:remove="${listOfResults!=null}?all"></div>
+
+    <article class="result-item item-for-liste-idcc" th:each="result : ${listOfResults}">
+      <div style="display: initial; width: 95%; padding-right: 5px;">
+        <h2 class="title-result-item"
+          th:classappend="${result.titre.length() > 485 ? ' typo-xxs':''}">
+          <span aria-hidden="true" class="title-icon" style="padding-top: 2.3px;"></span>
+          [[${result.titre}]]
+        </h2>
+        <p class="hook-subTitle"> [ [[${result.typeParlement}]] ]</p>
+      </div>
+      <a target="_blank" rel="noopener noreferrer"
+         th:with="url = ${'/download/pdf/questionEcrite?id='+result.attachmentPdfFile+'&size='+result.fileSize+'&pathToFile='+result.attachmentPdfFilePath+'&title='+T(fr.gouv.lf.www.utils.PagerUtils).encodePath(result.titre)}"
+        th:href="${url}"
+        class="doc-download doc-small" th:if="${result.typeParlement != null}"
+        style="margin: auto; font-size: 0.9em;"
+        th:title="'Consulter et télécharger le fichier PDF (nouvelle fenêtre)'">
+        <span style="padding: 2px 0px 2px 7px;">Télécharger<span class="info-doc">PDF - [[${result.fileSize}]]</span>
+      </span>
+      </a>
+    </article>
+
+    <th:block th:if="${listOfResults!=null && listOfResults.size() ==0}">
+      <div class="container-pager"
+        th:insert="~{fragments/emptyPage :: emptyPage}"></div>
+    </th:block>
+    <th:block th:if="${listOfResults!=null}">
+      <div class="container-pager"
+        th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

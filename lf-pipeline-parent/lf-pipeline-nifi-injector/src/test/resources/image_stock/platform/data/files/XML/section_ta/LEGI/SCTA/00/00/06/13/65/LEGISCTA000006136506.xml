@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Sous-section I : Dispositions générales.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1984-01-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136506</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2000-12-24" etat="MODIFIE" fin="2005-12-20" id="LEGIARTI000006450570" num="32" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="1999-10-23" id="LEGIARTI000006450568" num="32" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1999-10-23" etat="MODIFIE" fin="2000-12-24" id="LEGIARTI000006450569" num="32" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-08-29" etat="MODIFIE" fin="2011-03-16" id="LEGIARTI000006450572" num="32" ordre="171796" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2011-03-16" etat="ABROGE" fin="2016-04-22" id="LEGIARTI000023719902" num="32" ordre="171796" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2005-12-20" etat="MODIFIE" fin="2007-08-29" id="LEGIARTI000006450571" num="32" ordre="214745" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="2016-04-22" id="LEGIARTI000006450573" num="33" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032442240" num="33" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1996-12-17" etat="MODIFIE" fin="1999-06-10" id="LEGIARTI000006450576" num="34" ordre="300643" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2005-07-27" etat="MODIFIE" fin="2007-07-01" id="LEGIARTI000006450580" num="34" ordre="343592" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="1991-07-27" etat="MODIFIE" fin="1996-12-17" id="LEGIARTI000006450575" num="34" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="1991-07-27" id="LEGIARTI000006450574" num="34" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2001-07-18" etat="MODIFIE" fin="2001-12-26" id="LEGIARTI000006450578" num="34" ordre="472439" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="1999-06-10" etat="MODIFIE" fin="2001-07-18" id="LEGIARTI000006450577" num="34" ordre="515388" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2001-12-26" etat="MODIFIE" fin="2005-07-27" id="LEGIARTI000006450579" num="34" ordre="558337" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2010-03-04" id="LEGIARTI000006450581" num="34" ordre="601286" origine="LEGI" version="8.0"/>
+<LIEN_ART debut="2010-03-04" etat="MODIFIE" fin="2012-12-19" id="LEGIARTI000021925638" num="34" ordre="601286" origine="LEGI" version="9.0"/>
+<LIEN_ART debut="2012-12-19" etat="MODIFIE" fin="2014-07-01" id="LEGIARTI000026800035" num="34" ordre="601286" origine="LEGI" version="10.0"/>
+<LIEN_ART debut="2014-07-01" etat="MODIFIE" fin="2014-12-25" id="LEGIARTI000028417964" num="34" ordre="601286" origine="LEGI" version="11.0"/>
+<LIEN_ART debut="2014-12-25" etat="MODIFIE" fin="2016-04-22" id="LEGIARTI000029962500" num="34" ordre="601286" origine="LEGI" version="12.0"/>
+<LIEN_ART debut="2016-04-22" etat="MODIFIE" fin="2017-01-21" id="LEGIARTI000032442186" num="34" ordre="601286" origine="LEGI" version="13.0"/>
+<LIEN_ART debut="2017-01-21" etat="MODIFIE" fin="2017-01-29" id="LEGIARTI000033899109" num="34" ordre="601286" origine="LEGI" version="14.0"/>
+<LIEN_ART debut="2017-01-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033971363" num="34" ordre="601286" origine="LEGI" version="15.0"/>
+<LIEN_ART debut="2007-02-06" etat="MODIFIE" fin="2017-01-21" id="LEGIARTI000006450583" num="34 bis" ordre="644235" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2017-01-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033899080" num="34 bis" ordre="644235" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1994-07-26" etat="MODIFIE" fin="2007-02-06" id="LEGIARTI000006450582" num="34 bis" ordre="687184" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1984-01-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450584" num="35" ordre="730133" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000006450585" num="36" ordre="773082" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-08-07" etat="MODIFIE" fin="2016-04-22" id="LEGIARTI000020958557" num="36" ordre="773082" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032442773" num="36" ordre="773082" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1994-07-26" etat="MODIFIE" fin="2007-12-29" id="LEGIARTI000006450587" num="37" ordre="816031" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-12-29" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000018031371" num="37" ordre="816031" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033160265" num="37" ordre="816031" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="1994-07-26" id="LEGIARTI000006450586" num="37" ordre="858980" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2005-02-12" etat="MODIFIE" fin="2007-05-03" id="LEGIARTI000006450591" num="37 bis" ordre="901929" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-12-24" etat="MODIFIE" fin="2004-01-01" id="LEGIARTI000006450589" num="37 bis" ordre="944878" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2004-01-01" etat="MODIFIE" fin="2005-02-12" id="LEGIARTI000006450590" num="37 bis" ordre="987827" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-05-03" etat="MODIFIE" fin="2010-07-07" id="LEGIARTI000006450592" num="37 bis" ordre="1030776" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2010-07-07" etat="MODIFIE" fin="2016-04-22" id="LEGIARTI000022450786" num="37 bis" ordre="1030776" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2016-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032441547" num="37 bis" ordre="1030776" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="1995-01-01" etat="MODIFIE" fin="2000-12-24" id="LEGIARTI000006450588" num="37 bis" ordre="1073725" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450593" num="37 ter" ordre="1116674" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1984-01-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450594" num="38" ordre="1159623" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1984-01-12" etat="ABROGE" fin="2007-05-03" id="LEGIARTI000006450595" num="39" ordre="1202572" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1984-01-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450596" num="40" ordre="1245521" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-12-17" etat="MODIFIE" fin="1999-12-31" id="LEGIARTI000006450598" num="40 bis" ordre="1288470" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1984-01-12" etat="MODIFIE" fin="1996-12-17" id="LEGIARTI000006450597" num="40 bis" ordre="1331419" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1999-12-31" etat="TRANSFERE" fin="2004-08-17" id="LEGIARTI000006450599" num="40 bis" ordre="1374368" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2005-12-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450600" num="40 bis" ordre="1417317" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2005-02-12" etat="MODIFIE" fin="2016-04-22" id="LEGIARTI000006450601" num="40 ter" ordre="1460266" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032443121" num="40 ter" ordre="1460266" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2004-08-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450602" num="40-1" ordre="1503215" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-08-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006450603" num="40-2" ordre="1546164" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000501099" date_publi="1984-01-12" date_renseignee="T" date_signature="1984-01-11" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="84-16" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 84-16 du 11 janvier 1984" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000501099">Loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l'Etat </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 84-16 du 11 janvier 1984" debut="1984-01-12" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068830">Loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l'Etat (1).</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006091528" debut="1984-01-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006091528">Chapitre V : Positions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118229" debut="1984-01-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006118229">Section I : Activité</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

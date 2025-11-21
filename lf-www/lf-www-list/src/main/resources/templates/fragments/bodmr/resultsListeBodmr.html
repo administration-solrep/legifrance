@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="liste_resultat (resultList, tabName)">
+    <div class="loader" th:remove="${resultList!=null}?all"></div>
+
+    <article class="result-item item-for-liste-bodmr"
+      th:each="result : ${resultList}">
+      <div style="display: initial; width: 95%; padding-right: 5px;">
+        <h2 class="title-result-item"
+          th:classappend="${result.titre.length() > 485 ? ' typo-xxs':''}">
+          <span aria-hidden="true" class="title-icon"
+            style="padding-top: 2.3px;"></span> [[${result.titre}]]
+        </h2>
+      </div>
+      <ul style="list-style: none;">
+        <li th:if="${result.attachmentPdfFile != null}"><span class="picto picto-protected" aria-hidden="true"></span>
+          <a rel="nofollow" href="javascript:void(0)"
+          th:class="download-link-secure" th:role="button"
+          aria-expanded="false"
+          th:data-textid="${result.pdfDownloadId}"
+          th:title="'Bulletin officiel des décorations, médailles et récompenses | téléchargement PDF - ' + ${result.fileSize}">
+            Bulletin officiel des décorations, médailles et récompenses</a> <span th:if="${result.fileSize != null}"
+          th:class="info-doc">&nbsp; | &nbsp; téléchargement PDF -
+            [[${result.fileSize}]]</span>
+          <div class="secure-download hidden-div"
+            th:id="'secure-download-'+${result.pdfDownloadId}"></div>
+        </li>
+      </ul>
+    </article>
+
+    <th:block th:if="${resultList!=null && resultList.size() ==0}">
+      <div class="container-pager"
+        th:insert="~{fragments/emptyPage :: emptyPage}"></div>
+    </th:block>
+    <th:block th:if="${resultList!=null}">
+      <div class="container-pager"
+        th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

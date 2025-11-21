@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006068800</ID>
+<ANCIEN_ID>UPECJ</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/06/88/LEGITEXT000006068800.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000692260</CID>
+<NUM>83-581</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1983-07-06</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1983-07-05</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2010-12-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>1</NATURE_ORDRE>
+<TITRE>Loi n°83-581 du 5 juillet 1983</TITRE>
+<TITREFULL>Loi n°83-581 du 5 juillet 1983 sur la sauvegarde de la vie humaine en mer, l'habitabilité à bord des navires et la prévention de la pollution (1)</TITREFULL>
+<NUM_VERSION>83-581</NUM_VERSION>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1984-09-01</DATE_DEBUT>
+<DATE_FIN>2010-12-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000692260" datedebut="2999-01-01" datepublitexte="1983-07-06" datesignatexte="1983-07-05" id="JORFTEXT000000692260" naturetexte="LOI" nortexte="" num="" numtexte="83-581" sens="source" typelien="CREATION">Loi 83-581 1983-07-05 jorf 6 juillet 1983 en vigueur le 1er septembre 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000000208347" datedebut="2001-01-17" datepublitexte="2001-01-17" datesignatexte="2001-01-16" id="LEGIARTI000006879142" naturetexte="LOI" nortexte="EQUX9900075L" num="7" numtexte="2001-43" sens="source" typelien="SPEC_APPLI">Loi 2001-43 2001-01-16 art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000022990793" datedebut="2010-11-04" datepublitexte="2010-11-03" datesignatexte="2010-10-28" id="LEGIARTI000022993568" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="7" numtexte="2010-1307" sens="cible" typelien="ABROGE">Ordonnance n° 2010-1307
+ du 28 octobre 2010 - art. 7</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000692260</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Par le Président de la République, FRANCOIS MITTERRAND.<p/>
+ Le Premier ministre, PIERRE MAUROY.<p/>
+ Le ministre de l'intérieur et de la décentralisation, GASTON DEFFERRE.<p/>
+ Le ministre des transports, CHARLES FILLON.<p/>
+ Le garde des sceaux, ministre de la justice, ROBERT BADINTER.<p/>
+ Le ministre des relations extérieures, CLAUDE CHEYSSON.<p/>
+ Le ministre de la défense, CHARLES HERNU.<p/>
+ Le ministre délégué auprès du ministre de l'industrie et de la recherche, chargé des P.T.T., LOUIS MEXANDEAU.<p/>
+ Le secrétaire d'Etat auprès du ministre des transports, chargé de la mer, GUY LENGAGNE.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU>
+<p/>   Travaux préparatoires (1)<p/>
+<p/>   Loi n° 83-581<p/>
+<p/>   Sénat :<p/>
+<p/>   Projet de loi n° 120 (1982-1983) ;<p/>
+<p/>   Rapport de M. Arzel, au nom de la commission des lois, n° 201 (1982-1983) ;<p/>
+<p/>   Discussion et adoption le 5 avril 1983.<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Projet de loi, adopté par le Sénat, n° 1410 ;<p/>
+<p/>   Rapport de M. Briand, au nom de la commission des lois, n° 1544 ;<p/>
+<p/>   Discussion et adoption le 22 juin 1983.<p/>
+</CONTENU>
+</TP>
+<NOTA>
+<CONTENU>
+<p/>   NOTA : Loi 2001-43 2001-01-16 art. 7 : Les lois du 28 mars 1928 et n° 83-581 du 5 juillet 1983 sont abrogées en tant qu'elles concernent les courtiers interprètes et conducteurs de navires.<p/>
+<p/>
+</CONTENU>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

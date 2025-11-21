@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="group(groupObject, idLevel)" class="group-rules" th:with="id='group-'+${idLevel}, idlabel=${id}+'-label'" th:id="'group-block-'+${idLevel}">
+
+    <fieldset th:id="${id}">
+      <legend th:id="${id}+'-label'" class="hidden-element">[['Groupe de critères '+${idLevel.split('-')[idLevel.split('-').length-1]}+' (niveau '+${idLevel}+')']]</legend>
+
+      <div class="item-advanced-search">
+
+        <th:block th:if="${groupObject.rules.size()>0}">
+                <th:block th:each="rule, statusRule : ${groupObject.rules}">
+                  <div class="one-rule" th:id="'block-rule-'+${idLevel}+'-'+${statusRule.index+1}" th:classappend="${statusRule.index<1}?'type-group'">
+
+              <th:block
+                th:with="getLevelParent=${#strings.substring(idLevel,0,#strings.length(idLevel)-2)}, idLevelParent=${#strings.indexOf(idLevel,'block-')>=0? #strings.substringAfter(getLevelParent,'block-') : '0'}">
+                <a th:href="'#search-select-and-or-' + ${idLevelParent}"
+                  class="search-operator"
+                  th:id="'operator-message-'+${idLevelParent}+'-'+${idLevel}"
+                  th:data-id-level=${idLevel}
+                  th:data-id-level-parent=${idLevelParent}
+                  onkeyup="computeOperatorMessage(this.getAttribute('data-id-level-parent'), this.getAttribute('data-id-level'))">
+                </a>
+              </th:block>
+
+              <div class="one-rule-wrapper">
+                      <div class="one-rule" th:replace="~{fragments/rule2 :: rule (${rule},${idLevel},${statusRule.index+1},false,${groupObject.operator})}"></div>
+                    </div>
+                  </div>
+                </th:block>
+              </th:block>
+              <th:block th:if="${groupObject.getGroups().size()>0}">
+                <th:block th:each="child,status : ${groupObject.groups}" th:with="idLevelChild=${idLevel}+'-'+${status.index+1}" >
+                  <th:block th:if="${child.getGroups().size()>0 || child.rules.size()>0 }">
+                    <div  class="groupe-rules" th:replace="~{fragments/ruleGroup2 :: group(${child},${idLevelChild})}"></div>
+                  </th:block>
+                </th:block>
+              </th:block>
+
+      </div>
+      <ul class="search-action">
+        <li class="search-action-item hide-mobile">
+          <button type="button" class="search-action-cta removeGroup"
+            th:aria-describedby="${id}+'-label'"
+            th:data-cible="'group-block-'+${idLevel}">
+            <span class="icon" aria-hidden="true"></span> <span class="text">Supprimer
+              le groupe</span>
+          </button>
+        </li>
+        <li class="search-action-item">
+          <button type="button" class="search-action-cta addGroup"
+            th:data-cible="'group-block-'+${idLevel}">
+            <span class="icon" aria-hidden="true"></span> <span class="text">Ajouter
+              un groupe de critères</span>
+          </button>
+        </li>
+        <li class="search-action-item">
+          <button type="button" class="search-action-cta addRule"
+            th:data-cible="'group-block-'+${idLevel}" hidden="hidden">
+            <span class="icon" aria-hidden="true"></span> <span class="text">Ajouter
+              un critère</span>
+          </button>
+        </li>
+      </ul>
+    </fieldset>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+  <div th:fragment="liste_resultat (resultList)">
+    <div class="loader" th:remove="${resultList!=null}?all"></div>
+    <article class="result-item" th:each="result : ${resultList}">
+        <th:block
+          th:if="${result.titles!=null and result.titles.size() > 0}">
+          <h2 class="title-result-item" th:data-id="${result.titles[0].cid}"
+          th:classappend="${(result.titles[0].title!=null && result.titles[0].title.length() > 485 ? ' typo-xxs':'')}" >
+            <span aria-hidden="true" class="title-icon chevron"></span> <a
+              th:remove="${!result.hasUrl()} ? tag" th:href="${url}"
+              th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(result.url, searchParameter)}"
+              th:id="id+${result.titles[0].id}">[[${result.titles[0].title}]]</a>
+          </h2>
+        </th:block>
+        <div class="content">
+          <div class="raison-sociale">[[${result.raisonSociale}]]</div>
+          <div class="acco-references">
+            <div class="acco-dates">
+              Date de signature : [[${#dates.format(result.dateSignature,'dd/MM/yyyy')}]] |
+              Date de publication : [[${#dates.format(result.datePublication,'dd/MM/yyyy')}]]
+            </div>
+            <div><i>Référence : [[${result.reference}]]</i></div>
+          </div>
+          <div class="acco-themes"><strong>Thématiques : </strong>
+            <th:block th:each="theme : ${result.themes}">
+              <span> [[${theme}]] ;</span>
+            </th:block>
+          </div>
+        </div>
+    </article>
+
+    <th:block th:if="${resultList!=null && resultList.size() ==0}">
+      <div class="container-pager" th:insert="~{fragments/emptyPage :: emptyPage}"></div>
+    </th:block>
+    <th:block th:if="${resultList!=null}">
+      <div class="container-pager" th:insert="~{fragments/pagination :: pagination (${id})}"></div>
+    </th:block>
+  </div>
+</body>
+</html>

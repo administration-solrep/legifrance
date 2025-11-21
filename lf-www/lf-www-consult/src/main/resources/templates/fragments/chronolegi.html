@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <fieldset th:fragment="chrono" class="chronolegi-block print-fieldset" th:if="${chronolegiObject !=null }">
+    <h2 class="title">ChronoLégi</h2>
+    <input id="urlNavigation" type="hidden" th:value="${urlNavigation}" aria-hidden="true"/>
+    <div class="content" style="display: block">
+      <div class="chronolegi-label" th:if="${chronolegiObject.subTitle !=null }">
+        <legend th:remove="${titleChrono!=null && titleChrono=='none'}?all">
+          <i>&laquo; [[${(showChronoArticle!=null && showChronoArticle && titleChrono!=null)?titleChrono:chronolegiObject.subTitle}]]
+            &raquo;</i></legend>
+      </div>
+      <div>
+      <div class="wrapper-datepicker" th:if="${isNavigationDate}">
+        <label class="two-line-text" for="datepicker">Version à la date</label>
+        <button class="btn datepicker-today-button" aria-label="version d’aujourd’hui" title="JJ/MM/AAAA" onclick="eulerianClick(this, 'datepicker-today-button'); todayButton('datepicker')">d'aujourd'hui</button>
+        <label class="two-line-text">ou du (JJ/MM/AAAA)</label>
+        <div class="date-selector dates ds-unique">
+          <input placeholder="JJ/MM/AAAA" autocomplete="off" data-validation="required, date_unique_format(dd/mm/yyyy)" data-validation-display-mode="tooltip" id="datepicker" maxlength="10" title="JJ/MM/AAAA" class="input-date input-date-chrono" type="text" th:value="${#dates.format(dateConsult,'dd/MM/yyyy')}"/>
+        </div>
+        <button type="submit" class="form-submit search search-chrono">
+          <span aria-hidden="true" class="icon"></span> <span
+            class="hidden-element">valider la recherche à la date</span>
+        </button>
+        <button th:id="${(showChronoArticle!=null && showChronoArticle)?'btnAfficheChronoArticle':'btnAfficheChrono'}" class="btn btn-modal" data-toggle="modal" th:data-navigation="${isNavigationDate}"
+        data-target="#modal-timeline" th:data-chronoid="${chronolegiObject.idToLoad}" th:data-chronoidsection="${chronolegiObject.idToLoadSection}" th:data-chronocidsection="${chronolegiObject.idToLoadSection}"
+        th:data-libtext="${chronolegiObject.encodedTitle()}" th:data-libsection="${chronolegiObject.encodedSubTitle()}"
+        th:data-dateconsult="${#dates.format(dateConsult,'yyyy-MM-dd')}" th:data-type="${fondEnCours}">
+        Voir les modifications dans le temps</button>
+      </div>
+      </div>
+    </div>
+  </fieldset>
+</body>
+</html>

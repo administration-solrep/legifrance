@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+          <div class="head-code-page">
+
+            <h1 th:remove="${lodaText.title==null}?all" th:class="${lodaText.title!=null and #strings.length(lodaText.title)<200}?main-title:main-title-light" th:text="${lodaText.title}">Code de la consommation</h1>
+            <p class="info" th:remove="${lodaText.jorfText==null} ? all"><a th:href="${lodaText.jorfUrl}" th:remove="${lodaText.jorfUrl==''} ? tag">[[${lodaText.jorfText}]]</a></p>
+
+            <div class="small-search-block" role="search">
+        <fieldset>
+          <legend class="hidden-element" id="lodaSearchInfo">Recherche simple dans le code</legend>
+          <label for="small-search" class="hidden-element">[[#{loda.sommaire.recherche}]]</label>
+          <input id="small-search"
+            type="text" class="text-input"
+            th:placeholder="#{loda.sommaire.recherche}">
+
+          <p class="nbResult" role="status"></p>
+          <div class="form-radio" role="radiogroup">
+
+            <input name="search" class="form-radio-input" type="text" id="searchInSectionCode"/>
+          </div>
+          <input type="hidden" th:value="${lodaText.titleHash}" id="lodaTitleInput"/>
+          <button type="submit" class="form-submit search" id="recherche-sommaire">
+            <span aria-hidden="true" class="icon"></span> <span
+              class="hidden-element">Valider la recherche</span>
+          </button>
+          <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire"
+            id="reset-link-sommaire" href="javascript:void(0)">Réinitialiser</a>
+        </fieldset>
+      </div>
+
+            <th:block th:with="isNavigationDate= true">
+              <div class="loda" th:insert="~{fragments/chronolegi :: chrono}"></div>
+            </th:block>
+          </div>
+
+          <th:block th:if="${lodaText.title!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+          <h2 class="vigor-title" th:if="${versionText!=null}">[[${versionText}]]</h2>
+
+          <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}">
+          <div class="page-content folding-element">
+
+        <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element decalScrollBar"
+          id="liste-sommaire-noeud"
+          th:if="${lodaText != null && lodaText.lstSubParts != null and !lodaText.lstSubParts.isEmpty()}">
+                  <li>
+                    <h1 class="summary-header" role="presentation">
+                        <a th:text="${lodaText.title}"
+                            th:href="${'/loda/id/' + lodaText.cid + '/' + #dates.format(dateConsult, 'yyyy-MM-dd')}">Code de la consommation</a>
+                      </h1>
+                  </li>
+              </ul>
+
+              <div class="summary-box">
+                <a class="summary-link closed"
+                  th:if="${lodaText.lstSubParts!=null && !lodaText.lstSubParts.isEmpty() && !lodaText.subPartsContainsOnlyArticle()}"
+                  href="" id="navigationSommaire"
+                  role="button"
+                  aria-expanded="false"
+                  aria-pressed = "true"
+                  tabindex="0"
+                  onkeypress="javascript:buildSummaryOnClick();return false;"
+                  onclick="javascript:buildSummaryOnClick();return false;"
+                  data-off="Naviguer dans le sommaire" data-on="Replier le sommaire"
+                  isSummaryLoaded="0">
+                  Naviguer dans le sommaire </a>
+
+          <div th:replace="~{fragments/sommaireLodaArticle :: sommaire_loda_arti(${sommaireLodaText})}"></div>
+        </div>
+
+              <ul th:replace="~{fragments/article :: displayArticle(${article}, ${lodaText.cid}, '-1', false, ${searchParameter})}"></ul>
+          </div>
+  </div>
+
+  <script th:inline="javascript">
+    /*<![CDATA[*/
+    // Pour le chargement du sommaire d'un texte consolide a la demande.
+    function buildSummaryOnClick(){
+      var data = {
+        textId : /*[[${textId}]]*/,
+        dateCode : /*[[${dateConsult}]]*/,
+        summaryFund : /*[[${summaryFund}]]*/,
+        isCurrentDate: /*[[${isCurrentDate}]]*/
+      };
+      buildSummary(data);
+    }
+    /*]]>*/
+  </script>
+  <!-- Chargement à la demande -->
+
+</body>
+</html>

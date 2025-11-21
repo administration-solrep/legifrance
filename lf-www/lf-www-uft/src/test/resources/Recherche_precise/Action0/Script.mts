@@ -1,0 +1,1 @@
+RunAction "Action SWORD", oneIteration

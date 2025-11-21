@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre IV : Des atteintes à la confiance publique</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136047</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006149854" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149854" isParent="F" niv="4" ordre="42949" url="/LEGI/SCTA/00/00/06/14/98/LEGISCTA000006149854.xml">Chapitre Ier : Des faux</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006149855" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149855" isParent="F" niv="4" ordre="85898" url="/LEGI/SCTA/00/00/06/14/98/LEGISCTA000006149855.xml">Chapitre II : De la fausse monnaie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006149856" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149856" isParent="F" niv="4" ordre="128847" url="/LEGI/SCTA/00/00/06/14/98/LEGISCTA000006149856.xml">Chapitre III : De la falsification des titres ou autres valeurs fiduciaires émises par l'autorité publique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006149857" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149857" isParent="F" niv="4" ordre="171796" url="/LEGI/SCTA/00/00/06/14/98/LEGISCTA000006149857.xml">Chapitre IV : De la falsification des marques de l'autorité</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006149858" debut="2005-07-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149858" isParent="T" niv="4" ordre="214745" url="/LEGI/SCTA/00/00/06/14/98/LEGISCTA000006149858.xml">Chapitre V : De la corruption des personnes n'exerçant pas une fonction publique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000023715331" debut="2011-03-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000023715331" isParent="F" niv="4" ordre="1073849196" url="/LEGI/SCTA/00/00/23/71/53/LEGISCTA000023715331.xml">Chapitre VI : De la violation des dispositions réglementant les professions exercées dans les lieux publics</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117602" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117602">Livre IV : Des crimes et délits contre la nation, l'Etat et la paix publique</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

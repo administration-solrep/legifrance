@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Paragraphe 2 : De l'exercice de l'autorité parentale par les parents séparés</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2002-03-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006165499</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2002-03-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006426578" num="373-2" ordre="42949" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2002-03-05" etat="MODIFIE" fin="2007-03-06" id="LEGIARTI000006426695" num="373-2-1" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-06" etat="MODIFIE" fin="2010-07-11" id="LEGIARTI000006426696" num="373-2-1" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2010-07-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022469781" num="373-2-1" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-03-05" etat="MODIFIE" fin="2014-08-06" id="LEGIARTI000006426714" num="373-2-2" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-08-06" etat="MODIFIE" fin="2016-12-25" id="LEGIARTI000029336876" num="373-2-2" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-12-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033713764" num="373-2-2" ordre="171796" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-03-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006426727" num="373-2-3" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-03-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006426736" num="373-2-4" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-03-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006426742" num="373-2-5" ordre="300643" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117839" debut="1971-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117839">Titre IX : De l'autorité parentale</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136194" debut="1971-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136194">Chapitre Ier : De l'autorité parentale relativement à la personne de l'enfant</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006150083" debut="1971-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006150083">Section 1 : De l'exercice de l'autorité parentale</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

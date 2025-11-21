@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>JORFARTI000029218441</ID>
+<ID_ELI>/eli/ordonnance/2014/7/10/DEFX1411031R/jo/article_17</ID_ELI>
+<ELI_ALIAS>
+<ID_ELI_ALIAS>/eli/ordonnance/2014/7/10/2014-792/jo/article_17</ID_ELI_ALIAS>
+</ELI_ALIAS>
+<ANCIEN_ID/>
+<ORIGINE>JORF</ORIGINE>
+<URL>article/JORF/ARTI/00/00/29/21/84/JORFARTI000029218441.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<NUM>17</NUM>
+<VERSION_ART>INITIALE</VERSION_ART>
+<ETAT/>
+<TECH_ORDRE numero="17">524287</TECH_ORDRE>
+<MCS_ART/>
+<MCS_TXT>
+<MC>DEFENSE</MC>
+<MC>ARTICLE 38</MC>
+<MC>CODE DE LA DEFENSE</MC>
+<MC>CODE CIVIL</MC>
+<MC>CODE DE L'ENVIRONNEMENT</MC>
+<MC>CODE GENERAL DES COLLECTIVITES TERRITORIALES</MC>
+<MC>CGCT</MC>
+<MC>DEFENSE CIVILE</MC>
+<MC>DEFENSE MILITAIRE</MC>
+<MC>COMMISSAIRE DES ARMEES</MC>
+<MC>DROIT DE L'ARMEMENT</MC>
+<MC>ACTIVITE NUCLEAIRE</MC>
+<MC>PROTECTION</MC>
+<MC>INSTALLATION NUCLEAIRE</MC>
+<MC>DROIT A L'INFORMATION</MC>
+<MC>ZONE DE DEFENSE ET DE SECURITE</MC>
+<MC>IMPORTATION</MC>
+<MC>EXPORTATION</MC>
+<MC>MATERIEL DE GUERRE</MC>
+<MC>COLLECTIVITE D'OUTRE-MER</MC>
+<MC>NOUVELLE-CALEDONIE</MC>
+<MC>TERRES AUSTRALES ET ANTARCTIQUES FRANCAISES</MC>
+<MC>TAAF</MC>
+<MC>POLYNESIE FRANCAISE</MC>
+<MC>ILES WALLIS ET FUTUNA</MC>
+<MC>SAINT-PIERRE-ET-MIQUELON</MC>
+<MC>SAINT-BARTHELEMY</MC>
+<MC>RESSOURCES HUMAINES</MC>
+<MC>CONGE PARENTAL</MC>
+<MC>MILITAIRE BLESSE</MC>
+<MC>OPERATION EXTERIEURE</MC>
+<MC>LIMITE D'AGE</MC>
+<MC>OFFICIER</MC>
+<MC>CORPS TECHNIQUE</MC>
+<MC>CORPS ADMINISTRATIF</MC>
+<MC>MARINE</MC>
+<MC>CREATION</MC>
+<MC>CONGE DU BLESSE</MC>
+<MC>DUREE MAXIMALE</MC>
+<MC>ATTRIBUTION</MC>
+<MC>BENEFICIAIRE</MC>
+<MC>REMUNERATION</MC>
+<MC>VOLONTAIRE</MC>
+<MC>ELEVE MILITAIRE</MC>
+<MC>MISSION</MC>
+<MC>ORGANISME D'ENQUETE</MC>
+<MC>RATIFICATION</MC>
+</MCS_TXT>
+<DATE_DEBUT>2999-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>ENTIEREMENT_MODIF</TYPE>
+<INAP>0</INAP>
+<ID_CONTENEUR>JORFCONT000029217804</ID_CONTENEUR>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000029218284" date_publi="2014-07-11" date_renseignee="T" date_signature="2014-07-10" mesure_nominative="F" ministere="Ministère de la défense" nature="ORDONNANCE" nature_ordre="2" nor="DEFX1411031R" num="2014-792" num_parution_jo="0159">
+<TITRE_TXT c_titre_court="ORDONNANCE n° 2014-792 du 10 juillet 2014" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000029218284">Ordonnance n° 2014-792 du 10 juillet 2014 portant application de l'article 55 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale</TITRE_TXT>
+<TITRE_TXT c_titre_court="ORDONNANCE n°2014-792 du 10 juillet 2014" debut="2014-07-12" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000029220119">Ordonnance n° 2014-792 du 10 juillet 2014 portant application de l'article 55 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale</TITRE_TXT>
+<TM>
+<TITRE_TM cid="JORFSCTA000029218298" debut="2999-01-01" etat="" fin="2999-01-01" id="JORFSCTA000029218298">Titre IV : DISPOSITIONS RELATIVES AUX INSTALLATIONS ET ACTIVITÉS NUCLÉAIRES</TITRE_TM>
+<TM>
+<TITRE_TM cid="JORFSCTA000029218329" debut="2999-01-01" etat="" fin="2999-01-01" id="JORFSCTA000029218329">Chapitre II : Dispositions relatives à la protection des installations nucléaires civiles ou militaires</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Titre IV : DISPOSITIONS RELATIVES AUX INSTALLATIONS ET ACTIVITÉS NUCLÉAIRES</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre II : Dispositions relatives à la protection des installations nucléaires civiles ou militaires</TITRE_TM_CV>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000029220191" num="17" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000029218441" num="17" ordre="" origine="JORF" version="INITIALE"/>
+</VERSION>
+</VERSIONS>
+<SM>
+<CONTENU/>
+</SM>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Au chapitre V du titre Ier du livre II de la deuxième partie du code général des collectivités territoriales, il est ajouté un article L. 2215-10 ainsi rédigé :</p>
+<p>
+<br/>« Art. L. 2215-10. - Sans préjudice des articles L. 2213-1 et L. 3221-4, le représentant de l'Etat dans le département peut réglementer, pour des motifs liés à l'ordre public ou à la sécurité des personnes et des biens, les conditions de circulation et de stationnement sur des voies ou portions de voies qu'il détermine, situées dans un rayon de cinq kilomètres autour des locaux ou terrains clos délimités pour assurer la protection des établissements ou des installations abritant des matières nucléaires affectées aux moyens nécessaires à la mise en œuvre de la politique de dissuasion ou des matières nucléaires dont la détention est soumise à l'autorisation mentionnée à l'<a alt="Code de la défense. - art. L1333-2 (M)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006539704&amp;dateTexte=&amp;categorieLien=cid">article L. 1333-2 du code de la défense</a>.<br/>« Lorsqu'elle concerne, à l'intérieur des agglomérations, les routes nationales, les routes départementales et toutes voies de communication ainsi que, à l'extérieur des agglomérations, les voies des domaines publics routiers communal et intercommunal, la réglementation mentionnée au premier alinéa est édictée, sauf en cas d'urgence, après avis du maire.<br/>« Lorsqu'elle concerne, à l'extérieur des agglomérations, les voies du domaine public routier départemental, la réglementation mentionnée au premier alinéa est édictée, sauf en cas d'urgence, après avis du président du conseil départemental.<br/>« En l'absence de réponse dans un délai de quinze jours à compter de la réception de la demande d'avis, les autorités consultées en application des deuxième et troisième alinéas sont réputées avoir émis un avis. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071307" datedebut="2004-12-21" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006539704" naturetexte="CODE" nortexte="" num="L1333-2" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L1333-2 (M)</LIEN>
+</LIENS>
+</ARTICLE>

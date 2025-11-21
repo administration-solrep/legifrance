@@ -1,0 +1,41 @@
+<nav th:id="${menuMobile?'navigation-mobile':'navigation'}" th:fragment="menu (menuFirstLevel,menuMobile, home)" class="main-menu" role="navigation" aria-label="navigation principale" th:classappend="${menuMobile}?'mobile'">
+  <ul class="level-one">
+    <li class="menu-item logo-item" th:remove="${menuMobile} ? all">
+      <ul class="logos block-link">
+        <li>
+          <img class="logo-rf"
+          alt="République Française. Liberté, Égalité, Fraternité."
+          th:src="${cmsContentPath + '/logo-rf'}" />
+        </li>
+        <li >
+        <th:block th:if="${home == null}">
+          <a href="/">
+            <span>
+              <img class="logo-legifrance"
+              alt="Accueil Légifrance.fr - le service public de la diffusion du droit"
+              th:src="${cmsContentPath + '/logo'}"/>
+            </span>
+          </a>
+          </th:block>
+          <th:block th:if="${home != null}">
+                <h1 title="Légifrance - Le service public de la diffusion du droit">
+                  <a href="/">
+                    <span>
+                      <img class="logo-legifrance"
+                      alt="Accueil Légifrance.fr - le service public de la diffusion du droit"
+                      th:src="${cmsContentPath + '/logo'}"/>
+                    </span>
+                  </a>
+                </h1>
+          </th:block>
+        </li>
+      </ul>
+    </li>
+    <li th:remove="all">
+          <p class="info-maj print-only" th:remove="${sommaireCode==null || sommaireCode.modifDate==null}?all">Dernière mise à jour des données de ce code : [[${sommaireCode.modifDate}]]</p>
+        <p class="info-maj print-only juris-cons-decision"  th:if="${textObject!=null && textObject instanceof T(fr.gouv.lf.www.consult.juri.dto.TextConstitDTO) && textObject.nature!=null && textObject.num!=null}" th:utext="'Décision '+${textObject.num}+' '+${textObject.nature}">Décision [[${textObject.num}]] [[${textObject.nature}]]</p>
+      </li>
+    <esi:include th:src="${cmsContentPath + '/menu' + (menuMobile ? '-mobile' : '')}"/>
+  </ul>
+
+</nav>

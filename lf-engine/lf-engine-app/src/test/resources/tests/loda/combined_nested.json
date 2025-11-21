@@ -1,0 +1,41 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ARTICLE",
+        "criteres": [
+          {
+            "typeRecherche": "EXACTE",
+            "valeur": "Assemblée nationale",
+            "proximite": 0
+          }
+        ]
+      },
+      {
+        "typeChamp": "ARTICLE",
+        "criteres": [
+          {
+            "typeRecherche": "EXACTE",
+            "valeur": "commissions permanentes",
+            "proximite": 0
+          }
+        ]
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "NATURE",
+        "valeurs": []
+      },
+      {
+        "facette": "DATE_VERSION",
+        "singleDate": "Aug 24, 2018 12:00:00 AM"
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": "SIGNATURE_DATE_DESC",
+    "operateur": "ET"
+  },
+  "fond": "LODA_DATE"
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<th:block th:fragment="dossierLegislatifNiveau(niveau, depth)" th:assert="${niveau != null && depth != null}">
+  <th:block th:if="${niveau != null && !#strings.isEmpty(niveau.libelle)}">
+    <div th:remove="tag" th:utext="'<h' + ${depth} + '>'"></div>
+      [[${niveau.libelle}]]
+    <div th:remove="tag" th:utext="'</h' + ${depth} + '>'"></div>
+  </th:block>
+
+  <ul th:if="${!#lists.isEmpty(niveau)}" class="content-border">
+    <th:block th:each="lien : ${niveau.liens}">
+      <li class="niveau-liste"><a th:href="${lien.url}" target="_blank" rel="noopener noreferrer nofollow" th:title="${lien.libelle}+' (nouvelle fenêtre)'">[[${lien.libelle}]]</a> <span th:if="${!#strings.isEmpty(lien.contenu)}">[[${lien.contenu}]]</span></li>
+    </th:block>
+  </ul>
+
+  <th:block th:each="subNiveau:${niveau.niveaux}">
+    <th:block th:replace=":: dossierLegislatifNiveau(${subNiveau}, ${depth + 1})"></th:block>
+  </th:block>
+</th:block>
+</body>
+</html>

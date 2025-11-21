@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Assurances - Délégation de pouvoir.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1996-12-11</DATE_DEBUT>
+<DATE_FIN>2008-08-02</DATE_FIN>
+<CID>LEGISCTA000006160152</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1998-11-27" etat="ABROGE" fin="2008-08-02" id="LEGIARTI000006864537" num="Annexe, art. 35" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1996-12-11" etat="MODIFIE" fin="1998-11-27" id="LEGIARTI000006864536" num="Annexe, art. 35" ordre="85898" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074779" date_publi="2999-01-01" date_renseignee="T" date_signature="1985-12-09" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 9 décembre 1985" debut="1986-01-01" etat_juridique="ABROGE" fin="2008-08-02" id_txt="LEGITEXT000006074779">Arrêté du 9 décembre 1985 fixant les statuts des fédérations départementales des associations agréées de pêche et de pisciculture.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006110343" debut="1986-01-01" etat="ABROGE" fin="2008-08-02" id="LEGISCTA000006110343">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006130331" debut="1996-12-11" etat="ABROGE" fin="2008-08-02" id="LEGISCTA000006130331">Statuts types des fédérations départementales pour la pêche et la protection du milieu aquatique</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006144681" debut="1996-12-11" etat="ABROGE" fin="2008-08-02" id="LEGISCTA000006144681">Titre VII : Dispositions spécifiques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000019274382" datedebut="2008-08-02" datepublitexte="2008-08-01" datesignatexte="2008-07-17" id="LEGIARTI000019275927" naturetexte="ARRETE" nortexte="DEVO0817533A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 17 juillet 2008 - art. 2</LIEN>
+</LIENS>
+</SECTION_TA>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000038418030</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/38/41/80/KALIARTI000038418030.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000038418030</CID>
+<NUM>4</NUM>
+<RENVOI>&amp;nbsp;&lt;a href="#RENVOI_KALIARTI000038418030_1"&gt;(1)&lt;/a&gt;</RENVOI>
+<TITRE>Révision et dénonciation de l'avenant</TITRE>
+<VERSION_ART>1</VERSION_ART>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<TECH_ORDRE numero="5">2621435</TECH_ORDRE>
+<MCS_TXT/>
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2019-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635550" nature="IDCC" numero="2098" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000038418014" date_publi="2019-04-25" date_renseignee="T" date_signature="2018-12-10" mesure_nominative="F" ministere="" nature="Avenant" nature_ordre="50" nor="ASET1950179M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Définition des ayants droit" debut="2019-01-01" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000038418014">Avenant du 10 décembre 2018 à l'accord du 25 septembre 2015 relatif à la définition des ayants droit</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635550" date_publi="2000-03-01" etat="VIGUEUR_ETEN" nature="IDCC" num="2098" numero="0000000000002098" origine="KALI" titre="Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999" url="conteneur/KALI/CONT/00/00/05/63/55/KALICONT000005635550.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000038418030" num="4" ordre="" origine="KALI" version="1"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Le présent avenant pourra faire l'objet d'une révision ou d'une dénonciation dans les conditions prévues par l'accord du 25 septembre 2015 modifié par l'avenant du 13 novembre 2017.</p>
+<p>
+<font color="808080">
+<em>
+<a name="RENVOI_KALIARTI000038418030_1" shape="rect"> </a>(1) Article étendu sous réserve de l'application des dispositions de l'article L. 2261-7 du code du travail, des dispositions combinées des articles L. 2231-1 et L. 2261-7 du code du travail, telles qu'interprétées par la jurisprudence de la Cour de cassation (Cass. soc., 17 septembre 2003, n° 01-10706, 31 mai 2006 n° 04-14060, 8 juillet 2009 n° 08-41507) et des dispositions de l'article L. 2261-10 du code du travail.  <br/>(Arrêté du 16 octobre 2019 - art. 1)</em>
+</font>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000039256830" datedebut="2999-01-01" datepublitexte="2019-10-23" datesignatexte="2019-10-16" id="JORFARTI000039256833" naturetexte="ARRETE" nortexte="MTRT1929809A" num="1" numtexte="" sens="cible" typelien="ETEND">Arrêté du 16 octobre 2019 - art. 1, v. init.</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Prestataires de services dans le domaine du secteur tertiaire</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3301</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO>2019-6</NUMERO_BO>
+</ARTICLE>

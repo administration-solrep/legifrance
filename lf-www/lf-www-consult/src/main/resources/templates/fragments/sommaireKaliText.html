@@ -1,0 +1,23 @@
+
+<div class="summary-recall scroll-sommaire"
+  th:fragment="sommaire_kali_text (sommaireKaliText, dateConsult)"
+  id="conteneurSommaire"
+  th:if="${sommaireKaliText!=null}">
+
+  <div th:insert="~{fragments/overlay}" id="overlaySummary"></div>
+
+  <ul
+    class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element decalScrollBar"
+    id="liste-sommaire-noeud" data-on="Replier" data-off="Déplier">
+    <li>
+      <h1 class="summary-header">
+        <a th:utext="${sommaireKaliText.titre}"
+          th:href="@{/conv_coll/id/__${sommaireKaliText.id}__}"> Code de
+          la consommation </a>
+      </h1>
+    </li>
+    <li
+      th:replace="~{fragments/sectionKaliNoeud :: listSections(${sommaireKaliText.sections}, true,${idConteneur})}">
+    </li>
+  </ul>
+</div>

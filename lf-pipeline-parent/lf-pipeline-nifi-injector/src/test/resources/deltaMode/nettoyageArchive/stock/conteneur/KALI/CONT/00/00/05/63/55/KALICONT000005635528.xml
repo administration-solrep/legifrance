@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IDCC>
+<META>
+<META_COMMUN>
+<ID>KALICONT000005635528</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>conteneur/KALI/CONT/00/00/05/63/55/KALICONT000005635528.xml</URL>
+<NATURE>IDCC</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_CONTENEUR>
+<TITRE>Convention  8 septembre 1998).</TITRE>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<NUM>1996</NUM>
+<NUMERO>0000000000001996</NUMERO>
+<DATE_PUBLI>1998-09-08</DATE_PUBLI>
+</META_CONTENEUR>
+</META_SPEC>
+</META>
+<STRUCTURE_TXT>
+<TM niv="1" ordre="85898">
+<TITRE_TM>Texte de base</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000005671152" ordre="260616937" titretxt="Convention collective nationale du 3 décembre 1997"/>
+</TM>
+<TM niv="1" ordre="128847">
+<TITRE_TM>Textes Attachés</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000005671154" ordre="20849355" titretxt="Dispositions particulières applicables aux cadres"/>
+<LIEN_TXT idtxt="KALITEXT000005671156" ordre="41698710" titretxt="ANNEXE I - Classifications et salaires"/>
+<LIEN_TXT idtxt="KALITEXT000032730272" ordre="62548065" titretxt="ANNEXE II : Formation professionnelle tout au long de la vie"/>
+<LIEN_TXT idtxt="KALITEXT000005671216" ordre="83397420" titretxt="ANNEXE II : Formation tout au long de la vie professionnelle"/>
+<LIEN_TXT idtxt="KALITEXT000005671158" ordre="104246775" titretxt="ANNEXE II - Formation professionnelle"/>
+<LIEN_TXT idtxt="KALITEXT000005671160" ordre="125096130" titretxt="ANNEXE II - Formation professionnelle, Annexe à l'accord du 21 février 1994 (Titre VI de l'accord)"/>
+<LIEN_TXT idtxt="KALITEXT000005671162" ordre="145945485" titretxt="ANNEXE III - Retraite complémentaire dans la pharmacie d'officine"/>
+<LIEN_TXT idtxt="KALITEXT000005671164" ordre="166794840" titretxt="ANNEXE III - Retraite complémentaire dans la pharmacie d'officine  Avis de la commission nationale paritaire d'interprétation du 30 janvier 1995"/>
+<LIEN_TXT idtxt="KALITEXT000005671166" ordre="187644195" titretxt="ANNEXE IV - Régimes de prévoyance non-cadres et cadres  Fonctionnement du régimes de prévoyance non-cadres"/>
+<LIEN_TXT idtxt="KALITEXT000005671170" ordre="208493550" titretxt="ANNEXE IV - Régimes de prévoyance non-cadres et cadres  Fonctionnement du régimes de prévoyance non-cadres - annexe"/>
+<LIEN_TXT idtxt="KALITEXT000027497547" ordre="229342905" titretxt="ANNEXE IV -  Régimes décès, incapacité de travail, invalidité, maternité-paternité et régimes frais de soins de santé des salariés de la pharmacie d'officine"/>
+<LIEN_TXT idtxt="KALITEXT000027497551" ordre="250192260" titretxt="Annexe IV. 1. – Régime décès, incapacité de travail, invalidité, maternité-paternité et régime frais de soins de santé du personnel non cadre de la pharmacie d'officine "/>
+<LIEN_TXT idtxt="KALITEXT000031988725" ordre="271041615" titretxt=" Annexe IV. 2. – Régime décès, incapacité de travail, invalidité, maternité-paternité et régime frais de soins de santé du personnel cadre et assimilé de la pharmacie d'officine. "/>
+<LIEN_TXT idtxt="KALITEXT000005671146" ordre="291890970" titretxt="OPCA-PL"/>
+<LIEN_TXT idtxt="KALITEXT000005671148" ordre="312740325" titretxt="Commission paritaire nationale de l'emploi et de la formation professionnelle de la pharmacie d'officine"/>
+<LIEN_TXT idtxt="KALITEXT000005671150" ordre="333589680" titretxt="Repos hebdomadaire"/>
+<LIEN_TXT idtxt="KALITEXT000005671176" ordre="354439035" titretxt="Développement du paritarisme et financement de la négociation collective"/>
+<LIEN_TXT idtxt="KALITEXT000005671178" ordre="375288390" titretxt="Avis d'interprétation de la CNPI relatif au brevet de préparateur en pharmacie"/>
+<LIEN_TXT idtxt="KALITEXT000005671180" ordre="396137745" titretxt="Interprétation de l'article 9 &quot;frais d'équipement&quot; "/>
+<LIEN_TXT idtxt="KALITEXT000005671182" ordre="416987100" titretxt="Réduction du temps de travail"/>
+<LIEN_TXT idtxt="KALITEXT000005671184" ordre="437836455" titretxt="Procès-verbal relatif à un avis de la CNPI sur la prime d'ancienneté"/>
+<LIEN_TXT idtxt="KALITEXT000005671186" ordre="458685810" titretxt="Avis de la CNPI sur l'indemnité de réduction du temps de travail (IRTT)"/>
+<LIEN_TXT idtxt="KALITEXT000005671188" ordre="479535165" titretxt="Chèques-vacances"/>
+<LIEN_TXT idtxt="KALITEXT000005671190" ordre="500384520" titretxt="Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000005671192" ordre="521233875" titretxt="Congés payés annuels"/>
+<LIEN_TXT idtxt="KALITEXT000005671194" ordre="542083230" titretxt="Temps de travail et salaires"/>
+<LIEN_TXT idtxt="KALITEXT000005671196" ordre="562932585" titretxt="Modifications diverses à la convention collective (congé légal de paternité)"/>
+<LIEN_TXT idtxt="KALITEXT000005671198" ordre="583781940" titretxt="Indemnité de départ à la retraite"/>
+<LIEN_TXT idtxt="KALITEXT000005671200" ordre="604631295" titretxt="Régime de prévoyance du personnel non cadre"/>
+<LIEN_TXT idtxt="KALITEXT000005671204" ordre="625480650" titretxt="Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000005671206" ordre="646330005" titretxt="Objectifs et priorités de la formation professionnelle"/>
+<LIEN_TXT idtxt="KALITEXT000005671210" ordre="667179360" titretxt="OPCA de branche et cotisations"/>
+<LIEN_TXT idtxt="KALITEXT000005671212" ordre="688028715" titretxt="Régime de prévoyance du personnel non cadre"/>
+<LIEN_TXT idtxt="KALITEXT000005671214" ordre="708878070" titretxt="Déclaration d'adhésion de l'union des syndicats de pharmaciens d'officine (USPO) à la convention collective étendue de la pharmacie d'officine du 3 décembre 1997"/>
+<LIEN_TXT idtxt="KALITEXT000005671230" ordre="729727425" titretxt="Avenant à l'accord du 4 juillet 2005 relatif à la formation professionnelle"/>
+<LIEN_TXT idtxt="KALITEXT000005671235" ordre="750576780" titretxt="Régime de prévoyance du personnel non cadre"/>
+<LIEN_TXT idtxt="KALITEXT000005671237" ordre="771426135" titretxt="Régime de prévoyance du personnel cadre"/>
+<LIEN_TXT idtxt="KALITEXT000005671241" ordre="792275490" titretxt="Durée du mandat des délégués du personnel"/>
+<LIEN_TXT idtxt="KALITEXT000005671243" ordre="813124845" titretxt="Composition de la commission nationale paritaire de l'emploi (CNPE)"/>
+<LIEN_TXT idtxt="KALITEXT000005671245" ordre="833974200" titretxt="Avenant à l'accord du 3 décembre 1997 relatif au développement du paritarisme et financement de la négociation collective"/>
+<LIEN_TXT idtxt="KALITEXT000005671249" ordre="854823555" titretxt="Frais d'équipement pour l'année 2006"/>
+<LIEN_TXT idtxt="KALITEXT000005671251" ordre="875672910" titretxt="Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000005671253" ordre="896522265" titretxt="CPNE "/>
+<LIEN_TXT idtxt="KALITEXT000005671255" ordre="917371620" titretxt="Développement du paritarisme"/>
+<LIEN_TXT idtxt="KALITEXT000005671259" ordre="938220975" titretxt="Aides et remplacements en pharmacie d'officine"/>
+<LIEN_TXT idtxt="KALITEXT000005671261" ordre="959070330" titretxt="Gratification des étudiants stagiaires"/>
+<LIEN_TXT idtxt="KALITEXT000005671263" ordre="979919685" titretxt="Régime de prévoyance (personnel non cadre)"/>
+<LIEN_TXT idtxt="KALITEXT000018562268" ordre="1063317105" titretxt="Certificats de qualification professionnelle"/>
+<LIEN_TXT idtxt="KALITEXT000018878368" ordre="1084166460" titretxt="Congés exceptionnels "/>
+<LIEN_TXT idtxt="KALITEXT000019209240" ordre="1125865170" titretxt="Révision de l'accord du 17 janvier 2007"/>
+<LIEN_TXT idtxt="KALITEXT000019209248" ordre="1146714525" titretxt="Révision de la convention"/>
+<LIEN_TXT idtxt="KALITEXT000019348847" ordre="1167563880" titretxt="Régime de prévoyance du personnel cadre"/>
+<LIEN_TXT idtxt="KALITEXT000019385239" ordre="1188413235" titretxt="Révision de l'accord du 23 mars 2000 relatif à la réduction du temps de travail"/>
+<LIEN_TXT idtxt="KALITEXT000019557546" ordre="1209262590" titretxt="Droit individuel à la formation (DIF)"/>
+<LIEN_TXT idtxt="KALITEXT000020377903" ordre="1230111945" titretxt="Avis d'interprétation"/>
+<LIEN_TXT idtxt="KALITEXT000020582301" ordre="1250961300" titretxt="Régime de prévoyance du personnel non cadre"/>
+<LIEN_TXT idtxt="KALITEXT000021012881" ordre="1271810655" titretxt="Révision de l'accord du 19 septembre 2007 relatif aux CQP"/>
+<LIEN_TXT idtxt="KALITEXT000021012895" ordre="1292660010" titretxt="Bonification de rémunération et CQP"/>
+<LIEN_TXT idtxt="KALITEXT000021802545" ordre="1417756140" titretxt="Prévoyance et frais de santé"/>
+<LIEN_TXT idtxt="KALITEXT000021843731" ordre="1438605495" titretxt="Amélioration des conditions de travail"/>
+<LIEN_TXT idtxt="KALITEXT000022425625" ordre="1542852270" titretxt="Prévoyance des cadres et assimilés"/>
+<LIEN_TXT idtxt="KALITEXT000022425647" ordre="1563701625" titretxt="Gestion prévoyance des cadres et assimilés"/>
+<LIEN_TXT idtxt="KALITEXT000022969180" ordre="1584550980" titretxt="Règlement intérieur du comité de gestion prévoyance des cadres et assimilés"/>
+<LIEN_TXT idtxt="KALITEXT000023277897" ordre="1605400335" titretxt="Prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000023406228" ordre="1626249690" titretxt="Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000023590319" ordre="1647099045" titretxt="Accès des salariés à la formation professionnelle tout au long de la vie"/>
+<LIEN_TXT idtxt="KALITEXT000023759341" ordre="1667948400" titretxt="Instauration d'un régime unique de frais de soins de santé"/>
+<LIEN_TXT idtxt="KALITEXT000023956882" ordre="1688797755" titretxt="Régime de prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000024576101" ordre="1709647110" titretxt="Prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000024576118" ordre="1730496465" titretxt="Prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000024576148" ordre="1751345820" titretxt="Dénomination de CQP dans la convention"/>
+<LIEN_TXT idtxt="KALITEXT000024576158" ordre="1772195175" titretxt="CQP"/>
+<LIEN_TXT idtxt="KALITEXT000025168434" ordre="1793044530" titretxt="Classifications et salaires"/>
+<LIEN_TXT idtxt="KALITEXT000025525722" ordre="1813893885" titretxt="Prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000027036016" ordre="1834743240" titretxt="CQP"/>
+<LIEN_TXT idtxt="KALITEXT000027036025" ordre="1855592595" titretxt="CQP « Produits cosmétiques et d'hygiène »"/>
+<LIEN_TXT idtxt="KALITEXT000027036035" ordre="1876441950" titretxt="Droit syndical"/>
+<LIEN_TXT idtxt="KALITEXT000027448915" ordre="1897291305" titretxt="Régime de prévoyance et frais de soins de santé"/>
+<LIEN_TXT idtxt="KALITEXT000028313814" ordre="1918140660" titretxt="Indemnités de départ à la retraite"/>
+<LIEN_TXT idtxt="KALITEXT000029217672" ordre="1938990015" titretxt="Régime de prévoyance et frais de soins de santé"/>
+<LIEN_TXT idtxt="KALITEXT000029884163" ordre="1959839370" titretxt="Modalités d'organisation du travail à temps partiel"/>
+<LIEN_TXT idtxt="KALITEXT000030056489" ordre="1980688725" titretxt="Formation professionnelle"/>
+<LIEN_TXT idtxt="KALITEXT000031964741" ordre="2001538080" titretxt="Prévoyance et frais de soins de santé du personnel cadre"/>
+<LIEN_TXT idtxt="KALITEXT000031964770" ordre="2022387435" titretxt="Prévoyance et frais de santé du personnel non cadre"/>
+<LIEN_TXT idtxt="KALITEXT000032426623" ordre="2043236790" titretxt="Prévoyance et frais de soins de santé du personnel cadre"/>
+<LIEN_TXT idtxt="KALITEXT000032426633" ordre="2064086145" titretxt="Prévoyance et frais de soins de santé du personnel non cadre"/>
+<LIEN_TXT idtxt="KALITEXT000032730451" ordre="2084935500" titretxt="Rémunération des jeunes préparateurs"/>
+<LIEN_TXT idtxt="KALITEXT000035233024" ordre="2105784855" titretxt="Prévoyance et frais de santé (cadres)"/>
+<LIEN_TXT idtxt="KALITEXT000035233043" ordre="2126634210" titretxt="Prévoyance et frais de santé (non-cadres)"/>
+<LIEN_TXT idtxt="KALITEXT000035532645" ordre="2137058928" titretxt="Régimes de prévoyance et régimes frais de soins de santé des salariés"/>
+<LIEN_TXT idtxt="KALITEXT000035532660" ordre="2142271287" titretxt="Révision de la convention collective"/>
+<LIEN_TXT idtxt="KALITEXT000035532679" ordre="2144877467" titretxt="Tarif des aides et remplacements"/>
+<LIEN_TXT idtxt="KALITEXT000036074280" ordre="2146180557" titretxt="Adhésion par lettre de l'UNSA industrie et construction à la convention collective"/>
+<LIEN_TXT idtxt="KALITEXT000036511962" ordre="2146832102" titretxt="Commission paritaire nationale de l'emploi et de la formation professionnelle"/>
+<LIEN_TXT idtxt="KALITEXT000036511977" ordre="2147157874" titretxt="Développement du paritarisme et financement de la négociation collective"/>
+<LIEN_TXT idtxt="KALITEXT000036543518" ordre="2147320760" titretxt="Recommandation de l'APGIS pour l'assurance des régimes décès, incapacité de travail, invalidité, maternité/paternité et des régimes frais de soins de santé des salariés et instituant des garanties collectives"/>
+<LIEN_TXT idtxt="KALITEXT000036575571" ordre="2147402203" titretxt="Régime prévoyance et frais de soins de santé"/>
+</TM>
+<TM niv="1" ordre="171796">
+<TITRE_TM>Textes Salaires</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000005671265" ordre="370735768" titretxt="Salaires et prime d'équipement non-cadres"/>
+<LIEN_TXT idtxt="KALITEXT000005671267" ordre="387528827" titretxt="Salaires et prime d'équipements cadres"/>
+<LIEN_TXT idtxt="KALITEXT000005671269" ordre="393928228" titretxt="SALAIRES"/>
+<LIEN_TXT idtxt="KALITEXT000005671271" ordre="417850821" titretxt="SALAIRES - Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000005671273" ordre="424464967" titretxt="SALAIRES - Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000005671275" ordre="434643880" titretxt="SALAIRES ET PRIME D'EQUIPEMENT"/>
+<LIEN_TXT idtxt="KALITEXT000005671277" ordre="453240797" titretxt="SALAIRES"/>
+<LIEN_TXT idtxt="KALITEXT000005671279" ordre="463333812" titretxt="D0, préambule"/>
+<LIEN_TXT idtxt="KALITEXT000005671281" ordre="470162703" titretxt="SALAIRES - Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000005671283" ordre="478065319" titretxt="SALAIRES"/>
+<LIEN_TXT idtxt="KALITEXT000005671285" ordre="484292924" titretxt="SALAIRES"/>
+<LIEN_TXT idtxt="KALITEXT000005671287" ordre="495073123" titretxt="SALAIRES - Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000005671289" ordre="501859065" titretxt="Salaires"/>
+<LIEN_TXT idtxt="KALITEXT000005671291" ordre="509332191" titretxt="Salaires"/>
+<LIEN_TXT idtxt="KALITEXT000005671293" ordre="515388000" titretxt="SALAIRES frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000005671295" ordre="519339308" titretxt="Salaires."/>
+<LIEN_TXT idtxt="KALITEXT000005671297" ordre="525781658" titretxt="Salaires."/>
+<LIEN_TXT idtxt="KALITEXT000005671299" ordre="529604119" titretxt="Salaires"/>
+<LIEN_TXT idtxt="KALITEXT000005671303" ordre="532997090" titretxt="Salaires"/>
+<LIEN_TXT idtxt="KALITEXT000018086165" ordre="1340240368" titretxt="Salaires"/>
+<LIEN_TXT idtxt="KALITEXT000019653064" ordre="1743862007" titretxt="Frais d'équipement"/>
+<LIEN_TXT idtxt="KALITEXT000019653070" ordre="1945672827" titretxt="Salaires"/>
+<LIEN_TXT idtxt="KALITEXT000023406234" ordre="2046578237" titretxt="Salaires"/>
+<LIEN_TXT idtxt="KALITEXT000025774023" ordre="2097030942" titretxt="Frais d'équipement et indemnité forfaitaire annuelle"/>
+<LIEN_TXT idtxt="KALITEXT000025774028" ordre="2122257294" titretxt="Salaires au 1er janvier 2012"/>
+<LIEN_TXT idtxt="KALITEXT000027547969" ordre="2134870470" titretxt="Salaires et valeur du point au 1er janvier 2013"/>
+<LIEN_TXT idtxt="KALITEXT000027547978" ordre="2141177058" titretxt="Frais d'équipement et indemnité forfaitaire annuelle"/>
+<LIEN_TXT idtxt="KALITEXT000030555417" ordre="2144330352" titretxt="Salaires et valeur du point au 1er janvier 2015"/>
+<LIEN_TXT idtxt="KALITEXT000030590799" ordre="2145906999" titretxt="Frais d'équipement et indemnité forfaitaire annuelle"/>
+<LIEN_TXT idtxt="KALITEXT000032730468" ordre="2146695323" titretxt="Salaires et valeur du point au 1er mars 2016"/>
+</TM>
+<TM niv="1" ordre="214745">
+<TITRE_TM>Textes Extensions</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000005671305" ordre="588100657" titretxt="Arrêté du 13 août 1998"/>
+<LIEN_TXT idtxt="KALITEXT000005671307" ordre="612925179" titretxt="ARRETE du 16 mars 1999"/>
+<LIEN_TXT idtxt="KALITEXT000005671309" ordre="625723981" titretxt="ARRETE du 29 mars 1999"/>
+<LIEN_TXT idtxt="KALITEXT000005671311" ordre="633454801" titretxt="ARRETE du 19 octobre 1999"/>
+<LIEN_TXT idtxt="KALITEXT000005671313" ordre="652524157" titretxt="ARRETE du 6 mars 2000"/>
+<LIEN_TXT idtxt="KALITEXT000005671315" ordre="662788968" titretxt="ARRETE du 10 mai 2000"/>
+<LIEN_TXT idtxt="KALITEXT000005671317" ordre="672065952" titretxt="ARRETE du 22 mai 2000"/>
+<LIEN_TXT idtxt="KALITEXT000005671319" ordre="680398058" titretxt="ARRETE du 28 juin 2000"/>
+<LIEN_TXT idtxt="KALITEXT000005671321" ordre="691779543" titretxt="ARRETE du 30 juin 2000"/>
+<LIEN_TXT idtxt="KALITEXT000005671323" ordre="698522536" titretxt="ARRETE du 5 octobre 1999"/>
+<LIEN_TXT idtxt="KALITEXT000005671325" ordre="701228323" titretxt="ARRETE du 18 décembre 2000"/>
+<LIEN_TXT idtxt="KALITEXT000005671327" ordre="714370717" titretxt="ARRETE du 17 avril 2001"/>
+<LIEN_TXT idtxt="KALITEXT000005671329" ordre="720856016" titretxt="ARRETE du 15 juin 2001"/>
+<LIEN_TXT idtxt="KALITEXT000005671331" ordre="727641958" titretxt="ARRETE du 23 avril 2002"/>
+<LIEN_TXT idtxt="KALITEXT000005671333" ordre="737820871" titretxt="ARRETE du 21 juin 2002"/>
+<LIEN_TXT idtxt="KALITEXT000005671335" ordre="743146547" titretxt="ARRETE du 8 août 2002"/>
+<LIEN_TXT idtxt="KALITEXT000005671337" ordre="750319030" titretxt="ARRETE du 26 mars 2003"/>
+<LIEN_TXT idtxt="KALITEXT000005671339" ordre="755000471" titretxt="ARRETE du 28 mars 2003"/>
+<LIEN_TXT idtxt="KALITEXT000005671341" ordre="765093486" titretxt="ARRETE du 6 octobre 2003"/>
+<LIEN_TXT idtxt="KALITEXT000005671343" ordre="769774927" titretxt="ARRETE du 22 octobre 2003"/>
+<LIEN_TXT idtxt="KALITEXT000005671345" ordre="774585215" titretxt="ARRETE du 9 mars 2004"/>
+<LIEN_TXT idtxt="KALITEXT000005671347" ordre="783217964" titretxt="ARRETE du 4 juin 2004"/>
+<LIEN_TXT idtxt="KALITEXT000005671349" ordre="788414793" titretxt="ARRETE du 19 octobre 2004"/>
+<LIEN_TXT idtxt="KALITEXT000005671351" ordre="792881489" titretxt="ARRETE du 5 novembre 2004"/>
+<LIEN_TXT idtxt="KALITEXT000005671353" ordre="800827054" titretxt="ARRETE du 30 mars 2005"/>
+<LIEN_TXT idtxt="KALITEXT000005671355" ordre="805809138" titretxt="ARRETE du 6 avril 2005"/>
+<LIEN_TXT idtxt="KALITEXT000005671357" ordre="809502752" titretxt="ARRETE du 13 juillet 2005"/>
+<LIEN_TXT idtxt="KALITEXT000005671359" ordre="812466233" titretxt="ARRETE du 5 août 2005"/>
+<LIEN_TXT idtxt="KALITEXT000005671361" ordre="819338073" titretxt="ARRETE du 5 août 2005"/>
+<LIEN_TXT idtxt="KALITEXT000005671363" ordre="824534902" titretxt="ARRETE du 2 novembre 2005"/>
+<LIEN_TXT idtxt="KALITEXT000005671365" ordre="826338760" titretxt="ARRETE du 13 octobre 2006"/>
+<LIEN_TXT idtxt="KALITEXT000005671367" ordre="832222773" titretxt="ARRETE du 13 octobre 2006"/>
+<LIEN_TXT idtxt="KALITEXT000005671369" ordre="836045234" titretxt="ARRETE du 18 octobre 2006"/>
+<LIEN_TXT idtxt="KALITEXT000005671372" ordre="837548449" titretxt="ARRETE du 5 décembre 2006"/>
+<LIEN_TXT idtxt="KALITEXT000005671374" ordre="842272839" titretxt="ARRETE du 8 janvier 2007"/>
+<LIEN_TXT idtxt="KALITEXT000005671376" ordre="845837606" titretxt="ARRETE du 16 janvier 2007"/>
+<LIEN_TXT idtxt="KALITEXT000005671378" ordre="848328648" titretxt="ARRETE du 19 mars 2007"/>
+<LIEN_TXT idtxt="KALITEXT000005671380" ordre="853826120" titretxt="ARRETE du 7 mai 2007"/>
+<LIEN_TXT idtxt="KALITEXT000005671382" ordre="855758825" titretxt="ARRETE du 22 juin 2007"/>
+</TM>
+</STRUCTURE_TXT>
+<TXTS_ISO/>
+<ACTS_PRO>
+<ACT_PRO>Pharmacie d'officine</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3052</NUM_BROCH>
+</NUMS_BROCH>
+<MCS_TXT>
+<MC>OPTIQUE-LUNETTERIE</MC>
+<MC>MEDICAMENTS</MC>
+<MC>DERMO-COSMETIQUE</MC>
+<MC>PREPARATEUR, AIDE-PREPARATEUR</MC>
+<MC>ORTHOPEDIE</MC>
+<MC>CORSET</MC>
+<MC>AUDIOPROTHESISTE</MC>
+<MC>CONDITIONNEUSE, RAYONNISTE</MC>
+<MC>AUDIOPROTHESE</MC>
+</MCS_TXT>
+</IDCC>

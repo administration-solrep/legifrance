@@ -1,0 +1,863 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PARUTION_JO_BOCC SYSTEM "BOCC_COMPLET2.2.dtd">
+<PARUTION_JO_BOCC dateparution="28012017" numparution="20170002">
+	<TRA>
+		<AVENANTS_ACCORDS>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170201</NOJO>
+					<NUM_ANN>1</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0001.pdf</NOM_HTML>
+					<ENTETE_TITRE>Bâtiment (Seine-et-Marne [ETAM])</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>29 novembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 29 novembre 2016 relatif aux salaires minimaux pour l'année 2017 (Seine-et-Marne)</TEXTE_TITRE>
+					<NOR>ASET1750032M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3002</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Bâtiment</SECTEUR>
+								<CONVENTION>
+									<IDCC>2609</IDCC>
+									<TIT_CONV>ETAM
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170202</NOJO>
+					<NUM_ANN>2</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0002.pdf</NOM_HTML>
+					<ENTETE_TITRE>Bâtiment (Seine-et-Marne [ouvriers, entreprises occupant jusqu'à 10 salariés et plus de 10 salariés])</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>29 novembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 29 novembre 2016 relatif aux indemnités de petits déplacements pour l'année 2017 (Seine-et-Marne)</TEXTE_TITRE>
+					<NOR>ASET1750036M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3193</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Bâtiment</SECTEUR>
+								<CONVENTION>
+									<IDCC>1596</IDCC>
+									<TIT_CONV>Ouvriers (entreprises occupant jusqu'à 10 salariés)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3258</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Bâtiment</SECTEUR>
+								<CONVENTION>
+									<IDCC>1597</IDCC>
+									<TIT_CONV>Ouvriers (entreprises occupant plus de 10 salariés)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170202</NOJO>
+					<NUM_ANN>3</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0003.pdf</NOM_HTML>
+					<ENTETE_TITRE>Bâtiment (Seine-et-Marne [ouvriers, entreprises occupant jusqu'à 10 salariés et plus de 10 salariés])</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>29 novembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 29 novembre 2016 relatif aux salaires minimaux pour l'année 2017 (Seine-et-Marne)</TEXTE_TITRE>
+					<NOR>ASET1750034M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3193</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Bâtiment</SECTEUR>
+								<CONVENTION>
+									<IDCC>1596</IDCC>
+									<TIT_CONV>Ouvriers (entreprises occupant jusqu'à 10 salariés)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3258</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Bâtiment</SECTEUR>
+								<CONVENTION>
+									<IDCC>1597</IDCC>
+									<TIT_CONV>Ouvriers (entreprises occupant plus de 10 salariés)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170203</NOJO>
+					<NUM_ANN>4</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0004.pdf</NOM_HTML>
+					<ENTETE_TITRE>Bois de pin maritime (Gascogne)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>1</TEXTE_NUMERO>
+					<TEXTE_DATE>13 octobre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 1 du 13 octobre 2016 à l'accord du 1ER juillet 2014 relatif à la réactualisation de la convention</TEXTE_TITRE>
+					<NOR>ASET1750027M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective interrégionale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>172</IDCC>
+									<TIT_CONV>Industrie du bois de pin maritime en forêt de Gascogne
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>29 mars 1956</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170205</NOJO>
+					<NUM_ANN>5</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0005.pdf</NOM_HTML>
+					<ENTETE_TITRE>Boucherie, boucherie-charcuterie</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>3</TEXTE_NUMERO>
+					<TEXTE_DATE>10 octobre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 3 du 10 octobre 2016 à l'avenant n° 38 du 6 mai 2013 relatif aux frais de soins de santé</TEXTE_TITRE>
+					<NOR>ASET1750025M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3101</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>992</IDCC>
+									<TIT_CONV>Boucherie, boucherie-charcuterie, boucherie hippophagique, triperie, commerces de volailles et gibiers
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170205</NOJO>
+					<NUM_ANN>6</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0006.pdf</NOM_HTML>
+					<ENTETE_TITRE>Boulangerie et pâtisserie (activités industrielles)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>21</TEXTE_NUMERO>
+					<TEXTE_DATE>17 novembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 21 du 17 novembre 2016 relatif au régime des frais de soins de santé</TEXTE_TITRE>
+					<NOR>ASET1750029M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3102</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1747</IDCC>
+									<TIT_CONV>Activités industrielles de boulangerie et pâtisserie
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170207</NOJO>
+					<NUM_ANN>7</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0007.pdf</NOM_HTML>
+					<ENTETE_TITRE>Boulangerie et pâtisserie (activités industrielles)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>22</TEXTE_NUMERO>
+					<TEXTE_DATE>17 novembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 22 du 17 novembre 2016 relatif au régime de prévoyance</TEXTE_TITRE>
+					<NOR>ASET1750030M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3102</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1747</IDCC>
+									<TIT_CONV>Activités industrielles de boulangerie et pâtisserie
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170208</NOJO>
+					<NUM_ANN>8</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0008.pdf</NOM_HTML>
+					<ENTETE_TITRE>Cuisine (magasins prestataires de services)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>2</TEXTE_NUMERO>
+					<TEXTE_DATE>28 octobre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 2 du 28 octobre 2016 relatif au CQP « Concepteur vendeur de cuisine »</TEXTE_TITRE>
+					<NOR>ASET1750021M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3359</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2754</IDCC>
+									<TIT_CONV>Magasins prestataires de services de cuisine à usage domestique
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170209</NOJO>
+					<NUM_ANN>9</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0009.pdf</NOM_HTML>
+					<ENTETE_TITRE>Panneaux à base de bois (industrie)</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>13 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 13 décembre 2016 de FG FO construction à la convention collective</TEXTE_TITRE>
+					<NOR>ASET1750031M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3113</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2089</IDCC>
+									<TIT_CONV>Industrie des panneaux à base de bois
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170210</NOJO>
+					<NUM_ANN>10</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0010.pdf</NOM_HTML>
+					<ENTETE_TITRE>Pharmaceutique (industrie)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>17 novembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 17 novembre 2016 relatif au temps de travail dans les entreprises de moins de 50 salariés</TEXTE_TITRE>
+					<NOR>ASET1750024M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3104</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>176</IDCC>
+									<TIT_CONV>Industrie pharmaceutique
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170211</NOJO>
+					<NUM_ANN>11</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0011.pdf</NOM_HTML>
+					<ENTETE_TITRE>Photographie (professions)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>4</TEXTE_NUMERO>
+					<TEXTE_DATE>6 octobre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 4 du 6 octobre 2016 à l'accord du 5 décembre 2002 relatif au régime de prévoyance</TEXTE_TITRE>
+					<NOR>ASET1750022M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3150</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>3168</IDCC>
+									<TIT_CONV>Professions de la photographie
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170212</NOJO>
+					<NUM_ANN>12</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0012.pdf</NOM_HTML>
+					<ENTETE_TITRE>Prestataires de services (secteur tertiaire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>6 octobre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 6 octobre 2016 à l'accord du 12 octobre 2015 relatif à la formation professionnelle</TEXTE_TITRE>
+					<NOR>ASET1750023M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3301</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<TIT_CONV>Prestataires de services dans le domaine du secteur tertiaire</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170213</NOJO>
+					<NUM_ANN>13</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0013.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 11 mars 1996 relatif à la création d'une commission paritaire et à son avenant n° 1</TEXTE_TITRE>
+					<NOR>ASET1750038M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Création d'une commission paritaire dans la branche sanitaire, sociale et médico-sociale</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170215</NOJO>
+					<NUM_ANN>14</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0014.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 1er avril 1999 relatif à la création d'emplois par l'aménagement et la réduction du temps de travail et à ses avenants</TEXTE_TITRE>
+					<NOR>ASET1750043M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Mise en œuvre de la création d'emplois par l'aménagement et la réduction du temps de travail dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3116</NUM_BROC>
+							<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>413</IDCC>
+									<TIT_CONV>Etablissements et services pour personnes inadaptées et handicapées
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>1001</IDCC>
+									<TIT_CONV>Médecins spécialistes qualifiés</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3198</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>29</IDCC>
+									<TIT_CONV>Etablissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170215</NOJO>
+					<NUM_ANN>15</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0015.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 3 avril 2001 « loi Aubry II »</TEXTE_TITRE>
+					<NOR>ASET1750044M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Mise en œuvre de la création d'emplois par l'aménagement et la réduction du temps de travail dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3116</NUM_BROC>
+							<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>413</IDCC>
+									<TIT_CONV>Etablissements et services pour personnes inadaptées et handicapées
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>1001</IDCC>
+									<TIT_CONV>Médecins spécialistes qualifiés</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3198</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>29</IDCC>
+									<TIT_CONV>Etablissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170216</NOJO>
+					<NUM_ANN>16</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0016.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 17 avril 2002 relatif au travail de nuit et à son avenant n° 1</TEXTE_TITRE>
+					<NOR>ASET1750045M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Mise en place du travail de nuit dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170217</NOJO>
+					<NUM_ANN>17</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0017.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 28 avril 2004 relatif à la mise à la retraite</TEXTE_TITRE>
+					<NOR>ASET1750046M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Mise à la retraite dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170218</NOJO>
+					<NUM_ANN>18</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0018.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 18 février 2005 relatif au champ d'application des accords et à ses avenants</TEXTE_TITRE>
+					<NOR>ASET1750047M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Champ d'application des accords conclus dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170219</NOJO>
+					<NUM_ANN>19</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0019.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 22 avril 2005 relatif aux astreintes</TEXTE_TITRE>
+					<NOR>ASET1750048M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Astreintes dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170220</NOJO>
+					<NUM_ANN>20</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0020.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 22 novembre 2013 relatif au temps partiel</TEXTE_TITRE>
+					<NOR>ASET1750035M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Travail à temps partiel, dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170201</NOJO>
+					<NUM_ANN>21</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0021.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 23 avril 2015 relatif à la mise à disposition de salariés auprès d'une organisation syndicale et à son avenant n° 1</TEXTE_TITRE>
+					<NOR>ASET1750039M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Mise à disposition de salariés auprès d'une organisation syndicale dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170222</NOJO>
+					<NUM_ANN>22</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0022.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sanitaire, social et médico-social</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE>16 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Adhésion par lettre du 16 décembre 2016 de NEXEM à l'accord du 7 mai 2015 relatif à la formation professionnelle et à ses avenants</TEXTE_TITRE>
+					<NOR>ASET1750033M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Formation professionnelle dans la branche sanitaire, sociale et médico-sociale à but non lucratif</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170223</NOJO>
+					<NUM_ANN>23</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0023.pdf</NOM_HTML>
+					<ENTETE_TITRE>Sociaux et socioculturels (Centres)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>3-16</TEXTE_NUMERO>
+					<TEXTE_DATE>1er décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 3-16 du 1er décembre 2016 relatif aux salaires</TEXTE_TITRE>
+					<NOR>ASET1750042M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3218</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1261</IDCC>
+									<TIT_CONV>Acteurs du lien social et familial (centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170224</NOJO>
+					<NUM_ANN>24</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0024.pdf</NOM_HTML>
+					<ENTETE_TITRE>Textile (industrie)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>17 août 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 17 août 2016 Relatif à la mise en conformité et au toilettage de dispositions conventionnelles (secteur ennoblissement)</TEXTE_TITRE>
+					<NOR>ASET1750049M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Accord collectif</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Industrie textile (secteur ennoblissement)</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170225</NOJO>
+					<NUM_ANN>25</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0025.pdf</NOM_HTML>
+					<ENTETE_TITRE>Verre (industries de fabrication mécanique)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>13 décembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 13 décembre 2016 relatif au positionnement conventionnel des CQP</TEXTE_TITRE>
+					<NOR>ASET1750028M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3079</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>669</IDCC>
+									<TIT_CONV>Industries de fabrication mécanique du verre
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170226</NOJO>
+					<NUM_ANN>26</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0026.pdf</NOM_HTML>
+					<ENTETE_TITRE>Vétérinaires (cabinets et cliniques)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>68</TEXTE_NUMERO>
+					<TEXTE_DATE>3 novembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 68 du 3 novembre 2016 relatif à la valeur du point conventionnel pour l'année 2017</TEXTE_TITRE>
+					<NOR>ASET1750040M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3282</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1875</IDCC>
+									<TIT_CONV>Cabinets et cliniques vétérinaires (personnel salarié)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170227</NOJO>
+					<NUM_ANN>27</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0027.pdf</NOM_HTML>
+					<ENTETE_TITRE>Vétérinaires (praticiens salariés)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>43</TEXTE_NUMERO>
+					<TEXTE_DATE>3 novembre 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 43 du 3 novembre 2016 relatif à la valeur du point conventionnel pour l'année 2017</TEXTE_TITRE>
+					<NOR>ASET1750037M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3332</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2564</IDCC>
+									<TIT_CONV>Vétérinaires (praticiens salariés)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+		</AVENANTS_ACCORDS>
+	</TRA>
+	<AGR>
+		<CONV_AVENANTS_ACCORDS>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170228</NOJO>
+					<NUM_ANN>28</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0028.pdf</NOM_HTML>
+					<ENTETE_TITRE>Bétail et viande (coopératives et SICA)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>133</TEXTE_NUMERO>
+					<TEXTE_DATE>6 avril 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 133 du 6 avril 2016 portant révision de la convention collective</TEXTE_TITRE>
+					<NOR>AGRS1697297M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3612</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7001</IDCC>
+									<TIT_CONV>Coopératives et sociétés d'intérêt collectif agricole bétail et viande
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170229</NOJO>
+					<NUM_ANN>29</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0029.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations agricoles (Champagne-Ardenne [salariés non cadres])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>5</TEXTE_NUMERO>
+					<TEXTE_DATE>30 juin 2016</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 5 du 30 juin 2016</TEXTE_TITRE>
+					<NOR>AGRS1697298M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<CONVENTIONS>
+								<SECTEUR>Protection sociale complémentaire frais de santé des salariés non cadres (Champagne-Ardenne) (3 juillet 2009)</SECTEUR>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170230</NOJO>
+					<NUM_ANN>30</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0030.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations agricoles (Hérault [salariés non cadres])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>3</TEXTE_NUMERO>
+					<TEXTE_DATE>30 novembre 2015</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 3 du 30 novembre 2015</TEXTE_TITRE>
+					<NOR>AGRS1697299M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Accord départemental</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Protection sociale complémentaires frais de santé des salariés non cadres (Hérault)</SECTEUR>
+							</CONVENTIONS>
+							<DATE_BROC>9 juillet 2009</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020170231</NOJO>
+					<NUM_ANN>31</NUM_ANN>
+					<NOM_HTML>boc_20170002_0000_0031.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations agricoles (Lot-et-Garonne)</ENTETE_TITRE>
+					<TEXTE_NATURE>Convention collective de travail</TEXTE_NATURE>
+					<TEXTE_DATE>29 janvier 2015</TEXTE_DATE>
+					<TEXTE_TITRE>Convention collective de travail du 29 janvier 2015</TEXTE_TITRE>
+					<NOR>AGRS1697300M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9471</IDCC>
+									<TIT_CONV>Exploitations agricoles (Lot-et-Garonne)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>29 janvier 2015</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+		</CONV_AVENANTS_ACCORDS>
+	</AGR>
+</PARUTION_JO_BOCC>

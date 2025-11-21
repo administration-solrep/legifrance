@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+  <div class="form-group" th:fragment="nbPageSelector(id)">
+    <label class="hidden-element" th:for="'search-advanced-pref-num-'+${id}">Nombre
+      de résultats par page</label> <select class="form-select"
+      th:id="'search-advanced-pref-num-'+${id}" name="pageSize">
+      <option value="10" th:selected="${pageSize=='10'}?selected">10
+        résultats par page</option>
+      <option value="25" th:selected="${pageSize=='25'}?selected">25
+        résultats par page</option>
+      <option value="50" th:selected="${pageSize=='50'}?selected">50
+        résultats par page</option>
+      <option value="100" th:selected="${pageSize=='100'}?selected">100
+        résultats par page</option>
+    </select>
+  </div>
+</body>
+</html>

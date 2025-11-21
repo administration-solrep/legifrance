@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816859</ID>
+<ANCIEN_ID>K4ZAAXXXXXX00001XAAXEXXB</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816859.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816858</CID>
+<NUM>1er</NUM>
+<TITRE/>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="4">85898</TECH_ORDRE>
+<MCS_TXT/>
+<CALIPSOS/>
+<HISTORIQUE>Modifié par Avenant n° 4 du 23 novembre 1995 en vigueur au 1er janvier 1996 BO conventions collectives 2004-28 étendu par arrêté du 25 octobre 2004 JORF 9 novembre 2004.</HISTORIQUE>
+<DATE_DEBUT>1995-11-23</DATE_DEBUT>
+<DATE_FIN>2017-07-09</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000035144028" nature="TI" numero="" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666529" date_publi="2999-01-01" date_renseignee="T" date_signature="1982-03-22" mesure_nominative="F" ministere="" nature="Accord professionnel" nature_ordre="50" nor="ASET0450683M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Statut du personnel des associations chargées de la gestion des CFA du bâtiment" debut="1982-03-22" etat_juridique="ABROGE" fin="2017-07-09" id_txt="KALITEXT000005666529">Accord professionnel  du 22 mars 1982 relatif au statut du personnel des associations chargées de la gestion des CFA du bâtiment</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709938" debut="1982-03-22" etat="ABROGE" fin="2017-07-09" id="KALISCTA000005709938">Champ d'application</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000035144028" date_publi="1982-03-22" etat="ABROGE" nature="TI" num="" numero="" origine="KALI" titre="Accord professionnel  du 22 mars 1982 relatif au statut du personnel des associations chargées de la gestion des CFA du bâtiment" url="conteneur/KALI/CONT/00/00/35/14/40/KALICONT000035144028.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="1982-03-22" etat="REMPLACE" fin="1995-11-23" id="KALIARTI000005816858" num="1" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-11-23" etat="ABROGE" fin="2017-07-09" id="KALIARTI000005816859" num="1er" ordre="" origine="KALI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le présent accord s'applique :</p>
+<p>a) Aux salariés affectés directement à la marche de l'association gestionnaire, à l'exception des collaborateurs permanents, semi-permanents ou temporaires, assurant des fonctions d'encadrement (secrétaires généraux, secrétaires administratifs, secrétaires administratifs adjoints, " gestionnaires ", etc.) et à l'exception de tout salarié mis totalement ou partiellement à la disposition des associations par d'autres organismes.</p>
+<p>b) (Supprimé par avenant n° 4 du 23 novembre 1995).</p>
+<p>Il s'applique également au personnel détaché du ministère de l'éducation, sauf en ce qui concerne les régimes de retraite.</p>
+<p>Conformément aux dispositions législatives et réglementaires en vigueur, les salariés titulaires d'un contrat de travail à durée déterminée bénéficient du présent accord, sauf en ce qui concerne les dispositions dudit accord relatives au seul contrat à durée indéterminée.</p>
+<p>Les salariés bénéficiaires du présent accord se répartissent en :</p>
+<p>- personnel de direction (cf. titre Ier ci-après) ;</p>
+<p>- personnel enseignant et d'éducation (cf. titre II ci-après) ;</p>
+<p>- personnel administratif (cf. titre III ci-après) ;</p>
+<p>- personnel de service (cf. titre IV ci-après).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="RATTACHEMENT">203</LIEN>
+<LIEN cidtexte="KALITEXT000005662580" datedebut="1958-07-01" datepublitexte="2999-01-01" datesignatexte="1958-05-29" id="KALITEXT000005662580" naturetexte="CONVENTION COLLECTIVE NATIONALE" nortexte="" num="" numtexte="" sens="source" typelien="RATTACHEMENT">255</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Accord professionnel 1982-03-22 BO conventions collectives 2004-28 étendu par arrêté du 25 octobre 2004 JORF 9 novembre 2004</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du travail L122-3</LIEN>
+<LIEN cidtexte="KALITEXT000031493255" datedebut="2015-09-01" datepublitexte="2999-01-01" datesignatexte="2015-06-30" id="KALIARTI000031493257" naturetexte="Accord" nortexte="ASET1550780M" num="" numtexte="" sens="source" typelien="ABROGATION">Statut du personnel des associations gestionnai... - art. (VE)</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Bâtiment et travaux publics</ACT_PRO>
+<ACT_PRO>Bâtiment ETAM</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3002</NUM_BROCH>
+<NUM_BROCH>3107</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

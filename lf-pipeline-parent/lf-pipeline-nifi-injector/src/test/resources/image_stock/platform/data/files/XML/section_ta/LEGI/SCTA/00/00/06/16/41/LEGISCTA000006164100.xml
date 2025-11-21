@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 2 : Opérations préparatoires au scrutin</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1976-03-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006164100</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1976-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006354751" num="R129" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1976-03-30" etat="MODIFIE" fin="2006-10-13" id="LEGIARTI000006354752" num="R130" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2006-10-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006354753" num="R130" ordre="128847" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085759" debut="1964-10-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115453" debut="1964-10-28" etat="MODIFIE" fin="2015-03-22" id="LEGISCTA000006115453">Livre Ier  : Election des députés, des conseillers généraux et des conseillers municipaux des départements</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006115453" debut="2015-03-22" etat="MODIFIE" fin="2015-09-24" id="LEGISCTA000028113840">Livre Ier  : Election des députés, des conseillers départementaux, des conseillers municipaux et des conseillers communautaires des départements</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006115453" debut="2015-09-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031203898">Livre Ier : Election des députés,   des conseillers départementaux, des conseillers métropolitains de Lyon, des conseillers municipaux et des conseillers communautaires des départements</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134811" debut="1976-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134811">Titre IV  : Dispositions spéciales à l'élection des conseillers municipaux et des membres du Conseil de Paris</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148592" debut="1976-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148592">Chapitre IV : Dispositions particulières applicables à Paris, Lyon et Marseille</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section I : Officiers de carrière.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1972-07-14</DATE_DEBUT>
+<DATE_FIN>2005-07-01</DATE_FIN>
+<CID>LEGISCTA000006136514</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451008" num="37" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1975-10-31" etat="MODIFIE" fin="2000-03-15" id="LEGIARTI000006451009" num="38" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-03-15" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451010" num="38" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451011" num="39" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1975-10-31" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451012" num="40" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451013" num="41" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451014" num="42" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451015" num="43" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451016" num="44" ordre="386541" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000509303" date_publi="1972-07-14" date_renseignee="T" date_signature="1972-07-13" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="72-662" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 72-662 du 13 juillet 1972" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000509303">Loi n° 72-662 du 13 juillet 1972 portant statut général des militaires (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 72-662 du 13 juillet 1972" debut="1972-07-14" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068452">Loi n° 72-662 du 13 juillet 1972 portant statut général des militaires (1).</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006091548" debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091548">Titre II : Dispositions statutaires concernant les militaires de carrière officiers et sous-officiers</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118263" debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006118263">Chapitre II : Nomination et avancement</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

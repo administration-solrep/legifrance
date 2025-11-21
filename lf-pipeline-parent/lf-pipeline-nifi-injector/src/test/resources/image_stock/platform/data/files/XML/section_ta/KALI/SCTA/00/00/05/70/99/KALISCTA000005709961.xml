@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>VI - Retraite complémentaire  AGRR (1)</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1969-01-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005709961</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="KALISCTA000024309492" debut="1969-01-09" etat="VIGUEUR_NON_ETEN" fin="2999-01-01" id="KALISCTA000024309492" isParent="T" niv="2" ordre="10737" url="/KALI/SCTA/00/00/24/30/94/KALISCTA000024309492.xml">Retraite complémentaire (6e partie)  &#13;
+ &#13;
+  &#13;
+</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666590" date_publi="2999-01-01" date_renseignee="T" date_signature="1969-01-09" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 9 janvier 1969" debut="1969-01-09" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666590">Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971.</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>21-2A</CODE>
+<CODE>21-2B</CODE>
+<CODE>21-2E</CODE>
+<CODE>21-2G</CODE>
+<CODE>21-2L</CODE>
+<CODE>22-1J</CODE>
+<CODE>22-2C</CODE>
+<CODE>25-2G</CODE>
+</CODES_NOMENCLATURES>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section II : Droits de délivrance de documents et perceptions diverses</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1979-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006162290</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179399" debut="1979-07-01" etat="ABROGE" fin="2006-01-01" id="LEGISCTA000006179399" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/17/93/LEGISCTA000006179399.xml">I : Cartes d'entrée dans les casinos.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179400" debut="1979-07-01" etat="ABROGE" fin="2000-03-31" id="LEGISCTA000006179400" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179400.xml">II : Cartes d'identité et de séjour (1).</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179401" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179401" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179401.xml">IV : Droits d'inscription à certains examens</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179402" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179402" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179402.xml">V : Formalités administratives (1)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179403" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179403" isParent="F" niv="6" ordre="214745" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179403.xml">VI : Navigation intérieure et navigation maritime de plaisance</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179404" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179404" isParent="F" niv="6" ordre="257694" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179404.xml">VII : Passeports et titres de voyage (1)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179405" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179405" isParent="T" niv="6" ordre="300643" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179405.xml">IX : Véhicules à moteur</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179406" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179406" isParent="F" niv="6" ordre="343592" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179406.xml">X : Régies de recettes des préfectures et sous-préfectures</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006179407" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006179407" isParent="F" niv="6" ordre="386541" url="/LEGI/SCTA/00/00/06/17/94/LEGISCTA000006179407.xml">XI : Formules de chèques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000023721448" debut="2011-03-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000023721448" isParent="F" niv="6" ordre="1073935094" url="/LEGI/SCTA/00/00/23/72/14/LEGISCTA000023721448.xml">XII : Aide médicale de l'Etat </LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe 3, CGIAN3." debut="1967-09-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe 3</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084185" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114428" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133756" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133756">Titre IV : Enregistrement, publicité foncière, timbre</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146850" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146850">Chapitre II : Droits de timbre</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006079021</ID>
+<ANCIEN_ID>SPHU8</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/90/LEGITEXT000006079021.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000539066</CID>
+<NUM>92-371</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>SANH9200725D</NOR>
+<DATE_PUBLI>1992-04-03</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1992-04-01</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2005-07-26</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>4</NATURE_ORDRE>
+<TITRE>Décret n°92-371 du 1 avril 1992</TITRE>
+<TITREFULL>Décret n°92-371 du 1 avril 1992 relatif aux conseils d'administration des établissements publics de santé, pris pour l'application de la loi n° 91-748 du 31 juillet 1991 portant réforme hospitalière, et modifiant le code de la santé publique (deuxième partie : Décrets en Conseil d'Etat)</TITREFULL>
+<NUM_VERSION>92-371</NUM_VERSION>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1992-04-03</DATE_DEBUT>
+<DATE_FIN>2005-07-26</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000720668" datedebut="2999-01-01" datepublitexte="1991-08-02" datesignatexte="1991-07-31" id="JORFTEXT000000720668" naturetexte="LOI" nortexte="SPSX9000155L" num="" numtexte="91-748" sens="source" typelien="TXT_SOURCE">Loi 91-748 1991-07-31</LIEN>
+<LIEN cidtexte="JORFTEXT000000814956" datedebut="2005-07-26" datepublitexte="2005-07-26" datesignatexte="2005-07-20" id="LEGIARTI000006243155" naturetexte="DECRET" nortexte="SANP0522707D" num="6" numtexte="2005-840" sens="source" typelien="ABROGATION">Décret 2005-840 2005-07-20 art. 6 JORF 26 juillet 2005</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000539066</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le Premier ministre,<p/>
+<p/>   Sur le rapport du ministre de l'intérieur et du ministre des affaires sociales et de l'intégration,<p/>
+<p/>   Vu le titre Ier du livre VII du code de la santé publique et notamment ses articles L. 714-1, L. 714-2, L. 714-3 et L. 714-17 ;<p/>
+<p/>   Vu le code de la sécurité sociale, notamment ses articles L. 174-1 et L. 752-1 ;<p/>
+<p/>   Vu le titre IV du statut général des fonctionnaires ;<p/>
+<p/>   Vu l'article 1er du décret n° 91-1410 du 31 décembre 1991 relatif à l'organisation et à l'équipement sanitaires, pris pour l'application de la loi n° 91-748 du 31 juillet 1991 portant réforme hospitalière et modifiant le code de la santé publique (deuxième partie : Décrets en Conseil d'Etat) ;<p/>
+<p/>   Vu le décret n° 92-272 du 26 mars 1992 relatif aux missions, à l'organisation et aux personnels des établissements publics de santé et modifiant le code de la santé publique (deuxième partie : Décrets en Conseil d'Etat) ;<p/>
+<p/>   Vu l'avis du Conseil supérieur des hôpitaux en date du 9 décembre 1991 ;<p/>
+<p/>   Le Conseil d'Etat (section sociale) entendu,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>ÉDITH CRESSON               Par le Premier ministre :<p/>
+ Le ministre des affaires sociales et de l'intégration,<p/>
+ JEAN-LOUIS BIANCO<p/>
+ Le ministre de l'intérieur,<p/>
+ PHILIPPE MARCHAND<p/>
+ Le ministre des départements et territoires d'outre-mer,<p/>
+ LOUIS LE PENSEC<p/>
+ Le ministre délégué à la santé,<p/>
+ BRUNO DURIEUX<p/>
+ Le secrétaire d'Etat aux collectivités locales,<p/>
+ JEAN-PIERRE SUEUR<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

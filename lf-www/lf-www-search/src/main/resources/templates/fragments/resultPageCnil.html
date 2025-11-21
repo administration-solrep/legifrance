@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="content (resultList, nbResults,id,nbResultsArti,searchField)" th:id="${id}"
+    class="js-tabcontent">
+    <form action="/search/cnil" th:id="form_+${id}" method="GET"
+      th:object="${searchCnilForm}">
+      <div class="layout-colonne">
+        <div class="col-left" id="facettesCnil" data-anchor="listResult">
+          <div class="col-left-header">
+            <div th:replace="~{fragments/searchSumary :: yourSearch}"></div>
+          </div>
+          <div class="btn-hide">
+            <button type="button" class="hide-col js-hide-col btn"
+              title="Masquer les critères de recherche" data-on="Masquer les critères de recherche"
+              data-off="Affiner votre recherche" aria-expanded="true"
+              aria-controls="col-left-content">
+              <span class="icon" aria-hidden="true"></span> <span class="text">Masquer
+                les critères</span>
+            </button>
+          </div>
+          <div class="col-left-content" id="col-left-content">
+            <div class="search-facet">
+              <fieldset>
+                <legend class="search-facet-title">
+                  <span class="icon" aria-hidden="true"></span> Affiner la
+                  recherche <span class="hidden-element">La liste des résultats est actualisée sans rechargement de page lors de la sélection d’un critère. Un lien d’accès à la liste des résultats est présent à la fin de chaque catégorie de filtres.</span>
+                </legend>
+                <div class="search-filter">
+                  <fieldset>
+                    <legend class="search-filter-title js-expandmore">
+                      Par date <span class="tag-filter"> <span class="icon"
+                        aria-hidden="true"></span> <span class="hidden-element">(contient
+                          des filtres actifs)</span>
+                      </span>
+                    </legend>
+                    <div
+                      class="search-filter-content js-to_expand expandmore__to_expand is-opened">
+                      <div class="search-filter-content-wrapper">
+                        <div
+                          class="search-filter-criterion search-filter-criterion-submit">
+                          <div
+                            th:replace="~{fragments/date :: frag (${cnilFacetDateDelibName}, 'timeInterval', 'timeInterval', *{timeInterval}, 'ds-range', '')}"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </fieldset>
+                </div>
+                <div class="search-filter">
+                  <fieldset>
+                    <legend class="search-filter-title js-expandmore">
+                      Par type
+                      <span class="tag-filter">
+                        <span class="icon" aria-hidden="true"></span>
+                        <span class="hidden-element">(contient des filtres actifs)</span>
+                      </span>
+                    </legend>
+                    <div class="search-filter-content js-to_expand expandmore__to_expand is-opened">
+                      <div class="search-filter-content-wrapper">
+                        <div class="search-filter-criterion">
+                          <div th:replace="~{fragments/facette :: frag (*{facetteNature}, ${cnilFacetTypeName}, 'facetteNature', 'is-opened', 'facette-parent', '/search', false)}"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </fieldset>
+                </div>
+                <div class="search-filter">
+                  <fieldset>
+                    <legend class="search-filter-title js-expandmore">
+                      Par nature de délibération
+                      <span class="tag-filter">
+                        <span class="icon" aria-hidden="true"></span>
+                        <span class="hidden-element">(contient des filtres actifs)</span>
+                      </span>
+                    </legend>
+                    <div class="search-filter-content js-to_expand expandmore__to_expand is-opened">
+                      <div class="search-filter-content-wrapper">
+                        <div class="search-filter-criterion">
+                          <div th:replace="~{fragments/facette :: frag (*{facetteNatureDelib}, ${cnilFacetNatureDelibName}, 'facetteNatureDelib', 'is-opened', 'facette-parent', '/search', false)}"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </fieldset>
+                </div>
+              </fieldset>
+
+              <th:block th:if="${searchCnilForm.getAdvancedFilter().size()>0}">
+                <div
+                th:replace="~{fragments/advancedFacette :: advancedFacette(${searchCnilForm.getAdvancedFilter()},${id})}"></div>
+              </th:block>
+
+              <div class="search-facet-live" aria-live="polite">
+              </div>
+            </div>
+            <div class="anchor">
+              <a href="#col-left-content" class="sr-only sr-only-focusable no-print small">Revenir au début de la liste des filtres</a>
+            </div>
+          </div>
+        </div>
+        <div th:insert="~{fragments/overlay}" id="overlay"></div>
+        <div
+          th:replace="~{fragments/mainContent :: contenu_principal(${resultList}, ${nbResults},${id},${tooManyResult},${nbResultsArti}, ${searchField})}"></div>
+      </div>
+    </form>
+  </div>
+
+</body>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre Ier  - Généralisation de commissions paritaires de l'emploi</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2003-04-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005744977</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817136" num="1er" ordre="42949" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817137" num="2" ordre="85898" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817138" num="3" ordre="128847" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817139" num="4" ordre="171796" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817140" num="5" ordre="214745" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817141" num="6" ordre="257694" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817142" num="7" ordre="300643" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817143" num="8" ordre="343592" origine="KALI" version="1.0"/>
+<LIEN_ART debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817144" num="9" ordre="386541" origine="KALI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666592" date_publi="2999-01-01" date_renseignee="T" date_signature="1969-01-09" mesure_nominative="F" ministere="" nature="Annexe" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Annexe I - Sécurité de l'emploi (accord national interprofessionnel du 10 février 1969)" debut="2003-04-23" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666592">Annexe I - Sécurité de l'emploi (convention collective nationale industrie de cartonnage du 9 janvier 1969)</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709965" debut="2003-04-23" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005709965">Chapitre Ier</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

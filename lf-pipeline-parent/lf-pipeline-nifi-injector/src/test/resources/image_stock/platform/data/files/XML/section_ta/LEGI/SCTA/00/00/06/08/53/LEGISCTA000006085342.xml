@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Dispositions diverses.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1986-01-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085342</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2001-07-13" etat="ABROGE" fin="2008-03-01" id="LEGIARTI000006339441" num="27" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1986-01-10" etat="MODIFIE" fin="2001-07-13" id="LEGIARTI000006339440" num="27" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1986-01-10" etat="MODIFIE_MORT_NE" fin="1986-01-09" id="LEGIARTI000006339442" num="36" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1986-01-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006339443" num="38" ordre="171796" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000874481" date_publi="1986-01-10" date_renseignee="T" date_signature="1986-01-09" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="86-29" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°86-29 du 9 janvier 1986" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000874481">Loi n°86-29 du 9 janvier 1986 PORTANT DISPOSITIONS DIVERSES RELATIVES AUX COLLECTIVITES LOCALES (DDCL)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 86-29 du 9 janvier 1986" debut="1986-01-10" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068964">Loi n° 86-29 du 9 janvier 1986 portant dispositions diverses relatives aux collectivités locales</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

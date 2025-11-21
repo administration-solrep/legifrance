@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419917</ID>
+<ANCIEN_ID>PCEACXXXXXX019AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/99/LEGIARTI000006419917.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419917</CID>
+<NUM>19</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="65">42949</TECH_ORDRE>
+<DATE_DEBUT>1947-04-03</DATE_DEBUT>
+<DATE_FIN>2011-07-22</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000684244" date_publi="1947-04-03" date_renseignee="T" date_signature="1947-04-02" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="47-585" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°47-585 du 2 avril 1947" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000684244">Loi n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 47-585 du 2 avril 1947" debut="1947-04-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068035">Loi n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089714" debut="1947-04-03" etat="ABROGE" fin="2011-07-22" id="LEGISCTA000006089714">Titre III : Du sort des biens des messageries Hachette.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Titre III : Du sort des biens des messageries Hachette.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1947-04-03" etat="ABROGE" fin="2011-07-22" id="LEGIARTI000006419917" num="19" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En attendant l'organisation des sociétés coopératives prévues par la présente loi, les réquisitions actuellement en vigueur sont maintenues et régularisées. Le ministre chargé de l'information et le ministre chargé des postes et télécommunications laissent les biens sur lesquels portent les réquisitions à la disposition des messageries françaises de presse, ou de toute société qui pourrait provisoirement leur être substituée contre le paiement d'une juste indemnité. Un cahier des charges subordonnera cette mise à la disposition à l'engagement pris par le bénéficiaire de la réquisition de traiter sur un plan d'égalité tous les journaux, indépendamment de leur orientation politique. Seules, les considérations commerciales et techniques entrent en ligne de compte pour l'établissement du prix de la distribution.</p>
+<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684244" datedebut="2999-01-01" datepublitexte="1947-04-03" datesignatexte="1947-04-02" id="JORFTEXT000000684244" naturetexte="LOI" nortexte="" num="" numtexte="47-585" sens="source" typelien="CREATION">Loi 47-585 1947-04-02 JORF 3 avril 1947 rectificatif JORF 23 mai 1947</LIEN>
+<LIEN cidtexte="JORFTEXT000024382030" datedebut="2011-07-22" datepublitexte="2011-07-21" datesignatexte="2011-07-20" id="LEGIARTI000024382871" naturetexte="LOI" nortexte="MCCX1114086L" num="5" numtexte="2011-852" sens="cible" typelien="ABROGE">LOI n°2011-852
+ du 20 juillet 2011 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

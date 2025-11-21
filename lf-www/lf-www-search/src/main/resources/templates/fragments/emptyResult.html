@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+  <div th:fragment="empty_result">
+    <div  th:if="${query!=null and query.group!=null}" th:with="search=${query.group}">
+    <p>Nous n’avons pas trouvé de résultats pour la recherche :</p>
+        <th:block th:if="${search!=null}">
+          <div>
+            <th:block th:each="rule, iterStat :${search.rules}">
+              <p><strong>[[#{__${rule.ruleTarget.targetLabel}__}]]</strong></p>
+              <p>[[#{__${rule.type.ruleLabel}__}]] : &laquo; <em>[[${rule.term}]]</em> &raquo;</p>
+              <th:block th:remove="${iterStat.last}?all">
+                <p><strong>[[#{__${search.operator.operatorLabel}__}]]</strong></p>
+              </th:block>
+            </th:block>
+          </div>
+          <th:block th:remove="${search.groups == null or search.groups.isEmpty()}?all" th:each="groupChild : ${search.groups}">
+            <strong>[[#{__${search.operator.operatorLabel}__}]]</strong><br/>
+            <ul th:replace="~{fragments/searchGroupSumary :: sumUpGroup(${groupChild},false)}"></ul>
+          </th:block>
+        </th:block>
+    <p>
+      Suggestions :
+    </p>
+    <ul>
+      <li>
+      Vérifiez l’orthographe.
+      </li>
+      <li>
+      Essayez d’autres mots-clés.
+      </li>
+      <li>
+      Essayez des mots-clés plus généraux.
+      </li>
+      <li>
+      Saisissez un(e) NOR/IDCC/Date.
+      </li>
+    </ul>
+    </div>
+    <div th:if="${query==null or query.group==null}">
+      <p>Nous n’avons pas trouvé de résultats pour la recherche</p>
+
+    <p>
+      Suggestions :
+    </p>
+    <ul>
+      <li>
+      Modifiez les filtres.
+      </li>
+    </ul>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419706</ID>
+<ANCIEN_ID>PCEAAXXXXXX023AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/97/LEGIARTI000006419706.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419705</CID>
+<NUM>23</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="49">10737</TECH_ORDRE>
+<DATE_DEBUT>1972-07-02</DATE_DEBUT>
+<DATE_FIN>1985-12-24</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006419705</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_renseignee="T" date_signature="1881-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089707" debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089707">CHAPITRE IV : DES CRIMES ET DELITS COMMIS PAR LA VOIE DE LA PRESSE OU PAR TOUT AUTRE MOYEN DE PUBLICATION</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117648" debut="1985-12-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117648">Paragraphe 1er : Provocation aux crimes et délits.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006117648" debut="1881-07-29" etat="MODIFIE" fin="1985-12-24" id="LEGISCTA000029783738">Paragraphe 1er : Provocation aux crimes et délits.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>CHAPITRE IV : DES CRIMES ET DELITS COMMIS PAR LA VOIE DE LA PRESSE OU PAR TOUT AUTRE MOYEN DE PUBLICATION</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Paragraphe 1er : Provocation aux crimes et délits.</TITRE_TM_CV>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1972-07-02" id="LEGIARTI000006419705" num="23" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1972-07-02" etat="MODIFIE" fin="1985-12-24" id="LEGIARTI000006419706" num="23" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-12-24" etat="MODIFIE" fin="2004-06-22" id="LEGIARTI000006419707" num="23" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2004-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419708" num="23" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Seront punis comme complices d'une action qualifiée crime ou délit ceux qui, soit par des discours, cris ou menaces proférés dans des lieux ou réunions publics, soit par des écrits, imprimés, dessins, gravures, peintures, emblèmes, images ou tout autre support de l'écrit, de la parole ou de l'image vendus ou distribués, mis en vente ou exposés dans des lieux ou réunions publics, soit par des placards ou des affiches exposés au regard du public, auront directement provoqué l'auteur ou les auteurs à commettre ladite action, si la provocation a été suivie d'effet.</p>
+<p/>
+<p>Cette disposition sera également applicable lorsque la provocation n'aura été suivie que d'une tentative de crime prévue par l'article 2 du code pénal.</p>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000864827" datedebut="2999-01-01" datepublitexte="1972-07-02" datesignatexte="1972-07-01" id="JORFTEXT000000864827" naturetexte="LOI" nortexte="" num="" numtexte="72-546" sens="source" typelien="MODIFICATION">LOI 72-546 1972-07-01 art. 2 JORF 2 juillet 1972</LIEN>
+<LIEN cidtexte="JORFTEXT000000512205" datedebut="2016-11-16" datepublitexte="1986-10-01" datesignatexte="1986-09-30" id="LEGIARTI000033388242" naturetexte="LOI" nortexte="" num="28-1" numtexte="86-1067" sens="cible" typelien="CITATION">Loi n° 86-1067 du 30 septembre 1986 - art. 28-1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000017644927" datedebut="2999-01-01" datepublitexte="2007-12-14" datesignatexte="2007-12-11" id="JORFTEXT000017644927" naturetexte="DECISION" nortexte="CSAX0711099S" num="" numtexte="2007-1099" sens="cible" typelien="CITATION">Décision n°2007-1099  du 11 décembre 2007, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000017884798" datedebut="2999-01-01" datepublitexte="2008-01-17" datesignatexte="2999-01-01" id="JORFARTI000017884799" naturetexte="RESULTATS" nortexte="CSAX0705236X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000018086898" datedebut="2999-01-01" datepublitexte="2008-02-08" datesignatexte="2999-01-01" id="JORFARTI000018086899" naturetexte="RESULTATS" nortexte="CSAX0805001X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000018681716" datedebut="2999-01-01" datepublitexte="2008-04-22" datesignatexte="2999-01-01" id="JORFARTI000018681717" naturetexte="RESULTATS" nortexte="CSAX0805017X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019104259" datedebut="2999-01-01" datepublitexte="2008-07-01" datesignatexte="2999-01-01" id="JORFTEXT000019104259" naturetexte="RESULTATS" nortexte="CSAX0805033X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du , v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019215341" datedebut="2999-01-01" datepublitexte="2008-07-19" datesignatexte="2008-06-17" id="JORFTEXT000019215341" naturetexte="DECISION" nortexte="CSAX0801485S" num="" numtexte="2008-485" sens="cible" typelien="CITATION">Décision n°2008-485  du 17 juin 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019328141" datedebut="2999-01-01" datepublitexte="2008-08-15" datesignatexte="2008-07-22" id="JORFTEXT000019328141" naturetexte="DECISION" nortexte="CSAX0801690S" num="" numtexte="2008-690" sens="cible" typelien="CITATION">Décision n°2008-690  du 22 juillet 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019415607" datedebut="2999-01-01" datepublitexte="2008-09-02" datesignatexte="2999-01-01" id="JORFARTI000019415608" naturetexte="" nortexte="CSAX0805077X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat d'une délibération  du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019415656" datedebut="2999-01-01" datepublitexte="2008-09-02" datesignatexte="2999-01-01" id="JORFARTI000019415657" naturetexte="" nortexte="CSAX0805083X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat d'une délibération  du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019566657" datedebut="2999-01-01" datepublitexte="2008-10-04" datesignatexte="2008-06-10" id="JORFTEXT000019566657" naturetexte="DECISION" nortexte="CSAX0801481S" num="" numtexte="2008-481" sens="cible" typelien="CITATION">Décision n°2008-481  du 10 juin 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019682575" datedebut="2999-01-01" datepublitexte="2008-10-25" datesignatexte="2008-09-30" id="JORFTEXT000019682575" naturetexte="DECISION" nortexte="CSAC0824111S" num="" numtexte="2008-822" sens="cible" typelien="CITATION">Décision n°2008-822  du 30 septembre 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019808794" datedebut="2999-01-01" datepublitexte="2008-11-27" datesignatexte="2008-11-06" id="JORFTEXT000019808794" naturetexte="DECISION" nortexte="CSAC0827249S" num="" numtexte="2008-910" sens="cible" typelien="CITATION">Décision n° 2008-910  du 6 novembre 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019897736" datedebut="2999-01-01" datepublitexte="2008-12-09" datesignatexte="2999-01-01" id="JORFARTI000019897737" naturetexte="RESULTATS" nortexte="CSAC0827196X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019982740" datedebut="2999-01-01" datepublitexte="2008-12-23" datesignatexte="2008-12-09" id="JORFTEXT000019982740" naturetexte="DECISION" nortexte="CSAC0830583S" num="" numtexte="2008-1060" sens="cible" typelien="CITATION">Décision n° 2008-1060  du 9 décembre 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019993230" datedebut="2999-01-01" datepublitexte="2008-12-26" datesignatexte="2999-01-01" id="JORFARTI000019993231" naturetexte="RESULTATS" nortexte="CSAC0830743X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020010520" datedebut="2999-01-01" datepublitexte="2008-12-30" datesignatexte="2999-01-01" id="JORFARTI000020010521" naturetexte="RESULTATS" nortexte="CSAC0830755X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020100246" datedebut="2999-01-01" datepublitexte="2009-01-16" datesignatexte="2999-01-01" id="JORFARTI000020100247" naturetexte="RESULTATS" nortexte="CSAC0900409X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020125362" datedebut="2999-01-01" datepublitexte="2009-01-20" datesignatexte="2999-01-01" id="JORFARTI000020125363" naturetexte="RESULTATS" nortexte="CSAC0900830X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020125368" datedebut="2999-01-01" datepublitexte="2009-01-20" datesignatexte="2999-01-01" id="JORFARTI000020125369" naturetexte="RESULTATS" nortexte="CSAC0900837X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020125374" datedebut="2999-01-01" datepublitexte="2009-01-20" datesignatexte="2999-01-01" id="JORFARTI000020125375" naturetexte="RESULTATS" nortexte="CSAC0900849X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020125356" datedebut="2999-01-01" datepublitexte="2009-01-20" datesignatexte="2999-01-01" id="JORFTEXT000020125356" naturetexte="RESULTATS" nortexte="CSAC0900822X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du , v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020129279" datedebut="2999-01-01" datepublitexte="2009-01-21" datesignatexte="2999-01-01" id="JORFARTI000020129280" naturetexte="" nortexte="CSAC0900848X" num="" numtexte="" sens="cible" typelien="CITATION">du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020218336" datedebut="2999-01-01" datepublitexte="2009-02-06" datesignatexte="2999-01-01" id="JORFARTI000020218337" naturetexte="RESULTATS" nortexte="CSAC0900842X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020218342" datedebut="2999-01-01" datepublitexte="2009-02-06" datesignatexte="2999-01-01" id="JORFARTI000020218343" naturetexte="RESULTATS" nortexte="CSAC0902423X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020219391" datedebut="2999-01-01" datepublitexte="2009-02-07" datesignatexte="2999-01-01" id="JORFARTI000020219392" naturetexte="RESULTATS" nortexte="CSAC0902424X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020302072" datedebut="2999-01-01" datepublitexte="2009-02-24" datesignatexte="2009-02-03" id="JORFTEXT000020302072" naturetexte="DECISION" nortexte="CSAC0904265S" num="" numtexte="2009-128" sens="cible" typelien="CITATION">Décision n°2009-128  du 3 février 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020302085" datedebut="2999-01-01" datepublitexte="2009-02-24" datesignatexte="2009-02-03" id="JORFTEXT000020302085" naturetexte="DECISION" nortexte="CSAC0904273S" num="" numtexte="2009-129" sens="cible" typelien="CITATION">Décision n°2009-129  du 3 février 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020519850" datedebut="2999-01-01" datepublitexte="2009-04-15" datesignatexte="2999-01-01" id="JORFARTI000020519851" naturetexte="RESULTATS" nortexte="CSAC0907796X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020729090" datedebut="2999-01-01" datepublitexte="2009-06-12" datesignatexte="2999-01-01" id="JORFARTI000020729091" naturetexte="RESULTATS" nortexte="CSAC0912310X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020764348" datedebut="2999-01-01" datepublitexte="2009-06-20" datesignatexte="2999-01-01" id="JORFARTI000020764349" naturetexte="RESULTATS" nortexte="CSAC0913293X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020849679" datedebut="2999-01-01" datepublitexte="2009-07-14" datesignatexte="2999-01-01" id="JORFARTI000020849680" naturetexte="RESULTATS" nortexte="CSAC0915580X" num="" numtexte="" sens="cible" typelien="CITATION">Résultat du  - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020967227" datedebut="2999-01-01" datepublitexte="2009-08-11" datesignatexte="2999-01-01" id="JORFARTI000020967228" naturetexte="" nortexte="CSAC0918419X" num="" numtexte="" sens="cible" typelien="CITATION"> du  - art., v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1990-09-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGITEXT000006070719" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code pénal 2</LIEN>
+</LIENS>
+</ARTICLE>

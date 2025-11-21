@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+<body>
+
+  <div th:fragment="sticky" id="stickyScroll" style="display:none">
+    <div class="stickyScrollFirstRow">
+      <div class="content" id="stickyScrollTitre">
+        <p th:if="${sommaireCode!=null && sommaireCode.title!=null}" class="ssTitre" style='font-size:1.125em;color:#4a5e81;' th:defaultValue="${sommaireCodeTitle}" th:with="sommaireCodeTitle = ${T(org.jsoup.Jsoup).parse(sommaireCode.title).text()}">[[${sommaireCodeTitle}]]</p>
+        <p th:if="${textMetadata!=null && textMetadata.title!=null}" class="ssTitre" style='font-size:1.125em;color:#4a5e81;' th:defaultValue="${textMetadataTitle}" th:with="textMetadataTitle = ${T(org.jsoup.Jsoup).parse(textMetadata.title).text()}">[[${textMetadataTitle}]]</p>
+        <p th:if="${lodaText!=null && lodaText.title!=null}" class="ssTitre" style='font-size:1.125em;color:#4a5e81;' th:defaultValue="${lodaTextTitle}" th:with="lodaTextTitle = ${T(org.jsoup.Jsoup).parse(lodaText.title).text()}">[[${lodaTextTitle}]]</p>
+        <p th:if="${jorfText!=null && jorfText.title!=null}" class="ssTitre" style='font-size:1.125em;color:#4a5e81;' th:defaultValue="${jorfTextTitle}" th:with="jorfTextTitle = ${T(org.jsoup.Jsoup).parse(jorfText.title).text()}">[[${jorfTextTitle}]]</p>
+        <p th:if="${kaliCont!=null && kaliCont.titre!=null}" class="ssTitre" style='font-size:1.125em;color:#4a5e81;' th:defaultValue="${kaliContTitle}" th:with="kaliContTitle = ${T(org.jsoup.Jsoup).parse(kaliCont.titre).text()}">[[${kaliContTitle}]]</p>
+        <p th:if="${textObject!=null && textObject.title!=null}" class="ssTitre" style='font-size:1.125em;color:#4a5e81;' th:defaultValue="${textObjectTitle}" th:with="textObjectTitle = ${T(org.jsoup.Jsoup).parse(textObject.title).text()}">[[${textObjectTitle}]]</p>
+        <p th:if="${titreTexte!=null}" class="ssTitre" style='font-size:1.125em;color:#4a5e81;' th:defaultValue="${textObjectTitle}" th:with="titreTexteText = ${T(org.jsoup.Jsoup).parse(titreTexte).text()}">[[${titreTexteText}]]</p>
+        <p th:if="${chronolegiObject!=null && chronolegiObject.subTitle!=null && !chronolegiObject.showArticle}" class="ssSubTitre" style='font-size:0.9em;color:black;' th:defaultValue="' : <i>' + ${chronolegiObjectSubTitle}" th:with="chronolegiObjectSubTitle = ${T(org.jsoup.Jsoup).parse(chronolegiObject.subTitle).text()}+'</i>'"> : <i> [[${chronolegiObjectSubTitle}]] </i></p>
+        <p th:if="${chronolegiObject!=null && chronolegiObject.subTitle!=null && chronolegiObject.showArticle}" class="ssSubTitre" style='font-size:0.9em;color:black;' th:defaultValue="' : <i>' + ${chronolegiObjectSubTitleArticle}" th:with="chronolegiObjectSubTitleArticle = ${T(org.jsoup.Jsoup).parse(chronolegiObject.subTitleArticle).text()}+'</i>'"> : <i> [[${chronolegiObjectSubTitleArticle}]] </i></p>
+      </div>
+
+      <div th:if="${chronolegiObject!=null && chronolegiObject.isAffichable}" class="chronolegi-block" id="stickyScrollSearch">
+        <input class="urlNavigation" type="hidden" th:value="${urlNavigation}" aria-hidden="true"/>
+        <div class="content">
+          <div class="wrapper-datepicker">
+            <div class="date-selector dates ds-unique">
+              <p class="chronolegiSticky" th:if="${versionState!=null}" for="datepicker2">[[${versionState}]]</p>
+              <div class="input-group">
+                <button class="datepicker-today-button-sticky" aria-label="version d’aujourd’hui" title="JJ/MM/AAAA" onclick="eulerianClick(this, 'datepicker-today-button'); todayButton('datepicker2')">d'aujourd'hui</button>
+                <p class="chronolegiSticky">ou du</p>
+                <div class="datepicker-sticky">
+                  <input placeholder="JJ/MM/AAAA" autocomplete="off" data-validation="required, date_unique_format(dd/mm/yyyy)" data-validation-display-mode="tooltip" id="datepicker2" maxlength="10" class="input-date input-date-chrono2" type="text" th:value="${#dates.format(dateConsult,'dd/MM/yyyy')}"/>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="form-submit search-chrono-sticky">
+              <span aria-hidden="true" class="icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stickyScrollSecondRow">
+      <nav role="navigation">
+        <ul class="precedent-suivant-list">
+          <div class="precedent-suivant-list-left">
+            <th:block th:if="${urlResults!=null}">
+              <li class="options-item-btnResults" id="back-to-results-sticky"><a
+                th:href="${urlResults}"><span class="fleche">&larr;  </span>[[#{sticky.scroll.retour.resultats}]]</a></li>
+            </th:block>
+            <th:block th:if="${urlPrevResult!=null}">
+              <li class="options-item-btnPrevNextResults" id="previous-result-sticky"><a
+                th:href="${urlPrevResult}"><span class="fleche">&lsaquo;  </span>[[#{sticky.scroll.resultat.precedent}]]</a></li>
+            </th:block>
+            <th:block th:if="${urlNextResult!=null}">
+              <li class="options-item-btnPrevNextResults" id="next-result-sticky"><a
+                th:href="${urlNextResult}">[[#{sticky.scroll.resultat.suivant}]]<span class="fleche">  &rsaquo;</span></a></li>
+            </th:block>
+            <!--&nbsp; -->
+            <th:block th:if="${urlListe!=null}">
+              <li class="options-item-btnResults"><a
+                th:href="${urlListe}"><span class="fleche">&larr;  </span>[[#{sticky.scroll.retour.liste.resultats}]]</a></li>
+            </th:block>
+            <th:block th:if="${urlJOSummary!=null}">
+              <li class="options-item-btnResults" id="back-to-jo-sticky"><a
+                th:href="${cid != null ? urlJOSummary + '#id' + cid : urlJOSummary}"><span class="fleche">&larr;  </span>[[#{sticky.scroll.retour.sommaire.jo}]]</a></li>
+            </th:block>
+            <th:block th:if="${urlPrevText!=null}">
+              <li class="options-item-btnPrevNextResults"><a
+                th:href="${urlPrevText}"><span class="fleche">&lsaquo;  </span>[[#{sticky.scroll.texte.precedent}]]</a></li>
+            </th:block>
+            <th:block th:if="${urlNextText!=null}">
+              <li class="options-item-btnPrevNextResults"><a
+                th:href="${urlNextText}">[[#{sticky.scroll.texte.suivant}]]<span class="fleche">  &rsaquo;</span></a></li>
+            </th:block>
+          </div>
+          <div class="precedent-suivant-list-right">
+            <th:block th:if="${urlPrevSection!=null}">
+              <li class="options-item-btnPrevNextResults"
+                th:if="${!(urlPrevSection.contains('/codes/section_lc/'))}"
+                id="previous-section-sticky"><a
+                th:href="${urlPrevSection}"
+                th:id="ssUrlPrevSection"><span class="fleche">&lsaquo;  </span>[[#{sticky.scroll.section.precedente}]]</a></li>
+
+              <li class="options-item-btnPrevNextResults"
+                th:if="${urlPrevSection.contains('/codes/section_lc/')}"
+                id="previous-section-sticky"><a
+                th:href="${urlPrevSection}"
+                th:id="ssUrlPrevSection"
+                onclick="eulerianClick(this)"><span class="fleche">&lsaquo;  </span>[[#{sticky.scroll.bloc.precedent}]]</a></li>
+            </th:block>
+
+            <th:block th:if="${urlNextSection!=null}">
+              <li class="options-item-btnPrevNextResults"
+                th:if="${!(urlNextSection.contains('/codes/section_lc/'))}"
+                id="next-section-sticky"><a
+                th:href="${urlNextSection}"
+                th:id="ssUrlNextSection">[[#{sticky.scroll.section.suivante}]]<span class="fleche">  &rsaquo;</span></a></li>
+
+              <li class="options-item-btnPrevNextResults"
+                th:if="${urlNextSection.contains('/codes/section_lc/')}"
+                id="next-section-sticky"><a
+                th:href="${urlNextSection}"
+                th:id="ssUrlNextSection"
+                onclick="eulerianClick(this)">[[#{sticky.scroll.bloc.suivant}]]<span class="fleche">  &rsaquo;</span></a></li>
+            </th:block>
+
+            <th:block th:if="${urlPrevArticle!=null}">
+              <li class="options-item-btnPrevNextResults"
+                id="previous-article-sticky"><a
+                th:href="${urlPrevArticle}"
+                th:id="ssUrlPrevArticle"
+                onclick="eulerianClick(this)"><span class="fleche">&lsaquo;  </span>[[#{sticky.scroll.article.precedent}]]</a></li>
+            </th:block>
+            <th:block th:if="${urlNextArticle!=null}">
+              <li class="options-item-btnPrevNextResults"
+                id="next-article-sticky"><a
+                th:href="${urlNextArticle}"
+                th:id="ssUrlNextArticle"
+                onclick="eulerianClick(this)">[[#{sticky.scroll.article.suivant}]]<span class="fleche">  &rsaquo;</span></a></li>
+            </th:block>
+
+            <div th:insert="~{fragments/actionList :: fragmentButtonImprimer}"></div>
+            <div th:insert="~{fragments/actionList :: fragmentButtonCopy}"></div>
+          </div>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+</body>
+</html>

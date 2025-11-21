@@ -1,0 +1,1518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PARUTION_JO_BOCC SYSTEM "BOCC_COMPLET2.2.dtd">
+<PARUTION_JO_BOCC dateparution="29072017" numparution="20170028">
+	<TRA>
+		<AVENANTS_ACCORDS>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172801</NOJO>
+					<NUM_ANN>1</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0001.pdf</NOM_HTML>
+					<ENTETE_TITRE>Ameublement (négoce)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>29 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 29 mars 2017 relatif au don de jours de repos et aux congés pour événements familiaux</TEXTE_TITRE>
+					<NOR>ASET1750606M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3056</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1880</IDCC>
+									<TIT_CONV>Négoce de l'ameublement
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172802</NOJO>
+					<NUM_ANN>2</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0002.pdf</NOM_HTML>
+					<ENTETE_TITRE>Carrières et matériaux (industries [Aquitaine, ouvriers, ETAM])</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>21 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 21 avril 2017 relatif aux salaires minimaux au 1er janvier 2017 (Aquitaine)</TEXTE_TITRE>
+					<NOR>ASET1750605M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3081</NUM_BROC>
+							<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Industries de carrières et de matériaux</SECTEUR>
+								<CONVENTION>
+									<IDCC>87</IDCC>
+									<TIT_CONV>Ouvriers
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>135</IDCC>
+									<TIT_CONV>Employés, techniciens et agents de maîtrise
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>211</IDCC>
+									<TIT_CONV>Cadres
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172803</NOJO>
+					<NUM_ANN>3</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0003.pdf</NOM_HTML>
+					<ENTETE_TITRE>Carrières et matériaux (industries [cadres])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>44</TEXTE_NUMERO>
+					<TEXTE_DATE>8 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 44 du 8 mars 2017 relatif aux salaires minimaux au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>ASET1750614M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3081</NUM_BROC>
+							<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Industries de carrières et de matériaux</SECTEUR>
+								<CONVENTION>
+									<IDCC>87</IDCC>
+									<TIT_CONV>Ouvriers
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>135</IDCC>
+									<TIT_CONV>Employés, techniciens et agents de maîtrise
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>211</IDCC>
+									<TIT_CONV>Cadres
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172804</NOJO>
+					<NUM_ANN>4</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0004.pdf</NOM_HTML>
+					<ENTETE_TITRE>Carrières et matériaux (industries [Lorraine, ouvriers et ETAM])</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>4 mai 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 4 mai 2017 relatif aux salaires minimaux au 1er janvier 2017 (Lorraine)</TEXTE_TITRE>
+					<NOR>ASET1750617M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3081</NUM_BROC>
+							<ENTETE_BROC>Conventions collectives nationales</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Industries de carrières et de matériaux</SECTEUR>
+								<CONVENTION>
+									<IDCC>87</IDCC>
+									<TIT_CONV>Ouvriers
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>135</IDCC>
+									<TIT_CONV>Employés, techniciens et agents de maîtrise
+</TIT_CONV>
+								</CONVENTION>
+								<CONVENTION>
+									<IDCC>211</IDCC>
+									<TIT_CONV>Cadres
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172805</NOJO>
+					<NUM_ANN>5</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0005.pdf</NOM_HTML>
+					<ENTETE_TITRE>Commerces de détail non alimentaires</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>13 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 13 avril 2017 relatif à la modernisation du dialogue social et portant création d'une commission paritaire permanente de négociation et d'interprétation</TEXTE_TITRE>
+					<NOR>ASET1750607M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3251</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1517</IDCC>
+									<TIT_CONV>Commerces de détail non alimentaires, antiquités, brocante, galeries d'art (œuvres d'art), arts de la table, coutellerie, droguerie, équipement du foyer, bazars, commerces ménagers, modélisme, jeux, jouets, périnatalité et maroquinerie
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172806</NOJO>
+					<NUM_ANN>6</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0006.pdf</NOM_HTML>
+					<ENTETE_TITRE>Commerces de détail non alimentaires</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>13 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 13 avril 2017 relatif aux priorités et aux objectifs de la formation professionnelle</TEXTE_TITRE>
+					<NOR>ASET1750611M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3251</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1517</IDCC>
+									<TIT_CONV>Commerces de détail non alimentaires, antiquités, brocante, galeries d'art (œuvres d'art), arts de la table, coutellerie, droguerie, équipement du foyer, bazars, commerces ménagers, modélisme, jeux, jouets, périnatalité et maroquinerie
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172807</NOJO>
+					<NUM_ANN>7</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0007.pdf</NOM_HTML>
+					<ENTETE_TITRE>Commerces de détail non alimentaires</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>13 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 13 avril 2017 portant modification de l'article 9.2 du chapitre Ier « Clauses Générales »</TEXTE_TITRE>
+					<NOR>ASET1750609M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3251</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1517</IDCC>
+									<TIT_CONV>Commerces de détail non alimentaires, antiquités, brocante, galeries d'art (œuvres d'art), arts de la table, coutellerie, droguerie, équipement du foyer, bazars, commerces ménagers, modélisme, jeux, jouets, périnatalité et maroquinerie
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172808</NOJO>
+					<NUM_ANN>8</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0008.pdf</NOM_HTML>
+					<ENTETE_TITRE>Commerces de détail non alimentaires</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_DATE>13 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant du 13 avril 2017 relatif à la prorogation de l'accord du 25 novembre 2014 sur le temps partiel</TEXTE_TITRE>
+					<NOR>ASET1750608M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3251</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1517</IDCC>
+									<TIT_CONV>Commerces de détail non alimentaires, antiquités, brocante, galeries d'art (œuvres d'art), arts de la table, coutellerie, droguerie, équipement du foyer, bazars, commerces ménagers, modélisme, jeux, jouets, périnatalité et maroquinerie
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172809</NOJO>
+					<NUM_ANN>9</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0009.pdf</NOM_HTML>
+					<ENTETE_TITRE>Distributeurs conseils hors domicile (boissons)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>2017-1</TEXTE_NUMERO>
+					<TEXTE_DATE>11 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 2017-1 du 11 avril 2017 relatif aux salaires minima conventionnels au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>ASET1750618M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3121</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1536</IDCC>
+									<TIT_CONV>Distributeurs conseils hors domicile (bières, eaux minérales et de table, boissons gazeuses ou non gazeuses, boissons aux jus de fruits, sirops, jus de fruits, boissons lactées et gaz carbonique)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172810</NOJO>
+					<NUM_ANN>10</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0010.pdf</NOM_HTML>
+					<ENTETE_TITRE>Horlogerie-bijouterie (commerce de détail)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>35</TEXTE_NUMERO>
+					<TEXTE_DATE>2 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 35 du 2 mars 2017 relatif aux primes d'ancienneté (art. 37)</TEXTE_TITRE>
+					<NOR>ASET1750597M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3240</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1487</IDCC>
+									<TIT_CONV>Horlogerie-bijouterie (commerce de détail)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172811</NOJO>
+					<NUM_ANN>11</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0011.pdf</NOM_HTML>
+					<ENTETE_TITRE>Horlogerie-bijouterie (commerce de détail)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>36</TEXTE_NUMERO>
+					<TEXTE_DATE>2 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 36 du 2 mars 2017 relatif à la rupture du contrat de travail (art. 23.1)</TEXTE_TITRE>
+					<NOR>ASET1750598M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3240</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1487</IDCC>
+									<TIT_CONV>Horlogerie-bijouterie (commerce de détail)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172812</NOJO>
+					<NUM_ANN>12</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0012.pdf</NOM_HTML>
+					<ENTETE_TITRE>Maroquinerie (industries)</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>7 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 7 mars 2017 relatif à l'affectation des fonds de professionnalisation aux CFA</TEXTE_TITRE>
+					<NOR>ASET1750619M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3157</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2528</IDCC>
+									<TIT_CONV>Industries de la maroquinerie, articles de voyage, chasse-sellerie, gainerie, bracelets en cuir
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172813</NOJO>
+					<NUM_ANN>13</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0013.pdf</NOM_HTML>
+					<ENTETE_TITRE>Navigation de plaisance (entreprises)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>53</TEXTE_NUMERO>
+					<TEXTE_DATE>4 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 53 du 4 avril 2017 relatif aux certificats de qualification professionnelle</TEXTE_TITRE>
+					<NOR>ASET1750615M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3187</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1423</IDCC>
+									<TIT_CONV>Navigation de plaisance
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172814</NOJO>
+					<NUM_ANN>14</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0014.pdf</NOM_HTML>
+					<ENTETE_TITRE>Navigation de plaisance (entreprises)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>54</TEXTE_NUMERO>
+					<TEXTE_DATE>4 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 54 du 4 avril 2017 relatif aux salaires minima au 1er avril 2017</TEXTE_TITRE>
+					<NOR>ASET1750616M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3187</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1423</IDCC>
+									<TIT_CONV>Navigation de plaisance
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172815</NOJO>
+					<NUM_ANN>15</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0015.pdf</NOM_HTML>
+					<ENTETE_TITRE>Ports et manutention</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>2</TEXTE_NUMERO>
+					<TEXTE_DATE>13 septembre 2012</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 2 du 13 septembre 2012 relatif aux modalités de prise en compte de l'ancienneté lors du classement et de la promotion dans la catégorie des cadres de la grille de rémunération des personnels des établissements portuaires</TEXTE_TITRE>
+					<NOR>ASET1750620M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3375</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>3017</IDCC>
+									<TIT_CONV>Ports et manutention
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172816</NOJO>
+					<NUM_ANN>16</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0016.pdf</NOM_HTML>
+					<ENTETE_TITRE>Promotion immobilière</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>38</TEXTE_NUMERO>
+					<TEXTE_DATE>16 mai 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 38 du 16 mai 2017 relatif aux salaires minima au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>ASET1750596M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3248</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1512</IDCC>
+									<TIT_CONV>Promotion immobilière
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172817</NOJO>
+					<NUM_ANN>17</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0017.pdf</NOM_HTML>
+					<ENTETE_TITRE>Retraite des salariés non cadres</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>144</TEXTE_NUMERO>
+					<TEXTE_DATE>6 juin 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 144 du 6 juin 2017 modifiant l'annexe D</TEXTE_TITRE>
+					<NOR>ASET1750603M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Accord national interprofessionnel</ENTETE_BROC>
+							<CONVENTIONS>
+								<SECTEUR>Retraite des salariés non cadres (Accord du 8 décembre 1961)
+</SECTEUR>
+							</CONVENTIONS>
+							<DATE_BROC>15 mars 1988</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172818</NOJO>
+					<NUM_ANN>18</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0018.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transports et déchets (activités)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>1</TEXTE_NUMERO>
+					<TEXTE_DATE>7 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 1 du 7 mars 2017 à l'accord du 20 avril 2016 portant modification du décret n° 55-1297 du 3 octobre 1955 concernant les garanties décès et invalidité des salariés relevant des professions du transport</TEXTE_TITRE>
+					<NOR>ASET1750610M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3022</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>779</IDCC>
+									<TIT_CONV>Voies ferrees d'interet local
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3085</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>16</IDCC>
+									<TIT_CONV>Transports routiers et activites auxiliaires du transport
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3099</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1424</IDCC>
+									<TIT_CONV>Réseaux de transport publics urbains de voyageurs
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3156</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2149</IDCC>
+									<TIT_CONV>Activités du déchet</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172819</NOJO>
+					<NUM_ANN>19</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0019.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transports et déchets (activités)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>1</TEXTE_NUMERO>
+					<TEXTE_DATE>12 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 1 du 12 avril 2017 à l'accord-cadre du 20 avril 2016 pour un nouveau modèle de protection sociale des salariés</TEXTE_TITRE>
+					<NOR>ASET1750612M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3022</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>779</IDCC>
+									<TIT_CONV>Voies ferrées d'intérêt local
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3085</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>16</IDCC>
+									<TIT_CONV>Transports routiers et activités auxiliaires du transport
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3099</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1424</IDCC>
+									<TIT_CONV>Réseaux de transport publics urbains de voyageurs
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3156</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2149</IDCC>
+									<TIT_CONV>Activités du déchet</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172820</NOJO>
+					<NUM_ANN>20</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0020.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transports et déchets (activités)</ENTETE_TITRE>
+					<TEXTE_NATURE>Adhésion par lettre</TEXTE_NATURE>
+					<TEXTE_DATE> 23 mai 2017</TEXTE_DATE>
+					<TEXTE_TITRE>adhésion par lettre du 23 mai 2017 de la FGT CFTC aux avenants n° 1 du 7 mars 2017 et du 12 avril 2017</TEXTE_TITRE>
+					<NOR>ASET1750613M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3022</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>779</IDCC>
+									<TIT_CONV>Voies ferrées d'intérêt local
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3085</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>16</IDCC>
+									<TIT_CONV>Transports routiers et activités auxiliaires du transport
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3099</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>1424</IDCC>
+									<TIT_CONV>Réseaux de transport publics urbains de voyageurs
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+						<BROCHURE>
+							<NUM_BROC>3156</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>2149</IDCC>
+									<TIT_CONV>Activités du déchet</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172821</NOJO>
+					<NUM_ANN>21</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0021.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transports routiers</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>12 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 12 avril 2017 relatif à la formation professionnelle tout au long de la vie, à la professionnalisation, à la sécurisation des parcours professionnels et à l'emploi</TEXTE_TITRE>
+					<NOR>ASET1750604M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3085</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>16</IDCC>
+									<TIT_CONV>Transports routiers et activités auxiliaires du transport
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172822</NOJO>
+					<NUM_ANN>22</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0022.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transports routiers (voyageurs [employés])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>92</TEXTE_NUMERO>
+					<TEXTE_DATE>18 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 92 du 18 avril 2017 relatif à l'annexe II « Employés »</TEXTE_TITRE>
+					<NOR>ASET1750601M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3085</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>16</IDCC>
+									<TIT_CONV>Transports routiers et activités auxiliaires du transport
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172823</NOJO>
+					<NUM_ANN>23</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0023.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transports routiers (voyageurs [ingénieurs et cadres])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>82</TEXTE_NUMERO>
+					<TEXTE_DATE>18 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 82 du 18 avril 2017 relatif à l'annexe IV « Ingénieurs et cadres »</TEXTE_TITRE>
+					<NOR>ASET1750599M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3085</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>16</IDCC>
+									<TIT_CONV>Transports routiers et activités auxiliaires du transport
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172824</NOJO>
+					<NUM_ANN>24</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0024.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transports routiers (voyageurs [ouvriers])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>108</TEXTE_NUMERO>
+					<TEXTE_DATE>18 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 108 du 18 avril 2017 relatif à l'annexe I « Salaires ouvriers »</TEXTE_TITRE>
+					<NOR>ASET1750602M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3085</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>16</IDCC>
+									<TIT_CONV>Transports routiers et activités auxiliaires du transport
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172825</NOJO>
+					<NUM_ANN>25</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0025.pdf</NOM_HTML>
+					<ENTETE_TITRE>Transports routiers (voyageurs [techniciens et agents de maîtrise])</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>90</TEXTE_NUMERO>
+					<TEXTE_DATE>18 avril 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 90 du 18 avril 2017 relatif à l'annexe III « Techniciens et agents de maîtrise »</TEXTE_TITRE>
+					<NOR>ASET1750600M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3085</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>16</IDCC>
+									<TIT_CONV>Transports routiers et activités auxiliaires du transport
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+		</AVENANTS_ACCORDS>
+	</TRA>
+	<AGR>
+		<CONV_AVENANTS_ACCORDS>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172826</NOJO>
+					<NUM_ANN>26</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0026.pdf</NOM_HTML>
+					<ENTETE_TITRE>Arboriculture (Deux-Sèvres, Ille-et-Vilaine, Loire-Atlantique, Maine-et-Loire, Mayenne, Sarthe, Vendée, Côtes-d'Armor et Morbihan)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>18</TEXTE_NUMERO>
+					<TEXTE_DATE>2 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 18 du 2 février 2017 relatif aux salaires minimaux au 1er février 2017</TEXTE_TITRE>
+					<NOR>AGRS1797140M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8526</IDCC>
+									<TIT_CONV>Arboriculture fruitière (Côtes-d'Armor, Deux-Sèvres, Ille-et-Vilaine, Loire-Atlantique, Maine-et-Loire, Mayenne, Morbihan, Sarthe et Vendée)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>8 avril 2003</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172827</NOJO>
+					<NUM_ANN>27</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0027.pdf</NOM_HTML>
+					<ENTETE_TITRE>Caves coopératives vinicoles et leurs unions</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>83</TEXTE_NUMERO>
+					<TEXTE_DATE>9 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 83 du 9 février 2017 relatif aux salaires minimaux au 1er février 2017</TEXTE_TITRE>
+					<NOR>AGRS1797132M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3604</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7005</IDCC>
+									<TIT_CONV>Caves coopératives vinicoles et leurs unions
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172828</NOJO>
+					<NUM_ANN>28</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0028.pdf</NOM_HTML>
+					<ENTETE_TITRE>Champignonnières (Maine-et-Loire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>119</TEXTE_NUMERO>
+					<TEXTE_DATE>20 janvier 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 119 du 20 janvier 2017 relatif aux salaires minimaux au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>AGRS1797146M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9493</IDCC>
+									<TIT_CONV>Champignonnières (Maine-et-Loire)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>10 janvier 1972</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172829</NOJO>
+					<NUM_ANN>29</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0029.pdf</NOM_HTML>
+					<ENTETE_TITRE>Coopératives agricoles laitières</ENTETE_TITRE>
+					<TEXTE_NATURE>Accord</TEXTE_NATURE>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Accord du 22 mars 2017 relatif aux rémunérations conventionnelles (salaires minimaux au 1er avril 2017)</TEXTE_TITRE>
+					<NOR>AGRS1797126M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3608</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7004</IDCC>
+									<TIT_CONV>Coopératives agricoles laitières
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172830</NOJO>
+					<NUM_ANN>30</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0030.pdf</NOM_HTML>
+					<ENTETE_TITRE>Coopératives agricoles laitières</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>67</TEXTE_NUMERO>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 67 du 22 mars 2017 relatif à la rémunération annuelle minimale au 1er avril 2017</TEXTE_TITRE>
+					<NOR>AGRS1797127M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3608</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7004</IDCC>
+									<TIT_CONV>Coopératives agricoles laitières
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172831</NOJO>
+					<NUM_ANN>31</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0031.pdf</NOM_HTML>
+					<ENTETE_TITRE>Coopératives agricoles laitières</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>68</TEXTE_NUMERO>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 68 du 22 mars 2017 relatif aux salaires minimaux mensuels au 1er avril 2017</TEXTE_TITRE>
+					<NOR>AGRS1797128M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3608</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7004</IDCC>
+									<TIT_CONV>Coopératives agricoles laitières
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172832</NOJO>
+					<NUM_ANN>32</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0032.pdf</NOM_HTML>
+					<ENTETE_TITRE>Coopératives agricoles laitières</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>69</TEXTE_NUMERO>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 69 du 22 mars 2017 relatif à la rémunération annuelle minimale au 1er avril 2017</TEXTE_TITRE>
+					<NOR>AGRS1797129M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3608</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7004</IDCC>
+									<TIT_CONV>Coopératives agricoles laitières
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172833</NOJO>
+					<NUM_ANN>33</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0033.pdf</NOM_HTML>
+					<ENTETE_TITRE>Coopératives agricoles laitières</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>70</TEXTE_NUMERO>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 70 du 22 mars 2017 relatif à la rémunération annuelle minimale au 1er avril 2017</TEXTE_TITRE>
+					<NOR>AGRS1797130M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3608</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7004</IDCC>
+									<TIT_CONV>Coopératives agricoles laitières
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172834</NOJO>
+					<NUM_ANN>34</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0034.pdf</NOM_HTML>
+					<ENTETE_TITRE>Coopératives agricoles laitières</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>71</TEXTE_NUMERO>
+					<TEXTE_DATE>22 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 71 du 22 mars 2017 relatif aux salaires minimaux mensuels au 1er avril 2017</TEXTE_TITRE>
+					<NOR>AGRS1797131M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3608</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7004</IDCC>
+									<TIT_CONV>Coopératives agricoles laitières
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172835</NOJO>
+					<NUM_ANN>35</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0035.pdf</NOM_HTML>
+					<ENTETE_TITRE>Coopératives d'utilisation de matériel agricole (Bretagne et Pays de la Loire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>29</TEXTE_NUMERO>
+					<TEXTE_DATE>12 janvier 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 29 du 12 janvier 2017 relatif aux salaires minimaux au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>AGRS1797142M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8535</IDCC>
+									<TIT_CONV>Coopératives d'utilisation de matériel agricole (Bretagne et Pays de la Loire)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>19 novembre 2001</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172836</NOJO>
+					<NUM_ANN>36</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0036.pdf</NOM_HTML>
+					<ENTETE_TITRE>Coopératives fruitières (Ain, Doubs, Jura)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>32</TEXTE_NUMERO>
+					<TEXTE_DATE>7 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 32 du 7 mars 2017 relatif aux salaires minimaux au 1er mai 2017</TEXTE_TITRE>
+					<NOR>AGRS1797136M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8435</IDCC>
+									<TIT_CONV>Coopératives fruitières (Ain, Doubs et Jura)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>29 août 2001</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172837</NOJO>
+					<NUM_ANN>37</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0037.pdf</NOM_HTML>
+					<ENTETE_TITRE>Entreprises de travaux agricoles et ruraux (Pays de la Loire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>23</TEXTE_NUMERO>
+					<TEXTE_DATE>8 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 23 du 8 février 2017 relatif aux salaires minimaux au 1er février 2017</TEXTE_TITRE>
+					<NOR>AGRS1797141M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8525</IDCC>
+									<TIT_CONV>Entreprises de travaux agricoles et ruraux (Pays de la Loire)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>10 avril 2002</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172838</NOJO>
+					<NUM_ANN>38</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0038.pdf</NOM_HTML>
+					<ENTETE_TITRE>Établissements producteurs de graines, de semences potagères et florales (Maine-et-Loire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>3</TEXTE_NUMERO>
+					<TEXTE_DATE>5 janvier 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 3 du 5 janvier 2017 relatif aux salaires minimaux au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>AGRS1797145M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9497</IDCC>
+									<TIT_CONV>Etablissements producteurs de graines de semences potagères et florales (Maine-et-Loire)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>14 avril 2015</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172839</NOJO>
+					<NUM_ANN>39</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0039.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations agricoles (Loire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>104</TEXTE_NUMERO>
+					<TEXTE_DATE>7 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 104 du 7 mars 2017 relatif aux salaires minimaux au 1er mai 2017</TEXTE_TITRE>
+					<NOR>AGRS1797144M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9421</IDCC>
+									<TIT_CONV>Exploitations agricoles de quelque nature qu'elles soient, exploitations d'élevage, exploitations de cultures spécialisées (horticulture, maraîchage, pépinières de toute nature) (Loire)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>1er juillet 1965</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172840</NOJO>
+					<NUM_ANN>40</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0040.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations de polyculture, d'élevage et CUMA (Eure-et-Loir)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>65</TEXTE_NUMERO>
+					<TEXTE_DATE>17 janvier 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 65 du 17 janvier 2017 relatif aux salaires minimaux au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>AGRS1797143M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective départementale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9281</IDCC>
+									<TIT_CONV>Exploitations de polyculture et d'élevage, entreprises de travaux agricoles et CUMA (Eure-et-Loir)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>27 juin 1983</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172841</NOJO>
+					<NUM_ANN>41</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0041.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations et entreprises sylvicoles (Pays de la Loire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>37</TEXTE_NUMERO>
+					<TEXTE_DATE>19 janvier 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 37 du 19 janvier 2017 relatif aux salaires minimaux au 1er janvier 2017</TEXTE_TITRE>
+					<NOR>AGRS1797139M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8523</IDCC>
+									<TIT_CONV>Exploitations et entreprises sylvicoles (Pays de la Loire)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>10 février 1987</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172842</NOJO>
+					<NUM_ANN>42</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0042.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations forestières (Champagne-Ardenne)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>43</TEXTE_NUMERO>
+					<TEXTE_DATE>13 janvier 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 43 du 13 janvier 2017 relatif aux salaires minimaux au 1er février 2017</TEXTE_TITRE>
+					<NOR>AGRS1797134M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8211</IDCC>
+									<TIT_CONV>Exploitations forestières (Champagne-Ardenne)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>9 mars 1992</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172843</NOJO>
+					<NUM_ANN>43</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0043.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations forestières et propriétaires forestiers sylviculteurs (Basse-Normandie et Orne)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>69</TEXTE_NUMERO>
+					<TEXTE_DATE>3 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 69 du 3 février 2017 relatif aux salaires minimaux au 1er février 2017</TEXTE_TITRE>
+					<NOR>AGRS1797137M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8251</IDCC>
+									<TIT_CONV>Exploitations forestières et propriétaires forestiers sylviculteurs (Basse-Normandie et Orne)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>18 juillet 1977</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172844</NOJO>
+					<NUM_ANN>44</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0044.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations forestières et scieries agricoles (Pays de la Loire)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>47</TEXTE_NUMERO>
+					<TEXTE_DATE>8 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 47 du 8 février 2017 relatif aux salaires minimaux au 1er février 2017</TEXTE_TITRE>
+					<NOR>AGRS1797138M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8522</IDCC>
+									<TIT_CONV>Exploitations forestières et scieries agricoles (Pays de la Loire)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>2 juillet 1985</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172845</NOJO>
+					<NUM_ANN>45</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0045.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations maraîchères et légumières de plein champ (Seine-Maritime)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>9</TEXTE_NUMERO>
+					<TEXTE_DATE>28 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 9 du 28 février 2017 relatif aux salaires minimaux au 1er mars 2017</TEXTE_TITRE>
+					<NOR>AGRS1797150M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9762</IDCC>
+									<TIT_CONV>Exploitations maraîchères et légumières de plein champ (Seine-Maritime)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>5 juin 2007</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172846</NOJO>
+					<NUM_ANN>46</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0046.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations viticoles, maraîchères, arboricoles, horticoles et pépinières (Pyrénées-Orientales)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>177</TEXTE_NUMERO>
+					<TEXTE_DATE>8 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 177 du 8 février 2017 relatif aux salaires minimaux au 1er février 2017 des non-cadres</TEXTE_TITRE>
+					<NOR>AGRS1797147M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9661</IDCC>
+									<TIT_CONV>Exploitations viticoles, maraîchères, arboricoles, horticoles et pépinières (Pyrénées-Orientales)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>21 mai 1962</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172847</NOJO>
+					<NUM_ANN>47</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0047.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations viticoles, maraîchères, arboricoles, horticoles et pépinières (Pyrénées-Orientales)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>178</TEXTE_NUMERO>
+					<TEXTE_DATE>8 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 178 du 8 février 2017 relatif aux salaires minimaux au 1er février 2017 des cadres</TEXTE_TITRE>
+					<NOR>AGRS1797148M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9661</IDCC>
+									<TIT_CONV>Exploitations viticoles, maraîchères, arboricoles, horticoles et pépinières (Pyrénées-Orientales)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>21 mai 1962</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172848</NOJO>
+					<NUM_ANN>48</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0048.pdf</NOM_HTML>
+					<ENTETE_TITRE>Exploitations viticoles, maraîchères, arboricoles, horticoles et pépinières (Pyrénées-Orientales)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>179</TEXTE_NUMERO>
+					<TEXTE_DATE>8 février 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 179 du 8 février 2017 relatif aux salaires minimaux pour la campagne des vendanges 2017</TEXTE_TITRE>
+					<NOR>AGRS1797149M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>9661</IDCC>
+									<TIT_CONV>Exploitations viticoles, maraîchères, arboricoles, horticoles et pépinières (Pyrénées-Orientales)</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>21 mai 1962</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172849</NOJO>
+					<NUM_ANN>49</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0049.pdf</NOM_HTML>
+					<ENTETE_TITRE>Parcs et jardins zoologiques privés (personnel)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>26</TEXTE_NUMERO>
+					<TEXTE_DATE>2 mars 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 26 du 2 mars 2017 relatif aux salaires minimaux au 1er avril 2017</TEXTE_TITRE>
+					<NOR>AGRS1797133M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<NUM_BROC>3613</NUM_BROC>
+							<ENTETE_BROC>Convention collective nationale</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>7017</IDCC>
+									<TIT_CONV>Personnel des parcs et jardins zoologiques privés
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+			<ANNONCE_REF>
+				<GESTION>
+					<NOJO>CCO00000020172850</NOJO>
+					<NUM_ANN>50</NUM_ANN>
+					<NOM_HTML>boc_20170028_0000_0050.pdf</NOM_HTML>
+					<ENTETE_TITRE>Scieries agricoles et activités connexes (Champagne-Ardenne)</ENTETE_TITRE>
+					<TEXTE_NATURE>Avenant</TEXTE_NATURE>
+					<TEXTE_NUMERO>31</TEXTE_NUMERO>
+					<TEXTE_DATE>13 janvier 2017</TEXTE_DATE>
+					<TEXTE_TITRE>Avenant n° 31 du 13 janvier 2017 relatif aux salaires minimaux au 1er février 2017</TEXTE_TITRE>
+					<NOR>AGRS1797135M</NOR>
+				</GESTION>
+				<DONNEES>
+					<BROCHURES>
+						<BROCHURE>
+							<ENTETE_BROC>Convention collective</ENTETE_BROC>
+							<CONVENTIONS>
+								<CONVENTION>
+									<IDCC>8212</IDCC>
+									<TIT_CONV>Scieries agricoles et activités connexes (Champagne-Ardenne)
+</TIT_CONV>
+								</CONVENTION>
+							</CONVENTIONS>
+							<DATE_BROC>9 mars 1992</DATE_BROC>
+						</BROCHURE>
+					</BROCHURES>
+				</DONNEES>
+			</ANNONCE_REF>
+		</CONV_AVENANTS_ACCORDS>
+	</AGR>
+</PARUTION_JO_BOCC>

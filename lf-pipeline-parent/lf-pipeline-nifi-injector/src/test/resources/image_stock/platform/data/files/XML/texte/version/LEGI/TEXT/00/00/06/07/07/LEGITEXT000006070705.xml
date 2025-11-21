@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070705</ID>
+<ANCIEN_ID>PAHG2</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/07/LEGITEXT000006070705.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006070705</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1903-05-20</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2009-08-07</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>4</NATURE_ORDRE>
+<TITRE>Décret du 20 mai 1903</TITRE>
+<TITREFULL>Décret du 20 mai 1903 portant règlement sur l'organisation et le service de la gendarmerie.</TITREFULL>
+<NUM_VERSION/>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1903-07-19</DATE_DEBUT>
+<DATE_FIN>2009-08-07</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000017662257" datedebut="2999-01-01" datepublitexte="2007-12-18" datesignatexte="2007-12-13" id="JORFTEXT000017662257" naturetexte="ARRETE" nortexte="IMID0768882A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 13 décembre 2007, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020954146" datedebut="2009-08-07" datepublitexte="2009-08-06" datesignatexte="2009-08-03" id="LEGIARTI000020955382" naturetexte="LOI" nortexte="IOCX0814116L" num="25" numtexte="2009-971" sens="cible" typelien="ABROGE">LOI n°2009-971
+ du 3 août 2009 - art. 25</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le président de la République française,<p/>
+<p/>   Vu le décret du 1er mars 1854 sur l'organisation et le service de la gendarmerie ;<p/>
+<p/>   Vu la décision présidentielle du 11 janvier 1854 relative à la réintégration dans leur arme d'origine des capitaines et lieutenants de gendarmerie ;<p/>
+<p/>   Vu le décret du 3 octobre 1860 créant des auxiliaires indigènes dans la gendarmerie d'Afrique ;<p/>
+<p/>   Vu la loi du 13 mars 1875 sur la constitution des cadres et des effectifs ;<p/>
+<p/>   Vu le décret du 26 mars 1887 réorganisant le cadre des sous-officiers de gendarmerie ;<p/>
+<p/>   Vu le décret du 24 décembre 1887 modifiant la composition des légions et des cadres de la gendarmerie ;<p/>
+<p/>   Vu la décision présidentielle du 10 février 1894 modifiant l'organisation des brigades de gendarmerie ;<p/>
+<p/>   Vu la décision présidentielle du 23 octobre 1896 autorisant l'admission d'élèves gendarmes dans la gendarmerie à cheval ;<p/>
+<p/>   Vu le décret du 9 octobre 1902 portant adoption de l'administration par légion dans la gendarmerie départementale de l'intérieur ;<p/>
+<p/>   Vu les décrets des 17 septembre 1899 et 31 octobre 1902 modifiant l'organisation de la légion de la garde républicaine ;<p/>
+<p/>   Vu le décret du 5 décembre 1902 portant règlement sur l'administration et la comptabilité des corps de la gendarmerie ;<p/>
+<p/>   Considérant que depuis la mise en vigueur du décret du 1er mars 1854, de nombreuses modifications ont été apportées aux dispositions de ce décret et qu'il est nécessaire de l'adopter à l'organisation actuelle de la gendarmerie et aux exigences de son service ;<p/>
+<p/>   Sur le rapport du ministre de la guerre,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Par le Président de la République :<p/>
+ EMILE LOUBET.<p/>
+ Le ministre de la guerre, Général L. ANDRE.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

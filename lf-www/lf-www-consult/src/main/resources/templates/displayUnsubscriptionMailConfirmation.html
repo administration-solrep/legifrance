@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='', noTopButton='noTopButton')}">
+<body th:remove="tag">
+    <div class="content">
+      <div class="main-col" id="unsubscription-mail-confirmation">
+        <p>Votre demande de désabonnement à l’adresse électronique [[${email}]] a bien été enregistrée.
+        Si vous avez un abonnement actif à cette adresse, vous allez recevoir un courriel
+        de confirmation dans quelques instants pour désactiver le service.</p>
+      </div>
+    </div>
+</body>
+</html>

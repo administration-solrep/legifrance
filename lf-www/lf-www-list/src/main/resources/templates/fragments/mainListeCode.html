@@ -1,0 +1,18 @@
+<div th:fragment="contenu_principal (resultList, nbResults,id,tooManyResult)" th:id="main_+${id}"
+  class="main-col" th:object="${searchCodeForm}">
+
+  <div th:replace="~{fragments/actionList::pageActions}"></div>
+  <h1 class="main-title">Codes</h1>
+
+  <div
+    th:replace="~{fragments/resultHeaderCode :: entete_recherche (${nbResults},${id},${searchCodeForm})}"></div>
+
+  <div th:if="${tooManyResult== true}"
+    th:insert="~{fragments/tooManyResult :: too_many_result}"></div>
+
+  <div th:if="${nbResults &gt; 0 && tooManyResult == false}"
+    th:insert="~{fragments/resultsListeCode :: liste_resultat (${resultList})}"></div>
+
+  <div th:if="${nbResults == 0 && tooManyResult == false}"
+    th:insert="~{fragments/emptyResultList :: empty_result}"></div>
+</div>

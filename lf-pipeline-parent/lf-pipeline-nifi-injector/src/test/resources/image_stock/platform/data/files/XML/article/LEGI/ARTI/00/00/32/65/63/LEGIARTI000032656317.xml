@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032656317</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/65/63/LEGIARTI000032656317.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419307</CID>
+<NUM>16-11</NUM>
+<VERSION_ART>5.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="36">85898</TECH_ORDRE>
+<DATE_DEBUT>2016-06-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000023711923</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117610" debut="1994-07-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117610">Titre Ier : Des droits civils</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136513" debut="2004-08-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136513">Chapitre III : De l'examen des caractéristiques génétiques d'une personne et de l'identification d'une personne par ses empreintes génétiques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre Ier : Des personnes</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre Ier : Des droits civils</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre III : De l'examen des caractéristiques génétiques d'une personne et de l'identification d'une personne par ses empreintes génétiques</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-07-30" etat="MODIFIE" fin="2004-08-07" id="LEGIARTI000006419307" num="16-11" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-08-07" etat="MODIFIE" fin="2005-07-01" id="LEGIARTI000006419308" num="16-11" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2011-03-16" id="LEGIARTI000006419309" num="16-11" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-16" etat="MODIFIE" fin="2016-06-05" id="LEGIARTI000023711923" num="16-11" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-06-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032656317" num="16-11" ordre="" origine="LEGI" version="5.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'identification d'une personne par ses empreintes génétiques ne peut être recherchée que : </p>
+<p/>
+<p>1° Dans le cadre de mesures d'enquête ou d'instruction diligentées lors d'une procédure judiciaire ; </p>
+<p/>
+<p>2° A des fins médicales ou de recherche scientifique ; </p>
+<p/>
+<p>3° Aux fins d'établir, lorsqu'elle est inconnue, l'identité de personnes décédées ;</p>
+<p/>
+<p>4° Dans les conditions prévues à l'<a alt="lien vers un document Legifrance" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000032646851&amp;dateTexte=&amp;categorieLien=cid">article L. 2381-1 du code de la défense</a>.  </p>
+<p/>
+<p>En matière civile, cette identification ne peut être recherchée qu'en exécution d'une mesure d'instruction ordonnée par le juge saisi d'une action tendant soit à l'établissement ou la contestation d'un lien de filiation, soit à l'obtention ou la suppression de subsides. Le consentement de l'intéressé doit être préalablement et expressément recueilli. Sauf accord exprès de la personne manifesté de son vivant, aucune identification par empreintes génétiques ne peut être réalisée après sa mort. </p>
+<p/>
+<p>Lorsque l'identification est effectuée à des fins médicales ou de recherche scientifique, le consentement exprès de la personne doit être recueilli par écrit préalablement à la réalisation de l'identification, après qu'elle a été dûment informée de sa nature et de sa finalité. Le consentement mentionne la finalité de l'identification. Il est révocable sans forme et à tout moment. </p>
+<p/>
+<p>Lorsque la recherche d'identité mentionnée au 3° concerne soit un militaire décédé à l'occasion d'une opération conduite par les forces armées ou les formations rattachées, soit une victime de catastrophe naturelle, soit une personne faisant l'objet de recherches au titre de l'<a alt="lien vers un document Legifrance" href="/affichTexteArticle.do?cidTexte=JORFTEXT000000369046&amp;idArticle=LEGIARTI000006527982&amp;dateTexte=&amp;categorieLien=cid">article 26 de la loi n° 95-73 du 21 janvier 1995</a> d'orientation et de programmation relative à la sécurité et dont la mort est supposée, des prélèvements destinés à recueillir les traces biologiques de cette personne peuvent être réalisés dans des lieux qu'elle est susceptible d'avoir habituellement fréquentés, avec l'accord du responsable des lieux ou, en cas de refus de celui-ci ou d'impossibilité de recueillir cet accord, avec l'autorisation du juge des libertés et de la détention du tribunal de grande instance. Des prélèvements aux mêmes fins sur les ascendants, descendants ou collatéraux supposés de cette personne peuvent être également réalisés. Le consentement exprès de chaque personne concernée est alors recueilli par écrit préalablement à la réalisation du prélèvement, après que celle-ci a été dûment informée de la nature de ce prélèvement, de sa finalité ainsi que du caractère à tout moment révocable de son consentement. Le consentement mentionne la finalité du prélèvement et de l'identification. </p>
+<p/>
+<p>Les modalités de mise en œuvre des recherches d'identification mentionnées au 3° du présent article sont précisées par décret en Conseil d'Etat.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000369046" datedebut="1995-01-24" datepublitexte="1995-01-24" datesignatexte="1995-01-21" id="LEGIARTI000006527982" naturetexte="LOI" nortexte="INTX9400063L" num="26" numtexte="95-73" sens="source" typelien="CITATION">Loi n° 95-73 du 21 janvier 1995 - art. 26</LIEN>
+<LIEN cidtexte="JORFTEXT000000382296" datedebut="2016-06-17" datepublitexte="1997-02-09" datesignatexte="1997-02-06" id="LEGIARTI000032714078" naturetexte="DECRET" nortexte="JUSC9620898D" num="1" numtexte="97-109" sens="cible" typelien="CITATION">Décret n°97-109 du 6 février 1997 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000382296" datedebut="2016-06-17" datepublitexte="1997-02-09" datesignatexte="1997-02-06" id="LEGIARTI000032714165" naturetexte="DECRET" nortexte="JUSC9620898D" num="13" numtexte="97-109" sens="cible" typelien="CITATION">Décret n°97-109 du 6 février 1997 - art. 13 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000023707312" datedebut="2999-01-01" datepublitexte="2011-03-15" datesignatexte="2011-03-14" id="JORFARTI000023707873" naturetexte="LOI" nortexte="IOCX0903274L" num="135" numtexte="2011-267" sens="cible" typelien="CITATION">LOI n°2011-267  du 14 mars 2011 - art. 135, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000023707312" datedebut="2999-01-01" datepublitexte="2011-03-15" datesignatexte="2011-03-14" id="JORFARTI000023707932" naturetexte="LOI" nortexte="IOCX0903274L" num="8" numtexte="2011-267" sens="cible" typelien="CITATION">LOI n°2011-267  du 14 mars 2011 - art. 8, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000023707312" datedebut="2999-01-01" datepublitexte="2011-03-15" datesignatexte="2011-03-14" id="JORFARTI000023707941" naturetexte="LOI" nortexte="IOCX0903274L" num="9" numtexte="2011-267" sens="cible" typelien="CITATION">LOI n°2011-267  du 14 mars 2011 - art. 9, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000024614419" datedebut="2999-01-01" datepublitexte="2011-10-01" datesignatexte="2011-09-30" id="JORFARTI000024614428" naturetexte="DECISION" nortexte="CSCX1126661S" num="1" numtexte="2011-173 QPC" sens="cible" typelien="CITATION">Décision n°2011-173 QPC  du 30 septembre 2011 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000024614419" datedebut="2999-01-01" datepublitexte="2011-10-01" datesignatexte="2011-09-30" id="JORFARTI000024614420" naturetexte="DECISION" nortexte="CSCX1126661S" num="" numtexte="2011-173 QPC" sens="cible" typelien="CITATION">Décision n°2011-173 QPC  du 30 septembre 2011 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000025241330" datedebut="2012-02-01" datepublitexte="2012-01-31" datesignatexte="2012-01-30" id="LEGIARTI000025262933" naturetexte="DECRET" nortexte="IOCD1129420D" num="1" numtexte="2012-125" sens="cible" typelien="CITATION">Décret n°2012-125
+ du 30 janvier 2012 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025241330" datedebut="2012-02-01" datepublitexte="2012-01-31" datesignatexte="2012-01-30" id="LEGIARTI000025262962" naturetexte="DECRET" nortexte="IOCD1129420D" num="3" numtexte="2012-125" sens="cible" typelien="CITATION">Décret n°2012-125
+ du 30 janvier 2012 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025241330" datedebut="2012-02-01" datepublitexte="2012-01-31" datesignatexte="2012-01-30" id="LEGIARTI000025262969" naturetexte="DECRET" nortexte="IOCD1129420D" num="4" numtexte="2012-125" sens="cible" typelien="CITATION">Décret n°2012-125
+ du 30 janvier 2012 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025241330" datedebut="2012-02-01" datepublitexte="2012-01-31" datesignatexte="2012-01-30" id="LEGIARTI000025262953" naturetexte="DECRET" nortexte="IOCD1129420D" num="5" numtexte="2012-125" sens="cible" typelien="CITATION">Décret n°2012-125
+ du 30 janvier 2012 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025241330" datedebut="2999-01-01" datepublitexte="2012-01-31" datesignatexte="2012-01-30" id="JORFARTI000025241353" naturetexte="DECRET" nortexte="IOCD1129420D" num="6" numtexte="2012-125" sens="cible" typelien="CITATION">Décret n°2012-125  du 30 janvier 2012 - art. 6, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000031560966" datedebut="2015-12-05" datepublitexte="2015-12-04" datesignatexte="2015-12-02" id="LEGITEXT000031561671" naturetexte="DECRET" nortexte="INTD1514591D" num="" numtexte="2015-1580" sens="cible" typelien="CITATION">DÉCRET n°2015-1580 du 2 décembre 2015 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000032377272" datedebut="2999-01-01" datepublitexte="2016-04-09" datesignatexte="2999-01-01" id="JORFARTI000032377273" naturetexte="AVIS" nortexte="CDHX1607914V" num="" numtexte="" sens="cible" typelien="CITATION">Avis - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032627231" datedebut="2016-06-05" datepublitexte="2016-06-04" datesignatexte="2016-06-03" id="LEGIARTI000032631385" naturetexte="LOI" nortexte="JUSD1532276L" num="116" numtexte="2016-731" sens="cible" typelien="MODIFIE">LOI n°2016-731 du 3 juin 2016 - art. 116</LIEN>
+<LIEN cidtexte="JORFTEXT000032711627" datedebut="2016-06-17" datepublitexte="2016-06-16" datesignatexte="2016-06-14" id="LEGIARTI000032712139" naturetexte="DECRET" nortexte="JUSD1607271D" num="15" numtexte="2016-796" sens="cible" typelien="CITATION">Décret n°2016-796 du 14 juin 2016 - art. 15</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2012-05-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000025139320" naturetexte="CODE" nortexte="" num="L1131-5" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1131-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2011-03-16" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000023908471" naturetexte="CODE" nortexte="" num="L1133-3" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1133-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="1999-12-30" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006695135" naturetexte="CODE" nortexte="" num="L761-24" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L761-24 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2011-03-16" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000023711944" naturetexte="CODE" nortexte="" num="706-54" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 706-54 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2013-08-29" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000027904738" naturetexte="CODE" nortexte="" num="R93" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R93 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2011-03-16" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000023711940" naturetexte="CODE" nortexte="" num="226-27" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 226-27 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2011-07-09" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024325278" naturetexte="CODE" nortexte="" num="226-28" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 226-28 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datedebut="2016-06-05" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000032646851" naturetexte="CODE" nortexte="" num="L2381-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L2381-1</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 1803-03-08</LIEN>
+</LIENS>
+</ARTICLE>

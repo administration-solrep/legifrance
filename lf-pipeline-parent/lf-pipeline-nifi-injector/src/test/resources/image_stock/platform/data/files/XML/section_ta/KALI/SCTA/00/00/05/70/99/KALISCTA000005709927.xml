@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Annexe</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2006-07-06</DATE_DEBUT>
+<DATE_FIN>2017-07-02</DATE_FIN>
+<CID>KALISCTA000005709927</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALIARTI000005816807" num="" ordre="42949" origine="KALI" version="1.0"/>
+<LIEN_SECTION_TA cid="KALISCTA000005744897" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744897" isParent="T" niv="2" ordre="85898" url="/KALI/SCTA/00/00/05/74/48/KALISCTA000005744897.xml">Titre Ier : Cadre juridique de l'accord</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744898" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744898" isParent="T" niv="2" ordre="128847" url="/KALI/SCTA/00/00/05/74/48/KALISCTA000005744898.xml">Titre II : La formation tout au long de la vie professionnelle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744899" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744899" isParent="T" niv="2" ordre="171796" url="/KALI/SCTA/00/00/05/74/48/KALISCTA000005744899.xml">Titre III : Les mesures en faveur des publics prioritaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744900" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744900" isParent="T" niv="2" ordre="214745" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744900.xml">Titre  IV : Promotion de l'égalité professionnelle entre les femmes et les hommes au regard de l'accès à la formation professionnelle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744901" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744901" isParent="T" niv="2" ordre="257694" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744901.xml">Titre  V : Information des salariés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744902" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744902" isParent="T" niv="2" ordre="300643" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744902.xml">Titre VI : Définition des besoins en matière de formation professionnelle au niveau de la branche</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744903" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744903" isParent="T" niv="2" ordre="343592" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744903.xml">Titre VII : Dispositions financières</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744904" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744904" isParent="T" niv="2" ordre="386541" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744904.xml">Titre VIII : Observatoire des métiers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744905" debut="2006-07-06" etat="ABROGE" fin="2017-07-02" id="KALISCTA000005744905" isParent="T" niv="2" ordre="429490" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744905.xml">Titre IX : Dispositions diverses</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666517" date_publi="2999-01-01" date_renseignee="T" date_signature="2006-07-06" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET0650833M" num="1" num_parution_jo="">
+<TITRE_TXT c_titre_court="Avenant à l'accord du 20 juillet 2005 relatif à la réforme de la formation professionnelle" debut="2006-07-06" etat_juridique="ABROGE" fin="2017-07-02" id_txt="KALITEXT000005666517">Avenant n° 1 du 6 juillet 2006 à l'accord du 20 juillet 2005 relatif à la réforme de la formation professionnelle </TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="KALITEXT000032073694" datedebut="2015-10-01" datepublitexte="2016-02-18" datesignatexte="2015-09-30" id="KALIARTI000032073711" naturetexte="Accord" nortexte="ASET1551120M" num="2" numtexte="" sens="source" typelien="ABROGATION">Formation professionnelle et gestion prévisionn... - art. 2 (VE)</LIEN>
+</LIENS>
+</SECTION_TA>

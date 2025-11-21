@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html
+  th:fragment="layout (template, menu)"
+  xmlns:th="http://www.thymeleaf.org"
+  lang="fr">
+
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <link rel="shortcut icon" type="image/x-icon" th:href="@{/resources/images/favicon.png}">
+
+  <title>LEGIFRANCE Sandbox</title>
+
+  <!--[if lt IE 9]>
+  <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+  <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+  <![endif]-->
+
+  <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.css}"/>
+  <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap-theme.css}"/>
+  <link rel="stylesheet" th:href="@{/webjars/font-awesome/css/font-awesome.css}"/>
+  <link rel="stylesheet" th:href="@{/resources/css/theme.css}"/>
+  <link rel="stylesheet" th:href="@{/resources/css/legifrance.css}"/>
+</head>
+
+<body>
+
+
+
+  <!-- Fixed navbar -->
+  <nav class="navbar navbar-inverse navbar-fixed-top">
+    <div class="container">
+      <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="#">Legifrance</a>
+        </div>
+
+        <div id="navbar" class="navbar-collapse collapse">
+          <ul class="nav navbar-nav">
+
+            <li th:fragment="menuItem (path,active,title,glyph,text)" class="active" th:class="${active==menu ? 'active' : ''}">
+                <a th:href="@{__${path}__}" th:title="${title}">
+                  <span th:class="'glyphicon  glyphicon-'+${glyph}" class="glyphicon glyphicon-home" aria-hidden="true"></span>
+                  <span th:text="${text}">Template</span>
+                </a>
+            </li>
+
+            <li th:replace="::menuItem ('/','home','home page','home','Home')">
+              <span class="glyphicon glyphicon-home" aria-hidden="true"></span>
+              <span>Home</span>
+            </li>
+
+            <li th:replace="::menuItem ('/hello','hello','hello','','hello')">
+              <span>Hello page</span>
+            </li>
+
+            <li th:replace="::menuItem ('/theme','theme/theme','theme page','','Theme')">
+              <span>Theme</span>
+            </li>
+
+
+            <li th:replace="::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')">
+              <span class="glyphicon glyphicon-warning-sign" aria-hidden="true"></span>
+              <span>Error</span>
+            </li>
+
+
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                Theme <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="/theme/item/buttons">Buttons</a></li>
+                <li><a href="/theme/item/fonts">Fonts</a></li>
+                <li><a href="/theme/item/form">Forms</a></li>
+                <li><a href="/theme/item/grid">Grid</a></li>
+                <li><a href="/theme/item/notifications">Notifications</a></li>
+                <li><a href="/theme/item/panel">panel</a></li>
+                <li><a href="/theme/item/tables">Tables</a></li>
+                <li><a href="/theme/item/titles">Titles</a></li>
+            </ul>
+            </li>
+
+
+          </ul>
+        </div><!--/.nav-collapse -->
+      </div>
+    </nav>
+
+  <div class="container theme-showcase" role="main">
+    <div th:replace="${template}">
+  </div>
+
+
+
+  <script th:src="@{/webjars/jquery/jquery.min.js}"></script>
+  <script th:src="@{/webjars/jquery-ui/jquery-ui.min.js}"></script>
+  <script th:src="@{/webjars/bootstrap/js/bootstrap.min.js}"></script>
+
+</body>
+</html>

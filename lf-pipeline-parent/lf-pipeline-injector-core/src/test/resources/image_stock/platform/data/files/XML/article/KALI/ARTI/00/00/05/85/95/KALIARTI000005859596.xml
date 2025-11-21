@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005859596</ID>
+<ANCIEN_ID>KEMAJXXXXXX00004XAAXSXXB</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/85/95/KALIARTI000005859596.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005859595</CID>
+<NUM>4</NUM>
+<RENVOI>(1)</RENVOI>
+<TITRE/>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<TECH_ORDRE numero="10">85898</TECH_ORDRE>
+<MCS_TXT>
+<MC>crustacés et mollusques</MC>
+<MC>POISSONNERIE</MC>
+<MC>commerces de détail et demi-gros de poisson</MC>
+<MC>Poissonnier</MC>
+<MC>commerce de gros de la poissonnerie</MC>
+</MCS_TXT>
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635410" nature="IDCC" numero="1504" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005682935" date_publi="2999-01-01" date_renseignee="T" date_signature="1993-07-08" mesure_nominative="F" ministere="" nature="ACCORD" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Formation professionnelle" debut="1994-03-01" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005682935">Accord du 8 juillet 1993 relatif à la formation professionnelle</TITRE_TXT>
+<APPLI_GEO/>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005727470" debut="1994-03-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005727470">La délégation  </TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635410" date_publi="2006-01-12" etat="VIGUEUR_NON_ETEN" nature="IDCC" num="1504" numero="0000000000001504" origine="KALI" titre="Convention collective nationale de la poissonnerie mise à jour par l'avenant du 12 janvier 2006 " url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635410.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_NON_ETEN">
+<LIEN_ART debut="1994-03-01" etat="VIGUEUR_NON_ETEN" fin="2999-01-01" id="KALIARTI000005859595" num="4" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="1994-03-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005859596" num="4" ordre="" origine="KALI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La délégation détermine selon la règle de l'agrément préalable et dans la ligne des orientations, priorités et critères approuvés par le conseil, les actions donnant lieu à intervention du fonds, et répartissent les ressources entre ces interventions, après examen de chaque action sur dossiers complets et chiffrés par les demandeurs et transmis par les adhérents avec leur avis motivé.</p>
+<font color="#808080" size="1">
+<em>(1) L'arrêté du 31 janvier 1994 exclu le présent article de l'extension.</em>
+</font>
+<font color="#808080" size="1">
+<em>
+<p>NOTA. - Dispositions de l'article 4 exclus de l'extension - Voir article 8.</p>
+</em>
+</font>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000005682915" datedebut="1988-06-16" datepublitexte="2999-01-01" datesignatexte="1988-04-12" id="KALITEXT000005682915" naturetexte="Convention collective nationale " nortexte="" num="" numtexte="" sens="source" typelien="RATTACHEMENT">1504</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Avenant 1993-07-08 en vigueur le 1er jour du mois suivant la publication de l'arrêté d'extension *étendu avec exclusions par arrêté du 31 janvier 1994 JORF 10 février 1994*</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Poissonnerie (commerce de détail, demi-gros et gros)</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3243</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

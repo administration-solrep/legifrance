@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'consultation-cirulaire')}">
+<body th:remove="tag">
+  <div class="content">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+          <h1 th:class="${#strings.length(textObject.titreVersion)<200}?main-title:main-title-light" th:utext="${textObject.titreVersion}"></h1>
+          <div class="frame-block">
+            <div>
+                <ul class="picto-list">
+                    <li th:if="${textObject.raisonSociale != null and !#strings.isEmpty(textObject.raisonSociale)}">
+                        <strong>[[#{acco.raison.sociale}]]</strong>
+                      <span th:utext="' '+${textObject.raisonSociale}">[[${textObject.raisonSociale}]]</span>
+                    </li>
+                    <li th:if="${textObject.siret != null and !#strings.isEmpty(textObject.siret)}">
+                        <strong>[[#{acco.siret}]]</strong>
+                        <span th:utext="' '+${textObject.siret}">[[${textObject.siret}]]</span>
+                    </li>
+                    <li th:if="${textObject.codeApe != null and !#strings.isEmpty(textObject.codeApe)}">
+                        <strong>[[#{acco.code.ape}]]</strong>
+                        <span th:utext="' '+${textObject.codeApe}">[[${textObject.codeApe}]]</span>
+                    </li>
+                    <li th:if="${textObject.codeIdcc != null and !#strings.isEmpty(textObject.codeIdcc)}">
+                        <strong>[[#{acco.idcc}]]</strong>
+                        <span th:utext="' '+${textObject.codeIdcc}">[[${textObject.codeIdcc}]]</span>
+                    </li>
+                </ul>
+            </div>
+            <div >
+              <a target="_blank" rel="noopener noreferrer nofollow" th:href="${'/download/acco/'+textObject.buildIdForDownload()}" class="doc-download" th:title="#{document.download.label} + ' (' +${textObject.getDocumentsInfos()} + ', nouvelle fenêtre)'"
+              onclick="eulerianClick(this,'DACACCO')">
+                <span>
+                  [[#{document.download.label}]]
+                  <span class="info-doc">[[${textObject.getDocumentsInfos()}]]</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        <div class="frame-block">
+            <div>
+                <ul class="picto-list">
+                    <li th:if="${textObject.dateTexte != null}">
+                        <strong>[[#{acco.signature}]]</strong>
+                        [[${#dates.format(textObject.dateTexte,'dd/MM/yyyy')}]]
+                    </li>
+                    <li th:if="${textObject.dateDiffusion != null}">
+                        <strong>[[#{acco.publication}]]</strong>
+                        [[${#dates.format(textObject.dateDiffusion,'dd/MM/yyyy')}]]
+                    </li>
+                    <li th:if="${textObject.numero != null and !#strings.isEmpty(textObject.numero)}">
+                        <strong>[[#{acco.reference}]]</strong>
+                        <span th:utext="' '+${textObject.numero}">[[${textObject.numero}]]</span>
+                    </li>
+                </ul>
+            </div>
+          </div>
+
+          <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+          <div class="content-page">
+            <th:block th:if="${textObject.listeSyndicats != null and !#strings.isEmpty(textObject.listeSyndicats)}">
+                <h2>[[#{acco.liste.syndicats}]]</h2>
+                <p th:utext="${textObject.listeSyndicats}">[[${textObject.listeSyndicats}]]</p>
+            </th:block>
+          </div>
+
+        <div class="content-page">
+        <th:block th:if="${(textObject.dateEffet != null && !'01/01/2999'.equals(#dates.format(textObject.dateEffet,'dd/MM/yyyy')))
+                    || (textObject.dateFin != null && !'01/01/2999'.equals(#dates.format(textObject.dateFin,'dd/MM/yyyy')))}">
+          <h2>[[#{acco.date.application}]]</h2>
+          <ul class="picto-list date-acco">
+            <li th:if="${textObject.dateEffet != null and !'01/01/2999'.equals(#dates.format(textObject.dateEffet,'dd/MM/yyyy'))}">
+                <strong>[[#{acco.date.application.debut}]]</strong>
+                [[${#dates.format(textObject.dateEffet,'dd/MM/yyyy')}]]
+              </li>
+            <li th:if="${textObject.dateFin != null and !'01/01/2999'.equals(#dates.format(textObject.dateFin,'dd/MM/yyyy'))}">
+                <strong>[[#{acco.date.application.fin}]]</strong>
+                [[${#dates.format(textObject.dateFin,'dd/MM/yyyy')}]]
+              </li>
+            </ul>
+        </th:block>
+      </div>
+
+          <div class="content-page">
+                <h2>[[#{acco.date.themes}]]</h2>
+                <ul>
+                    <li th:each="theme : ${textObject.themes}" th:utext="${theme.libelle}">[[${theme.libelle}]]</li>
+                </ul>
+          </div>
+
+        </div>
+    </div>
+
+    <!-- Marquage Eulerian -->
+    <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'droit_national';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'accords_collectifs';
+
+      //page_category2
+      pageCategory2 = 'texte';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

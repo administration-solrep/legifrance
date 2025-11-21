@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816837</ID>
+<ANCIEN_ID>KTH92006XXX00000XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816837.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816837</CID>
+<NUM/>
+<TITRE/>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>SALAIRES</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE/>
+<DATE_DEBUT>1998-04-10</DATE_DEBUT>
+<DATE_FIN>1999-04-08</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666535" date_publi="2999-01-01" date_renseignee="T" date_signature="1998-04-10" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET9850293M" num="10" num_parution_jo="">
+<TITRE_TXT c_titre_court="Salaires" debut="1998-04-10" etat_juridique="ABROGE" fin="1999-04-08" id_txt="KALITEXT000005666535">Avenant n° 10 du 10 avril 1998 relatif aux salaires</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709933" debut="1998-04-10" etat="ABROGE" fin="1999-04-08" id="KALISCTA000005709933">Salaires et primes à compter du 1er janvier 1998</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-04-10" etat="ABROGE" fin="1999-04-08" id="KALIARTI000005816837" num="" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   rappellent les mesures prises le 7 novembre 1997, notamment en faveur des premiers niveaux de rémunérations (A, B et C), préalablement à la présente négociation. Ces mesures ont été concrétisées le 7 novembre 1997 dans le cadre de l'avenant n° 9 (étendu par arrêté du 7 janvier 1998).<p/>
+<p/>   Ils conviennent de plus, pour 1998, des dispositions suivantes :<p/>Article 1er<p/> Rémunération annuelle garantie (article 51)<p/>
+<p/>   L'article 51 est modifié comme suit :<p/>
+<p/>   " A compter du 1er janvier 1998, la rémunération annuelle garantie de la profession est fixée à 88 310 F brut. "<p/>Article 2<p/> Barème des rémunérations minimales annuelles garanties<p/>
+<p/>   Le barème des rémunérations minimales annuelles garanties, tel que figurant à la suite de l'article 54, est modifié comme suit, et applicable à compter du 1er janvier 1998 :<p/>
+<p/>
+<TABLE>
+<TR>
+<TD> NIVEAUX  </TD>
+<TD>  MONTANTS EN FRANCS  </TD>
+</TR>
+<TR>
+<TD>     A    </TD>
+<TD>       88 310         </TD>
+</TR>
+<TR>
+<TD>     B    </TD>
+<TD>       93 890         </TD>
+</TR>
+<TR>
+<TD>     C    </TD>
+<TD>      100 490         </TD>
+</TR>
+<TR>
+<TD>     D    </TD>
+<TD>      109 450         </TD>
+</TR>
+<TR>
+<TD>     E    </TD>
+<TD>      124 470         </TD>
+</TR>
+<TR>
+<TD>     F    </TD>
+<TD>      139 480         </TD>
+</TR>
+<TR>
+<TD>     G    </TD>
+<TD>      160 950         </TD>
+</TR>
+<TR>
+<TD>     H    </TD>
+<TD>      195 290         </TD>
+</TR>
+<TR>
+<TD>     I    </TD>
+<TD>      262 870         </TD>
+</TR>
+</TABLE>
+<p/>Article 3<p/> Personnel salarié à la mission (annexe 3)<p/>
+<p/>   Le point III " calcul de la rémunération d'une mission " de l'annexe 3 " personnel salarié à la mission " est modifié comme suit, à compter du 1er janvier 1998 :<p/>
+<p/>   " a) La mission effectuée par les médecins et infirmiers de transport se décompose :<p/>
+<p/>   - en temps de travail effectif ;<p/>
+<p/>   - en temps d'attente et de disponibilité pendant lesquels ils restent à la disposition de l'entreprise (non considéré comme du temps de travail effectif).<p/>
+<p/>   Compte tenu de ces éléments et des spécificités du transport sanitaire d'urgence, la durée quotidienne du travail peut atteindre 12 heures, et ce conformément à l'article D. 212-16 du code du travail.<p/>
+<p/>   Ils sont rémunérés conformément au barème suivant :<p/>
+<p/>   1. Evacuation sanitaire par avion spécial :<p/>
+<p/>   - indemnités de départ : médecins, 1 073 F ; infirmiers, 729 F ;<p/>
+<p/>   - taux horaire (temps de travail effectif et temps d'attente et de disponibilité) : médecins, 63 F ; infirmiers, 47 F.<p/>
+<p/>   2. Evacuation sanitaire par avion de ligne ou autres moyens de transport :<p/>
+<p/>   - indemnités de départ : médecins, 858 F ; infirmiers, 536 F ;<p/>
+<p/>   - taux horaire (temps de travail effectif et temps d'attente et de disponibilité) : médecins, 58 F ; infirmiers, 44 F.<p/>
+<p/>   Ces barèmes sont appliqués à tout médecin ou infirmier qu'il soit salarié à la mission ou en contrat à durée indéterminée lorsqu'il effectue des missions de transport. Ils sont réexaminés lors de la négociation annuelle.<p/>
+<p/>   b) Tous les autres salariés à la mission ne peuvent percevoir une rémunération inférieure au salaire minimum annuel garanti (pro rata temporis) du niveau A de la classification de la convention collective, soit une rémunération horaire de 51,30 F.<p/>
+<p/>   c) Les montants définis au présent article s'entendent tous les éléments de rémunération inclus. A cette rémunération s'ajoutent exclusivement les majorations relatives au travail effectué le jour du 1er mai, ainsi que l'indemnité légale de congés payés. "<p/>Article 4<p/> Réunions paritaires. - Frais de déplacement<p/>
+<p/>   L'article 7 f " indemnisation des salariés ", alinéa 3, est modifié comme suit à compter du jour de la signature du présent accord :<p/>
+<p/>   " Autres dépenses liées au déplacement :<p/>
+<p/>   - frais de repas lorsque le salarié n'engage aucune dépense d'hébergement : remboursement dans la limite de 101 F par repas ;<p/>
+<p/>   - frais d'hébergement et de repas : remboursement global dans la limite de 360 F par jour.<p/>
+<p/>   Ces montants seront réexaminés dans le cadre de la négociation annuelle. "<p/>Article 5<p/> Dispositions complémentaires<p/>
+<p/>   Les parties signataires conviennent également :<p/>
+<p/>   - concernant l'aménagement et la réduction du temps de travail, d'examiner, dès le 11 juin 1998, les dispositions de la loi d'orientation et d'incitation à la réduction du temps de travail, ainsi que de ses décrets d'application ;<p/>
+<p/>   - concernant plus particulièrement le compte épargne-temps, de reprendre la négociation au niveau atteint en juin 1997 ;<p/>
+<p/>   - concernant le capital de temps de formation, de revoir le texte de l'annexe n° 4 en portant le montant du capital de 300 à 400 heures rémunérées.<p/>
+<font color="808080">
+<em>   NOTA : Arrêté du 17 juillet 1998 art. 1 : Le point a de l'article 3 est étendu sous réserve de l'application de l'article L. 212-4 du code du travail dans sa rédaction issue de la loi n° 98-461 du 13 juin 1998.<p/>
+</em>
+</font>
+</CONTENU>
+</BLOC_TEXTUEL>
+<NOTA>
+<CONTENU>   NOTA : Arrêté du 17 juillet 1998 art. 1 : Le point a de l'article 3 est étendu sous réserve de l'application de l'article L. 212-4 du code du travail dans sa rédaction issue de la loi n° 98-461 du 13 juin 1998.<p/>
+</CONTENU>
+</NOTA>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Avenant n° 10 1998-04-10 BO conventions collectives 98-20 étendu par arrêté du 17 juillet 1998 JORF 28 juillet 1998</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Sociétés d'assistance</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3279</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

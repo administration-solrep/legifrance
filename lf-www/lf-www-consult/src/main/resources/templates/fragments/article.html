@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <article th:class="${article.isArticle() && article.getNum()==''?'summary-preface':'js-child list-article-consommation'}" th:fragment="displayArticle(article, texteCid, idComplement, withLink, searchParameter)" th:remove="${!article.isArticle()}?all">
+      <div th:attr="data-a=${article.jurisState == 'ABROGE'?'true':'false'}">
+        <th:block th:if="${article.jurisState != 'ABROGE'}">
+          <div>
+            <th:block th:if="${article.getNum()!='' && 'CODE'.equals(fondEnCours)}">
+              <p th:if="${withLink}" th:class="${article.getNum()==''?'':'name-article'}" th:data-anchor="${article.id}" th:id="${article.id+idComplement}">
+              <a th:if="${withLink && 'CODE'.equals(fondEnCours)}" th:id="link+${article.id+idComplement}"
+                 th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/codes/article_lc/'+article.getId() + (isCurrentDate == false ? ('/'+formattedConsultDate) : ''),searchParameter)}"
+                 th:href="${url}" th:text="(${article.getNum()=='' || article.getNum().toLowerCase().contains('annexe')}?'':'Article ')+${article.num}">Article L112-1</a>
+              <p th:if="${!withLink}" th:class="${article.getNum()==''?'':'name-article'}" th:data-anchor="${article.id}" th:id="${article.id+idComplement}" th:text="(${article.getNum().toLowerCase().contains('annexe')}?'':'Article ')+${article.num}">Article L112-1</p>
+            </th:block>
+            <th:block th:if="${article.getNum()!='' && !'CODE'.equals(fondEnCours)}">
+              <p th:if="${withLink}" th:class="${article.getNum()==''?'':'name-article'}" th:data-anchor="${article.id}" th:id="${article.id+idComplement}">
+              <a th:if="${withLink && 'JORF'.equals(fondEnCours)}" th:id="link+${article.id+idComplement}"
+                 th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/jorf/article_jo/'+article.getId() + (isCurrentDate == false ? ('/'+formattedConsultDate) : ''),searchParameter)}"
+                 th:href="${url}" th:text="(${article.getNum()=='' || article.getNum().toLowerCase().contains('annexe')}?'':'Article ')+${article.num}">Article L112-1</a>
+              <a th:if="${withLink && 'LODA'.equals(fondEnCours)}" th:id="link+${article.id+idComplement}"
+                 th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/loda/article_lc/'+article.getId() + (isCurrentDate == false ? ('/'+formattedConsultDate) : ''),searchParameter)}"
+                 th:href="${url}" th:text="(${article.getNum()=='' || article.getNum().toLowerCase().contains('annexe')}?'':'Article ')+${article.num}">Article L112-1</a>
+              <p th:if="${!withLink}" th:class="${article.getNum()==''?'':'name-article'}" th:data-anchor="${article.id}" th:id="${article.id+idComplement}" th:text="(${article.getNum().toLowerCase().contains('annexe')}?'':'Article ')+${article.num}">Article L112-1</p>
+            </th:block>
+            <th:block th:if="${article.getNum()=='' && 'CODE'.equals(fondEnCours)}">
+              <p th:if="${withLink}" th:class="name-article" th:data-anchor="${article.id}" aria-label="Article non numéroté" th:id="${article.id+idComplement}">
+              <a th:if="${withLink && 'CODE'.equals(fondEnCours)}" th:id="link+${article.id+idComplement}"
+                 th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/codes/article_lc/'+article.getId() + (isCurrentDate == false ? ('/'+formattedConsultDate) : ''),searchParameter)}"
+                 th:href="${url}">Article</a>
+              <p th:if="${!withLink}" th:class="name-article">Article</p>
+            </th:block>
+            <th:block th:if="${article.getNum()=='' && !'CODE'.equals(fondEnCours) && !'JORF'.equals(fondEnCours)}">
+              <p th:if="${withLink}" th:class="name-article" th:data-anchor="${article.id}" aria-label="Article non numéroté" th:id="${article.id+idComplement}">
+              <a th:if="${withLink && 'LODA'.equals(fondEnCours)}" th:id="link+${article.id+idComplement}"
+                 th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl('/loda/article_lc/'+article.getId() + (isCurrentDate == false ? ('/'+formattedConsultDate) : ''),searchParameter)}"
+                 th:href="${url}">Article</a>
+              <p th:if="${!withLink}" th:class="name-article" th:data-anchor="${article.id}" th:id="${article.id+idComplement}">Article</p>
+            </th:block>
+            <th:block th:if="${article.getNum()=='' && !'CODE'.equals(fondEnCours) && 'JORF'.equals(fondEnCours)}">
+              <span th:class="unnamed-article"></span>
+            </th:block>
+            <th:block th:if="${versionArticle!=null && article.id == elementIdAnchor}">
+              <p class="version-article">[[${versionArticle}]]</p>
+
+              <div th:if="${!article.lstLiensModifPar.isEmpty()}">
+                <p class="date" th:remove="${article.lstLiensModifPar.isEmpty()}?all">
+                  <a th:each="modification:${article.lstLiensModifPar}" th:href="${modification.url}" th:remove="${modification.url==null}?tag">[[${modification.modifType}]] [[${modification.linkTitle}]]<br/></a>
+                </p>
+              </div>
+            </th:block>
+            <th:block th:unless="${versionArticle!=null && article.id == elementIdAnchor}">
+              <p class="date" th:remove="${article.lstLiensModifPar.isEmpty()}?all">
+                <a th:each="modification:${article.lstLiensModifPar}" th:href="${modification.url}" th:remove="${modification.url==null}?tag">[[${modification.modifType}]] [[${modification.linkTitle}]]<br/></a>
+              </p>
+            </th:block>
+          </div>
+          <th:block th:if="${!article.isFullyModificator() && article.content != null}">
+
+            <div class="content" th:with="contenuHtml = ${article.content.replace('<p></p><p></p>','<p>').replace('<p></p>','<p>').replace('<<','< <').replace('>>','> >')}"
+              th:utext="${contenuHtml.endsWith('<p>')?contenuHtml.substring(0, contenuHtml.length() - 3):contenuHtml}">
+            </div>
+          </th:block>
+          <th:block th:if="${article.isFullyModificator()}">
+            <div class="content centered" th:if="${!article.lstLiensModif.isEmpty()}">
+              A modifié les dispositions suivantes<br/>
+              <ul>
+                <li th:each="lienModif : ${article.lstLiensModif}">[[${lienModif.modifType}]] <a th:href="${lienModif.url}" th:remove="${lienModif.url==null}?tag">[[${lienModif.linkTitle}]]</a></li>
+              </ul>
+            </div>
+            <div class="content" th:if="${article.lstLiensModif.isEmpty()}" th:utext="${article.content.replace('<p></p>','<br/>')}">
+            </div>
+          </th:block>
+          <th:block th:if="${article.nota!=null}">
+            <br/>
+            <div th:remove="${article.nota==null || article.nota==''}?all" class="nota" th:utext="${article.nota!=null?article.getNota().replace('<p></p>','<br/>'):''}">
+            </div>
+          </th:block>
+        </th:block>
+        <th:block th:if="${article.jurisState == 'ABROGE'}">
+          <p th:class="${articleTitle==''?'abrogated':'name-article abrogated'}" th:data-anchor="${article.id}" th:id="${article.id+idComplement}" th:with="articleTitle = (${article.getNum()=='' || article.getNum().toLowerCase().contains('Annexe')}?'':'Article ')+${article.num}">
+            [[${articleTitle}]] (abrogé)
+          </p>
+          <th:block th:if="${versionArticle!=null && article.id == elementIdAnchor}">
+            <h6 class="version-article">[[${versionArticle}]]</h6>
+            <br/>
+          </th:block>
+          <div>
+            <p class="date" th:remove="${article.lstLiensModifPar.isEmpty()}?all">
+              <a th:each="modification:${article.lstLiensModifPar}" th:href="${modification.url}" th:remove="${modification.url==null}?tag">[[${modification.modifType}]] [[${modification.linkTitle}]]<br/></a>
+            </p>
+          </div>
+          <th:block th:if="${article.content != null}">
+
+            <div class="content content-abrogated" th:with="contenuHtml = ${article.content.replace('<p></p><p></p>','<p>').replace('<p></p>','<p>').replace('<<','< <').replace('>>','> >')}"
+              th:utext="${contenuHtml.endsWith('<p>')?contenuHtml.substring(0, contenuHtml.length() - 3):contenuHtml}">
+            </div>
+          </th:block>
+        </th:block>
+        <div class="tabs-secondary tabs-main" th:if="${(!#strings.isEmpty(article.content) or !#strings.isEmpty(article.num))}">
+          <th:block th:remove="${'JORF'.equals(fondEnCours) and (( (chronolegiObject!=null and chronolegiObject.isAffichable == false) or (afficheOngletVersion!=null and afficheOngletVersion == false)) or (article.isMultipleVersions!=null and article.isMultipleVersions == false))}?all">
+            <button class="js-tab-secondary tabs__link ajax-load-tab-revision tab-first-order" tabindex="0" th:data-textecid="${texteCid}" th:data-articlecid="${article.cid}" th:data-articleid="${article.id}" th:data-num="${article.num}" aria-expanded="false" th:id="'tip-tab-revision-'+${article.id+idComplement}+'-button'" th:data-tip="'tip-tab-revision-'+${article.id+idComplement}"
+                th:data-fond="${fondEnCours}" th:aria-describedby="${article.id+idComplement}" th:data-complement="${idComplement}" th:data-abrogated="${article.isAbrogated()?'true':'false'}" onclick="eulerianClick(this, 'Versions')">
+              [[#{article.versions}]]
+            </button>
+            <div th:id="'tip-tab-revision-'+${article.id+idComplement}" class="tabs-secondary-content" aria-hidden="true">
+              <div class="hidden-element js-first" tabindex="-1">[[#{article.versions}]]</div>
+              <div th:id="'tip-tab-revision-'+${article.id+idComplement}+'-content'" class="loader"></div>
+            </div>
+          </th:block>
+          <th:block th:if="${article.isComporteLiens()}">
+            <button class="js-tab-secondary tabs__link ajax-load-tab-liens tab-second-order" tabindex="0" th:data-textecid="${texteCid}" th:data-articlecid="${article.cid}" th:data-articleid="${article.id}" aria-expanded="false" th:id="'tip-tab-liens-'+${article.id+idComplement}+'-button'" th:data-tip="'tip-tab-liens-'+${article.id+idComplement}" th:aria-describedby="${article.id+idComplement}" onclick="eulerianClick(this, 'LiensRelatifs')">
+              [[#{article.liens}]]
+            </button>
+            <div th:id="'tip-tab-liens-'+${article.id+idComplement}" class="tabs-secondary-content" aria-hidden="true">
+              <div class="hidden-element js-first" tabindex="-1">[[#{article.liens}]]</div>
+              <div th:id="'tip-tab-liens-'+${article.id+idComplement}+'-content'" class="loader"></div>
+            </div>
+          </th:block>
+          <th:block th:if="${article.isComporteLiensSP()}">
+            <button class="js-tab-secondary tabs__link ajax-load-tab-liens-service-public tab-third-order" tabindex="0" th:data-textecid="${texteCid}" th:data-articlecid="${article.cid}" th:data-articleid="${article.id}" data-context="article" aria-expanded="false" th:id="'tip-tab-liens-sp-'+${article.id+idComplement}+'-button'" th:data-tip="'tip-tab-liens-sp-'+${article.id+idComplement}" th:aria-describedby="${article.id+idComplement}" onclick="eulerianClick(this, 'InformationsPratiques')">
+              [[#{article.liens.service.public}]]
+            </button>
+            <div th:id="'tip-tab-liens-sp-'+${article.id+idComplement}" class="tabs-secondary-content" aria-hidden="true">
+              <div class="hidden-element js-first" tabindex="-1">[[#{article.liens.service.public}]]</div>
+              <div th:id="'tip-tab-liens-sp-'+${article.id+idComplement}+'-content'" class="loader"></div>
+            </div>
+          </th:block>
+        </div>
+      </div>
+    </article>
+  </body>
+</html>

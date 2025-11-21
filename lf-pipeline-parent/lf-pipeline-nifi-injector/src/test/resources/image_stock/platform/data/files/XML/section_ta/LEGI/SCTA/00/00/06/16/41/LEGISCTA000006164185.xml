@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>CHAPITRE Ier : Compétences juridictionnelles</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006164185</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180765" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180765" isParent="T" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/07/LEGISCTA000006180765.xml">Section 1 : Jugement des comptes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180794" debut="2003-03-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180794" isParent="T" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/18/07/LEGISCTA000006180794.xml">Section 2 : Contrôle de l'apurement administratif des comptes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180766" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006180766" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/18/07/LEGISCTA000006180766.xml">Section 3 : Condamnation des comptables à l'amende</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115553" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115553">LIVRE II : Les chambres régionales et territoriales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134870" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134870">PREMIÈRE PARTIE : Les chambres régionales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148707" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148707">TITRE III : Compétences et attributions</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

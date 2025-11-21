@@ -1,0 +1,51 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>fr.gouv.lf.www</groupId>
+    <artifactId>lf-www-parent</artifactId>
+    <version>${revision}</version>
+  </parent>
+  <artifactId>lf-www-consult</artifactId>
+  <name>lf-www-consult</name>
+  <description>Module gérant l'affichage des documents de légifrance</description>
+
+  <dependencies>
+    <!-- project dependencies -->
+    <dependency>
+      <groupId>fr.gouv.lf.engine</groupId>
+      <artifactId>lf-engine-api-client</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-core</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-security</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-search</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.www</groupId>
+      <artifactId>lf-www-list</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>fr.gouv.lf.rmi</groupId>
+      <artifactId>lf-rmi-api</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>joda-time</groupId>
+      <artifactId>joda-time</artifactId>
+      <version>2.14.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-validation</artifactId>
+    </dependency>
+
+  </dependencies>
+</project>

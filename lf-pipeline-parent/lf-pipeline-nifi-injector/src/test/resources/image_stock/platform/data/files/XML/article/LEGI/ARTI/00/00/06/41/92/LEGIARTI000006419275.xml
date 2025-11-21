@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419275</ID>
+<ANCIEN_ID>ABIACXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/92/LEGIARTI000006419275.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419275</CID>
+<NUM>1</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<DATE_DEBUT>1999-08-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000396445" date_publi="1999-08-22" date_renseignee="T" date_signature="1999-08-16" mesure_nominative="F" ministere="MINISTERE DE LA JUSTICE" nature="ARRETE" nature_ordre="5" nor="JUSC9920510A" num="" num_parution_jo="0194">
+<TITRE_TXT c_titre_court="Arrêté du 16 août 1999" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000396445">Arrêté du 16 août 1999 fixant l'étendue minimale des vérifications à effectuer pour les contrôles des administrateurs judiciaires et des mandataires judiciaires à la liquidation des entreprises</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 août 1999" debut="1999-08-22" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005628418">Arrêté du 16 août 1999 fixant l'étendue minimale des vérifications à effectuer pour les contrôles des administrateurs judiciaires et des mandataires judiciaires à la liquidation des entreprises</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1999-08-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419275" num="1" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>  Loi n° 2003-7 2003-01-03 art. 13 II : Dans toutes les dispositions législatives ou réglementaires de la présente loi les mots " mandataires judiciaires à la liquidation des entreprises " sont remplacés par les mots " mandataires judiciaires au redressement et à la liquidation des entreprises ".<p/>
+<p/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>Les contrôleurs désignés conformément aux dispositions de <a alt="Décret n°85-1389 du 27 décembre 1985 - art. 54-19 (Ab)" href="/affichTexteArticle.do?cidTexte=JORFTEXT000000688578&amp;idArticle=LEGIARTI000006412198&amp;dateTexte=&amp;categorieLien=cid">l'article 54-19</a> du décret n° 85-1389 du 27 décembre 1985 modifié pour effectuer les contrôles biennaux et occasionnels des administrateurs judiciaires et des mandataires judiciaires à la liquidation des entreprises doivent concomitamment procéder aux vérifications minimales prévues aux documents annexés au présent arrêté. <p/>
+<p/>A l'issue du contrôle, un rapport commun est établi par les contrôleurs.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000688578" datedebut="2004-06-11" datepublitexte="1985-12-29" datesignatexte="1985-12-27" id="LEGIARTI000006412198" naturetexte="DECRET" nortexte="" num="54-19" numtexte="85-1389" sens="source" typelien="CITATION">Décret n°85-1389 du 27 décembre 1985 - art. 54-19 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 4 : Dispositions communes.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-03-28</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006161565</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2016-12-30" id="LEGIARTI000006269948" num="D711-67" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033739449" num="D711-67" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2010-12-03" id="LEGIARTI000006269949" num="D711-67-1" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-12-03" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000023160824" num="D711-67-1" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269950" num="D711-67-2" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269951" num="D711-67-3" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2010-08-07" id="LEGIARTI000006269952" num="D711-67-4" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-08-07" etat="MODIFIE" fin="2010-12-03" id="LEGIARTI000022682733" num="D711-67-4" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2010-12-03" etat="MODIFIE" fin="2015-05-17" id="LEGIARTI000023160819" num="D711-67-4" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2015-05-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030610373" num="D711-67-4" ordre="214745" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2010-08-07" id="LEGIARTI000006269953" num="D711-67-5" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-08-07" etat="MODIFIE" fin="2016-12-30" id="LEGIARTI000022682795" num="D711-67-5" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033739446" num="D711-67-5" ordre="257694" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269954" num="D711-67-6" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2010-08-07" id="LEGIARTI000006269955" num="D711-67-7" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-08-07" etat="ABROGE" fin="2010-12-03" id="LEGIARTI000022682774" num="D711-67-7" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-07-01" etat="MODIFIE" fin="2010-08-07" id="LEGIARTI000006269956" num="D711-67-8" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-08-07" etat="ABROGE" fin="2010-12-03" id="LEGIARTI000022682524" num="D711-67-8" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-28" etat="MODIFIE" fin="2007-09-06" id="LEGIARTI000006269941" num="R711-68" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-09-06" etat="MODIFIE" fin="2010-08-07" id="LEGIARTI000006269942" num="R711-68" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2010-08-07" etat="MODIFIE" fin="2010-12-03" id="LEGIARTI000022682521" num="R711-68" ordre="472439" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2010-12-03" etat="MODIFIE" fin="2013-05-06" id="LEGIARTI000023160828" num="R711-68" ordre="472439" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2013-05-06" etat="MODIFIE" fin="2016-05-13" id="LEGIARTI000027394616" num="R711-68" ordre="472439" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2016-05-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032518246" num="R711-68" ordre="472439" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2007-03-28" etat="ABROGE" fin="2007-07-01" id="LEGIARTI000006269943" num="R711-69" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-12-03" etat="ABROGE" fin="2013-04-18" id="LEGIARTI000023160830" num="D711-69" ordre="515388" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-03-28" etat="MODIFIE" fin="2010-12-03" id="LEGIARTI000006269944" num="R711-70" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-12-03" etat="MODIFIE" fin="2015-05-17" id="LEGIARTI000023160834" num="R711-70" ordre="558337" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-05-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030610486" num="R711-70" ordre="558337" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-03-28" etat="MODIFIE" fin="2010-08-07" id="LEGIARTI000006269945" num="R711-71" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-08-07" etat="MODIFIE" fin="2010-12-03" id="LEGIARTI000022682731" num="R711-71" ordre="601286" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2010-12-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023160837" num="R711-71" ordre="601286" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2010-12-03" etat="MODIFIE" fin="2015-05-17" id="LEGIARTI000023160839" num="D711-71-1" ordre="622760" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-05-17" etat="MODIFIE" fin="2016-05-13" id="LEGIARTI000030610370" num="D711-71-1" ordre="622760" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-05-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032518242" num="D711-71-1" ordre="622760" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006269946" num="R711-72" ordre="644235" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-03-28" etat="MODIFIE" fin="2016-05-13" id="LEGIARTI000006269947" num="R711-73" ordre="687184" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-05-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032518238" num="R711-73" ordre="687184" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2008-01-06" etat="MODIFIE" fin="2016-12-30" id="LEGIARTI000017961067" num="R711-74" ordre="1074085415" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033739439" num="R711-74" ordre="1074085415" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2008-01-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000017961064" num="R711-74-1" ordre="1610784531" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-01-06" etat="MODIFIE" fin="2016-12-30" id="LEGIARTI000017961062" num="D711-75" ordre="1879134089" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033739436" num="D711-75" ordre="1879134089" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2008-01-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000017961060" num="R711-75-1" ordre="2013308868" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-01-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000017961058" num="D711-75-2" ordre="2080396257" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-01-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000017961055" num="R711-75-3" ordre="2113939952" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006083283" debut="2007-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006083283">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006113781" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006113781">LIVRE VII : Des juridictions commerciales et de l'organisation du commerce.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133274" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133274">TITRE Ier : Du réseau des chambres de  commerce et d'industrie.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146288" debut="2007-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146288">Chapitre Ier : De l'organisation et des missions du réseau des chambres de commerce et d'industrie.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section I : Modalités de recouvrement et mesures préalables aux poursuites</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1982-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163155</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2002-03-31" etat="ABROGE" fin="2004-11-01" id="LEGIARTI000006316467" num="R254-1" ordre="2684" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2012-02-23" etat="MODIFIE" fin="2015-08-06" id="LEGIARTI000025393311" num="R*256-1" ordre="5368" origine="LEGI" version="8.0"/>
+<LIEN_ART debut="2015-08-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030974810" num="R*256-1" ordre="5368" origine="LEGI" version="9.0"/>
+<LIEN_ART debut="2011-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024679204" num="R*256-2" ordre="8052" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2011-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024679207" num="R*256-3" ordre="10736" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2006-08-31" id="LEGIARTI000006316485" num="R*256-4" ordre="13420" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2006-08-31" etat="ABROGE" fin="2011-10-01" id="LEGIARTI000006316489" num="R*256-5" ordre="16104" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2011-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024679209" num="R*256-6" ordre="18788" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="2006-08-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006316497" num="R*256-7" ordre="21472" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2011-10-01" etat="MODIFIE" fin="2013-12-22" id="LEGIARTI000024678989" num="R256-8" ordre="24156" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="2013-12-22" etat="MODIFIE" fin="2014-08-23" id="LEGIARTI000028360494" num="R256-8" ordre="24156" origine="LEGI" version="8.0"/>
+<LIEN_ART debut="2014-08-23" etat="MODIFIE" fin="2015-06-06" id="LEGIARTI000029389139" num="R256-8" ordre="24156" origine="LEGI" version="9.0"/>
+<LIEN_ART debut="2015-06-06" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000030680341" num="R256-8" ordre="24156" origine="LEGI" version="10.0"/>
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2017-03-25" id="LEGIARTI000031794847" num="R256-8" ordre="24156" origine="LEGI" version="11.0"/>
+<LIEN_ART debut="2017-03-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034268149" num="R256-8" ordre="24156" origine="LEGI" version="12.0"/>
+<LIEN_ART debut="1993-08-18" etat="ABROGE" fin="2011-10-01" id="LEGIARTI000006316507" num="R*257-1" ordre="26840" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1993-08-18" etat="ABROGE" fin="2011-10-01" id="LEGIARTI000006316499" num="R*257-2" ordre="29524" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2011-10-01" etat="TRANSFERE" fin="2012-05-07" id="LEGIARTI000024670321" num="R*257-0 A" ordre="32208" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-05-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025828469" num="R*257-0 A-1" ordre="33550" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2011-10-01" etat="TRANSFERE" fin="2012-05-07" id="LEGIARTI000024670323" num="R*257-0 B" ordre="34892" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2012-05-07" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000025828471" num="R*257-0 B-1" ordre="36234" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034578210" num="R*257-0 B-1" ordre="36234" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2012-05-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025828473" num="R*257-0 B-2" ordre="36905" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2011-10-01" etat="TRANSFERE" fin="2012-05-07" id="LEGIARTI000024670325" num="R*257-0 C" ordre="37576" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-04-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020529641" num="R257 B-1" ordre="40260" origine="LEGI" version="1.0"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006180170" debut="1982-01-01" etat="ABROGE" fin="2004-11-01" id="LEGISCTA000006180170" isParent="T" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180170.xml">I : Impôts recouvrés par les comptables du Trésor.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180180" debut="1993-08-18" etat="PERIME" fin="2012-03-16" id="LEGISCTA000006180180" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180180.xml">II : Impôts recouvrés par les comptables de la direction générale des impôts ou de la direction générale des douanes et droits indirects</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000020528093" debut="2009-04-18" etat="PERIME" fin="2012-03-16" id="LEGISCTA000020529646" isParent="F" niv="6" ordre="107372" url="/LEGI/SCTA/00/00/20/52/96/LEGISCTA000020529646.xml">III : Dispositions communes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180181" debut="1993-03-11" etat="ABROGE" fin="1994-09-02" id="LEGISCTA000006180181" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180181.xml">II : Impôts recouvrés par les comptables de la direction générale de impôts ou de la direction générale des douanes et droits indirects.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180171" debut="1982-01-01" etat="ABROGE" fin="1993-08-18" id="LEGISCTA000006180171" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/06/18/01/LEGISCTA000006180171.xml">II : Impôts recouvrés par les comptables de la direction générale des impôts.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069583" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Livre des procédures fiscales" debut="1938-06-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069583">Livre des procédures fiscales</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084356" debut="1981-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084356">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114562" debut="1981-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114562">Deuxième partie : Partie réglementaire, décrets</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133986" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133986">Titre IV : Le recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147391" debut="1982-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147391">Chapitre premier : Les procédures de recouvrement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

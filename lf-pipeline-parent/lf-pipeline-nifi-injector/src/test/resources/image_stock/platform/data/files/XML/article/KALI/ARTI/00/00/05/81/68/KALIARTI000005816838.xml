@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816838</ID>
+<ANCIEN_ID>KTH92007XXX00000XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816838.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816838</CID>
+<NUM/>
+<TITRE/>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>SALAIRES</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE/>
+<DATE_DEBUT>1999-04-08</DATE_DEBUT>
+<DATE_FIN>2004-07-23</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666537" date_publi="2999-01-01" date_renseignee="T" date_signature="1999-04-08" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET9950520M" num="12" num_parution_jo="">
+<TITRE_TXT c_titre_court="Salaires" debut="1999-04-08" etat_juridique="ABROGE" fin="2004-07-23" id_txt="KALITEXT000005666537">Avenant n° 12 du 8 avril 1999 relatif aux salaires</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709935" debut="1999-04-08" etat="ABROGE" fin="2004-07-23" id="KALISCTA000005709935">Salaires et primes à compter du 1er janvier 1999</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-04-08" etat="ABROGE" fin="2004-07-23" id="KALIARTI000005816838" num="" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>Article 1er<p/> Rémunération annuelle garantie (art. 51)<p/>
+<p/>   L'article 51 est modifié comme suit :<p/>
+<p/>   " A compter du 1er janvier 1999, la rémunération annuelle garantie de la profession est fixée à 88 840 F bruts. "<p/>Article 2<p/> Barème des rémunérations minimales annuelles garanties<p/>
+<p/>   Le barème des rémunérations annuelles garanties, tel que figurant à la suite de l'article 54, est modifié comme suit, et applicable à compter du 1er janvier 1999 :<p/>
+<p/>
+<TABLE>
+<TR>
+<TD>  NIVEAU    </TD>
+<TD> MONTANT (en francs)  </TD>
+</TR>
+<TR>
+<TD>     A      </TD>
+<TD>       88 840         </TD>
+</TR>
+<TR>
+<TD>     B      </TD>
+<TD>       94 450         </TD>
+</TR>
+<TR>
+<TD>     C      </TD>
+<TD>      101 090         </TD>
+</TR>
+<TR>
+<TD>     D      </TD>
+<TD>      110 110         </TD>
+</TR>
+<TR>
+<TD>     E      </TD>
+<TD>      125 220         </TD>
+</TR>
+<TR>
+<TD>     F      </TD>
+<TD>      140 320         </TD>
+</TR>
+<TR>
+<TD>     G      </TD>
+<TD>      161 920         </TD>
+</TR>
+<TR>
+<TD>     H      </TD>
+<TD>      196 460         </TD>
+</TR>
+<TR>
+<TD>     I      </TD>
+<TD>      264 450         </TD>
+</TR>
+</TABLE>
+<p/>Article 3<p/> Personnel salarié à la mission (annexe III)<p/>
+<p/>   Le point III " Calcul de la rémunération d'une mission " de l'annexe III " Personnel salarié à la mission " est modifié comme suit à compter du 1er janvier 1999 :<p/>
+<p/>   " a) La mission effectuée par les médecins et infirmiers de transport se décompose :<p/>
+<p/>   - en temps de travail effectif, qui est notamment celui pendant lequel le malade est pris en charge ;<p/>
+<p/>   - en temps d'attente et de présence non active, pendant lesquels ils restent à la disposition de l'entreprise, et en temps de repos, dont la durée varie en fonction de la mission.<p/>
+<p/>   Compte tenu de ces éléments, et des spécificités du transport sanitaire d'urgence :<p/>
+<p/>   - la durée quotidienne du travail effectif peut atteindre 12 heures, et ce conformément à l'article D. 212-16 du code du travail ;<p/>
+<p/>   - leur rémunération est établie conformément aux barèmes suivants :<p/>
+<p/> :-----------------------------------:<p/> 1. ÉVACUATION SANITAIRE PAR AVION SPÉCIAL<p/>
+<p/> Médecins<p/>
+<p/>   Indemnités de départ 1 080 F<p/>
+<p/>   Taux horaire (temps de travail effectif, et temps d'attente et de présence non active, ainsi que de repos) 64 F<p/>
+<p/> Infirmiers<p/>
+<p/>   Indemnités de départ 734 F<p/>
+<p/>   Taux horaire (temps de travail effectif, et temps d'attente et de présence non active, ainsi que de repos) 47 F<p/>
+<p/>
+<TABLE/>
+<p/>
+<p/>   Ces barèmes sont appliqués à tout médecin ou infirmier, qu'il soit salarié à la mission ou en contrat à durée indéterminée, lorsqu'il effectue des missions de transport. Ils sont réexaminés lors de la négociation annuelle. <p/>   b) Tous les autres salariés à la mission ne peuvent percevoir une rémunération inférieure au salaire minimum annuel garanti (pro rata temporis) du niveau A de la classification de la convention collective, soit une rémunération horaire de 51,62 F.<p/>   c) Les montants définis au présent article s'entendent tous éléments de rémunération inclus. A cette rémunération s'ajoutent exclusivement les majorations relatives au travail effectué le jour du 1er mai, ainsi que l'indemnité légale de congés payés. "<font color="808080">
+<em>   NOTA : Arrêté du 23 juin 1999 art. 1 : Le deuxième tiret du premier alinéa du paragraphe a de l'article 3 est étendu sous réserve de l'application de l'article L. 212-4 du code du travail.<p/>
+</em>
+</font>
+</CONTENU>
+</BLOC_TEXTUEL>
+<NOTA>
+<CONTENU>   NOTA : Arrêté du 23 juin 1999 art. 1 : Le deuxième tiret du premier alinéa du paragraphe a de l'article 3 est étendu sous réserve de l'application de l'article L. 212-4 du code du travail.<p/>
+</CONTENU>
+</NOTA>
+<LIENS>
+<LIEN cidtexte="KALITEXT000005666465" datedebut="1994-04-13" datepublitexte="2999-01-01" datesignatexte="1994-04-13" id="KALITEXT000005666465" naturetexte="Convention collective nationale " nortexte="ASET9450489M" num="" numtexte="" sens="source" typelien="RATTACHEMENT">1801</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Avenant n° 12 1999-04-08 BO conventions collectives 99-17 étendu par arrêté du 23 juin 1999 JORF 2 juillet 1999</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Sociétés d'assistance</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3279</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

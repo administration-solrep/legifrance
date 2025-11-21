@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre 2 : Dispositions transitoires.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006089656</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416995" num="28" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416996" num="29" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416997" num="30" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416998" num="31" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006416999" num="32" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006417000" num="33" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006417001" num="34" ordre="300643" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000796136" date_publi="2007-10-24" date_renseignee="T" date_signature="2007-10-22" mesure_nominative="F" ministere="MINISTERE DE L'ECOLOGIE, DU DEVELOPPEMENT ET DE L'AMENAGEMENT DURABLES" nature="DECRET" nature_ordre="4" nor="DEVA0758111D" num="2007-1511" num_parution_jo="0247">
+<TITRE_TXT c_titre_court="Décret n°2007-1511 du 22 octobre 2007" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000796136">Décret n° 2007-1511 du 22 octobre 2007 modifiant le décret n° 90-998 du 8 novembre 1990 portant statut du corps des ingénieurs du contrôle de la navigation aérienne</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-1511 du 22 octobre 2007" debut="2007-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006057133">Décret n°2007-1511 du 22 octobre 2007 modifiant le décret n° 90-998 du 8 novembre 1990 portant statut du corps des ingénieurs du contrôle de la navigation aérienne</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

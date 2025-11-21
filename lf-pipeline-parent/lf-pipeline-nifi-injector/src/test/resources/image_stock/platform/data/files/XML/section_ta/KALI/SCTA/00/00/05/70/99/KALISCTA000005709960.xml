@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>CINQUIEME PARTIE : DISPOSITIONS PARTICULIERES AUX CADRES</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1969-01-01</DATE_DEBUT>
+<DATE_FIN>2003-04-23</DATE_FIN>
+<CID>KALISCTA000005709960</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744954" debut="1969-01-01" etat="ABROGE" fin="2003-04-23" id="KALISCTA000005744954" isParent="F" niv="2" ordre="687184" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744954.xml">Déplacements de longue durée et changement de résidence</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744955" debut="1969-01-01" etat="ABROGE" fin="2003-04-23" id="KALISCTA000005744955" isParent="F" niv="2" ordre="730133" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744955.xml">Rémunération</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744956" debut="1969-01-01" etat="ABROGE" fin="2003-04-23" id="KALISCTA000005744956" isParent="F" niv="2" ordre="773082" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744956.xml">Préavis ou délai-congé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744957" debut="1969-01-01" etat="ABROGE" fin="2003-04-23" id="KALISCTA000005744957" isParent="F" niv="2" ordre="816031" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744957.xml">Ancienneté</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744958" debut="1974-01-15" etat="ABROGE" fin="2003-04-23" id="KALISCTA000005744958" isParent="F" niv="2" ordre="858980" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744958.xml">Indemnité de licenciement et de mise à la retraite</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744959" debut="1976-05-26" etat="ABROGE" fin="2003-04-23" id="KALISCTA000005744959" isParent="F" niv="2" ordre="901929" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744959.xml">Secret professionnel et clause de non-concurrence</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744960" debut="1973-07-17" etat="ABROGE" fin="2003-04-23" id="KALISCTA000005744960" isParent="F" niv="2" ordre="944878" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744960.xml">Fusion, concentration</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744961" debut="1969-01-01" etat="ABROGE" fin="2003-04-23" id="KALISCTA000005744961" isParent="F" niv="2" ordre="987827" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744961.xml">Formation, information, consultation</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666590" date_publi="2999-01-01" date_renseignee="T" date_signature="1969-01-09" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 9 janvier 1969" debut="1969-01-09" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666590">Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971.</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>21-2A</CODE>
+<CODE>21-2B</CODE>
+<CODE>21-2E</CODE>
+<CODE>21-2G</CODE>
+<CODE>21-2L</CODE>
+<CODE>22-1J</CODE>
+<CODE>22-2C</CODE>
+<CODE>25-2G</CODE>
+</CODES_NOMENCLATURES>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

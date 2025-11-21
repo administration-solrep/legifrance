@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'consultation-jurisprudence')}">
+<body th:remove="tag">
+  <div class="content">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+
+    <h1 th:class="${#strings.length(textObject.title)<200}?main-title:main-title-light" th:utext="${textObject.title}"></h1>
+
+          <div class="frame-block print-sommaire">
+            <div>
+              <h2 class="title horsAbstract print-black" th:utext="'Décision n° '+${textObject.num}+' '+${textObject.nature}">Décision n° [[${textObject.num}]] [[${textObject.nature}]]</h2>
+              <ul>
+                <li th:if="${textObject.titreJo !=null}"><a th:href="${textObject.getUrlJo()}" th:remove="${textObject.getUrlJo() == null}?tag" th:utext="${textObject.titreJo}">[[${textObject.titreJo}]]</a></li>
+                <li th:if="${textObject.nor != null}" th:utext="'NOR : '+${textObject.nor}">NOR : [[${textObject.nor}]]</li>
+                <li th:if="${textObject.ecli != null}" th:utext="${textObject.ecli}">[[${textObject.ecli}]]</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li><a th:href="'/jorf/id/'+${textObject.jorfText}" th:remove="${textObject.jorfText == null}?tag" th:utext="'Version JORF de la décision n° '+${textObject.num}+' '+${textObject.nature}">Version JORF de la décision n° [[${textObject.num}]] [[${textObject.nature}]]</a></li>
+                <li th:if="${textObject.urlConstit !=null}"><a th:href="${textObject.urlConstit}" target="_blank" rel="noopener noreferrer nofollow" th:title="'Décision n° ' + ${textObject.num} + ' ' + ${textObject.nature} + ' sur le site du Conseil constitutionnel (nouvelle fenêtre)'" th:utext="'Décision n° '+${textObject.num}+' '+${textObject.nature}+' sur le site du Conseil constitutionnel'">Décision n° [[${textObject.num}]] [[${textObject.nature}]] sur le site du Conseil constitutionnel</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <th:block th:if="${textObject.title!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+          <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+          <div class="content-page">
+            <h2 class="title">Texte intégral</h2>
+            <div th:utext="${textObject.html}"></div>
+          </div>
+          <div th:if="${textObject.getIdConteneur()!= null}" class="saisine-link">
+            <a th:href="'/jorf/jo/id/'+${textObject.getIdConteneur()}">Saisine(s) et observations du Gouvernement</a>
+          </div>
+        </div>
+    </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'droit_national';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'jurisprudence';
+
+      //page_category2
+      pageCategory2 = 'constitutionnelle';
+
+      //page_category3
+      pageCategory3 = 'texte';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('page_category3', pageCategory3);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

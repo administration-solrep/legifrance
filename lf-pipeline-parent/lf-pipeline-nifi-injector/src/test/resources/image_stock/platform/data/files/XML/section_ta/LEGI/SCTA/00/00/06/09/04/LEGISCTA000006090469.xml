@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Annexes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1997-01-07</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006090469</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1997-01-07" etat="MODIFIE" fin="2008-11-15" id="LEGIARTI000006433181" num="ANNEXE" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-11-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000019763857" num="ANNEXE" ordre="42949" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000746694" date_publi="1997-01-07" date_renseignee="T" date_signature="1996-12-27" mesure_nominative="F" ministere="MINISTERE DE LA POSTE, DES TELECOMMUNICATIONS ET DE L'ESPACE" nature="ARRETE" nature_ordre="5" nor="MIPP9600535A" num="" num_parution_jo="0005">
+<TITRE_TXT c_titre_court="Arrêté du 27 décembre 1996" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000746694">Arrêté du 27 décembre 1996 portant autorisation d'établissement d'un réseau    ouvert au public en vue de l'exploitation de tous services de    télécommunications LEX 3</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 décembre 1996" debut="1997-01-07" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005622564">Arrêté du 27 décembre 1996 portant autorisation d'établissement d'un réseau ouvert au public en vue de l'exploitation de tous services de télécommunications LEX 3</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

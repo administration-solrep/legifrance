@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>2 : Mesures en faveur de la recherche, du bâtiment</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1996-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163188</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006319413" num="73" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319414" num="74" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006319415" num="75" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319417" num="76" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319418" num="77" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319419" num="78" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319420" num="79" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006319421" num="80" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319422" num="81" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319423" num="82" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319424" num="83" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006319425" num="84" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319426" num="85" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319428" num="86" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319429" num="87" ordre="644235" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319430" num="88" ordre="687184" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319431" num="89" ordre="730133" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319432" num="90" ordre="773082" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319433" num="91" ordre="816031" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319434" num="92" ordre="858980" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006319435" num="93" ordre="901929" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006319436" num="94" ordre="944878" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000191068" date_publi="1995-12-31" date_renseignee="T" date_signature="1995-12-30" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="ECOX9500136L" num="95-1346" num_parution_jo="0304">
+<TITRE_TXT c_titre_court="Loi" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000191068">LOI de finances pour 1996  (n° 95-1346 du 30 décembre 1995)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 95-1346 du 30 décembre 1995" debut="1996-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005620086">Loi n° 95-1346 du 30 décembre 1995 de finances pour 1996 (1)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084584" debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084584">Deuxième partie : Moyens des services et dispositions spéciales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114734" debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114734">Titre I : Dispositions applicables à l'année 1996</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134109" debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134109">III : Dispositions diverses</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147486" debut="1996-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147486">A : Mesures fiscales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

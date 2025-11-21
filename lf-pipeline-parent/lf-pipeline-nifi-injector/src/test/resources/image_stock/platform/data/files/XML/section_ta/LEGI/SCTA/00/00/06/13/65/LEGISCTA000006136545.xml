@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 3 : Dispositions relatives aux ingénieurs et personnels techniques de la recherche.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1988-04-28</DATE_DEBUT>
+<DATE_FIN>2006-01-07</DATE_FIN>
+<CID>LEGISCTA000006136545</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456271" num="32" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456272" num="33" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456273" num="34" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456274" num="35" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456275" num="36" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456276" num="37" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456277" num="38" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456278" num="39" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456279" num="40" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456280" num="41" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGIARTI000006456281" num="42" ordre="472439" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000873855" date_publi="1988-04-28" date_renseignee="T" date_signature="1988-04-21" mesure_nominative="F" ministere="" nature="DECRET" nature_ordre="4" nor="RESY8800360D" num="88-451" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°88-451 du 21 avril 1988" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000873855">Décret n°88-451 du 21 avril 1988 RELATIF AUX STATUTS PARTICULIERS DES CORPS DE FONCTIONNAIRES DE L'INSTITUT NATIONAL D'ETUDES DEMOGRAPHIQUES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°88-451 du 21 avril 1988" debut="1988-04-28" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070951">Décret n°88-451 du 21 avril 1988 relatif aux statuts particuliers des corps de fonctionnaires de l'Institut national d'études démographiques</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006092008" debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGISCTA000006092008">TITRE II : DISPOSITIONS TRANSITOIRES</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118392" debut="1988-04-28" etat="ABROGE" fin="2006-01-07" id="LEGISCTA000006118392">CHAPITRE Ier : Dispositions relatives à la titularisation des personnels contractuels</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

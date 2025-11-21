@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xml>
+<configuration>
+
+	<include resource="org/springframework/boot/logging/logback/defaults.xml" />
+    <include resource="org/springframework/boot/logging/logback/console-appender.xml" />
+
+	<appender name="FILE" class="ch.qos.logback.core.FileAppender">
+		<file>${LOG_PATH:-${LOG_TEMP:-${java.io.tmpdir:-/tmp}}}/spring.log</file>
+		<append>true</append>
+		<encoder>
+			<pattern>${FILE_LOG_PATTERN}</pattern>
+		</encoder>
+	</appender>
+	
+	<appender name="NOCONTENT" class="ch.qos.logback.core.FileAppender">
+		<file>${LOG_PATH:-${LOG_TEMP:-${java.io.tmpdir:-/tmp}}}/spring-NOContent.log</file>
+		<append>true</append>
+		<encoder>
+			<pattern>${FILE_LOG_PATTERN}</pattern>
+		</encoder>
+	</appender>
+
+	<logger name="fr.gouv" level="ERROR"/>
+	<logger name="org.springframework" level="ERROR"/>
+	<logger name="fr.gouv.lf.www.filter.LastModelAndViewInterceptor" level="ERROR">
+		<appender-ref ref="NOCONTENT" /> 
+	</logger>
+	
+	<root level="ERROR">
+		<appender-ref ref="CONSOLE" />
+		<appender-ref ref="FILE" /> 
+	</root>
+
+	<if condition='property("spring.profiles.active").equals("dev")'>
+		<then>
+			<include resource="logback-dev.xml" />
+		</then>
+	</if>
+
+</configuration>

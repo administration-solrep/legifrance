@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006068833</ID>
+<ANCIEN_ID>AREBH</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/06/88/LEGITEXT000006068833.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000692729</CID>
+<NUM>84-341</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1984-05-10</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1984-05-07</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1984-05-10</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>1</NATURE_ORDRE>
+<TITRE>Loi n° 84-341 du 7 mai 1984</TITRE>
+<TITREFULL>Loi n° 84-341 du 7 mai 1984 modifiant et complétant la loi n° 73-42 du 9 janvier 1973 en matière d'acquisition de la nationalité française par mariage</TITREFULL>
+<NUM_VERSION>84-341</NUM_VERSION>
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>1984-05-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684539" datedebut="2999-01-01" datepublitexte="1973-01-10" datesignatexte="1973-01-09" id="JORFTEXT000000684539" naturetexte="LOI" nortexte="" num="" numtexte="73-42" sens="source" typelien="TXT_SOURCE">Loi 73-42 1973-01-09</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000692729</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Le Président de la République :<p/>
+ FRANCOIS MITTERRAND.<p/>
+ Le Premier ministre,<p/>
+ PIERRE MAUROY.<p/>
+ Le ministre des affaires sociales et de la solidarité nationale,<p/>
+ PIERRE BEREGOVOY.<p/>
+ Le ministre de l'intérieur et de la décentralisation,<p/>
+ GASTON DEFFERRE.<p/>
+ Le garde des sceaux, ministre de la justice,<p/>
+ ROBERT BADINTER.<p/>
+ Le secrétaire d'Etat auprès du ministre des affaires sociales et de la solidarité nationale, chargé de la famille, de la population et des travailleurs immigrés,<p/>
+ GEORGINA DUFOIX.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU>
+<p/>   Travaux préparatoires : Loi n° 84-341.<p/>
+<p/>   Sénat :<p/>
+<p/>   Proposition de loi n° 183 (1982-1983) ;<p/>
+<p/>   Rapport de M. de Cuttoli, au nom de la commission des lois, n° 360 (1982-1983) ;<p/>
+<p/>   Discussion et adoption le 9 juin 1983.<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Proposition de loi, adoptée par le Sénat, n° 1571 ;<p/>
+<p/>   Rapport de M. Roger Rouquette, au nom de la commission des lois, n° 2049 ;<p/>
+<p/>   Discussion et adoption le 24 avril 1984.<p/>
+</CONTENU>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

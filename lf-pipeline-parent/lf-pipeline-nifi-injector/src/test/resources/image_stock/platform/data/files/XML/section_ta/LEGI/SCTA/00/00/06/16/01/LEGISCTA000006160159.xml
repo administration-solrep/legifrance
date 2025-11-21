@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Paragraphe 1 : Dispositions propres aux pêcheurs amateurs,                titulaires d'une licence</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1987-09-02</DATE_DEBUT>
+<DATE_FIN>1993-09-01</DATE_FIN>
+<CID>LEGISCTA000006160159</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1987-09-02" etat="ABROGE" fin="1993-09-01" id="LEGIARTI000006871228" num="34" ordre="42949" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000472422" date_publi="1987-09-02" date_renseignee="T" date_signature="1987-08-28" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="ENVN8700178A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 28 août 1987" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000472422">Arrêté du 28 août 1987 FIXANT LA COMPOSITION DE LA COMMISSION TECHNIQUE DEPARTEMENTALE DE LA PECHE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 août 1987" debut="1987-09-02" etat_juridique="ABROGE" fin="1993-09-01" id_txt="LEGITEXT000006057695">Arrêté du 28 août 1987 fixant le modèle de cahier des charges pour l'exploitation du droit de pêche de l'Etat dans les eaux mentionnées à l'article 419 du code rural</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 août 1987" debut="1987-09-02" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006057693">Arrêté du 28 août 1987 fixant la composition de la commission technique départementale de la pêche</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 août 1987" debut="1987-09-02" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006057694">Arrêté du 28 août 1987 fixant le modèle de demandes de location du droit de pêche de l'Etat</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006110987" debut="1987-09-02" etat="ABROGE" fin="1993-09-01" id="LEGISCTA000006110987">I. - Clauses et conditions générales du cahier des charges : pour l'exploitation du droit de pêche de l'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006130792" debut="1987-09-02" etat="ABROGE" fin="1993-09-01" id="LEGISCTA000006130792">CHAPITRE II : Droits et obligations des locataires et des titulaires de licences de pêche aux engins et aux filets</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006144730" debut="1987-09-02" etat="ABROGE" fin="1993-09-01" id="LEGISCTA000006144730">Section 3 : Dispositions applicables aux titulaires de licences de pêche.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

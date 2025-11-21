@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 5 : Régime de paiement unique</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2006-06-20</DATE_DEBUT>
+<DATE_FIN>2015-10-19</DATE_FIN>
+<CID>LEGISCTA000006168514</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183509" debut="2006-11-01" etat="ABROGE" fin="2015-10-19" id="LEGISCTA000006183509" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/35/LEGISCTA000006183509.xml">Sous-section 1 : Droits à paiement unique</LIEN_SECTION_TA>
+<LIEN_ART debut="2006-06-20" etat="MODIFIE" fin="2006-11-01" id="LEGIARTI000006594243" num="D615-62" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2006-06-20" etat="MODIFIE" fin="2006-11-01" id="LEGIARTI000006594246" num="D615-63" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2006-06-20" etat="MODIFIE" fin="2006-11-01" id="LEGIARTI000006594248" num="D615-64" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2006-06-20" etat="MODIFIE" fin="2006-11-01" id="LEGIARTI000006594250" num="D615-65" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2006-06-20" etat="MODIFIE" fin="2006-11-01" id="LEGIARTI000006594252" num="D615-66" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006183510" debut="2006-11-01" etat="ABROGE" fin="2015-10-19" id="LEGISCTA000006183510" isParent="F" niv="6" ordre="300643" url="/LEGI/SCTA/00/00/06/18/35/LEGISCTA000006183510.xml">Sous-section 2 : Constitution de la réserve de droits à paiement unique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183511" debut="2006-11-01" etat="ABROGE" fin="2015-10-19" id="LEGISCTA000006183511" isParent="T" niv="6" ordre="343592" url="/LEGI/SCTA/00/00/06/18/35/LEGISCTA000006183511.xml">Sous-section 3 : Prélèvements appliqués sur les transferts définitifs de droits à paiement unique</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" etat_juridique="MODIFIE" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006098287" debut="1979-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006121478" debut="2003-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006121478">Livre VI : Production et marchés</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138434" debut="2003-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138434">Titre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006152638" debut="2004-08-25" etat="MODIFIE" fin="2015-10-15" id="LEGISCTA000006152638">Chapitre V : Régimes de soutien direct dans le cadre de la politique agricole commune</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006152638" debut="2015-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031310634">Chapitre V : Aides de la politique agricole commune</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031328576" datedebut="2015-10-19" datepublitexte="2015-10-18" datesignatexte="2015-10-16" id="LEGIARTI000031329432" naturetexte="DECRET" nortexte="AGRT1521250D" num="1" numtexte="2015-1300" sens="cible" typelien="ABROGE">DÉCRET n°2015-1300 du 16 octobre 2015 - art. 1</LIEN>
+</LIENS>
+</SECTION_TA>

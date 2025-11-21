@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816840</ID>
+<ANCIEN_ID>KTH92009XXX00000XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816840.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816840</CID>
+<NUM/>
+<TITRE/>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>SALAIRES</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE/>
+<DATE_DEBUT>2002-06-20</DATE_DEBUT>
+<DATE_FIN>2004-07-23</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666541" date_publi="2999-01-01" date_renseignee="T" date_signature="2002-06-20" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET0250568M" num="15" num_parution_jo="">
+<TITRE_TXT c_titre_court="Salaires" debut="2002-06-20" etat_juridique="ABROGE" fin="2004-07-23" id_txt="KALITEXT000005666541">Avenant n° 15 du 20 juin 2002 relatif aux salaires</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-06-20" etat="ABROGE" fin="2004-07-23" id="KALIARTI000005816840" num="" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   il a été convenu les dispositions suivantes, applicables au 1er janvier 2002 :<p/> Article 1er<p/> Rémunération annuelle garantie (art. 51)<p/>
+<p/>   L'article 51 de la convention collective est modifié comme suit :<p/>
+<p/>   " A compter du 1er janvier 2002, la rémunération annuelle garantie de la profession est fixée à 14 018 Euros brut. "<p/> Article 2<p/> Barème des rémunérations minimales annuelles garanties<p/>
+<p/>   Le barème des rémunérations minimales annuelles garanties, tel que figurant à l'article 54, est modifié comme suit, et applicable à compter du 1er janvier 2002 :<p/>
+<TABLE>
+<TR>
+<TD>NIVEAU</TD>
+<TD>  MONTANT </TD>
+</TR>
+<TR>
+<TD>      </TD>
+<TD>(en euros)</TD>
+</TR>
+<TR>
+<TD>   A  </TD>
+<TD>  14 018  </TD>
+</TR>
+<TR>
+<TD>   B  </TD>
+<TD>  14 831  </TD>
+</TR>
+<TR>
+<TD>   C  </TD>
+<TD>  15 874  </TD>
+</TR>
+<TR>
+<TD>   D  </TD>
+<TD>  17 122  </TD>
+</TR>
+<TR>
+<TD>   E  </TD>
+<TD>  19 471  </TD>
+</TR>
+<TR>
+<TD>   F  </TD>
+<TD>  21 819  </TD>
+</TR>
+<TR>
+<TD>   G  </TD>
+<TD>  25 178  </TD>
+</TR>
+<TR>
+<TD>   H  </TD>
+<TD>  30 549  </TD>
+</TR>
+<TR>
+<TD>   I  </TD>
+<TD>  41 121  </TD>
+</TR>
+</TABLE>
+<p/>
+<p/>   Les parties signataires conviennent de se rencontrer à nouveau dans le cas où l'évolution de l'indice INSEE des prix dépasserait une hausse de 2 % au cours de l'année 2002 (par rapport à l'indice de décembre 2001).Article 3<p/> Personnel salarié à la mission (annexe III)<p/>
+<p/>   a) Les barèmes applicables pour le personnel médecin et infirmier effectuant des transports à partir du 1er octobre 2001 sont revalorisés de 2 %.<p/>
+<p/>   Ces barèmes sont appliqués à tout médecin ou infirmier qu'il soit salarié à la mission ou en contrat à durée indéterminée lorsqu'il effectue des missions de transport.<p/>
+<p/>   b) Tous les autres salariés à la mission ne peuvent percevoir une rémunération inférieure au salaire minimum annuel garanti (pro rata temporis) du niveau A de la classification de la convention collective, soit une rémunération horaire de 8,90 Euros.<p/>
+<p/>   c) Les montants définis au présent article s'entendent tous éléments de rémunération inclus. A cette rémunération s'ajoutent exclusivement les majorations relatives au travail effectué le jour du 1er Mai, ainsi que l'indemnité légale de congés payés.<p/> Article 4<p/> Réunions paritaires. - Frais de déplacement<p/>
+<p/>   Le 3e alinéa de l'article 7 f " Indemnisation des salariés " de la convention collective nationale est modifié comme suit :<p/>
+<p/>   " Autres dépenses liées au déplacement :<p/>
+<p/>   - frais de repas lorsque le salarié n'engage aucune dépense d'hébergement : remboursement dans la limite de 16,33 Euros par repas ;<p/>
+<p/>   - frais d'hébergement et de repas : remboursement global dans la limite de 62 Euros par jour. "<p/>
+<p/>   Ces montants seront réexaminés en 2003 dans le cadre de la négociation annuelle.<p/>
+<p/>   Fait à Paris, le 20 juin 2002.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000005666465" datedebut="1994-04-13" datepublitexte="2999-01-01" datesignatexte="1994-04-13" id="KALITEXT000005666465" naturetexte="Convention collective nationale " nortexte="ASET9450489M" num="" numtexte="" sens="source" typelien="RATTACHEMENT">1801</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Avenant n° 15 2002-06-20 BO conventions collectives 2002-28 étendu par arrêté du 21 octobre 2002 JORF 30 octobre 2002</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Sociétés d'assistance</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3279</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

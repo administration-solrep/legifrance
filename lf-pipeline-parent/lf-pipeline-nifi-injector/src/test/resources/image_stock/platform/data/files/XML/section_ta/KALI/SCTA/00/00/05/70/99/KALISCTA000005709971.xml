@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Classification professionnelle du personnel du cartonage</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1992-11-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005709971</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="1992-11-13" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817238" num="" ordre="42949" origine="KALI" version="1.0"/>
+<LIEN_SECTION_TA cid="KALISCTA000025116825" debut="1992-11-13" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000025116825" isParent="F" niv="2" ordre="64423" url="/KALI/SCTA/00/00/25/11/68/KALISCTA000025116825.xml">Préambule</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744989" debut="1992-11-13" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744989" isParent="F" niv="2" ordre="128847" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744989.xml">Mise en application</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744990" debut="1992-11-13" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744990" isParent="F" niv="2" ordre="171796" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744990.xml">Guide d'utilisation de la classification</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744991" debut="1992-11-13" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744991" isParent="F" niv="2" ordre="214745" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744991.xml">Lexique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744992" debut="1992-11-13" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744992" isParent="F" niv="2" ordre="257694" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744992.xml">Grille de classification professionnelle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744994" debut="1992-11-13" etat="ABROGE" fin="1994-11-14" id="KALISCTA000005744994" isParent="F" niv="2" ordre="300643" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744994.xml">Salaires minima professionnels au 1er janvier et au 1er juillet 1993.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666602" date_publi="2999-01-01" date_renseignee="T" date_signature="1992-11-30" mesure_nominative="F" ministere="" nature="ACCORD" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Classification" debut="1992-11-13" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666602">Accord du 30 novembre 1992 relatif à la classification</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

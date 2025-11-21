@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section III : Non-activité.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1972-07-14</DATE_DEBUT>
+<DATE_FIN>2005-07-01</DATE_FIN>
+<CID>LEGISCTA000006136518</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1989-07-11" etat="MODIFIE" fin="1996-12-20" id="LEGIARTI000006451036" num="57" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-12-20" etat="MODIFIE" fin="2001-12-26" id="LEGIARTI000006451037" num="57" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2001-12-26" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451038" num="57" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1997-11-08" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451040" num="58" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1972-07-14" etat="MODIFIE" fin="1997-11-08" id="LEGIARTI000006451039" num="58" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451041" num="59" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451042" num="60" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451043" num="61" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451044" num="62" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1975-10-31" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451045" num="62-1" ordre="429490" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1975-10-31" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451046" num="63" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451047" num="64" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451048" num="65" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1989-07-11" etat="MODIFIE" fin="1997-11-08" id="LEGIARTI000006451049" num="65-1" ordre="601286" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1997-11-08" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451050" num="65-1" ordre="644235" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1996-12-20" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451051" num="65-2" ordre="687184" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2001-12-26" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006451052" num="65-3" ordre="730133" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000509303" date_publi="1972-07-14" date_renseignee="T" date_signature="1972-07-13" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="72-662" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 72-662 du 13 juillet 1972" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000509303">Loi n° 72-662 du 13 juillet 1972 portant statut général des militaires (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 72-662 du 13 juillet 1972" debut="1972-07-14" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068452">Loi n° 72-662 du 13 juillet 1972 portant statut général des militaires (1).</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006091548" debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091548">Titre II : Dispositions statutaires concernant les militaires de carrière officiers et sous-officiers</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006118265" debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006118265">Chapitre IV : Positions.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

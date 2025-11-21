@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="operator(idLevel, numRegle,operator,disabled)"
+    class="search-select type-and-or js-collapsible"
+    data-collapsible-close="true" th:with="usedOperator=${operator==null?T(fr.gouv.lf.commons.core.search.enums.GroupOperator).AND:operator}">
+    <button th:id="'search-select-and-or-'+${idLevel}"
+      class="search-select-cta js-collapsible-cta" aria-expanded="false"
+      th:aria-controls="'search-select-tip-and-or-'+${idLevel}"
+      type="button" th:attr="disabled=${disabled}">
+      <span class="text">[[#{__${usedOperator.getOperatorLabel()}__}]]</span>
+    </button>
+    <div th:id="'search-select-tip-and-or-'+${idLevel}"
+      class="search-select-content js-collapsible-content"
+      aria-hidden="true">
+      <span class="arrow" aria-hidden="true"></span>
+      <fieldset>
+        <legend class="hidden-element">Et/ou</legend>
+        <div class="search-choice">
+          <div class="form-radio" th:with="groupOperatorAnd = ${T(fr.gouv.lf.commons.core.search.enums.GroupOperator).AND}">
+            <input class="form-check-input"
+              data-autoclose="true"
+              th:id="'group-block-'+${idLevel}+'-radio-and'" type="radio"
+              th:name="'group-block-'+${idLevel}+'-choix-unique'"
+              th:attr="checked=${usedOperator==groupOperatorAnd}?'checked'"
+              th:value="${groupOperatorAnd}">
+            <label class="form-check-label"
+              th:for="'group-block-'+${idLevel}+'-radio-and'">
+              [[#{__${groupOperatorAnd.getOperatorLabel()}__}]]
+            </label>
+          </div>
+          <div class="form-radio" th:with="groupOperatorOr = ${T(fr.gouv.lf.commons.core.search.enums.GroupOperator).OR}">
+            <input class="form-check-input"
+              data-autoclose="true"
+              th:id="'group-block-'+${idLevel}+'-radio-or'" type="radio"
+              th:name="'group-block-'+${idLevel}+'-choix-unique'"
+              th:value="${groupOperatorOr}"
+              th:attr="checked=${usedOperator==groupOperatorOr}?'checked'">
+            <label class="form-check-label"
+              th:for="'group-block-'+${idLevel}+'-radio-or'">
+              [[#{__${groupOperatorOr.getOperatorLabel()}__}]]
+            </label>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+  </div>
+
+</body>
+</html>

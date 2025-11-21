@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div th:fragment="content (resultList, nbResults, id, nbResultsArti, searchField)" th:id="${id}"
+    class="js-tabcontent">
+    <form action="/search/code" th:id="form_+${id}" method="GET"
+      th:object="${searchCodeForm}">
+      <div class="layout-colonne">
+        <div class="col-left" id="facettesCode" data-anchor="listResult">
+          <div class="col-left-header">
+            <div th:replace="~{fragments/searchSumary :: yourSearch}"></div>
+          </div>
+          <div class="btn-hide">
+            <button type="button" class="hide-col js-hide-col btn"
+              title="Masquer les critères de recherche" data-on="Masquer les critères de recherche"
+              data-off="Affiner votre recherche" aria-expanded="true"
+              aria-controls="col-left-content">
+              <span class="icon" aria-hidden="true"></span> <span class="text">Masquer
+                les critères</span>
+            </button>
+          </div>
+          <div class="col-left-content" id="col-left-content">
+            <div class="search-facet">
+              <fieldset>
+                <legend class="search-facet-title">
+                  <span class="icon" aria-hidden="true"></span> Affiner la recherche <span class="hidden-element">La liste des résultats est actualisée sans rechargement de page lors de la sélection d’un critère. Un lien d’accès à la liste des résultats est présent à la fin de chaque catégorie de filtres.</span>
+                </legend>
+                <div class="search-filter">
+                  <fieldset>
+                    <legend class="search-filter-title js-expandmore">
+                      <span class="hidden-element">Sélection d'un type de recherche par </span>&Eacute;tat juridique / Version
+                      <span class="tag-filter">
+                        <span class="icon" aria-hidden="true"></span>
+                        <span class="hidden-element">(contient des filtres actifs)</span>
+                      </span>
+                    </legend>
+                    <div class="search-filter-content js-to_expand expandmore__to_expand">
+                      <div class="search-filter-content-wrapper">
+                        <div class="search-filter-criterion">
+                          <div class="search-filter-criterion-title">
+                            <div class="form-radio">
+                              <input class="form-check-input" id="etatChoiceLODA" type="radio" name="typeRecherche"
+                                th:checked="${typeRecherche != 'date'?'checked':false}"
+                                value="etat">
+                              <label class="form-check-label" for="etatChoiceLODA">Par état juridique</label>
+                            </div>
+                          </div>
+                          <fieldset>
+                            <legend class="hidden-element">Sélection des états juridiques présents dans les articles des codes</legend>
+                            <div class="search-filter-criterion-content">
+                              <div th:replace="~{fragments/facette :: frag (*{facettesEtatArticles}, ${codeFacetArticleLegalStatusName}, 'facetteEtatArticleCode', '', '', '/search', false)}"></div>
+                            </div>
+                          </fieldset>
+                          <fieldset>
+                            <legend class="hidden-element">Sélection des états juridiques présents dans les textes</legend>
+                            <div class="search-filter-criterion-content">
+                              <div th:replace="~{fragments/facette :: frag (*{facettesEtatTextes}, ${codeFacetTextLegalStatusName}, 'facetteEtatTexteCode', '', '', '/search', false)}"></div>
+                            </div>
+                          </fieldset>
+
+                        </div>
+                        <div class="search-filter-criterion search-filter-criterion-submit">
+                          <div class="search-filter-criterion-title">
+                            <div class="form-radio">
+                              <input class="form-check-input" id="dateChoiceLODA" type="radio" name="typeRecherche"
+                                th:checked="${typeRecherche == 'date'?'checked':false}"
+                                value="date">
+                              <label class="form-check-label" for="dateChoiceLODA">Par date de version</label>
+                            </div>
+                          </div>
+                          <div class="search-filter-criterion-submit">
+                            <div th:replace="~{fragments/date :: frag (${codeFacetDateVersionName}, 'dateVersion', 'dateVersion', *{dateVersion}, 'ds-unique-no-label', '')}"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </fieldset>
+                </div>
+                <div class="search-filter">
+                  <fieldset>
+                    <legend class="search-filter-title js-expandmore">
+                      Par nom de code
+                      <span class="tag-filter">
+                        <span class="icon" aria-hidden="true"></span>
+                        <span class="hidden-element">(contient des filtres actifs)</span>
+                      </span>
+                    </legend>
+                    <div class="search-filter-content js-to_expand expandmore__to_expand is-opened">
+                      <div class="search-filter-content-wrapper">
+                        <div class="search-filter-criterion">
+                          <div th:replace="~{fragments/facette :: frag (*{facettesCodes}, ${codeFacetTextNomCodeName}, 'nomCode', 'is-opened','', '/search', false)}"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </fieldset>
+                </div>
+              </fieldset>
+
+              <div class="search-facet-live" aria-live="polite">
+              </div>
+            </div>
+
+            <th:block th:if="${searchCodeForm.getAdvancedFilter().size()>0}">
+              <div
+              th:replace="~{fragments/advancedFacette :: advancedFacette(${searchCodeForm.getAdvancedFilter()},${id})}"></div>
+            </th:block>
+            <div class="btn-hide">
+              <button type="button" class="hide-col js-hide-col-in btn"
+                title="Masquer les critères" aria-expanded="true"
+                aria-controls="col-left-content">
+                <span class="icon" aria-hidden="true"></span> <span class="text">Masquer
+                  les critères</span>
+              </button>
+            </div>
+            <div class="anchor">
+              <a href="#col-left-content" class="sr-only sr-only-focusable no-print small">Revenir au début de la liste des filtres</a>
+            </div>
+          </div>
+        </div>
+        <div th:insert="~{fragments/overlay}" id="overlay"></div>
+        <div th:replace="~{fragments/mainContentCode :: contenu_principal(${resultList}, ${nbResults},${id},${tooManyResult},${nbResultsArti},${searchField})}"></div>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

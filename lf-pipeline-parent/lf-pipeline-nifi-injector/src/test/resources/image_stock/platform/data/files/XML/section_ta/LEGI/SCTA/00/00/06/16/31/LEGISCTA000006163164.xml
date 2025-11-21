@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>a) Mesures de justice et de solidarité.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1989-12-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163164</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1989-12-30" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006317634" num="2" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317635" num="3" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317636" num="4" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317637" num="5" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1990-12-30" etat="MODIFIE" fin="1991-12-31" id="LEGIARTI000006317639" num="6" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1991-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317640" num="6" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317641" num="7" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1990-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317642" num="8" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317643" num="9" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1989-12-30" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006317644" num="10" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317645" num="11" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1989-12-30" etat="MODIFIE" fin="2000-09-21" id="LEGIARTI000006317646" num="12" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-09-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317647" num="12" ordre="601286" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006317648" num="13" ordre="644235" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018687845" date_publi="1989-12-30" date_renseignee="T" date_signature="1989-12-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="ECOX8900115L" num="89-935" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 89-935 du 29 décembre 1989 de finances pour 1990" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000018687845">Loi n° 89-935 du 29 décembre 1989 de finances pour 1990</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 89-935 du 29 décembre 1989" debut="1989-12-30" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069133">Loi n° 89-935 du 29 décembre 1989 de finances pour 1990 (1)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084517" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084517">Première partie : Conditions générales de l'équilibre financier</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114684" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114684">Titre Ier : Dispositions relatives aux ressources</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134053" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134053">I. : Impôts et revenus autorisés</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147434" debut="1989-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147434">B. : Mesures fiscales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

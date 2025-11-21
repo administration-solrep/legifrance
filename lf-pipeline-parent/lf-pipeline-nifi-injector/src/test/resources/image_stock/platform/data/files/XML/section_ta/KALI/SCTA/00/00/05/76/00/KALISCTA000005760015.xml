@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>- Mensuels (point mensuel, valeur MF 56,389)</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1995-04-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005760015</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635490" nature="IDCC" numero="759" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="1995-04-26" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005816507" num="" ordre="42949" origine="KALI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666396" date_publi="2999-01-01" date_renseignee="T" date_signature="1995-04-26" mesure_nominative="F" ministere="" nature="ACCORD" nature_ordre="50" nor="ASET9550595M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Salaires" debut="1995-04-26" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666396">Accord du 26 avril 1995 relatif aux salaires</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709819" debut="1995-04-26" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005709819">Salaires à compter du 1er avril et du 1er septembre 1995</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005744747" debut="1995-04-26" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744747">Rémunérations mensuelles au 1er avril 1995 pour un horaire moyen de 39 heures par semaine Minima professionnels Personnel " dépôts et ateliers "</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635490" date_publi="1974-03-02" etat="VIGUEUR_ETEN" nature="IDCC" num="759" numero="0000000000000759" origine="KALI" titre="Convention collective nationale des pompes funèbres du 1er  mars 1974.  Etendue par arrêté du 17 décembre 1993 JORF 28 janvier 1994." url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635490.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

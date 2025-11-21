@@ -1,0 +1,14 @@
+<div class="summary-recall scroll-sommaire"
+  th:fragment="sommaire_jorf_arti (sommaireJorfText)"
+  id="conteneurSommaire"
+  th:if="${sommaireJorfText.lstSubParts!=null && !sommaireJorfText.lstSubParts.isEmpty()}">
+
+  <div th:insert="~{fragments/overlay}" id="overlaySummary"></div>
+
+  <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element decalScrollBar cursor-default"
+    id="liste-sommaire-noeud" data-on="Replier" data-off="Déplier"
+    th:remove="${sommaireJorfText.lstSubParts == null or sommaireJorfText.lstSubParts.isEmpty()}?all">
+    <li><h1 class="summary-header" role="presentation"></h1></li>
+    <li th:replace="~{fragments/sectionSommaireJORFArticle :: listSections(${sommaireJorfText.lstSubParts}, true)}"></li>
+  </ul>
+</div>

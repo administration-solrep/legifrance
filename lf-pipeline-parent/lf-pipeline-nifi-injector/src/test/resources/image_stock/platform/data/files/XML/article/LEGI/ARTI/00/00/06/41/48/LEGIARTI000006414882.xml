@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006414882</ID>
+<ANCIEN_ID>PBHQ4XXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/48/LEGIARTI000006414882.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006414882</CID>
+<NUM>3</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="3">128847</TECH_ORDRE>
+<DATE_DEBUT>2006-12-21</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000275047" date_publi="2006-12-21" date_renseignee="T" date_signature="2006-12-19" mesure_nominative="F" ministere="MINISTERE DE L'EDUCATION NATIONALE, DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE" nature="DECRET" nature_ordre="4" nor="MENF0602650D" num="2006-1635" num_parution_jo="0295">
+<TITRE_TXT c_titre_court="Décret n°2006-1635 du 19 décembre 2006" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000275047">Décret n° 2006-1635 du 19 décembre 2006 portant statut d'emploi de directeur de l'académie de Paris</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2006-1635 du 19 décembre 2006" debut="2006-12-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006054964">Décret n°2006-1635 du 19 décembre 2006 portant statut d'emploi de directeur de l'académie de Paris.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089440" debut="2006-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089440">Chapitre Ier : Dispositions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Chapitre Ier : Dispositions générales.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2006-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006414882" num="3" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   L'emploi de directeur de l'académie de Paris comporte deux échelons. Le temps de service passé au 1er échelon est fixé à trois ans.<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

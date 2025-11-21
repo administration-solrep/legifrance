@@ -1,0 +1,286 @@
+<div id="advancedSearchFilterCONSTIT" class="search-advanced-precise"
+  xmlns:th="http://www.thymeleaf.org"
+  th:fragment="rechercheAvanceeCONSTIT">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Contrôle des normes <span class="tag-filter"> <span
+            class="icon" aria-hidden="true"></span> <span
+            class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="hidden-element">Contrôle de
+                  constitutionnalité</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/facettePrecise :: frag (${constitFacetNatureConstitName},'juriFacetteNatureConstit','Contrôle de constitutionnalité',${natureConstitFacet},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="hidden-element">Autre type</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/facettePrecise :: frag (${constitFacetNatureNormeAutreName},'juriFacetteNatureNormeAutre','Autres types',${natureNormeAutre},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="hidden-element">Type de solution</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/facettePrecise :: frag (${constitFacetSolutionConstitName},'facetteSolutionConstit','Type de solution',${facetteSolutionConstit},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Titre de
+                  la loi déférée</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element" th:for="searchJuriTitresDeferee">Titre de la loi déférée</label>
+                    <input th:id="searchJuriTitreDeferee" type="text"
+                      th:name="${constitFacetTitreDefereeName}" class="form-control"
+                      th:value="${titreDeferee}">
+                  </div>
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère titre">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère titre de la loi déférée</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Numéro de
+                  la loi déférée</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element" th:for="numLoiDef">Numéro de la loi déférée</label>
+                    <input th:id="numLoiDef" type="text" th:name="${constitFacetNumLoiName}"
+                      class="form-control" th:value="${numLoiDef}">
+                  </div>
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère numéro">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère numéro de la loi déférée</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de signature</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${constitFacetDateLoiName},'juriDateLoiDef','Date ou période de signature','ds-range',${dateLoiDef})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de signature de la loi déférée">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          signature de la loi déférée</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Contentieux électoral <span class="tag-filter"> <span
+            class="icon" aria-hidden="true"></span> <span
+            class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+
+                <legend class="hidden-element">Type de décision</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/facettePrecise :: frag (${constitFacetNatureElctName},'juriFacetteNatureElection','Type de décision',${natureElectionFacet},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="hidden-element">Type de solution</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/facettePrecise :: frag (${constitFacetSolutionElctName},'facetteSolutionElect','Type de solution',${facetteSolutionElect},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Autres décisions <span class="tag-filter"> <span
+            class="icon" aria-hidden="true"></span> <span
+            class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="hidden-element">Autre décision</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/facettePrecise :: frag (${constitFacetNatureAutreName},'juriFacetteNatureAutre','Type de décision',${natureAutreFacet},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="hidden-element">Type de solution</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/facettePrecise :: frag (${constitFacetSolutionAutreName},'facetteSolutionAutre','Type de solution',${facetteNatureAutreSolution},true)}"></div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par date <span class="tag-filter"> <span class="icon"
+            aria-hidden="true"></span> <span class="hidden-element">(contient
+              des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Date ou
+                  période de décision</legend>
+                <div class="search-filter-criterion-content">
+                  <div
+                    th:replace="~{fragments/dateRange :: frag (${constitFacetDateDecisionName},'juriDateDecision','Date ou période de décision','ds-range',${dateDecision})}"></div>
+
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère Date ou période de décision">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère Date ou période de
+                          décision</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="search-filter">
+      <fieldset>
+        <legend class="search-filter-title js-expandmore">
+          Par référence précise <span class="tag-filter"> <span
+            class="icon" aria-hidden="true"></span> <span
+            class="hidden-element">(contient des filtres actifs)</span>
+          </span>
+        </legend>
+        <div class="search-filter-content js-to_expand is-opened">
+          <div class="search-filter-content-wrapper">
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">Numéro de
+                  décision</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element"
+                      th:for="searchJuriNumeroDecision">Numéro de décision</label>
+                    <input th:id="searchJuriNumeroDecision" type="text"
+                      th:name="${constitFacetNumeroDecisionName}" class="form-control"
+                      th:value="${numeroDecision}">
+                  </div>
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère numéro de décision">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère numéro de décision</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="search-filter-criterion">
+              <fieldset>
+                <legend class="search-filter-criterion-title">NOR</legend>
+                <div class="search-filter-criterion-content">
+                  <div class="search-text">
+                    <label class="hidden-element" th:for="searchJuriNor">NOR</label>
+                    <input th:id="searchJuriNor" type="text" th:name="${constitFacetNorName}"
+                      class="form-control" th:value="${nor}">
+                  </div>
+                  <div class="search-reset">
+                    <button class="search-reset-cta" type="button"
+                      title="Réinitialiser le critère NOR">
+                      <span class="icon" aria-hidden="true"></span> <span
+                        class="text">Réinitialiser <span
+                        class="hidden-element">le critère NOR</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+  </fieldset>
+</div>

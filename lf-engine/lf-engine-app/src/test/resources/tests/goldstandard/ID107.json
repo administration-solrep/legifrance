@@ -1,0 +1,25 @@
+{
+  "fond": "ALL",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "valeur": "emmanuel cortes",
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP"
+          }
+        ]
+      },
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "valeur": "severine balloux",
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP"
+          }
+        ]
+      }		],
+    "operateur": "ET"
+  }
+}

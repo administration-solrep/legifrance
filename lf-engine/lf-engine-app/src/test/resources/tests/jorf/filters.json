@@ -1,0 +1,34 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "TITLE",
+        "criteres": [
+          {
+            "typeRecherche": "UN_DES_MOTS",
+            "valeur": "coin",
+            "proximite": 2
+          }
+        ]
+      }
+    ],
+    "filtres":[
+      {
+        "facette":"NATURE",
+        "valeurs":["DELIBERATION","DECISION"]
+      },
+      {
+        "facette":"DATE_SIGNATURE",
+        "dates":{
+          "start":"2018-01-01",
+          "end":"2018-01-31"
+        }
+      },
+      {
+        "facette":"NOR",
+        "valeur":"123456789"
+      }
+    ]
+  },
+  "fond" : "JORF"
+}

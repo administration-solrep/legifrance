@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='dashboard form-page')}">
+<body th:remove="tag">
+    <div class="content">
+        <div class="main-col">
+          <div class="content">
+            <h1>Nous contacter</h1>
+            <p class="mention">[(#{user.mandatory.field})]</p>
+            <div class="grid">
+              <div class="col">
+                <form action="/contact/validation" method="post">
+                  <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
+
+
+                    <label for="courriel">Courriel (nom@exemple.fr)
+                      <span class="mandatory">*</span>
+                      :
+                    </label>
+                    <input id="courriel"
+                          name="courriel"
+                          type="text"
+                          autocomplete="email"
+                          th:attr="placeholder=#{user.email.placeholder},data-label=#{user.email.label}"
+                          th:value="${mail}"
+                          aria-required="true"
+                          data-validation="required, email"
+                          data-validation-display-mode="block"
+                    />
+                    <label for="description">Description de votre demande ou suggestion <span class="mandatory">*</span> :</label><br>
+                    <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}" />
+                    <textarea
+                      id="description"
+                      name="description"
+                      rows="5"
+                      cols="150"
+                      th:attr="data-label=#{user.description.label}"
+                      aria-required="true"
+                      data-validation="required"
+                      data-validation-display-mode="block">
+                          </textarea>
+                          <input type="hidden" id="resolutionEcran" name="resolutionEcran"/>
+                          <input type="hidden" id="previousUrl" name="previousUrl"/>
+                    <div class="actions center-align">
+                      <button onclick="contactUsTreatment()" class="btn" type="submit" aria-describedby="infos">Valider</button>
+                    </div>
+
+                </form>
+              </div>
+            </div>
+            <div class="actions center-align">
+                      <p id="infos">Les informations qui vous concernent sont strictement destinées à la Direction de l'information légale et administrative. Conformément à la loi "Informatique et Liberté" du 6 janvier 1978, vous disposez d'un droit d'accès et de rectification aux données vous concernant.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <!-- Marquage Eulerian -->
+    <script th:inline="javascript">
+      (function(){
+        //pagegroup
+        pageGroup = 'contact';
+
+        //Titre de la page
+        var pageName = cleanTitleForEulerian(document.title);
+
+        //page_category 1, 2 et 3
+        pageCategory1 = '';
+        pageCategory2 = '';
+        pageCategory3 = '';
+
+        //pagelabel
+        pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+        window.EA_datalayer = [];
+        // Informations de page :
+        window.EA_datalayer.push('pagegroup', pageGroup);
+        window.EA_datalayer.push('page_name', pageName);
+        window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+        // Envoi des données :
+        window.EA_push(window.EA_datalayer);
+      })();
+    </script>
+</body>
+</html>

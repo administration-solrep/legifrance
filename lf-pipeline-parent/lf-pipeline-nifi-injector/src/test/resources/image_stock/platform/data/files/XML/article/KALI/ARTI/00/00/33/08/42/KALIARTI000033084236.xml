@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000033084236</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/33/08/42/KALIARTI000033084236.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000033084236</CID>
+<NUM>5</NUM>
+<RENVOI>&amp;nbsp;&lt;a href="#RENVOI_KALIARTI000033084236_1"&gt;(1)&lt;/a&gt;</RENVOI>
+<TITRE>Modalités de prise en compte des demandes relatives aux thèmes de négociation émanant d'une ou des organisations syndicales de salariés représentatives</TITRE>
+<VERSION_ART>1</VERSION_ART>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<TECH_ORDRE numero="12">4718583</TECH_ORDRE>
+<MCS_TXT>
+<MC>FERROVIAIRE</MC>
+<MC>TRANSPORT</MC>
+</MCS_TXT>
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2016-11-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000033373201" nature="IDCC" numero="3217" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000033084215" date_publi="2999-01-01" date_renseignee="T" date_signature="2016-05-31" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="ASET1650697M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) " debut="2016-11-11" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000033084215">Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) </TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000033084223" debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000033084223">DISPOSITIONS GENERALES</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000033373201" date_publi="2017-07-28" etat="VIGUEUR_ETEN" nature="IDCC" num="3217" numero="0000000000003217" origine="KALI" titre="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (FORMATION PROFESSIONNELLE) (Accord du 6 juin 2017)" url="conteneur/KALI/CONT/00/00/33/37/32/KALICONT000033373201.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084236" num="5" ordre="" origine="KALI" version="1"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Les organisations syndicales de salariés représentatives dans le champ d'application de la présente convention collective peuvent adresser des propositions de thème de négociation à l'organisation professionnelle d'employeurs représentative dans le champ d'application de la présente convention collective, par courrier recommandé avec avis de réception ou par courrier électronique avec accusé de lecture. Elles en adressent une copie au président de la CMPN.<br/>L'organisation professionnelle d'employeurs représentative dans le champ d'application de la présente convention collective répond à cette proposition par courrier au plus tard dans un délai de 2 mois à compter de la réception de la demande. Elle en adresse une copie au président de la CMPN.</p>
+<p>
+<font color="808080">
+<em>
+<a name="RENVOI_KALIARTI000033084236_1" shape="rect"> </a>(1) Article étendu sous réserve de l'application des dispositions de l'alinéa 3 de l'article L. 2222-3 du code du travail.<br/>  <br/>(Arrêté du 4 novembre 2016 - art. 1)</em>
+</font>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033368092" datedebut="2999-01-01" datepublitexte="2016-11-11" datesignatexte="2016-11-04" id="JORFARTI000033368096" naturetexte="ARRETE" nortexte="ETST1630917A" num="1" numtexte="" sens="cible" typelien="ETEND">Arrêté du 4 novembre 2016 - art. 1, v. init.</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Branche ferroviaire</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH/>
+<NUMERO_BO>2016-27</NUMERO_BO>
+</ARTICLE>

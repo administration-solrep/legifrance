@@ -1,0 +1,39 @@
+<th:block th:fragment="pageContent(textObject, cid, jurisState, datePubli, dereferenced)">
+
+  <div class="main-col cnil">
+    <div class="head-code-page">
+
+            <h1 th:class="${#strings.length(textObject.title)<200}?main-title:main-title-light" th:utext="${textObject.title}">Code de la consommation</h1>
+
+            <div class="frame-block print-sommaire">
+              <h2 class="title horsAbstract print-black">Commission Nationale de l’Informatique et des Libertés</h2>
+              <div>
+          <ul>
+            <li th:if="${textObject.natureDeliberation != null && !#strings.isEmpty(textObject.natureDeliberation)}" th:utext="'Nature de la délibération : '+${textObject.natureDeliberation}">Nature de la délibération : [[${textObject.natureDeliberation}]]</li>
+                <li th:if="${jurisState != null}" th:with="capJuriState=${T(org.apache.commons.lang.StringUtils).capitalize(jurisState)}" th:utext="'Etat juridique : '+${capJuriState}">N° de RG : [[${T(org.apache.commons.lang.StringUtils).capitalize(jurisState)}]]</li>
+              </ul>
+            </div>
+              <div>
+                <ul>
+            <li th:if="${textObject.datePublication != null}" th:with="capDatePubli=${T(org.apache.commons.lang.StringUtils).capitalize(datePubli)}" th:utext="'Date de publication sur Légifrance : '+ ${capDatePubli}">Date de publication sur Légifrance : [[${T(org.apache.commons.lang.StringUtils).capitalize(datePubli)}]]</li>
+                  <li th:if="${textObject.nor != null  && !#strings.isEmpty(textObject.nor)}" th:utext="'NOR : '+${textObject.nor}">NOR : [[${textObject.nor]]</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="info-maj" th:remove="${textObject.modifDate==null}?all"><span class="icon" aria-hidden="true"></span>Dernière mise à jour des données de ce texte : [[${textObject.modifDate}]]</p>
+
+      <div class="intro under-frame">
+              <strong th:utext="${textObject.titreLong}">[[${textObject.titreLong}]]</strong>
+          </div>
+
+    </div>
+
+      <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+          <div class="page-content summary-preface">
+          <div th:utext="${textObject.html}"></div>
+
+          </div>
+  </div>
+
+</th:block>

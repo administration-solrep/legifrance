@@ -1,0 +1,21 @@
+<div class="content item-for-liste-idcc"
+  th:fragment="liste_resultat (result, id)">
+  <h3 class="title-result-item-global-bocc"
+    th:classappend="${result.title.length() > 485 ? ' typo-xxs':''}">
+    <span class="title-icon" aria-hidden="true">
+    </span>
+    <a th:href="@{'/liste/boccTexts?id='+${result.id}}"
+      class="title-convention"
+      th:remove="${result.title == null}?tag">[[${result.title}]]</a>
+  </h3>
+  <div th:if="${result.hasPdf()}">
+    <a class="doc-download doc-small doc-small-bocc" target="_blank"
+      rel="noopener noreferrer nofollow"
+      th:href="${'/download/pdf/bocc?id='+result.fileName+'&size='+result.displaySize+'&path='+result.pdfPath+'&title='+result.title}"
+      th:title="'Consulter & télécharger le fichier'"
+      style="margin: auto; font-size: 0.8em;"><span
+      style="padding: 2px 0px 0px 2px;"> [[${result.downloadFileOption}]] <span
+        class="info-doc">PDF, [[${result.displaySize}]]</span>
+    </span> </a>
+  </div>
+</div>

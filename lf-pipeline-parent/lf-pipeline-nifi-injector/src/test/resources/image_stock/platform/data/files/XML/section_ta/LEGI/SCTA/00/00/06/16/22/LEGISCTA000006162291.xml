@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section III : Dispositions communes aux sections I et II</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1979-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006162291</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006299312" num="313 BH" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1986-03-16" etat="MODIFIE" fin="1997-04-11" id="LEGIARTI000006297252" num="313 BI" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1997-04-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006297253" num="313 BI" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006299313" num="313 BJ" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960645" num="313 BK" ordre="1073827721" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960648" num="313 BL" ordre="1610655684" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960654" num="313 BM" ordre="1879069665" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960659" num="313 BN" ordre="2013276656" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960662" num="313 BN bis" ordre="2080380151" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960667" num="313 BO" ordre="2113931899" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960670" num="313 BP" ordre="2130707773" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960674" num="313 BQ" ordre="2139095710" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2018-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036960679" num="313 BQ bis" ordre="2143289678" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe 3, CGIAN3." debut="1967-09-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe 3</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084185" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114428" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133756" debut="1972-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133756">Titre IV : Enregistrement, publicité foncière, timbre</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006146850" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006146850">Chapitre II : Droits de timbre</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

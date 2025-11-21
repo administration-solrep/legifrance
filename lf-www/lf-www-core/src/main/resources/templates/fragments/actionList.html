@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+<body>
+
+<div th:fragment="pageActions" class="options">
+<nav role="navigation" th:if="${urlPrevSection!=null || urlNextSection!=null || urlPrevArticle!=null || urlNextArticle!=null || urlListe!=null || urlPrevText!=null || urlNextText!=null || urlJOSummary!=null || urlPrevResult!=null || urlNextResult!=null || urlResults!=null }">
+<th:block th:if="${urlPrevSection!=null || urlNextSection!=null || urlPrevArticle!=null || urlNextArticle!=null || urlListe!=null || urlPrevText!=null || urlNextText!=null || urlJOSummary!=null || urlPrevResult!=null || urlNextResult!=null || urlResults!=null }">
+    <ul class="precedent-suivant-list">
+      <th:block th:if="${urlResults!=null}">
+        <li class="options-item next-subpart" id="back-to-results"><a
+          th:href="${urlResults}"><span class="fleche"></span>[[#{action.list.retour.resultats}]]</a></li>
+      </th:block>
+      <th:block th:if="${urlPrevResult!=null}">
+        <li class="options-item next-subpart" id="previous-result"><a
+          th:href="${urlPrevResult}"><span class="fleche">&lsaquo;  </span>[[#{action.list.resultat.precedent}]]</a></li>
+      </th:block>
+      <th:block th:if="${urlNextResult!=null}">
+        <li class="options-item next-subpart" id="next-result"><a
+          th:href="${urlNextResult}">[[#{action.list.resultat.suivant}]]<span class="fleche">  &rsaquo;</span></a></li>
+      </th:block>
+
+      <th:block th:if="${urlListe!=null}">
+        <li class="options-item next-subpart"><a
+          th:href="${urlListe}"><span class="fleche"></span>[[#{action.list.retour.liste.resultats}]]</a></li>
+      </th:block>
+      <th:block th:if="${urlJOSummary!=null}">
+        <li class="options-item next-subpart btnSummaryJOHome" id="back-to-jo"><a
+          th:href="${cid != null ? urlJOSummary + '#id' + cid : urlJOSummary}"><span class="fleche"></span>[[#{action.list.retour.sommaire.jo}]]</a></li>
+      </th:block>
+      <th:block th:if="${urlPrevText!=null}">
+        <li class="options-item next-subpart"><a
+          th:href="${urlPrevText}"><span class="fleche">&lsaquo;  </span>[[#{action.list.texte.precedent}]]</a></li>
+      </th:block>
+      <th:block th:if="${urlNextText!=null}">
+        <li class="options-item next-subpart"><a
+          th:href="${urlNextText}">[[#{action.list.texte.suivant}]]<span class="fleche">  &rsaquo;</span></a></li>
+      </th:block>
+
+
+      <th:block th:if="${urlPrevSection!=null}">
+        <li class="options-item next-subpart" id="previous-section"
+          th:if="${!(urlPrevSection.contains('/codes/section_lc/'))}"><a
+          th:href="${urlPrevSection}"
+          th:id="urlPrevSection"><span class="fleche">&lsaquo;  </span>[[#{action.list.section.precedente}]]</a></li>
+
+        <li class="options-item next-subpart" id="previous-section"
+          th:if="${urlPrevSection.contains('/codes/section_lc/')}"><a
+          th:href="${urlPrevSection}"
+          th:id="urlPrevSection"
+          onclick="eulerianClick(this)"><span class="fleche">&lsaquo;  </span>[[#{action.list.bloc.precedent}]]</a></li>
+      </th:block>
+
+      <th:block th:if="${urlNextSection!=null}">
+        <li class="options-item next-subpart" id="next-section"
+          th:if="${!(urlNextSection.contains('/codes/section_lc/'))}"><a
+          th:href="${urlNextSection}"
+          th:id="urlNextSection">[[#{action.list.section.suivante}]]<span class="fleche">  &rsaquo;</span></a></li>
+
+        <li class="options-item next-subpart" id="next-section"
+          th:if="${urlNextSection.contains('/codes/section_lc/')}"><a
+          th:href="${urlNextSection}"
+          th:id="urlNextSection"
+          onclick="eulerianClick(this)">[[#{action.list.bloc.suivant}]]<span class="fleche">  &rsaquo;</span></a></li>
+      </th:block>
+
+      <th:block th:if="${urlPrevArticle!=null}">
+        <li class="options-item next-subpart" id="previous-article"><a
+          th:href="${urlPrevArticle}"
+          th:id="urlPrevArticle"
+          onclick="eulerianClick(this)"><span class="fleche">&lsaquo;  </span>[[#{action.list.article.precedent}]]</a></li>
+      </th:block>
+      <th:block th:if="${urlNextArticle!=null}">
+        <li class="options-item next-subpart" id="next-article"><a
+          th:href="${urlNextArticle}"
+          th:id="urlNextArticle"
+          onclick="eulerianClick(this)">[[#{action.list.article.suivant}]]<span class="fleche">  &rsaquo;</span></a></li>
+      </th:block>
+    </ul>
+</th:block>
+</nav>
+<div class="stickyPageRight">
+  <div class="options-item type-highlight">
+    <th:block th:if="${!#strings.isEmpty(seeHighlight) && seeHighlight!='*'}">
+      <input type="checkbox" name="seeHighlight" id="seeHighlightConsult"
+          th:checked="${(highlightCheckboxValue!=null)?highlightCheckboxValue:false}"
+          onclick="javascript:showHideHighlight($('#seeHighlightConsult').is(':checked'))"
+          title="Surligner les termes recherchés" data-id="HHHHHHH" autocomplete='off'/>
+      <label for="seeHighlightConsult">[[#{action.list.surligner.termes.recherches}]]</label>
+      </th:block>
+  </div>
+  <ul class="options-list">
+    <li th:fragment="fragmentButtonImprimer" class="options-item type-print print-page-button">
+      <button type="button" class="options-cta" title="Imprimer la page" onclick="eulerianClick(this,'print-page-button')">
+        <span class="icon" aria-hidden="true"></span>
+        <span class="text">[[#{action.list.imprimer}]]</span>
+      </button>
+    </li>
+    <th:block th:fragment="fragmentButtonCopy" th:if="${canCopyText}">
+      <li class="options-item type-copy text-copy-button">
+        <button title= "Copier le texte de la page" type="button" class="copy-cta copy-button-title" isRunning="true" onclick="copyButonChange(); eulerianClick(this,'text-copy-button')">
+          <span class="icon" aria-hidden="true"></span>
+          <span class="text copy-button">[[#{action.list.copier.texte}]]</span>
+        </button>
+      </li>
+  </th:block>
+  </ul>
+</div>
+</div>
+
+</body>
+</html>

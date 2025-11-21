@@ -1,0 +1,38 @@
+{
+  "recherche": {
+    "champs": [],
+    "filtres": [
+      {
+        "facette": "TEXT_NATURE",
+        "valeurs": [
+          "%s"
+        ],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "TEXT_LEGAL_STATUS",
+        "valeurs": [
+          "%s"
+        ],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "ARTICLE_LEGAL_STATUS",
+        "valeurs": [],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": "SIGNATURE_DATE_DESC",
+    "operateur": null,
+    "typePagination": "DEFAUT"
+  },
+  "fond": "%s"
+}

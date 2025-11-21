@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='', noTopButton='noTopButton')}">
+<body th:remove="tag">
+  <div class="content">
+    <div class="main-col" id="unsubscription-confirmation">
+      <p>Votre désinscription pour recevoir quotidiennement le <i>Journal officiel</i> de la République Française est confirmée.<br>
+      <a href="/">Retourner à la page d’accueil du site</a></p>
+    </div>
+  </div>
+</body>
+</html>

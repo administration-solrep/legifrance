@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070758</ID>
+<ANCIEN_ID>PCHEL</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/07/LEGITEXT000006070758.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006070758</CID>
+<NUM>87-364</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>MCCT8700254D</NOR>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1987-06-04</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1989-01-18</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>4</NATURE_ORDRE>
+<TITRE>Décret n°87-364 du 4 juin 1987</TITRE>
+<TITREFULL>Décret n°87-364 du 4 juin 1987 pris pour l'application de l'article 31 de la loi n° 86-1067 du 30 septembre 1986 modifiée relative à la liberté de communication</TITREFULL>
+<NUM_VERSION>87-364</NUM_VERSION>
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>1987-06-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000512205" datedebut="1986-11-28" datepublitexte="1986-10-01" datesignatexte="1986-09-30" id="LEGIARTI000006420356" naturetexte="LOI" nortexte="" num="31" numtexte="86-1067" sens="source" typelien="TXT_SOURCE">Loi 86-1067 1986-09-30 art. 31</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le Premier ministre,<p/>
+<p/>   Sur le rapport du ministre de la culture et de la communication et du ministre délégué auprès du ministre de l'industrie, des P. et T. et du tourisme, chargé des P. et T.,<p/>
+<p/>   Vu la loi n° 86-1067 du 30 septembre 1986 modifiée relative à la liberté de communication ;<p/>
+<p/>   Le Conseil d'Etat (section de l'intérieur) entendu,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>JACQUES CHIRAC               Par le Premier ministre :<p/>
+ Le ministre de la culture et de la communication,<p/>
+ FRANçOIS LÉOTARD<p/>
+ Le ministre de l'industrie, des P. et T. et du tourisme,<p/>
+ ALAIN MADELIN<p/>
+ Le ministre délégué auprès du ministre<p/>
+ de l'industrie, des P. et T. et du tourisme,<p/>
+ chargé des P. et T.,<p/>
+ GÉRARD LONGUET<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

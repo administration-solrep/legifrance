@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+  <body>
+      <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element" data-on="Replier" data-off="Déplier">
+              <li th:fragment="listSections(lst, textCid, idSectionPrefix, searchParameter, sectionNotaHtml, sectionDateDebut)" class="opened" th:each="elem,statusSection : ${lst}"  th:attr="data-a=${elem.isAbrogated() || (elem.jurisState != null ? elem.jurisState.equals('REMPLACE') : 'false') ?'true':'false'}">
+                <button th:if="${elem.isSection()}" type="button" class="expanded title-link opened" aria-expanded="true" th:aria-describedby="${elem.id+idSectionPrefix+'-'+statusSection.index}"
+        th:id="${'fold_' + elem.id+idSectionPrefix+'-'+statusSection.index}" th:classappend="${elem.isAbrogated()}?abrogated">
+                    <span class="hidden-element">Replier</span>
+                </button>
+          <label th:for="${'fold_' + elem.id+idSectionPrefix+'-'+statusSection.index}" th:if="${elem.isSection()}" th:data-anchor="${elem.id}" th:id="${elem.id+idSectionPrefix+'-'+statusSection.index}" class="title-link" th:classappend="${elem.jurisState == 'ABROGE'}?abrogated">
+              [[${elem.title}]]
+            <th:block th:if="${elem.isSection() && elem.isAbrogated()}"> (abrogé)</th:block>
+          </label>
+          <sup class="cite-renvoi" th:if="${elem.isSection() && !#strings.isEmpty(elem.renvoiNum)}" th:utext="${elem.renvoiNum}"></sup>
+          <div class="summary-preface" th:if="${elem.isSection() && !#strings.isEmpty(elem.renvoi)}" th:utext="${elem.renvoi}"></div>
+                <ul th:if="${elem.isArticle()}" th:replace="~{fragments/kaliArticle :: displayArticle(${elem}, ${textCid}, ${idSectionPrefix+'-'+(statusSection.index+1)}, true, ${searchParameter}, false, ${sectionNotaHtml}, ${sectionDateDebut})}"></ul>
+                <ul th:unless="${elem.isArticle()}" class="js-child" th:remove="${elem.lstSubParts == null or elem.lstSubParts.isEmpty()}?all">
+                  <li th:replace="~{fragments/kaliSection :: listSections(${elem.lstSubParts}, ${textCid}, ${idSectionPrefix+'-'+statusSection.index}, ${searchParameter}, ${elem.notaHtml}, ${elem.dateDebut})}"></li>
+                </ul>
+              </li>
+            </ul>
+  </body>
+</html>

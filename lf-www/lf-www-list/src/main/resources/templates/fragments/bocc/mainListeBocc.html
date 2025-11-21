@@ -1,0 +1,28 @@
+<div class="main-col"
+  th:fragment="contenu_principal (listOfResults, nbResults, nbBoccResults, id, tooManyResult)"
+  th:object="${searchBoccForm}"
+  th:id="main_+${id}">
+
+  <h1 class="main-title">
+    Bulletins officiels des conventions collectives
+  </h1>
+
+  <div th:replace="~{fragments/resultHeaderBocc :: entete_recherche (${nbResults}, ${nbBoccResults}, ${id},${searchBoccForm})}">
+  </div>
+
+  <div th:if="${tooManyResult== true}"
+    th:insert="~{fragments/tooManyResult :: too_many_result}">
+  </div>
+
+  <div th:if="${nbResults &gt; 0 && tooManyResult == false && searchBoccForm.isSearchForBoccAndTexts() == false }"
+    th:insert="~{fragments/bocc/resultsListeBocc :: liste_resultat (${listOfResults},${id})}">
+  </div>
+  <div th:if="${nbResults &gt; 0 && tooManyResult == false && searchBoccForm.isSearchForBoccAndTexts() == true }"
+    th:insert="~{fragments/bocc/resultsListeBoccsTexts :: liste_resultat (${listOfResults},${id},${searchBoccForm})}">
+  </div>
+
+  <div th:if="${nbResults == 0 && tooManyResult == false}"
+    th:insert="~{fragments/bocc/emptyResultsListBocc :: empty_result}">
+  </div>
+
+</div>

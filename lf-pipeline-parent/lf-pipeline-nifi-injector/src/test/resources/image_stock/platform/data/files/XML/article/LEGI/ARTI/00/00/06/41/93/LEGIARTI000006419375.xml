@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419375</ID>
+<ANCIEN_ID>PCAXXXXXXXX2X131R17AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/93/LEGIARTI000006419375.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419374</CID>
+<NUM>R131-17</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="2784">42949</TECH_ORDRE>
+<DATE_DEBUT>2007-09-28</DATE_DEBUT>
+<DATE_FIN>2010-06-21</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006419374</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089698" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117613" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117613">Livre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136065" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136065">Titre III : Des peines</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149906" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149906">Chapitre Ier : De la nature des peines</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165401" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165401">Section 1 : Des peines applicables aux personnes physiques</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006181783" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006181783">  Sous-section 2 : Du travail d'intérêt général</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006192918" debut="2007-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006192918">Paragraphe 1 : Des modalités d'habilitation des personnes morales et d'établissement de la liste des travaux d'intérêt général</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006197834" debut="2007-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006197834">B. : De l'établissement de la liste des travaux d'intérêt général</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre Ier : Dispositions générales</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre III : Des peines</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre Ier : De la nature des peines</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 1 : Des peines applicables aux personnes physiques</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>  Sous-section 2 : Du travail d'intérêt général</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Paragraphe 1 : Des modalités d'habilitation des personnes morales et d'établissement de la liste des travaux d'intérêt général</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>B. : De l'établissement de la liste des travaux d'intérêt général</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2007-09-28" id="LEGIARTI000006419374" num="R131-17" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-09-28" etat="MODIFIE" fin="2010-06-21" id="LEGIARTI000006419375" num="R131-17" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-06-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022374224" num="R131-17" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p/>   (1) : Lire 131-36.<p/>
+<p/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Les collectivités publiques, les établissements publics, les personnes morales de droit privé chargées d'une mission de service public et les associations qui désirent faire inscrire des travaux d'intérêt général sur la liste prévue par l'article R. 131-36 (1) en font la demande au juge de l'application des peines du ressort dans lequel ils envisagent de faire exécuter ces travaux.<p/>
+<p/>   Pour les collectivités publiques et les établissements publics, la demande mentionne les nom, prénoms, date et lieu de naissance ainsi que les fonctions des représentants qualifiés.<p/>
+<p/>   Pour les personnes morales de droit privé qui ne sont pas encore habilitées, la demande prévue par le premier alinéa du présent article est jointe à la demande d'habilitation. Pour les personnes morales de droit privé déjà habilitées, elle comporte mention de la date de cette habilitation.<p/>
+<p/>   A la demande est annexée une note indiquant la nature et les modalités d'exécution des travaux proposés, les nom, prénoms, date et lieu de naissance et qualité des personnes chargées de l'encadrement technique ainsi que le nombre de postes de travail susceptibles d'être offerts.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000177662" datedebut="2999-01-01" datepublitexte="1992-12-23" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="SPEC_APPLI">Loi 92-1336 1992-12-16 art. 373</LIEN>
+<LIEN cidtexte="JORFTEXT000000729725" datedebut="2999-01-01" datepublitexte="1994-02-26" datesignatexte="1993-03-29" id="JORFTEXT000000729725" naturetexte="DECRET" nortexte="JUSX9300012Z" num="" numtexte="93-726" sens="source" typelien="CODIFICATION">Décret 93-726 1993-03-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000277783" datedebut="2999-01-01" datepublitexte="2007-09-28" datesignatexte="2007-09-26" id="JORFTEXT000000277783" naturetexte="DECRET" nortexte="JUSD0755654D" num="" numtexte="2007-1388" sens="source" typelien="MODIFICATION">Décret 2007-1388 2007-09-26 art. 2 I, IV JORF 28 septembre 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000000277783" datedebut="2007-09-28" datepublitexte="2007-09-28" datesignatexte="2007-09-26" id="LEGIARTI000006501081" naturetexte="DECRET" nortexte="JUSD0755654D" num="2" numtexte="2007-1388" sens="source" typelien="MODIFICATION">Décret n°2007-1388 du 26 septembre 2007 - art. 2 () JORF 28 septembre 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2001-01-30" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006517061" naturetexte="CODE" nortexte="" num="R15-33-54" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R15-33-54 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1994-03-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006419418" naturetexte="CODE" nortexte="" num="R131-36" numtexte="" sens="source" typelien="CITATION">Code pénal - art. R131-36 (T)</LIEN>
+</LIENS>
+</ARTICLE>

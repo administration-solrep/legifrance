@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>DISPOSITIONS GENERALES</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2016-11-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000033084223</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000033373201" nature="IDCC" numero="3217" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084225" num="1er" ordre="1048574" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084226" num="2" ordre="1572861" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084230" num="3" ordre="2097148" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084232" num="4" ordre="2621435" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084233" num="4.1" ordre="3145722" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084234" num="4.2" ordre="3670009" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084235" num="4.3" ordre="4194296" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084236" num="5" ordre="4718583" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084237" num="6" ordre="5242870" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084238" num="6.1" ordre="5767157" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084240" num="6.2" ordre="6291444" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084241" num="6.3" ordre="6815731" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084245" num="6.4" ordre="7340018" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084246" num="7" ordre="7864305" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084247" num="7.1" ordre="8388592" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084248" num="7.2" ordre="8912879" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084249" num="7.3" ordre="9437166" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084250" num="8" ordre="9961453" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084251" num="8.1" ordre="10485740" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084254" num="8.2" ordre="11010027" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084255" num="8.3" ordre="11534314" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084257" num="9" ordre="12058601" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084258" num="9.1" ordre="12582888" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084259" num="9.2" ordre="13107175" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084260" num="9.3" ordre="13631462" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084261" num="10" ordre="14155749" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084262" num="10.1" ordre="14680036" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084263" num="10.2" ordre="15204323" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084264" num="11" ordre="15728610" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084266" num="12" ordre="16252897" origine="KALI" version="1"/>
+<LIEN_ART debut="2016-11-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000033084267" num="13" ordre="16777184" origine="KALI" version="1"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000033084215" date_publi="2999-01-01" date_renseignee="T" date_signature="2016-05-31" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="ASET1650697M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) " debut="2016-11-11" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000033084215">Convention collective nationale de la branche ferroviaire du 31 mai 2016 (DISPOSITIONS GENERALES) </TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000033373201" date_publi="2017-07-28" etat="VIGUEUR_ETEN" nature="IDCC" num="3217" numero="0000000000003217" origine="KALI" titre="Convention collective nationale de la branche ferroviaire du 31 mai 2016 (FORMATION PROFESSIONNELLE) (Accord du 6 juin 2017)" url="conteneur/KALI/CONT/00/00/33/37/32/KALICONT000033373201.xml"/>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033368092" datedebut="2999-01-01" datepublitexte="2016-11-11" datesignatexte="2016-11-04" id="JORFARTI000033368096" naturetexte="ARRETE" nortexte="ETST1630917A" num="1" numtexte="" sens="cible" typelien="ETEND">Arrêté du 4 novembre 2016 - art. 1, v. init.</LIEN>
+</LIENS>
+</SECTION_TA>

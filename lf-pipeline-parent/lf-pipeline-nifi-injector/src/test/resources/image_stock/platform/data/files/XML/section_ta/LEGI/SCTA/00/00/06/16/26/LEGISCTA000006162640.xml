@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section III : Régimes spéciaux et exonérations de portée générale</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1979-07-01</DATE_DEBUT>
+<DATE_FIN>2006-01-01</DATE_FIN>
+<CID>LEGISCTA000006162640</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1979-07-01" etat="ABROGE" fin="2006-01-01" id="LEGIARTI000006305666" num="969" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1979-07-01" etat="ABROGE" fin="2006-01-01" id="LEGIARTI000006305667" num="970" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1979-07-01" etat="ABROGE" fin="2006-01-01" id="LEGIARTI000006305668" num="971" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-08-31" etat="ABROGE" fin="2006-01-01" id="LEGIARTI000006305670" num="973" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="2004-08-31" id="LEGIARTI000006305669" num="973" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1979-07-01" etat="ABROGE" fin="2006-01-01" id="LEGIARTI000006305671" num="974" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1979-07-01" etat="ABROGE" fin="2006-01-01" id="LEGIARTI000006305672" num="975" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1992-07-04" id="LEGIARTI000006305673" num="977" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-07-04" etat="MODIFIE" fin="2002-03-31" id="LEGIARTI000006305674" num="977" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-03-31" etat="ABROGE" fin="2006-01-01" id="LEGIARTI000006305675" num="977" ordre="429490" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1994-09-02" etat="MODIFIE" fin="2001-03-31" id="LEGIARTI000006305677" num="977 bis" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2001-03-31" etat="ABROGE" fin="2006-01-01" id="LEGIARTI000006305678" num="977 bis" ordre="515388" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2018-01-01" etat="TRANSFERE" fin="2018-06-23" id="LEGIARTI000036389481" num="963 A" ordre="1073999517" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084232" debut="1952-02-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114494" debut="1952-02-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133850" debut="1952-02-14" etat="MODIFIE" fin="2018-01-01" id="LEGISCTA000006133850">Titre IV : Enregistrement, publicité foncière. Impôt de solidarité sur la fortune, timbre</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006133850" debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036611615">Titre IV : Enregistrement, publicité foncière, timbre, impôt sur la fortune, immobilière</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147068" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147068">Chapitre II : Droits de timbre</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

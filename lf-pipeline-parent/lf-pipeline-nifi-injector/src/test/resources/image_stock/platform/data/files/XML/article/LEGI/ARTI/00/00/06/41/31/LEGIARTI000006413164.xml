@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006413164</ID>
+<ANCIEN_ID>PBHDRXXXXXX006AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/31/LEGIARTI000006413164.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006413164</CID>
+<NUM>6</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="6">42949</TECH_ORDRE>
+<DATE_DEBUT>2005-03-18</DATE_DEBUT>
+<DATE_FIN>2009-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000785941" date_publi="2005-03-18" date_renseignee="T" date_signature="2005-03-16" mesure_nominative="F" ministere="MINISTERE DE LA DEFENSE" nature="DECRET" nature_ordre="4" nor="DEFP0500054D" num="2005-247" num_parution_jo="0065">
+<TITRE_TXT c_titre_court="Décret n°2005-247 du 16 mars 2005" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000785941">Décret n° 2005-247 du 16 mars 2005  portant statut particulier des aumôniers militaires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2005-247 du 16 mars 2005" debut="2005-03-18" etat_juridique="ABROGE" fin="2009-01-01" id_txt="LEGITEXT000006051424">Décret n°2005-247 du 16 mars 2005 portant statut particulier des aumôniers militaires.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089212" debut="2005-03-18" etat="ABROGE" fin="2009-01-01" id="LEGISCTA000006089212">Chapitre III : Avancement.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Chapitre III : Avancement.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-03-18" etat="ABROGE" fin="2009-01-01" id="LEGIARTI000006413164" num="6" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les aumôniers militaires bénéficient d'un avancement d'échelon qui a lieu à l'ancienneté.</p>
+<p/>
+<p>Les conditions d'accès aux échelons du grade d'aumônier militaire sont déterminées conformément au tableau ci-après :</p>
+<table border="2" cellPadding="2">
+<tbody>
+<tr>
+<td align="left" vAlign="middle">
+<p align="center">APPELLATION</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">ÉCHELONS</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">CONDITIONS D'ACCÈS À L'ÉCHELON</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">RÉFÉRENCES</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<p align="left">Aumônier militaire en chef </p>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">Lieutenant-colonel</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 4 ans à l'échelon précédent</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">1er échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">Commandant</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">2e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 2 ans à l'échelon précédent</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">1er échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Nommé par décision du ministre de la défense</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">2e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<p align="left">Aumônier militaire en chef adjoint</p>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">Capitaine</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 2 ans à l'échelon précédent</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">4e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">2e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 2 ans à l'échelon précédent</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">1er échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Nommé par décision du ministre de la défense</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">2e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<p align="left">Aumônier militaire régional</p>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">Capitaine</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 2 ans à l'échelon précédent</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">4e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">2e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 2 ans à l'échelon précédent</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">1er échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Nommé par décision du ministre de la défense</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">2e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<p align="left">Aumônier militaire</p>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">Capitaine</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">5e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 10 ans de services</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">4e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">4e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 8 ans de services</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 6 ans de services</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">2e échelon</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">Sous-lieutenant</p>
+</td>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">Sous-lieutenant</p>
+</td>
+</tr>
+<tr>
+<td align="left" vAlign="middle">
+<pre xml:space="preserve"> </pre>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">2e échelon</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="left">Après 2 ans de services</p>
+</td>
+<td align="left" vAlign="middle">
+<p align="center">3e échelon</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Les aumôniers militaires en chef, les aumôniers militaires en chef adjoints et les aumôniers militaires régionaux conservent, le cas échéant, à titre personnel, l'indice dont ils bénéficiaient en qualité d'aumônier militaire jusqu'à ce qu'ils aient atteint un échelon comportant un indice au moins égal.</p>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020018544" datedebut="2009-01-01" datepublitexte="2008-12-31" datesignatexte="2008-12-30" id="LEGIARTI000020076636" naturetexte="DECRET" nortexte="DEFH0830770D" num="22" numtexte="2008-1524" sens="cible" typelien="ABROGE">Décret n°2008-1524
+ du 30 décembre 2008 - art. 22</LIEN>
+</LIENS>
+</ARTICLE>

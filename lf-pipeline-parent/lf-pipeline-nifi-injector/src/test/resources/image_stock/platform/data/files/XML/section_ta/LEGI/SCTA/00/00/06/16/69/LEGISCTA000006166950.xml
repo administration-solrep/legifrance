@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre unique</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2004-12-21</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006166950</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2004-12-21" etat="MODIFIE" fin="2011-03-16" id="LEGIARTI000006540156" num="L2431-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2011-03-16" etat="MODIFIE" fin="2015-10-03" id="LEGIARTI000023717370" num="L2431-1" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-10-03" etat="ABROGE" fin="2015-10-16" id="LEGIARTI000030940175" num="L2431-1" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2004-12-21" etat="MODIFIE" fin="2015-10-16" id="LEGIARTI000006540157" num="L2431-2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-10-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031325563" num="L2431-2" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006540158" num="L2431-3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-12-21" etat="MODIFIE" fin="2014-07-12" id="LEGIARTI000006540159" num="L2431-4" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2014-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029227349" num="L2431-4" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2004-12-21" etat="ABROGE" fin="2007-10-01" id="LEGIARTI000006540160" num="L2431-5" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006540161" num="L2431-6" ordre="257694" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071307" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la défense." debut="2004-12-21" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006071307">Code de la défense</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006096399" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006096399">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006120656" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006120656">PARTIE 2 : REGIMES JURIDIQUES DE DEFENSE</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006137713" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006137713">LIVRE IV : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006151501" debut="2004-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006151501">TITRE III : DISPOSITIONS APPLICABLES À MAYOTTE</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

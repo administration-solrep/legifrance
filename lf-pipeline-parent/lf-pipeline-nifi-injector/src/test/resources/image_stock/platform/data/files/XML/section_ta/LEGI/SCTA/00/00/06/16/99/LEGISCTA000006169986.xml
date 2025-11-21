@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre VII : Du contrat d'apprentissage</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1973-11-23</DATE_DEBUT>
+<DATE_FIN>2005-01-19</DATE_FIN>
+<CID>LEGISCTA000006169986</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006184533" debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGISCTA000006184533" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/45/LEGISCTA000006184533.xml">Section 2 : Conditions du contrat.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006184534" debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGISCTA000006184534" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/18/45/LEGISCTA000006184534.xml">Section 3 : Formation et résolution du contrat.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006101375" debut="1973-01-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006123870" debut="1973-01-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006123870">Livre Ier : Conventions relatives au travail</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006139772" debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGISCTA000006139772">Titre Ier : Contrat d'apprentissage</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006153988" debut="1973-11-23" etat="ABROGE" fin="2005-01-19" id="LEGISCTA000006153988">Dispositions applicables aux contrats conclus à partir du 1er juillet 1972</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

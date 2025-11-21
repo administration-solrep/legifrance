@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div id="results" th:fragment="entete_recherche (nbResult,id,object,nbResultsArti,searchField)">
+    <div class="head-filter">
+
+            <div th:if="${id == 'code'}">
+            <p class="nb-result head-filter-title" aria-live="assertive" aria-atomic="true"
+                th:if="${searchField != null}"
+                th:text="${(searchField!='TITLE')?nbResultsArti + ' __#{result.message.articles.trouves}__  dans ' + nbResult + ' __#{result.message.code}__': nbResult + ' __#{result.message.code.trouve}__'}">
+                [XX] articles trouvés dans [XX] codes</p>
+
+            <p class="nb-result head-filter-title" aria-live="assertive" aria-atomic="true"
+                th:if="${searchField == null}"
+                th:text="${nbResultsArti} + ${nbResultsArti >1?' __#{result.message.articles.trouves}__ ': ' __#{result.message.article.trouve}__ '} + ' dans ' + ${nbResult} + ' __#{result.message.code}__'">
+                [XX] articles  trouvés dans [XX] codes</p>
+            </div>
+
+            <div th:if="${id == 'jorf' || id == 'lois'}">
+
+            <p class="nb-result head-filter-title hft-max-width" aria-live="assertive" aria-atomic="true"
+                th:if="(${object.getTypePagination()} != ${T(fr.gouv.lf.commons.core.search.enums.TypePagination).ARTICLE}) and (${searchField == 'ALL' or searchField == 'NUM_ARTICLE' or searchField == 'ARTICLE' or searchField == null})"
+                th:text="${nbResultsArti} + ${nbResultsArti >1?' __#{result.message.articles.trouves}__ ': ' __#{result.message.article.trouve}__ '}
+            + ' dans '+ ${nbResult} + ' __#{result.message.texte}__'">
+                [XX] articles trouvés dans [XX] textes</p>
+
+            <p class="nb-result head-filter-title" aria-live="assertive" aria-atomic="true"
+                th:if="(${object.getTypePagination()} != ${T(fr.gouv.lf.commons.core.search.enums.TypePagination).ARTICLE}) and (${searchField == 'TITLE' or searchField == 'NOR' or searchField == 'NUM' or searchField == 'VISA_NOTICE' or searchField == 'SIGNATURE'})"
+                th:text="${nbResult} + ' __#{result.message.texte.trouve}__'">
+                [XX] texte(s) trouvé(s)</p>
+
+            <p class="nb-result head-filter-title hft-max-width" aria-live="assertive" aria-atomic="true"
+                th:if="${object.getTypePagination() == T(fr.gouv.lf.commons.core.search.enums.TypePagination).ARTICLE && nbResult!=null && nbResult>0}"
+                th:text="${nbResultsArti} + ${nbResultsArti >1?' __#{result.message.articles.trouves}__ ': ' __#{result.message.article.trouve}__ '}
+                    + ' dans ' + ${nbResult!=null && nbResult>1? nbResult :'1'} + ' texte(s)'">
+                [XX] articles trouvés dans [X] texte(s)</p>
+
+            <p class="nb-result head-filter-title" aria-live="assertive" aria-atomic="true"
+        th:if="${object.getTypePagination() == T(fr.gouv.lf.commons.core.search.enums.TypePagination).ARTICLE && (nbResult==null || nbResult==0)}">
+        0 article(s) trouvé(s) dans 0 texte(s)</p>
+
+            </div>
+
+            <div th:if="${id == 'kali'}">
+        <p class="nb-result head-filter-title hft-max-width" aria-live="assertive" aria-atomic="true"
+          th:if="(${object.getTypePagination()} != ${T(fr.gouv.lf.commons.core.search.enums.TypePagination).ARTICLE}) and (${searchField == 'ALL' or searchField == 'ARTICLE' or searchField == null})"
+          th:text="${nbResultsArti} + ${nbResultsArti >1?' __#{result.message.articles.trouves}__ ': ' __#{result.message.article.trouve}__ '}
+                + ' dans ' + ${nbResult} + ${nbResult >1?' __#{result.message.kalis}__ ': ' __#{result.message.kali}__ '}">
+          [XX] articles trouvés dans [XX] conventions collectives</p>
+
+        <p class="nb-result head-filter-title hft-max-width" aria-live="assertive" aria-atomic="true"
+          th:if="(${object.getTypePagination()} != ${T(fr.gouv.lf.commons.core.search.enums.TypePagination).ARTICLE}) and (${searchField == 'TITLE' or searchField == 'IDCC'})"
+          th:text="${nbResult} + ${nbResult >1?' __#{result.message.kalis}__ trouvées': ' __#{result.message.kali}__ trouvée'}">
+          [XX] convention(s) collective(s) trouvée(s)</p>
+
+        <p class="nb-result head-filter-title hft-max-width" aria-live="assertive" aria-atomic="true"
+          th:if="${object.getTypePagination()} == ${T(fr.gouv.lf.commons.core.search.enums.TypePagination).ARTICLE}"
+          th:text="${nbResultsArti} + ${nbResultsArti >1?' __#{result.message.articles.trouves}__ ': ' __#{result.message.article.trouve}__ '}
+              + ' dans ' + ${nbResult} + ${nbResult >1?' __#{result.message.kalis}__ trouvées': ' __#{result.message.kali}__ trouvée'}">
+          [XX] articles trouvés [X] convention collective</p>
+            </div>
+
+            <div th:if="${id != 'code' && id != 'jorf' && id != 'kali' && id != 'lois'}">
+                <p class="nb-result head-filter-title" aria-live="polite"
+                  th:text="${id=='all'?nbResult + ' __#{result.message}__  __#{result.message.withdate}__ __${#calendars.format(#calendars.createNow(), 'dd/MM/yyyy')}__' : nbResult + ' __#{result.message.texte.trouve}__'}">
+                  666 résultat(s) trouvé(s) au 12/07/2017</p>
+            </div>
+      <div class="head-filter-content">
+        <div class="sort">
+          <div class="form-group">
+            <label
+            th:unless="${object.hasNoSortingOptions()}" class="hidden-element" for="sortValue">Trier par</label>
+            <select class="form-select" id="sortValue" th:data-id="${id}"
+                    onChange="changeFilter(this.getAttribute('data-id'), 'sortValue');"
+            name="sortValue" title="trier par - chargement automatique :"
+            th:unless="${object.hasNoSortingOptions()}"
+            aria-describedby="desc-sort">
+
+            <option th:text="#{__${sortOption.value}__}"
+              th:each="sortOption : ${object.getSortOptions()}"
+              th:value="${sortOption.key}"
+              th:selected="${sortOption.key.toString()==object.sortValue}?selected">Pertinence</option>
+
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="hidden-element" for="sort-num">Nombre de résultats par page</label>
+            <select class="form-select"
+              id="sort-num" name="pageSize"
+                    th:data-id="${id}"
+              onChange="changeFilter(this.getAttribute('data-id'), 'sort-num');"
+              title="Nombre de résultats par page - chargement automatique :"
+              aria-describedby="desc-sort">
+
+              <option th:text="#{result.nb10}" value="10"
+                th:selected="${object.pageSize==10}?selected">Afficher
+                N résultats par page</option>
+              <option th:text="#{result.nb25}" value="25"
+                th:selected="${object.pageSize==25}?selected">Afficher
+                N résultats par page</option>
+              <option th:text="#{result.nb50}" value="50"
+                th:selected="${object.pageSize==50}?selected">Afficher
+                2N résultats par page</option>
+              <option th:text="#{result.nb100}" value="100"
+                th:selected="${object.pageSize==100}?selected">Afficher
+                2N résultats par page</option>
+            </select>
+            <input th:id="page_+${id}" name="page" type="hidden"
+              aria-hidden="true" th:value="${object.page}" />
+          </div>
+          <p id="desc-sort" class="hidden-element">La liste sera mise à
+            jour dès sélection.</p>
+          <input th:id="tab_selection_+${id}" name="tab_selection"
+            type="hidden" aria-hidden="true" th:value="${tab_selection}" />
+        </div>
+
+        <div th:replace="~{fragments/actionList::pageActions}"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

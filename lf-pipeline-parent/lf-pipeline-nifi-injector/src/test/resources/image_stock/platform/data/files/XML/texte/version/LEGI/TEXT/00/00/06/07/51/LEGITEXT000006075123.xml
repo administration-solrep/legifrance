@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006075123</ID>
+<ANCIEN_ID>AKEAH</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/51/LEGITEXT000006075123.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006075123</CID>
+<NUM>42-891</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1942-09-28</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2003-03-19</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1981-07-01" fin="2003-03-19" id="LEGITEXT000006075123" num="42-891" ordre="" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1981-07-01" etat="MODIFIE" fin="1994-01-01" id="LEGIARTI000006900931" num="1" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1942-09-28" etat="MODIFIE" fin="1981-07-01" id="LEGIARTI000006900930" num="1" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1994-01-01" etat="ABROGE" fin="2003-03-19" id="LEGIARTI000006900932" num="1" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1981-07-01" etat="ABROGE" fin="2003-03-19" id="LEGIARTI000006900944" num="2" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1942-09-28" etat="MODIFIE" fin="1981-07-01" id="LEGIARTI000006900943" num="2" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1981-07-01" etat="ABROGE" fin="2003-03-19" id="LEGIARTI000006900952" num="3" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006900962" num="4" ordre="300643" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1981-07-01" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006900961" num="4" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-01-01" etat="ABROGE" fin="2003-03-19" id="LEGIARTI000006900963" num="4" ordre="386541" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1942-09-28" etat="MODIFIE" fin="1981-07-01" id="LEGIARTI000006900960" num="4" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1942-09-28" etat="MODIFIE" fin="1981-07-01" id="LEGIARTI000006900969" num="5" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1981-07-01" etat="ABROGE" fin="2003-03-19" id="LEGIARTI000006900970" num="5" ordre="515388" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1942-09-28" etat="ABROGE" fin="1981-07-01" id="LEGIARTI000006900977" num="6" ordre="558337" origine="LEGI" version="1.0"/>
+</STRUCT>
+<LIENS_MODIFICATEURS>
+<LIEN cidtexte="JORFTEXT000000886424" datedebut="1981-07-01" datepublitexte="1980-12-26" datesignatexte="1980-12-23" id="LEGIARTI000006905198" naturetexte="LOI" nortexte="" num="4" numtexte="80-1058" sens="source" typelien="MODIFICATION">Loi 80-1058 1980-12-23 art. 4 JORF 26 décembre 1980 en vigueur le 1er juillet 1981</LIEN>
+<LIEN cidtexte="JORFTEXT000000412199" datedebut="2003-03-19" datepublitexte="2003-03-19" datesignatexte="2003-03-18" id="LEGIARTI000006529004" naturetexte="LOI" nortexte="INTX0200145L" num="107" numtexte="2003-239" sens="source" typelien="ABROGATION">Loi 2003-239 2003-03-18 art. 107 I JORF 19 mars 2003</LIEN>
+</LIENS_MODIFICATEURS>
+</TEXTELR>

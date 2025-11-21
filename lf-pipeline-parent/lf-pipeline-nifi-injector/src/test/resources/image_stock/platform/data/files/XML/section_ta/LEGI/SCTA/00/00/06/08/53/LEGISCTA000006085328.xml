@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section VII Dispositions diverses</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1983-07-14</DATE_DEBUT>
+<DATE_FIN>2017-01-01</DATE_FIN>
+<CID>LEGISCTA000006085328</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1983-07-14" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000006339287" num="39" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-14" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000006339288" num="40" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-14" etat="ABROGE" fin="1996-02-24" id="LEGIARTI000006339289" num="41" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-14" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000006339290" num="42" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-14" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000006339291" num="43" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1983-07-14" etat="ABROGE" fin="1996-02-24" id="LEGIARTI000006339292" num="44" ordre="257694" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000692492" date_publi="1983-07-14" date_renseignee="T" date_signature="1983-07-13" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="83-636" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°83-636 du 13 juillet 1983" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000692492">Loi n°83-636 du 13 juillet 1983 PORTANT MODIFICATION DU STATUT DES AGGLOMERATIONS NOUVELLES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-636 du 13 juillet 1983" debut="1983-07-14" etat_juridique="ABROGE" fin="2017-01-01" id_txt="LEGITEXT000006068814">Loi n° 83-636 du 13 juillet 1983 portant modification du statut des agglomérations nouvelles</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030985460" datedebut="2015-08-09" datepublitexte="2015-08-08" datesignatexte="2015-08-07" id="LEGIARTI000030998207" naturetexte="LOI" nortexte="RDFX1412429L" num="44" numtexte="2015-991" sens="cible" typelien="ABROGE">LOI n° 2015-991 du 7 août 2015 - art. 44</LIEN>
+</LIENS>
+</SECTION_TA>

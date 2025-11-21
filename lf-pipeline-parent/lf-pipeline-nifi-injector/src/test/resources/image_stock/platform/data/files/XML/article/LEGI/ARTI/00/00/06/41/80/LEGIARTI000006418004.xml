@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006418004</ID>
+<ANCIEN_ID>PCAXXXXXXXX1X226L28AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/80/LEGIARTI000006418004.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006418002</CID>
+<NUM>226-28</NUM>
+<VERSION_ART>3.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="1200">257694</TECH_ORDRE>
+<DATE_DEBUT>2004-08-07</DATE_DEBUT>
+<DATE_FIN>2005-07-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006418003</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117597" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117597">Livre II : Des crimes et délits contre les personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136041" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136041">Titre II : Des atteintes à la personne humaine</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149831" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149831">Chapitre VI : Des atteintes à la personnalité</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165397" debut="2004-08-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165397">Section 6 : Des atteintes à la personne résultant de l'examen de ses caractéristiques génétiques ou de l'identification par ses empreintes génétiques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie législative</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre II : Des crimes et délits contre les personnes</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre II : Des atteintes à la personne humaine</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre VI : Des atteintes à la personnalité</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 6 : Des atteintes à la personne résultant de l'examen de ses caractéristiques génétiques ou de l'identification par ses empreintes génétiques</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-07-30" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006418002" num="226-28" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2004-08-07" id="LEGIARTI000006418003" num="226-28" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-08-07" etat="MODIFIE" fin="2005-07-01" id="LEGIARTI000006418004" num="226-28" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-07-01" etat="MODIFIE" fin="2007-11-21" id="LEGIARTI000006418005" num="226-28" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-11-21" etat="MODIFIE" fin="2011-03-16" id="LEGIARTI000006418006" num="226-28" ordre="" origine="LEGI" version="5.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-16" etat="MODIFIE" fin="2011-07-09" id="LEGIARTI000023711934" num="226-28" ordre="" origine="LEGI" version="6.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-07-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024325278" num="226-28" ordre="" origine="LEGI" version="7.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Le fait de rechercher l'identification d'une personne par ses empreintes génétiques à des fins qui ne seraient ni médicales ni scientifiques ou en dehors d'une mesure d'enquête ou d'instruction diligentée lors d'une procédure judiciaire est puni d'un an d'emprisonnement et de 15000 euros d'amende.<p/>
+<p/>   Est puni des mêmes peines le fait de divulguer des informations relatives à l'identification d'une personne par ses empreintes génétiques ou de procéder à l'identification d'une personne par ses empreintes génétiques sans être titulaire de l'agrément prévu à l'article L. 1131-3 du code de la santé publique.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000540288" datedebut="2999-01-01" datepublitexte="1992-07-23" datesignatexte="1992-07-22" id="JORFTEXT000000540288" naturetexte="LOI" nortexte="JUSX8900010L" num="" numtexte="92-684" sens="source" typelien="CODIFICATION">Loi 92-684 1992-07-22</LIEN>
+<LIEN cidtexte="JORFTEXT000000441469" datedebut="2004-08-07" datepublitexte="2004-08-07" datesignatexte="2004-08-06" id="LEGIARTI000006697571" naturetexte="LOI" nortexte="SANX0100053L" num="4" numtexte="2004-800" sens="source" typelien="MODIFICATION">Loi n°2004-800 du 6 août 2004 - art. 4 () JORF 7 août 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000024323102" datedebut="2999-01-01" datepublitexte="2011-07-08" datesignatexte="2011-07-07" id="JORFARTI000024323123" naturetexte="LOI" nortexte="ETSX1117652L" num="4" numtexte="2011-814" sens="cible" typelien="CITATION">LOI n°2011-814  du 7 juillet 2011 - art. 4, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006071190" datedebut="2008-12-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000019911604" naturetexte="CODE" nortexte="" num="L221-2" numtexte="" sens="cible" typelien="CITATION">Code de la recherche - art. L221-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2004-08-07" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006685962" naturetexte="CODE" nortexte="" num="L1132-4" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1132-4 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2004-08-07" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006685964" naturetexte="CODE" nortexte="" num="L1132-5" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1132-5 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2011-07-09" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024325270" naturetexte="CODE" nortexte="" num="L1133-4" numtexte="" sens="cible" typelien="PILOTE_SUIVEUR">Code de la santé publique - art. L1133-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2011-07-09" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024325270" naturetexte="CODE" nortexte="" num="L1133-4" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1133-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="1996-05-29" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006692381" naturetexte="CODE" nortexte="" num="L145-20" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L145-20 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="1996-05-29" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006692381" naturetexte="CODE" nortexte="" num="L145-20" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code de la santé publique - art. L145-20 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="1996-05-29" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006692383" naturetexte="CODE" nortexte="" num="L145-21" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L145-21 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2005-07-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687141" naturetexte="CODE" nortexte="" num="L1517-5" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1517-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2005-07-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687220" naturetexte="CODE" nortexte="" num="L1525-5" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1525-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2000-06-22" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687260" naturetexte="CODE" nortexte="" num="L1533-5" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1533-5 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2005-07-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006687280" naturetexte="CODE" nortexte="" num="L1534-5" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1534-5 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1994-07-30" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418007" naturetexte="CODE" nortexte="" num="226-29" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 226-29 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1994-07-30" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418012" naturetexte="CODE" nortexte="" num="226-31" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 226-31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1994-07-30" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418013" naturetexte="CODE" nortexte="" num="226-32" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 226-32 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2011-03-16" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000023713440" naturetexte="CODE" nortexte="" num="713-4" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 713-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2011-03-16" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000023713442" naturetexte="CODE" nortexte="" num="713-5" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 713-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2002-01-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418998" naturetexte="CODE" nortexte="" num="713-6" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 713-6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2011-03-16" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000023717244" naturetexte="CODE" nortexte="" num="723-6" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 723-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="1994-07-30" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006692372" naturetexte="CODE" nortexte="" num="L145-16" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L145-16 (M)</LIEN>
+</LIENS>
+</ARTICLE>

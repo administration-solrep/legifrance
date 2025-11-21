@@ -1,0 +1,1 @@
+{"query": {"bool": {"must": [{"prefix":{"id":"KALI"}}],"must_not": [],"should": []}}}

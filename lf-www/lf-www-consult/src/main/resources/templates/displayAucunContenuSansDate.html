@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='code-consommation', noTopButton='noTopButton')}">
+<body th:remove="tag">
+  <div class="main-col no-content">
+    <h1>Pas de contenu disponible</h1>
+
+  </div>
+  <div class="head-code-page">
+    <a href="javascript:history.back()">Retourner à la page
+      précédente</a><br /> <a href="/">Aller à la page d'accueil</a>
+  </div>
+</body>
+</html>

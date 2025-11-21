@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body >
+<th:block th:fragment="displayJO(jo,searchParameter)">
+
+
+
+<div th:replace="~{fragments/actionList::pageActions}"></div>
+
+<h1 class="main-title" th:if="${!jo.summary.isEmpty()}">[[#{jorf.title.sumary}]]</h1>
+
+<div class="jo-subtitle">
+          <div class="top-page-jo">
+          <p class="subtitle">[[${jo.title}]]</p>
+          <p class="info word-break-all" th:remove="${jo.eli == null or jo.eli==''}?all">ELI:
+            [[${jo.eli}]]</p></div>
+            <div class="top-page-jo-button">
+            <a target="_blank" rel="noopener noreferrer nofollow" th:href="${'/download/pdf?id='+jo.authentPDFFile.id}" class="doc-download top-page-jo-download" th:if="${jo.authentPDFFile != null and jo.authentPDFFile.id!=null}" th:title="'Télécharger le Journal officiel authentifié (PDF - ' + ${jo.authentPDFFile.displaySize} + ', nouvelle fenêtre)'">
+              <span> Télécharger le Journal officiel authentifié <span class="info-doc">PDF - [[${jo.authentPDFFile.displaySize}]]</span>
+              </span>
+            </a>
+            </div>
+</div>
+          <div class="content-page">
+
+            <th:block th:if="${!jo.summary.isEmpty()}" th:each="summary:${jo.getSummary()}">
+
+              <th:block th:if="${!summary.lstTextes.isEmpty()}">
+                <div th:data-noeud-jorf="${summary.level}">
+                  <ol class="list-num" th:start="${summary.lstTextes.get(0).getNumber()}" type="1">
+                    <li th:each="text : ${summary.lstTextes}" th:id="${text.cid}"
+                      th:attr="${'data-' + jorfFacetNatureName}=${text.nature},${'data-' + jorfFacetEmetteurName}=${text.ministry}"
+                      th:classappend="${text.number == 0} ? no-sequence"
+                      th:value="${text.number}">
+                      <a
+                        th:href="'/jorf/id/'+${text.cid}">[[${text.title}]]</a>
+                    </li>
+                  </ol>
+                </div>
+              </th:block>
+              <div th:replace="~{fragments/noeudJO :: nodeJO (${summary.getLstSubTitles()}, ${searchParameter})}"></div>
+            </th:block>
+
+            <th:block th:if="${jo.summary.isEmpty()}">
+              <div class="emptySummaryLink">
+                Ce Journal officiel ne contient pas de lien de sommaire cliquable. Vous pouvez consulter son contenu en le téléchargeant ci-dessous.
+              </div>
+            </th:block>
+            <ul class="list-download-links">
+              <li th:if="${jo.authentPDFFile != null and jo.authentPDFFile.id!=null}">
+                <a target="_blank" rel="noopener noreferrer nofollow" th:href="${'/download/pdf?id='+jo.authentPDFFile.id}" class="doc-download" th:title="'Télécharger le Journal officiel authentifié (PDF - ' + ${jo.authentPDFFile.displaySize} + ', nouvelle fenêtre)'">
+                  <span> Télécharger le Journal officiel authentifié
+                    <span class="info-doc">PDF - [[${jo.authentPDFFile.displaySize}]]</span>
+                  </span>
+                </a>
+              </li>
+              <li th:if="${!jo.josPatPDFFile.isEmpty()}" th:each="joPat:${jo.getJosPatPDFFile()}">
+                <th:block th:if="${jo.id!=null and joPat!=null and joPat.datePubli!=null}">
+                  <a rel="nofollow" class="download-link-secure doc-download" role="button" href="javascript:void(0)" th:data-textid="${joPat.getDownloadId()}">
+                    <span> Télécharger le [(${joPat.title})] (version papier numérisée)
+                      <span class="info-doc">PDF - [[${joPat.displaySize}]]</span>
+                    </span>
+                  </a>
+                  <div class="secure-download hidden-div" th:id="'secure-download-'+${joPat.getDownloadId()}"></div>
+                </th:block>
+              </li>
+              <li th:if="${jo.inapPDFFile!=null and jo.inapPDFFile.datePubli!=null}">
+                <a rel="nofollow" class="download-link-secure doc-download" role="button" href="javascript:void(0)" th:data-textid="${#dates.format(jo.inapPDFFile.datePubli,'ddMMyyyy')}" >
+                  <span>Extrait du Journal officiel contenant des<br/>informations nominatives (accès protégé)
+                    <span class="info-doc">PDF - [[${jo.inapPDFFile.displaySize}]]</span>
+                  </span>
+                </a>
+                <div class="secure-download hidden-div" th:id="'secure-download-'+${#dates.format(jo.inapPDFFile.datePubli,'ddMMyyyy')}"></div>
+              </li>
+            </ul>
+          </div>
+    </th:block>
+</body>
+</html>

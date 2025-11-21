@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre IV : De l'action à fins de subsides</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2006-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006136527</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2006-07-01" etat="MODIFIE" fin="2009-01-19" id="LEGIARTI000006425738" num="342" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020123541" num="342" ordre="42949" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2006-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006425749" num="342-2" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2006-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006425801" num="342-4" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2006-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006425814" num="342-5" ordre="171796" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2006-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006425760" num="342-6" ordre="358071420" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2006-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006425767" num="342-7" ordre="715971045" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2006-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006425778" num="342-8" ordre="1431727345" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117789" debut="1972-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117789">Titre VII : De la filiation</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

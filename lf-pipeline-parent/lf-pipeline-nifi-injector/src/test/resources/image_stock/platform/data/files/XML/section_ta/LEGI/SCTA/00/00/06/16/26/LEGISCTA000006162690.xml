@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section I : Taxe pour frais de chambres de commerce et d'industrie</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1979-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006162690</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2005-08-03" id="LEGIARTI000006306551" num="1600" ordre="42949" origine="LEGI" version="12.0"/>
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1990-06-15" id="LEGIARTI000006306540" num="1600" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-05-12" etat="MODIFIE" fin="1998-04-22" id="LEGIARTI000006306542" num="1600" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-03-31" etat="MODIFIE" fin="2002-08-31" id="LEGIARTI000006306544" num="1600" ordre="171796" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-08-06" id="LEGIARTI000006306552" num="1600" ordre="214745" origine="LEGI" version="13.0"/>
+<LIEN_ART debut="2008-08-06" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000019289126" num="1600" ordre="214745" origine="LEGI" version="14.0"/>
+<LIEN_ART debut="2009-01-01" etat="MODIFIE" fin="2010-01-01" id="LEGIARTI000020051436" num="1600" ordre="214745" origine="LEGI" version="15.0"/>
+<LIEN_ART debut="2010-01-01" etat="MODIFIE" fin="2010-05-01" id="LEGIARTI000021577876" num="1600" ordre="214745" origine="LEGI" version="16.0"/>
+<LIEN_ART debut="2011-01-01" etat="MODIFIE_MORT_NE" fin="2010-07-25" id="LEGIARTI000021642511" num="1600" ordre="214745" origine="LEGI" version="18.0"/>
+<LIEN_ART debut="2010-05-01" etat="MODIFIE" fin="2011-01-01" id="LEGIARTI000022202094" num="1600" ordre="214745" origine="LEGI" version="17.0"/>
+<LIEN_ART debut="2011-01-01" etat="MODIFIE_MORT_NE" fin="2010-12-30" id="LEGIARTI000022517211" num="1600" ordre="214745" origine="LEGI" version="19.0"/>
+<LIEN_ART debut="2011-01-01" etat="MODIFIE" fin="2011-06-12" id="LEGIARTI000023381076" num="1600" ordre="214745" origine="LEGI" version="20.0"/>
+<LIEN_ART debut="2011-06-12" etat="MODIFIE_MORT_NE" fin="2011-01-01" id="LEGIARTI000024188808" num="1600" ordre="214745" origine="LEGI" version="21.0"/>
+<LIEN_ART debut="2011-01-01" etat="MODIFIE" fin="2012-05-07" id="LEGIARTI000025092018" num="1600" ordre="214745" origine="LEGI" version="22.0"/>
+<LIEN_ART debut="2012-05-07" etat="MODIFIE" fin="2012-08-18" id="LEGIARTI000025841994" num="1600" ordre="214745" origine="LEGI" version="23.0"/>
+<LIEN_ART debut="2012-08-18" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000026294821" num="1600" ordre="214745" origine="LEGI" version="24.0"/>
+<LIEN_ART debut="2013-01-01" etat="MODIFIE" fin="2014-01-01" id="LEGIARTI000026948106" num="1600" ordre="214745" origine="LEGI" version="25.0"/>
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2014-05-30" id="LEGIARTI000028419613" num="1600" ordre="214745" origine="LEGI" version="26.0"/>
+<LIEN_ART debut="2014-05-30" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000029042655" num="1600" ordre="214745" origine="LEGI" version="27.0"/>
+<LIEN_ART debut="2015-01-01" etat="MODIFIE_MORT_NE" fin="2014-12-30" id="LEGIARTI000029109278" num="1600" ordre="214745" origine="LEGI" version="28.0"/>
+<LIEN_ART debut="2015-01-01" etat="MODIFIE" fin="2015-05-17" id="LEGIARTI000030022843" num="1600" ordre="214745" origine="LEGI" version="29.0"/>
+<LIEN_ART debut="2015-05-17" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000030610635" num="1600" ordre="214745" origine="LEGI" version="30.0"/>
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2016-03-16" id="LEGIARTI000031781610" num="1600" ordre="214745" origine="LEGI" version="31.0"/>
+<LIEN_ART debut="2016-03-16" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000032207147" num="1600" ordre="214745" origine="LEGI" version="32.0"/>
+<LIEN_ART debut="2017-01-01" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000033816435" num="1600" ordre="214745" origine="LEGI" version="33.0"/>
+<LIEN_ART debut="2019-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000036430741" num="1600" ordre="214745" origine="LEGI" version="35.0"/>
+<LIEN_ART debut="2018-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000036447495" num="1600" ordre="214745" origine="LEGI" version="34.0"/>
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037989925" num="1600" ordre="214745" origine="LEGI" version="36.0"/>
+<LIEN_ART debut="2004-08-31" etat="MODIFIE" fin="2004-12-31" id="LEGIARTI000006306550" num="1600" ordre="257694" origine="LEGI" version="11.0"/>
+<LIEN_ART debut="1998-04-22" etat="MODIFIE" fin="2002-03-31" id="LEGIARTI000006306543" num="1600" ordre="300643" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2003-12-24" etat="MODIFIE" fin="2003-12-31" id="LEGIARTI000006306548" num="1600" ordre="343592" origine="LEGI" version="9.0"/>
+<LIEN_ART debut="2002-08-31" etat="MODIFIE" fin="2002-12-31" id="LEGIARTI000006306545" num="1600" ordre="386541" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2002-12-31" etat="MODIFIE" fin="2003-01-01" id="LEGIARTI000006306546" num="1600" ordre="429490" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="1990-06-15" etat="MODIFIE" fin="1996-05-12" id="LEGIARTI000006306541" num="1600" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2003-12-31" etat="MODIFIE" fin="2004-08-31" id="LEGIARTI000006306549" num="1600" ordre="515388" origine="LEGI" version="10.0"/>
+<LIEN_ART debut="2003-01-01" etat="MODIFIE" fin="2003-12-24" id="LEGIARTI000006306547" num="1600" ordre="558337" origine="LEGI" version="8.0"/>
+<LIEN_ART debut="2014-06-20" etat="MODIFIE" fin="2015-06-06" id="LEGIARTI000029104727" num="1600 A" ordre="1073849196" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-06-06" etat="MODIFIE" fin="2018-06-14" id="LEGIARTI000030702183" num="1600 A" ordre="1073849196" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2018-06-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037062006" num="1600 A" ordre="1073849196" origine="LEGI" version="3.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084232" debut="1952-02-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114497" debut="1967-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114497">Deuxième Partie : Impositions perçues au profit des collectivités locales et de divers organismes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133856" debut="1977-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133856">Titre III : Impositions perçues au profit de certains établissements publics et d'organismes divers</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147082" debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147082">Chapitre premier : Impôts directs et taxes assimilées</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419344</ID>
+<ANCIEN_ID>PCAXXXXXXXX2X131R04AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/93/LEGIARTI000006419344.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419343</CID>
+<NUM>R131-4</NUM>
+<VERSION_ART>3.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="2749">85898</TECH_ORDRE>
+<DATE_DEBUT>2003-07-12</DATE_DEBUT>
+<DATE_FIN>2017-02-19</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000026312866</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089698" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117613" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117613">Livre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136065" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136065">Titre III : Des peines</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149906" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149906">Chapitre Ier : De la nature des peines</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165401" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165401">Section 1 : Des peines applicables aux personnes physiques</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006181782" debut="2003-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006181782">  Sous-section 1 : De la suspension du permis de conduire, de l'interdiction de conduire certains véhicules, de l'immobilisation du véhicule et de l'obligation d'accomplir un stage de sensibilisation à la sécurité routière</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006192917" debut="2003-07-12" etat="MODIFIE" fin="2011-09-08" id="LEGISCTA000006192917">Paragraphe 2 : De l'interdiction de conduire certains véhicules.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006192917" debut="2011-09-08" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000024545092">Paragraphe 2 : De l'interdiction de conduire certains véhicules ou des véhicules non équipés d'un éthylotest électronique antidémarrage</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre Ier : Dispositions générales</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre III : Des peines</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre Ier : De la nature des peines</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 1 : Des peines applicables aux personnes physiques</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>  Sous-section 1 : De la suspension du permis de conduire, de l'interdiction de conduire certains véhicules, de l'immobilisation du véhicule et de l'obligation d'accomplir un stage de sensibilisation à la sécurité routière</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Paragraphe 2 : De l'interdiction de conduire certains véhicules.</TITRE_TM_CV>
+<TITRE_TM_CV>Paragraphe 2 : De l'interdiction de conduire certains véhicules ou des véhicules non équipés d'un éthylotest électronique antidémarrage</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2001-06-01" id="LEGIARTI000006419343" num="R131-4" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-06-01" etat="MODIFIE" fin="2003-07-12" id="LEGIARTI000026312866" num="R131-4" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-07-12" etat="MODIFIE" fin="2017-02-19" id="LEGIARTI000006419344" num="R131-4" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-02-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034063955" num="R131-4" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque le condamné est titulaire d'un permis de conduire, l'agent de l'autorité chargé de l'exécution de la décision lui remet, en échange de ce permis, un certificat établi par le greffier de la juridiction. Ce certificat mentionne : </p>
+<p>1° La date de la décision, la juridiction qui l'a prononcée et la durée de l'interdiction de conduire ; </p>
+<p>2° Les nom, prénoms, date et lieu de naissance, profession et domicile de l'intéressé ; </p>
+<p>3° Les références du permis de conduire ainsi que les diverses indications qui y sont portées, y compris éventuellement les limitations et restrictions de validité qu'il comporte ; </p>
+<p>4° La ou les catégories de véhicules pour lesquelles le permis de conduire cesse d'être valable. </p>
+<p>Le certificat doit comporter, en outre, une photographie récente du condamné et indiquer qu'il vaut, notamment au regard des <a alt="Code de la route. - art. R221-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006074228&amp;idArticle=LEGIARTI000006841360&amp;dateTexte=&amp;categorieLien=cid">articles R. 221-1 à R. 221-3</a> du nouveau code de la route, justification du droit de conduire, à l'exception de la ou des catégories de véhicules pour lesquelles la juridiction a prononcé l'interdiction de conduire. </p>
+<p>A l'issue de la période d'interdiction, le permis de conduire est restitué au condamné par le greffier de la juridiction contre remise du certificat.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000729725" datedebut="2999-01-01" datepublitexte="1994-02-26" datesignatexte="1993-03-29" id="JORFTEXT000000729725" naturetexte="DECRET" nortexte="JUSX9300012Z" num="" numtexte="93-726" sens="source" typelien="CODIFICATION">Décret 93-726 1993-03-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000239905" datedebut="2003-07-12" datepublitexte="2003-07-12" datesignatexte="2003-07-11" id="LEGIARTI000006220992" naturetexte="DECRET" nortexte="EQUS0301068D" num="1" numtexte="2003-642" sens="source" typelien="MODIFICATION">Décret n°2003-642 du 11 juillet 2003 - art. 1 () JORF 12 juillet 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000034061253" datedebut="2017-02-19" datepublitexte="2017-02-18" datesignatexte="2017-02-16" id="LEGITEXT000034062706" naturetexte="DECRET" nortexte="INTS1629227D" num="" numtexte="2017-198" sens="cible" typelien="CITATION">Décret n°2017-198 du 16 février 2017 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datedebut="2016-10-31" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000031823456" naturetexte="CODE" nortexte="" num="R223-3" numtexte="" sens="cible" typelien="CITATION">Code de la route. - art. R223-3 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2011-09-08" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024543012" naturetexte="CODE" nortexte="" num="R15-33-53" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R15-33-53 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2011-09-08" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024538443" naturetexte="CODE" nortexte="" num="R15-33-53-1" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R15-33-53-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2011-09-08" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000024538216" naturetexte="CODE" nortexte="" num="R131-4-1" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. R131-4-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2001-07-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006419594" naturetexte="CODE" nortexte="" num="R712-2" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. R712-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2001-07-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006419628" naturetexte="CODE" nortexte="" num="R722-2" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. R722-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datedebut="2001-06-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006841360" naturetexte="CODE" nortexte="" num="R221-1" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. R221-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

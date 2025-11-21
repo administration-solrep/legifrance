@@ -1,0 +1,75 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+            "valeur": "Emmanuel Cortes",
+            "proximite": 1,
+            "criteres": null,
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      },
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "AUCUN_DES_MOTS",
+            "valeur": "Severine Balloux",
+            "proximite": null,
+            "criteres": null,
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "NATURE",
+        "valeurs": [],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "EMETTEUR",
+        "valeurs": [],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "DELEGATION",
+        "valeurs": [],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "DECORATION",
+        "valeurs": [],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      },
+      {
+        "facette": "AUTORITE",
+        "valeurs": [],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": "SIGNATURE_DATE_DESC",
+    "operateur": "ET",
+    "typePagination": "DEFAUT"
+  },
+  "fond": "JORF"
+}

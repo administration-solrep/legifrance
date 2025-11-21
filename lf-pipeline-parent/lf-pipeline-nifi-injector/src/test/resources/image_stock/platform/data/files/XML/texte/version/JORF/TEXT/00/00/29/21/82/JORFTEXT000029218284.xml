@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>JORFTEXT000029218284</ID>
+<ID_ELI>/eli/ordonnance/2014/7/10/DEFX1411031R/jo/texte</ID_ELI>
+<ELI_ALIAS>
+<ID_ELI_ALIAS>/eli/ordonnance/2014/7/10/2014-792/jo/texte</ID_ELI_ALIAS>
+</ELI_ALIAS>
+<ANCIEN_ID/>
+<ORIGINE>JORF</ORIGINE>
+<URL>texte/version/JORF/TEXT/00/00/29/21/82/JORFTEXT000029218284.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000029218284</CID>
+<NUM>2014-792</NUM>
+<NUM_PARUTION>0159</NUM_PARUTION>
+<NUM_SEQUENCE>33</NUM_SEQUENCE>
+<NOR>DEFX1411031R</NOR>
+<DATE_PUBLI>2014-07-11</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">2014-07-10</DATE_TEXTE>
+<ORIGINE_PUBLI>JORF n°0159 du 11 juillet 2014</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>11523</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>11529</PAGE_FIN_PUBLI>
+<ID_CONTENEUR>JORFCONT000029217804</ID_CONTENEUR>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>INITIALE</VERSION_TXT>
+<NATURE_ORDRE>2</NATURE_ORDRE>
+<TITRE>ORDONNANCE n° 2014-792 du 10 juillet 2014</TITRE>
+<TITREFULL>Ordonnance n° 2014-792 du 10 juillet 2014 portant application de l'article 55 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale</TITREFULL>
+<NUM_VERSION>2014-792</NUM_VERSION>
+<ETAT/>
+<DATE_DEBUT/>
+<DATE_FIN/>
+<AUTORITE/>
+<MINISTERE>Ministère de la défense</MINISTERE>
+<MCS_TXT>
+<MC>DEFENSE</MC>
+<MC>ARTICLE 38</MC>
+<MC>CODE DE LA DEFENSE</MC>
+<MC>CODE CIVIL</MC>
+<MC>CODE DE L'ENVIRONNEMENT</MC>
+<MC>CODE GENERAL DES COLLECTIVITES TERRITORIALES</MC>
+<MC>CGCT</MC>
+<MC>DEFENSE CIVILE</MC>
+<MC>DEFENSE MILITAIRE</MC>
+<MC>COMMISSAIRE DES ARMEES</MC>
+<MC>DROIT DE L'ARMEMENT</MC>
+<MC>ACTIVITE NUCLEAIRE</MC>
+<MC>PROTECTION</MC>
+<MC>INSTALLATION NUCLEAIRE</MC>
+<MC>DROIT A L'INFORMATION</MC>
+<MC>ZONE DE DEFENSE ET DE SECURITE</MC>
+<MC>IMPORTATION</MC>
+<MC>EXPORTATION</MC>
+<MC>MATERIEL DE GUERRE</MC>
+<MC>COLLECTIVITE D'OUTRE-MER</MC>
+<MC>NOUVELLE-CALEDONIE</MC>
+<MC>TERRES AUSTRALES ET ANTARCTIQUES FRANCAISES</MC>
+<MC>TAAF</MC>
+<MC>POLYNESIE FRANCAISE</MC>
+<MC>ILES WALLIS ET FUTUNA</MC>
+<MC>SAINT-PIERRE-ET-MIQUELON</MC>
+<MC>SAINT-BARTHELEMY</MC>
+<MC>RESSOURCES HUMAINES</MC>
+<MC>CONGE PARENTAL</MC>
+<MC>MILITAIRE BLESSE</MC>
+<MC>OPERATION EXTERIEURE</MC>
+<MC>LIMITE D'AGE</MC>
+<MC>OFFICIER</MC>
+<MC>CORPS TECHNIQUE</MC>
+<MC>CORPS ADMINISTRATIF</MC>
+<MC>MARINE</MC>
+<MC>CREATION</MC>
+<MC>CONGE DU BLESSE</MC>
+<MC>DUREE MAXIMALE</MC>
+<MC>ATTRIBUTION</MC>
+<MC>BENEFICIAIRE</MC>
+<MC>REMUNERATION</MC>
+<MC>VOLONTAIRE</MC>
+<MC>ELEVE MILITAIRE</MC>
+<MC>MISSION</MC>
+<MC>ORGANISME D'ENQUETE</MC>
+<MC>RATIFICATION</MC>
+</MCS_TXT>
+<MCS_APPELLATION/>
+<INAP>0</INAP>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000571356" datedebut="2999-01-01" datepublitexte="1958-10-05" datesignatexte="1958-10-04" id="JORFTEXT000000571356" naturetexte="CONSTITUTION" nortexte="" num="" numtexte="" sens="source" typelien="APPLICATION">Constitution du 4 octobre 1958</LIEN>
+<LIEN cidtexte="JORFTEXT000000684031" datedebut="2999-01-01" datepublitexte="1961-07-30" datesignatexte="1961-07-29" id="JORFTEXT000000684031" naturetexte="LOI" nortexte="" num="" numtexte="61-814" sens="source" typelien="CITATION">Loi n° 61-814 du 29 juillet 1961 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000713756" datedebut="2999-01-01" datepublitexte="1994-07-16" datesignatexte="1994-07-15" id="JORFTEXT000000713756" naturetexte="LOI" nortexte="DEFX9400020L" num="" numtexte="94-589" sens="source" typelien="CITATION">Loi n° 94-589 du 15 juillet 1994 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000393606" datedebut="2999-01-01" datepublitexte="1999-03-21" datesignatexte="1999-03-19" id="JORFTEXT000000393606" naturetexte="LOI" nortexte="INTX9800159L" num="" numtexte="99-209" sens="source" typelien="CITATION">Loi organique n° 99-209 du 19 mars 1999 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000435515" datedebut="2999-01-01" datepublitexte="2004-03-02" datesignatexte="2004-02-27" id="JORFTEXT000000435515" naturetexte="LOI" nortexte="DOMX0300085L" num="" numtexte="2004-192" sens="source" typelien="CITATION">Loi organique n° 2004-192 du 27 février 2004 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000028338825" datedebut="2999-01-01" datepublitexte="2013-12-19" datesignatexte="2013-12-18" id="JORFARTI000028339028" naturetexte="LOI" nortexte="DEFX1317084L" num="55" numtexte="2013-1168" sens="source" typelien="APPLICATION">LOI n° 2013-1168 du 18 décembre 2013 - art. 55</LIEN>
+<LIEN cidtexte="JORFTEXT000028338825" datedebut="2999-01-01" datepublitexte="2013-12-19" datesignatexte="2013-12-18" id="JORFTEXT000028338825" naturetexte="LOI" nortexte="DEFX1317084L" num="" numtexte="2013-1168" sens="source" typelien="CITATION">LOI n°2013-1168  du 18 décembre 2013 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000030227427" datedebut="2015-02-14" datepublitexte="2015-02-13" datesignatexte="2015-02-11" id="LEGITEXT000030231744" naturetexte="DECRET" nortexte="DEFD1426930D" num="" numtexte="2015-159" sens="cible" typelien="CITATION">DÉCRET n°2015-159 du 11 février 2015 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000030227427" datedebut="2999-01-01" datepublitexte="2015-02-13" datesignatexte="2015-02-11" id="JORFTEXT000030227427" naturetexte="DECRET" nortexte="DEFD1426930D" num="" numtexte="2015-159" sens="cible" typelien="CITATION">DÉCRET n°2015-159 du 11 février 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000030902572" datedebut="2015-07-18" datepublitexte="2015-07-17" datesignatexte="2015-07-15" id="LEGITEXT000030903228" naturetexte="DECRET" nortexte="DEFD1509966D" num="" numtexte="2015-869" sens="cible" typelien="CITATION">DÉCRET n°2015-869 du 15 juillet 2015 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000030902572" datedebut="2999-01-01" datepublitexte="2015-07-17" datesignatexte="2015-07-15" id="JORFTEXT000030902572" naturetexte="DECRET" nortexte="DEFD1509966D" num="" numtexte="2015-869" sens="cible" typelien="CITATION">DÉCRET n°2015-869 du 15 juillet 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000030943133" datedebut="2999-01-01" datepublitexte="2015-07-29" datesignatexte="2015-07-28" id="JORFTEXT000030943133" naturetexte="LOI" nortexte="DEFX1510920L" num="" numtexte="2015-917" sens="cible" typelien="APPLICATION">LOI n° 2015-917 du 28 juillet 2015, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000030943133" datedebut="2015-07-30" datepublitexte="2015-07-29" datesignatexte="2015-07-28" id="LEGIARTI000030944369" naturetexte="LOI" nortexte="DEFX1510920L" num="31" numtexte="2015-917" sens="cible" typelien="CITATION">LOI n°2015-917 du 28 juillet 2015 - art. 31 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000030943133" datedebut="2999-01-01" datepublitexte="2015-07-29" datesignatexte="2015-07-28" id="JORFARTI000030943258" naturetexte="LOI" nortexte="DEFX1510920L" num="31" numtexte="2015-917" sens="cible" typelien="CITATION">LOI n°2015-917 du 28 juillet 2015 - art. 31, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datedebut="1996-02-24" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGITEXT000006070633" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datedebut="1803-03-15" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGITEXT000006070721" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code civil (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datedebut="2000-12-31" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGITEXT000006070933" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de justice administrative (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datedebut="2004-12-21" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGITEXT000006071307" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la défense. (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datedebut="2000-09-21" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGITEXT000006074220" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'environnement (V)</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS>
+<DOSSIER_LEGISLATIF date_creation="2014-07-11" date_derniere_modification="2015-07-29">JORFDOLE000029222519</DOSSIER_LEGISLATIF>
+</DOSSIERS_LEGISLATIFS>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<CONTENU_ARTICLES>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>A l'intitulé du chapitre II du titre III du livre II de la partie 3 législative du <a alt="Code de la défense. (V)" href="/affichCode.do?cidTexte=LEGITEXT000006071307&amp;dateTexte=&amp;categorieLien=cid">code de la défense</a>, les mots : « Les services du commissariat » sont remplacés par les mots : « Le service du commissariat des armées ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le tableau du 2° du I de l'article L. 4139-16 du même code est ainsi modifié : <br/>1° La cinquième ligne est complétée par les mots : «, officiers spécialistes de l'armée de terre, officiers logisticiens des essences. » ; <br/>2° A la dernière ligne, les mots : «, officiers spécialistes de l'armée de terre, officiers logisticiens des essences » sont supprimés ; <br/>3° Les 1° et 2° sont applicables dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le code civil est ainsi modifié : <br/>1° Au troisième alinéa de l'article 59, les mots : « l'officier du commissariat de la marine » sont remplacés par les mots : « le commissaire des armées du bâtiment » ; <br/>2° A l'article 981, après les mots : « à l'article 93 », la fin du premier alinéa est remplacée par les dispositions suivantes : <br/>« soit par un officier supérieur en présence de deux témoins ; soit par deux commissaires des armées ; soit par un commissaire des armées en présence de deux témoins ; soit enfin, dans un détachement isolé, par l'officier commandant ce détachement, assisté de deux témoins, s'il n'existe pas dans le détachement d'officier supérieur ou de commissaire des armées. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le code de l'environnement est ainsi modifié :<br/>Au douzième alinéa de l'article L. 218-26, les mots : « commissaires de la marine » sont remplacés par les mots : « commissaires des armées ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>La loi n° 94-589 du 15 juillet 1994 relative à la lutte contre la piraterie et aux modalités de l'exercice par l'Etat de ses pouvoirs de police en mer est ainsi modifiée :<br/>1° Au premier alinéa de l'article 4, après les mots : « les officiers de la marine nationale », sont insérés les mots : « et les commissaires des armées » ;<br/>2° Au premier alinéa de l'article 16, après les mots : « les officiers de la marine nationale », sont insérés les mots : « et les commissaires des armées » ;<br/>3° Au premier alinéa de l'article 23, après les mots : « les officiers de la marine nationale », sont insérés les mots : « et les commissaires des armées » ;<br/>4° Les 1° à 3° sont applicables dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Aux articles L. 1311-1, L. 2431-4, L. 2441-4, L. 2451-5, L. 2461-5 et L. 2471-4 du code de la défense, les mots : « zone de défense » sont remplacés par les mots : « zone de défense et de sécurité ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le chapitre V du titre III du livre III de la deuxième partie du même code est ainsi modifié : <br/>1° Au premier alinéa de l'article L. 2335-1, après les mots : « provenant des Etats non membres de l'Union européenne », sont insérés les mots : « ainsi que des territoires exclus du territoire douanier de l'Union européenne » ; <br/>2° Au premier alinéa de l'article L. 2335-2, après les mots : « des Etats non membres de l'Union européenne », sont insérés les mots : « ainsi que des territoires exclus du territoire douanier de l'Union européenne » ; <br/>3° Aux alinéas 2,3 et 4 de l'article L. 2335-3, après les mots : « dans un Etat non membre de l'Union européenne », sont insérés les mots : « ainsi que dans les territoires exclus du territoire douanier de l'Union européenne ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le chapitre unique du titre II du livre IV de la deuxième partie du même code est ainsi modifié :<br/>Après l'article L. 2421-1, il est inséré un article L. 2421-1-1 ainsi rédigé :</p>
+<p>
+<br/>« Art. L. 2421-1-1. - Pour l'application à Saint-Pierre-et-Miquelon des dispositions de l'article L. 2335-1, les mots : “provenant des Etats non membres de l'Union européenne” sont remplacés par les mots : “de toute provenance”.</p>
+<p>
+<br/>« Pour l'application à Saint-Pierre-et-Miquelon des dispositions de l'article L. 2335-2, les mots : “vers des Etats non membres de l'Union européenne” sont remplacés par les mots : “quelle que soit leur destination”.<br/>« Pour l'application à Saint-Pierre-et-Miquelon des dispositions de l'article L. 2335-3, les mots : “en France” sont remplacés par les mots : “à Saint-Pierre-et-Miquelon” et les mots : “dans un Etat non membre de l'Union européenne” sont remplacés par les mots : “hors de la collectivité.” »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le chapitre unique du titre IV du livre IV de la deuxième partie du même code est ainsi modifié : <br/>1° L'article L. 2441-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 2441-1.-Sont applicables dans les îles Wallis et Futuna, les dispositions des articles L. 2113-1 à L. 2141-4, L. 2151-1 à L. 2161-3, L. 2211-1 à L. 2223-19, L. 2232-1 à L. 2236-7, L. 2311-1 à L. 2313-1, L. 2322-1 à L. 2335-7, L. 2336-1 à L. 2353-13 et L. 2371-1. » ; </p>
+<p>
+<br/>2° Après l'article L. 2441-3, il est inséré un article L. 2441-3-1 ainsi rédigé : </p>
+<p>
+<br/>« Art. L. 2441-3-1.-Pour l'application dans les îles Wallis et Futuna des dispositions de l'article L. 2335-1, les mots : “ provenant des Etats non membres de l'Union européenne ” sont remplacés par les mots : “ de toute provenance ”. <br/>« Pour l'application dans les îles Wallis et Futuna des dispositions de l'article L. 2335-2, les mots : “ vers des Etats non membres de l'Union européenne ” sont remplacés par les mots : “ quelle que soit leur destination ”. <br/>« Pour l'application dans les îles Wallis et Futuna des dispositions de l'article L. 2335-3, les mots : “ en France ” sont remplacés par les mots : “ dans les îles Wallis et Futuna ” et les mots : “ dans un Etat non membre de l'Union européenne ” sont remplacés par les mots : “ hors de la collectivité ”. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le chapitre unique du titre V du livre IV de la deuxième partie du même code est ainsi modifié : <br/>1° L'article L. 2451-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 2451-1.-Sont applicables en Polynésie française, les dispositions des articles L. 2112-1 à L. 2161-3, L. 2211-1 à L. 2236-7, L. 2311-1 à L. 2312-8, L. 2313-4, L. 2322-1 à L. 2335-7, L. 2336-1 à L. 2343-12, L. 2344-1 à L. 2344-11, L. 2352-2, L. 2353-4, L. 2353-11 à L. 2353-13 et L. 2371-1. » ; </p>
+<p>
+<br/>2° Après l'article L. 2451-4, il est inséré un article L. 2451-4-1 ainsi rédigé : </p>
+<p>
+<br/>« Art. L. 2451-4-1.-Pour l'application en Polynésie française des dispositions de l'article L. 2335-1, les mots : “ provenant des Etats non membres de l'Union européenne ” sont remplacés par les mots : “ de toute provenance ”. <br/>« Pour l'application en Polynésie française des dispositions de l'article L. 2335-2, les mots : “ vers des Etats non membres de l'Union européenne ” sont remplacés par les mots : “ quelle que soit leur destination ”. <br/>« Pour l'application en Polynésie française des dispositions de l'article L. 2335-3, les mots : “ en France ” sont remplacés par les mots : “ en Polynésie française ” et les mots : “ dans un Etat non membre de l'Union européenne ” sont remplacés par les mots : “ hors de la collectivité ”. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le chapitre unique du titre VI du livre IV de la deuxième partie du même code est ainsi modifié : <br/>1° L'article L. 2461-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 2461-1.-Sont applicables en Nouvelle-Calédonie les dispositions des articles L. 2112-1 à L. 2161-3, L. 2211-1 à L. 2223-19, L. 2232-1 à L. 2236-7, L. 2311-1 à L. 2312-8, L. 2322-1 à L. 2335-7, L. 2336-1 à L. 2353-13 et L. 2371-1. » ; </p>
+<p>
+<br/>2° Après l'article L. 2461-4, il est inséré un article L. 2461-4-1 ainsi rédigé : </p>
+<p>
+<br/>« Art. L. 2461-4-1.-Pour l'application en Nouvelle-Calédonie des dispositions de l'article L. 2335-1, les mots : “ provenant des Etats non membres de l'Union européenne ” sont remplacés par les mots : “ de toute provenance ”. <br/>« Pour l'application en Nouvelle-Calédonie des dispositions de l'article L. 2335-2, les mots : “ vers des Etats non membres de l'Union européenne ” sont remplacés par les mots : “ quelle que soit leur destination ”. <br/>« Pour l'application en Nouvelle-Calédonie des dispositions de l'article L. 2335-3, les mots : “ en France ” sont remplacés par les mots : “ en Nouvelle-Calédonie ” et les mots : “ dans un Etat non membre de l'Union européenne ” sont remplacés par les mots : “ hors de la collectivité ”. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le chapitre unique du titre VII du livre IV de la deuxième partie du même code est ainsi modifié : <br/>1° L'article L. 2471-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 2471-1.-Sont applicables aux Terres australes et antarctiques françaises, sous réserve des stipulations du traité sur l'Antarctique publié par le <a alt="Décret n° 61-1300 du 30 novembre 1961, v. init." href="/affichTexte.do?cidTexte=JORFTEXT000000681746&amp;categorieLien=cid">décret n° 61-1300 du 30 novembre 1961</a>, les dispositions des articles L. 2113-1 à L. 2141-4, L. 2151-1 à L. 2161-3, L. 2211-1 à L. 2223-19, L. 2232-1 à L. 2236-7, L. 2311-1 à L. 2313-1, L. 2322-1 à L. 2335-7, L. 2336-1 à L. 2353-13 et L. 2371-1. » ; </p>
+<p>
+<br/>2° Après l'article L. 2471-3, il est inséré un article L. 2471-3-1 ainsi rédigé : </p>
+<p>
+<br/>« Art. L. 2471-3-1.-Pour l'application aux Terres australes et antarctiques françaises des dispositions de l'article L. 2335-1, les mots : “ provenant des Etats non membres de l'Union européenne ” sont remplacés par les mots : “ de toute provenance ”. <br/>« Pour l'application aux Terres australes et antarctiques françaises des dispositions de l'article L. 2335-2, les mots : “ vers des Etats non membres de l'Union européenne ” sont remplacés par les mots : “ quelle que soit leur destination ”. <br/>« Pour l'application aux Terres australes et antarctiques françaises des dispositions de l'article L. 2335-3, les mots : “ en France ” sont remplacés par les mots : “ dans les Terres australes et antarctiques françaises ” et les mots : “ dans un Etat non membre de l'Union européenne ” sont remplacés par les mots : “ hors du territoire ”. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le chapitre Ier du titre VIII du livre IV de la deuxième partie du même code est ainsi modifié :<br/>Après l'article L. 2481-1, il est inséré un article L. 2481-2 ainsi rédigé :</p>
+<p>
+<br/>« Art. L. 2481-2. - Pour l'application à Saint-Barthélemy des dispositions de l'article L. 2335-1, les mots : “provenant des Etats non membres de l'Union européenne” sont remplacés par les mots : “de toute provenance”.<br/>« Pour l'application à Saint-Barthélemy des dispositions de l'article L. 2335-2, les mots : “vers des Etats non membres de l'Union européenne” sont remplacés par les mots : “quelle que soit leur destination”.<br/>« Pour l'application à Saint-Barthélemy des dispositions de l'article L. 2335-3, les mots : “en France” sont remplacés par les mots : “à Saint-Barthélemy” et les mots : “dans un Etat non membre de l'Union européenne” sont remplacés par les mots : “hors de la collectivité”. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Au I de l'article L. 2335-17 du même code, les mots : « acquis à titre personnel » sont remplacés par les mots : « ne relevant pas de la catégorie A2 mentionnées à l'article L. 2331-1 du présent code, » et les mots : « ainsi que des armes, munitions et leurs éléments non considérés comme matériels de guerre figurant sur la même liste » sont supprimés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>1° A l'article L. 2332-4 du même code, les mots : « et, notamment, en ce qui concerne le ministère de la défense, par des agents relevant du contrôle général des armées » sont supprimés.<br/>2° Le 1° est applicable dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I.-Le chapitre III du titre III du livre III de la première partie du même code est ainsi modifié : <br/>1° Dans la section 1 « Protection et contrôle des matières nucléaires », il est créé une sous-section 1 intitulée « Champ d'application » dans laquelle est inséré l'article L. 1333-1 ; <br/>2° Dans la même section, il est créé une sous-section 2 intitulée « Dispositions générales » dans laquelle sont insérés les articles L. 1333-2 à L. 1333-7 ; <br/>3° Dans la même section, il est créé une sous-section 3 intitulée « Dispositions pénales » comprenant : <br/>a) Un paragraphe 1 intitulé « Agents habilités à constater les infractions » dans lequel est inséré l'article L. 1333-8 ; <br/>b) Un paragraphe 2 intitulé « Sanctions pénales » dans lequel sont insérés les articles L. 1333-9 à L. 1333-13-11 ; <br/>c) Un paragraphe 3 intitulé « Dispositions applicables aux matières nucléaires affectées aux moyens nécessaires à la mise en œuvre de la politique de dissuasion » dans lequel est inséré l'article L. 1333-14 ; <br/>4° Après la sous-section 3, il est créé une section 2 intitulée « Installations et activités nucléaires intéressant la défense » ainsi rédigée : </p>
+<p>
+<br/>« Section 2 <br/>« Installations et activités nucléaires intéressant la défense </p>
+<p>
+<br/>« Sous-section 1 <br/>« Champ d'application </p>
+<p>
+<br/>« Art. L. 1333-15.-Les installations et activités nucléaires intéressant la défense sont : <br/>« 1° Les installations nucléaires de base secrètes, qui font l'objet d'un classement et dont la création est soumise à autorisation dans les conditions prévues par un décret en Conseil d'Etat ; <br/>« 2° Les systèmes nucléaires militaires, définis dans les conditions prévues par un décret en Conseil d'Etat ; <br/>« 3° Les sites et installations d'expérimentations nucléaires intéressant la défense, définis dans les conditions prévues par un décret en Conseil d'Etat ; <br/>« 4° Les anciens sites d'expérimentations nucléaires du Pacifique ; <br/>« 5° Les transports de matières fissiles ou radioactives liés aux activités d'armement nucléaire et de propulsion nucléaire navale. <br/>« Un décret en Conseil d'Etat définit l'obligation de contrôle appliquée aux installations et activités nucléaires intéressant la défense selon des modalités conciliant les principes d'organisation de la sûreté nucléaire et de la radioprotection avec les exigences liées à la défense nationale. </p>
+<p>
+<br/>« Sous-section 2 <br/>« Dispositions applicables aux installations et activités nucléaires intéressant la défense </p>
+<p>
+<br/>« Art. L. 1333-16.-Sous réserve des dispositions de l'article <a alt="Code de l'environnement - art. L125-12 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006074220&amp;idArticle=LEGIARTI000025107934&amp;dateTexte=&amp;categorieLien=cid">L. 125-12</a>, du premier alinéa de l'article <a alt="Code de l'environnement - art. L125-13 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006074220&amp;idArticle=LEGIARTI000025107936&amp;dateTexte=&amp;categorieLien=cid">L. 125-13 </a>et des articles <a alt="Code de l'environnement - art. L591-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006074220&amp;idArticle=LEGIARTI000025108609&amp;dateTexte=&amp;categorieLien=cid">L. 591-1 à L. 591-4 </a>du code de l'environnement, qui leur sont applicables, les installations et activités nucléaires intéressant la défense sont régies par les dispositions du <a alt="Code de la défense. (V)" href="/affichCode.do?cidTexte=LEGITEXT000006071307&amp;dateTexte=&amp;categorieLien=cid">code de la défense</a>. </p>
+<p>
+<br/>« Sous-section 3 <br/>« Dispositions applicables aux équipements et installations situés dans le périmètre d'une installation nucléaire intéressant la défense </p>
+<p>
+<br/>« Art. L. 1333-17.-Les équipements et installations nécessaires à l'exploitation d'une des installations et activités nucléaires intéressant la défense mentionnées aux 1° et 3° de l'article L. 1333-15 et situés dans son périmètre sont réputés faire partie de cette installation et sont soumis au régime applicable à cette installation conformément aux articles L. 1333-16 et suivants. </p>
+<p>
+<br/>« Art. L. 1333-18.-Les équipements et installations, situés dans le périmètre d'une des installations et activités nucléaires intéressant la défense mentionnées aux 1° et 3° de l'article L. 1333-15, mais qui ne sont pas nécessaires à son exploitation, restent soumis aux dispositions des articles L. 214-1 à L. 214-6 et du titre Ier du livre V du code de l'environnement, ainsi qu'à l'<a alt="Code de la santé publique - art. L1333-4 (T)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006072665&amp;idArticle=LEGIARTI000006686659&amp;dateTexte=&amp;categorieLien=cid">article L. 1333-4 du code de la santé publique</a>. Pour l'application des dispositions précitées du <a alt="Code de l'environnement (V)" href="/affichCode.do?cidTexte=LEGITEXT000006074220&amp;dateTexte=&amp;categorieLien=cid">code de l'environnement </a>et du <a alt="Code de la santé publique (V)" href="/affichCode.do?cidTexte=LEGITEXT000006072665&amp;dateTexte=&amp;categorieLien=cid">code de la santé publique </a>à ces équipements et installations, l'autorité compétente en matière de sûreté nucléaire et de radioprotection pour les installations et activités nucléaires intéressant la défense exerce les attributions qui sont celles de l'autorité administrative en matière de décisions individuelles et de contrôle prévues par ces dispositions. </p>
+<p>
+<br/>« Sous-section 4 <br/>« Droit à l'information </p>
+<p>
+<br/>« Art. L. 1333-19.-I.-Les personnes exerçant des activités nucléaires au sens du <a alt="Code de la santé publique - art. L1333-1 (M)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006072665&amp;idArticle=LEGIARTI000006686646&amp;dateTexte=&amp;categorieLien=cid">premier alinéa de l'article L. 1333-1 du code de la santé publique </a>et liées aux installations et activités nucléaires intéressant la défense doivent respecter le droit qu'a toute personne d'être informée sur les risques liés aux activités nucléaires et leur impact sur la santé et la sécurité des personnes et sur l'environnement, ainsi que sur les rejets d'effluents des installations. <br/>« Ce droit qu'a toute personne d'être informée est mis en œuvre selon des modalités conciliant les principes d'organisation de la sûreté nucléaire et de la radioprotection avec les exigences liées à la défense nationale, dans les conditions définies par la présente sous-section. <br/>« II.-Est considérée comme information relative à la sûreté nucléaire et à la radioprotection, au sens de la présente section, toute information, quel qu'en soit le support, relative aux conséquences, sur la population et l'environnement, des activités exercées sur les sites d'implantation d'installations nucléaires mentionnés à l'article L. 1333-15. <br/>« Ces informations portent notamment sur la nature et les résultats des mesures des rejets radioactifs et non radioactifs effectués dans l'environnement, ainsi que leur impact potentiel sur la santé du public. </p>
+<p>
+<br/>« Art. L. 1333-20.-I.-1° Des commissions d'information sont créées par l'autorité administrative pour : </p>
+<p>
+<br/>«-les installations nucléaires de base secrètes mentionnées au 1° de l'article L. 1333-15 ; <br/>«-les navires militaires à propulsion nucléaire sur leurs lieux habituels de stationnement ; <br/>«-les anciens sites d'expérimentations nucléaires du Pacifique mentionnés au 4° de l'article L. 1333-15 ; </p>
+<p>
+<br/>« 2° L'autorité administrative peut créer des commissions d'information pour les sites et installations d'expérimentations nucléaires intéressant la défense mentionnés au 3° de l'article L. 1333-15, lorsque les nuisances éventuelles, dangers et inconvénients possibles présentés par ces sites et installations le justifient. <br/>« II.-Ces commissions d'information ont pour mission d'informer le public sur l'impact potentiel sur la santé et l'environnement des activités nucléaires qui y sont exercées. <br/>« Elles reçoivent les informations nécessaires à l'accomplissement de leurs missions de la part des représentants du ministre de la défense pour les installations nucléaires relevant de son autorité, des exploitants dans les autres cas, dans le respect des dispositions relatives aux secrets protégés par la loi. <br/>« III.-Les commissions d'information sont présidées par l'autorité administrative ou par des personnalités qualifiées nommées par elle. Outre les représentants des services de l'Etat intéressés, elles comprennent des représentants : <br/>« 1° Des intérêts économiques et sociaux, des associations agréées de protection de l'environnement et, sur leur demande, des collectivités territoriales ; <br/>« 2° Du ministre de la défense pour les installations et activités relevant de son autorité ou des exploitants dans les autres cas. <br/>« Les conditions d'application du présent article sont fixées par décret en Conseil d'Etat. » ; </p>
+<p>
+<br/>5° Aux premier et second alinéas de l'article L. 1333-1, les mots : « du présent chapitre » sont remplacés par les mots : « de la présente section » ; <br/>6° Au premier alinéa de l'article L. 1333-2, les mots : « par le présent chapitre » sont remplacés par les mots : « par la présente section » ; <br/>7° Au second alinéa de l'article L. 1333-3 et aux articles L. 1333-6, L. 1333-7, L. 1333-8 et L. 1333-13, les mots : « du présent chapitre » sont remplacés par les mots : « de la présente section » ; <br/>8° Au premier alinéa de l'article L. 1333-13-7 et au premier alinéa de l'article L. 1333-13-8, les mots : « à la présente sous-section » sont remplacés par les mots : « au présent paragraphe ». <br/>II.-Aux articles L. 1641-1, L. 1651-1, L. 1661-1 et L. 1671-1 du même code, la référence : « L. 1333-14 » est remplacée par la référence : « L. 1333-20 ». <br/>III.-Au 2° du III bis de l'article L. 123-2 du code de l'environnement, les mots : « mentionnées au <a alt="Loi n° 2006-686 du 13 juin 2006 - art. 2 (M)" href="/affichTexteArticle.do?cidTexte=JORFTEXT000000819043&amp;idArticle=LEGIARTI000006879385&amp;dateTexte=&amp;categorieLien=cid">III de l'article 2 de la loi n° 2006-686 du 13 juin 2006 </a>relative à la transparence et à la sécurité en matière nucléaire » sont remplacés par les mots : « mentionnées à l'article L. 1333-15 du code de la défense ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Au chapitre V du titre Ier du livre II de la deuxième partie du code général des collectivités territoriales, il est ajouté un article L. 2215-10 ainsi rédigé :</p>
+<p>
+<br/>« Art. L. 2215-10. - Sans préjudice des articles L. 2213-1 et L. 3221-4, le représentant de l'Etat dans le département peut réglementer, pour des motifs liés à l'ordre public ou à la sécurité des personnes et des biens, les conditions de circulation et de stationnement sur des voies ou portions de voies qu'il détermine, situées dans un rayon de cinq kilomètres autour des locaux ou terrains clos délimités pour assurer la protection des établissements ou des installations abritant des matières nucléaires affectées aux moyens nécessaires à la mise en œuvre de la politique de dissuasion ou des matières nucléaires dont la détention est soumise à l'autorisation mentionnée à l'<a alt="Code de la défense. - art. L1333-2 (M)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006539704&amp;dateTexte=&amp;categorieLien=cid">article L. 1333-2 du code de la défense</a>.<br/>« Lorsqu'elle concerne, à l'intérieur des agglomérations, les routes nationales, les routes départementales et toutes voies de communication ainsi que, à l'extérieur des agglomérations, les voies des domaines publics routiers communal et intercommunal, la réglementation mentionnée au premier alinéa est édictée, sauf en cas d'urgence, après avis du maire.<br/>« Lorsqu'elle concerne, à l'extérieur des agglomérations, les voies du domaine public routier départemental, la réglementation mentionnée au premier alinéa est édictée, sauf en cas d'urgence, après avis du président du conseil départemental.<br/>« En l'absence de réponse dans un délai de quinze jours à compter de la réception de la demande d'avis, les autorités consultées en application des deuxième et troisième alinéas sont réputées avoir émis un avis. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'article L. 4138-14 du code de la défense est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 4138-14.-Le congé parental est la situation du militaire qui est admis à cesser temporairement de servir dans les armées pour élever son enfant. <br/>« Ce congé, non rémunéré, est accordé de droit sur simple demande du militaire après la naissance ou l'adoption d'un enfant, sans préjudice du congé de maternité ou du congé d'adoption qui peut intervenir au préalable. Le congé parental prend fin au plus tard au troisième anniversaire de l'enfant ou à l'expiration d'un délai de trois ans à compter de l'arrivée au foyer de l'enfant, adopté ou confié en vue de son adoption, âgé de trois ans au plus. Lorsque l'enfant adopté ou confié en vue d'adoption est âgé de plus de trois ans mais n'a pas encore atteint l'âge de la fin de l'obligation scolaire, le congé parental ne peut excéder une année à compter de l'arrivée au foyer. <br/>« Dans cette situation, le militaire n'acquiert pas de droit à la retraite, sous réserve des dispositions législatives ou réglementaires relatives aux pensions prévoyant la prise en compte de périodes d'interruption d'activité liées à l'enfant ; il conserve ses droits à l'avancement d'échelon pour la totalité la première année, puis réduits de moitié. Le congé parental est considéré comme du service effectif dans sa totalité la première année, puis pour moitié les années suivantes. A l'expiration de son congé, le militaire est réintégré de plein droit, au besoin en surnombre, dans son corps d'origine ou dans le grade ou l'emploi de détachement antérieur. Il peut, sur sa demande, être réaffecté dans un poste le plus proche possible de sa résidence, sous réserve des nécessités du service. <br/>« Si une nouvelle naissance ou adoption intervient alors que le militaire se trouve déjà placé en congé parental, celui-ci a droit, du chef de son nouvel enfant, sans préjudice du bénéfice des dispositions du b du 1° de l'article L. 4138-2 du présent code, à un nouveau congé parental pour une durée de trois ans au plus à compter de la naissance ou de l'arrivée au foyer de l'enfant lorsque celui-ci est âgé de trois ans au plus, et d'un an au plus à compter de l'arrivée au foyer de l'enfant adopté lorsque celui-ci est âgé de plus de trois ans mais n'a pas encore atteint l'âge de la fin de l'obligation scolaire. <br/>« Le titulaire du congé parental peut demander d'écourter la durée de ce congé. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'article L. 4139-16 du même code est ainsi modifié :<br/>Au 2° du I de l'article L. 4139-16 du code de la défense, il est ajouté un dernier alinéa ainsi rédigé :<br/>« Les officiers du corps technique et administratif de la marine admis d'office, le 1er janvier 2016, dans le corps des officiers spécialisés de la marine conservent à titre personnel la limite d'âge qui leur était applicable avant leur intégration dans ce corps. Lorsqu'ils sont promus au premier grade d'officier général, ces officiers conservent l'âge de maintien en première section de leur ancien corps d'appartenance. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le même code est ainsi modifié :<br/>I. - Au a du 1° de l'article L. 4138-2 du code de la défense, après les mots : « De congés de maladie », sont insérés les mots : « ou du congé du blessé ».<br/>II. - Après l'article L. 4138-3 du même code, il est inséré un article L. 4138-3-1 ainsi rédigé :</p>
+<p>
+<br/>« Art. L. 4138-3-1. - Le congé du blessé, d'une durée maximale de dix-huit mois, est attribué, après épuisement des droits à congés de maladie fixés à l'article L. 4138-3, au militaire blessé ou ayant contracté une maladie, en opération de guerre, au cours d'une opération qualifiée d'opération extérieure dans les conditions prévues à l'article L. 4123-4, sauf faute détachable du service, s'il se trouve dans l'impossibilité d'exercer ses fonctions et s'il présente une probabilité objective de réinsertion ou de reconversion au sein du ministère de la défense ou, pour les militaires de la gendarmerie nationale, au sein du ministère de l'intérieur.<br/>« Un décret en Conseil d'Etat fixe les modalités d'attribution de ce congé. »</p>
+<p>
+<br/>III. - Le décret en Conseil d'Etat prévu au II du présent article fixe également les modalités de ce congé pour les militaires placés, à la date d'entrée en vigueur de ce décret, en congé de longue durée pour maladie ou en congé de longue maladie et qui auraient pu bénéficier du congé prévu à l'article L. 4138-3-1 du code de la défense.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Aux premiers alinéas des articles L. 4138-12 et L. 4138-13 du même code :<br/>1° Après les mots : « des droits de congés de maladie », sont insérés les mots : « ou des droits du congé du blessé » ;<br/>2° Les mots : « à l'article L. 4138-3 » sont remplacés par les mots : « aux articles L. 4138-3 et L. 4138-3-1 ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Au premier alinéa de l'article L. 4143-1 du même code, après la référence : « L. 4138-3, » est insérée la référence : « L. 4138-3-1, ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le même code est ainsi modifié :<br/>A l'article L. 4123-1, il est ajouté l'alinéa suivant :<br/>« Les volontaires dans les armées et les élèves ayant le statut de militaire en formation dans les écoles désignées par arrêté du ministre de la défense reçoivent une rémunération fixée par décret qui peut être inférieure à la rémunération prévue à l'<a alt="Code du travail - art. L3231-2 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&amp;idArticle=LEGIARTI000006902832&amp;dateTexte=&amp;categorieLien=cid">article L. 3231-2 du code du travail</a>. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le titre V est applicable dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Dans l'intitulé du chapitre V du titre II du livre Ier de la troisième partie du code de la défense, le mot « techniques » est supprimé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Au premier alinéa de l'article L. 3125-1 du même code, les mots : « Les dispositions du titre III de la loi n° 2002-3 du 3 janvier 2002 relative à la sécurité des infrastructures et systèmes de transport, aux enquêtes techniques et au stockage souterrain de gaz naturel, d'hydrocarbures et de produits chimiques » sont remplacés par les mots : « Les dispositions du titre II du livre VI de la première partie législative du code des transports applicables aux enquêtes techniques en cas d'évènement de mer ou d'accident ou incident de transport terrestre ».<br/>II. - L'article L. 3125-2 du même code est remplacé par les dispositions suivantes :</p>
+<p>
+<br/>« Art. L. 3125-2. - Les dispositions du titre II du livre VI de la première partie législative du code des transports applicables aux enquêtes de sécurité menées à la suite d'un accident ou incident grave de l'aviation civile, ainsi que les articles L. 6222-2 à L. 6223-3 du même code, sont applicables à l'enquête de sécurité relative à un accident ou un incident survenu à un aéronef conçu exclusivement à usage militaire ou exploité en circulation aérienne militaire ou à un aéronef qui n'est pas inscrit au registre d'immatriculation de l'aviation civile.<br/>« Les attributions de l'autorité responsable des enquêtes de sécurité, des enquêteurs de sécurité, des enquêteurs de première information sont exercées respectivement par le directeur d'un organisme militaire spécialisé, les agents de cet organisme militaire spécialisé, des agents commissionnés ou agréés. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'article L. 3125-3 du même code est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 3125-3.-Les règles relatives à la procédure d'enquête, aux pouvoirs d'investigation reconnus aux enquêteurs, au respect du secret de l'enquête judiciaire et du secret professionnel, ainsi qu'au régime des sanctions relatives à l'enquête technique, prévues en cas d'événement de mer ou d'accident ou d'incident de transport terrestre aux articles L. 1621-2 à L. 1622-2 du code des transports, sont applicables à l'enquête technique dont tout accident de tir ou de munitions ou tout accident de plongée subaquatique en scaphandre autonome ou de plongée en caisson intervenu au cours d'une activité des armées peut faire l'objet. <br/>« Les attributions du ministre chargé des transports et celles de l'organisme permanent sont exercées respectivement par le ministre de la défense et par les organismes militaires spécialisés mentionnés à l'article L. 3125-1 du présent code. </p>
+<p>
+<br/>« Art. L. 3125-4.-Un décret en Conseil d'Etat fixe les conditions d'application du présent chapitre. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le livre V de la troisième partie législative du même code est ainsi modifié : <br/>1° L'article L. 3531-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 3531-1.-Sont applicables à Mayotte les dispositions des articles <a alt="Code de la défense. - art. L3125-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540190&amp;dateTexte=&amp;categorieLien=cid">L. 3125-1 à L. 3125-4</a>, <a alt="Code de la défense. - art. L3211-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540193&amp;dateTexte=&amp;categorieLien=cid">L. 3211-1 à L. 3211-3</a>, <a alt="Code de la défense. - art. L3225-1 (T)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000020955634&amp;dateTexte=&amp;categorieLien=cid">L. 3225-1 </a>et <a alt="Code de la défense. - art. L3421-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540208&amp;dateTexte=&amp;categorieLien=cid">L. 3421-1 à L. 3422-7 </a>du code de la défense. » ; </p>
+<p>
+<br/>2° L'article L. 3541-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 3541-1.-Sont applicables dans les îles Wallis et Futuna les dispositions des articles <a alt="Code de la défense. - art. L3125-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540190&amp;dateTexte=&amp;categorieLien=cid">L. 3125-1 à L. 3125-4</a>, <a alt="Code de la défense. - art. L3211-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540193&amp;dateTexte=&amp;categorieLien=cid">L. 3211-1</a>, <a alt="Code de la défense. - art. L3211-2 (M)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540194&amp;dateTexte=&amp;categorieLien=cid">L. 3211-2 </a>et <a alt="Code de la défense. - art. L3421-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540208&amp;dateTexte=&amp;categorieLien=cid">L. 3421-1 à L. 3422-7 </a>du code de la défense. » ; </p>
+<p>
+<br/>3° L'article L. 3551-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 3551-1.-Sont applicables en Polynésie française les dispositions des articles <a alt="Code de la défense. - art. L3125-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540190&amp;dateTexte=&amp;categorieLien=cid">L. 3125-1 à L. 3125-4</a>, <a alt="Code de la défense. - art. L3211-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540193&amp;dateTexte=&amp;categorieLien=cid">L. 3211-1 à L. 3211-3</a>, <a alt="Code de la défense. - art. L3225-1 (T)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000020955634&amp;dateTexte=&amp;categorieLien=cid">L. 3225-1 </a>et <a alt="Code de la défense. - art. L3421-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540208&amp;dateTexte=&amp;categorieLien=cid">L. 3421-1 à L. 3422-7 </a>du code de la défense. » ; </p>
+<p>
+<br/>4° L'article L. 3561-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 3561-1.-Sont applicables en Nouvelle-Calédonie les dispositions des articles <a alt="Code de la défense. - art. L3125-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540190&amp;dateTexte=&amp;categorieLien=cid">L. 3125-1 à L. 3125-4</a>, <a alt="Code de la défense. - art. L3211-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540193&amp;dateTexte=&amp;categorieLien=cid">L. 3211-1 à L. 3211-3</a>, <a alt="Code de la défense. - art. L3225-1 (T)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000020955634&amp;dateTexte=&amp;categorieLien=cid">L. 3225-1 </a>et <a alt="Code de la défense. - art. L3421-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540208&amp;dateTexte=&amp;categorieLien=cid">L. 3421-1 à L. 3422-7 </a>du code de la défense. » ; </p>
+<p>
+<br/>5° L'article L. 3571-1 est remplacé par les dispositions suivantes : </p>
+<p>
+<br/>« Art. L. 3571-1.-Sous réserve des dispositions du traité de l'Antarctique publié par le <a alt="Décret n° 61-1300 du 30 novembre 1961, v. init." href="/affichTexte.do?cidTexte=JORFTEXT000000681746&amp;categorieLien=cid">décret n° 61-1300 du 30 novembre 1961</a>, sont applicables aux Terres australes et antarctiques françaises les dispositions des articles <a alt="Code de la défense. - art. L3125-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540190&amp;dateTexte=&amp;categorieLien=cid">L. 3125-1 à L. 3125-4</a>, <a alt="Code de la défense. - art. L3211-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540193&amp;dateTexte=&amp;categorieLien=cid">L. 3211-1 à L. 3211-3</a>, <a alt="Code de la défense. - art. L3225-1 (T)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000020955634&amp;dateTexte=&amp;categorieLien=cid">L. 3225-1 </a>et <a alt="Code de la défense. - art. L3421-1 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006540208&amp;dateTexte=&amp;categorieLien=cid">L. 3421-1 à L. 3422-7 </a>du code de la défense. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Sont abrogés : <br/>1° L'article 72 de la loi du 31 mars 1928 sur le recrutement de l'armée ; <br/>2° L'<a alt="Code de la défense. - art. L2332-8 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006539954&amp;dateTexte=&amp;categorieLien=cid">article L. 2332-8 du code de la défense </a>; <br/>3° L'<a alt="Code de la défense. - art. L2332-10 (M)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000006539956&amp;dateTexte=&amp;categorieLien=cid">article L. 2332-10 du code de la défense </a>; <br/>4° L'<a alt="Code de la défense. - art. L2335-19 (V)" href="/affichCodeArticle.do?cidTexte=LEGITEXT000006071307&amp;idArticle=LEGIARTI000024230183&amp;dateTexte=&amp;categorieLien=cid">article L. 2335-19 du code de la défense </a>; <br/>5° Le <a alt="Loi n° 2006-686 du 13 juin 2006 - art. 2 (M)" href="/affichTexteArticle.do?cidTexte=JORFTEXT000000819043&amp;idArticle=LEGIARTI000006879385&amp;dateTexte=&amp;categorieLien=cid">III de l'article 2 de la loi n° 2006-686 du 13 juin 2006 </a>relative à la transparence et à la sécurité en matière nucléaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'article 29 est applicable dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le Premier ministre, la ministre de l'écologie, du développement durable et de l'énergie, la garde des sceaux, ministre de la justice, le ministre des finances et des comptes publics, le ministre de l'économie, du redressement productif et du numérique, le ministre de la défense, le ministre de l'intérieur et la ministre des outre-mer sont responsables, chacun en ce qui le concerne, de l'application de la présente ordonnance, qui sera publiée au Journal officiel de la République française.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+</CONTENU_ARTICLES>
+<NOTICE>
+<CONTENU/>
+</NOTICE>
+<VISAS>
+<CONTENU>
+<p align="left">
+<br/>Le Président de la République,<br/>Sur le rapport du Premier ministre et du ministre de la défense,<br/>Vu la Constitution, notamment son article 38 ;<br/>Vu la <a alt="Loi organique n° 99-209 du 19 mars 1999 (V)" href="/affichTexte.do?cidTexte=JORFTEXT000000393606&amp;categorieLien=cid">loi organique n° 99-209 du 19 mars 1999</a> modifiée relative à la Nouvelle-Calédonie, notamment son article 90 ;<br/>Vu la <a alt="Loi organique n° 2004-192 du 27 février 2004 (V)" href="/affichTexte.do?cidTexte=JORFTEXT000000435515&amp;categorieLien=cid">loi organique n° 2004-192 du 27 février 2004</a> modifiée portant statut d'autonomie de la Polynésie française, notamment son article 9 ;<br/>Vu le <a alt="Code civil (V)" href="/affichCode.do?cidTexte=LEGITEXT000006070721&amp;dateTexte=29990101&amp;categorieLien=cid">code civil</a> ;<br/>Vu le <a alt="Code de la défense. (V)" href="/affichCode.do?cidTexte=LEGITEXT000006071307&amp;dateTexte=29990101&amp;categorieLien=cid">code de la défense</a> ;<br/>Vu le <a alt="Code de l'environnement (V)" href="/affichCode.do?cidTexte=LEGITEXT000006074220&amp;dateTexte=29990101&amp;categorieLien=cid">code de l'environnement</a> ;<br/>Vu le <a alt="Code de justice administrative (V)" href="/affichCode.do?cidTexte=LEGITEXT000006070933&amp;dateTexte=29990101&amp;categorieLien=cid">code de justice administrative</a>, notamment son article R. 123-20 ;<br/>Vu le <a alt="Code général des collectivités territoriales (V)" href="/affichCode.do?cidTexte=LEGITEXT000006070633&amp;dateTexte=29990101&amp;categorieLien=cid">code général des collectivités territoriales</a>, notamment ses articles LO 6213-3 et LO 6413-3 ;<br/>Vu le code des transports ;<br/>Vu la <a alt="Loi n° 61-814 du 29 juillet 1961 (V)" href="/affichTexte.do?cidTexte=JORFTEXT000000684031&amp;categorieLien=cid">loi n° 61-814 du 29 juillet 1961</a> modifiée conférant aux îles Wallis et Futuna le statut de territoire d'outre-mer ;<br/>Vu la <a alt="Loi n° 94-589 du 15 juillet 1994 (V)" href="/affichTexte.do?cidTexte=JORFTEXT000000713756&amp;categorieLien=cid">loi n° 94-589 du 15 juillet 1994</a> relative aux modalités de l'exercice par l'Etat de ses pouvoirs de contrôle en mer ;<br/>Vu la <a alt="LOI n°2013-1168  du 18 décembre 2013 (V)" href="/affichTexte.do?cidTexte=JORFTEXT000028338825&amp;categorieLien=cid">loi n° 2013-1168 du 18 décembre 2013</a> relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale, notamment son article 55 ;<br/>Vu la saisine du conseil territorial de Saint-Barthélemy en date du 20 mai 2014 ;<br/>Vu la saisine du conseil territorial de Saint-Martin en date du 20 mai 2014 ;<br/>Vu la saisine du congrès de la Nouvelle-Calédonie en date du 21 mai 2014 ;<br/>Vu la saisine du conseil territorial de Saint-Pierre-et-Miquelon en date du 21 mai 2014 ;<br/>Vu la saisine de l'assemblée de la Polynésie française en date du 26 mai 2014 ;<br/>Le Conseil d'Etat (section de l'administration) entendu ;<br/>Le conseil des ministres entendu,<br/>Ordonne :</p>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>
+<p align="left">
+<br clear="none">Fait le 10 juillet 2014.</br>
+</p>
+<p align="left">
+<br clear="none">François Hollande</br>
+<br clear="none">Par le Président de la République :</br>
+</p>
+<p align="left">
+<br clear="none">Le Premier ministre,</br>
+<br clear="none">Manuel Valls</br>
+</p>
+<p align="left">
+<br clear="none">Le ministre de la défense,</br>
+<br clear="none">Jean-Yves Le Drian</br>
+</p>
+<p align="left">
+<br clear="none">La ministre de l'écologie, du développement durable et de l'énergie,</br>
+<br clear="none">Ségolène Royal</br>
+</p>
+<p align="left">
+<br clear="none">La garde des sceaux, ministre de la justice,</br>
+<br clear="none">Christiane Taubira</br>
+</p>
+<p align="left">
+<br clear="none">Le ministre des finances et des comptes publics,</br>
+<br clear="none">Michel Sapin</br>
+</p>
+<p align="left">
+<br clear="none">Le ministre de l'économie, du redressement productif et du numérique,</br>
+<br clear="none">Arnaud Montebourg</br>
+</p>
+<p align="left">
+<br clear="none">Le ministre de l'intérieur,</br>
+<br clear="none">Bernard Cazeneuve</br>
+</p>
+<p align="left">
+<br clear="none">La ministre des outre-mer,</br>
+<br clear="none">George Pau-Langevin</br>
+</p>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU>Application de la Constitution, notamment son article 38 ; de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale, notamment son article 55. Modification du code de la défense, du code civil, du code de l'environnement, du code général des collectivités territoriales. Modification de de la loi n° 94-589 du 15 juillet 1994 relative à la lutte contre la piraterie et aux modalités de l'exercice par l'Etat de ses pouvoirs de police en mer : modification des articles 4, 16, 23. Modification de la loi du 31 mars 1928 sur le recrutement de l'armée : abrogation de l'article 72. Modification de la loi n° 2006-686 du 13 juin 2006 relative à la transparence et à la sécurité en matière nucléaire : abrogation du III de l'article 2. Ratification de la présente ordonnance par l'article 31 de la loi n° 2015-917 du 28 juillet 2015 actualisant la programmation militaire pour les années 2015 à 2019 et portant diverses dispositions concernant la défense. </CONTENU>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+<ENTREPRISE texte_entreprise="non">
+<DATES_EFFET/>
+<DOMAINES/>
+</ENTREPRISE>
+</TEXTE_VERSION>

@@ -1,0 +1,34 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "typeRecherche": "EXACTE",
+            "valeur": "\"Ce choix entraîne sa radiation de l’autre liste. En l’absence de choix, il est radié de la liste électorale de la commune\"",
+            "proximite": null,
+            "criteres": null,
+            "operateur": "ET"
+          }
+        ],
+        "operateur": "ET"
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "FOND",
+        "valeurs": [],
+        "multiValeurs": null,
+        "dates": null,
+        "singleDate": null
+      }
+    ],
+    "pageNumber": 1,
+    "pageSize": 10,
+    "sort": "PERTINENCE",
+    "operateur": "ET",
+    "typePagination": "DEFAUT"
+  },
+  "fond": "ALL"
+}

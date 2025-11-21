@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419701</ID>
+<ANCIEN_ID>PCEAAXXXXXX017AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/97/LEGIARTI000006419701.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419700</CID>
+<NUM>17</NUM>
+<VERSION_ART>3.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="41">1073806247</TECH_ORDRE>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2004-12-10</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000006419700</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_renseignee="T" date_signature="1881-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089710" debut="2004-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089710">CHAPITRE III : DE L'AFFICHAGE</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006089710" debut="1881-07-29" etat="MODIFIE" fin="2004-12-10" id="LEGISCTA000029783735">CHAPITRE III : DE L'AFFICHAGE, DU COLPORTAGE ET DE LA VENTE SUR LA VOIE PUBLIQUE</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117647" debut="2004-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117647">Paragraphe 1er : De l'affichage.</TITRE_TM>
+<TITRE_TM cid="LEGISCTA000006117647" debut="1881-07-29" etat="MODIFIE" fin="2004-12-10" id="LEGISCTA000029783736">Paragraphe 1er : De l'affichage.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>CHAPITRE III : DE L'AFFICHAGE, DU COLPORTAGE ET DE LA VENTE SUR LA VOIE PUBLIQUE</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Paragraphe 1er : De l'affichage.</TITRE_TM_CV>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1980-07-23" id="LEGIARTI000030735133" num="17" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-07-23" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006419700" num="17" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2004-12-10" id="LEGIARTI000006419701" num="17" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2004-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419702" num="17" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>NOTA : L'article 464 du code pénal, dans sa rédaction issue de la loi n° 93-913 du 19 juillet 1993, ne prévoit plus comme peines de police que l'amende et la confiscation d'objets saisis, et ce, dès la date de publication de ladite loi.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Ceux qui auront enlevé, déchiré, recouvert ou altéré par un procédé quelconque, de manière à les travestir ou à les rendre illisibles, les affiches apposées par ordre de l'Administration dans les emplacements à ce réservés, seront punis de l'amende prévue pour les contraventions de la 3° classe.<p/>
+<p/>   Si le fait a été commis par un fonctionnaire ou un agent de l'autorité publique, la peine sera de l'amende prévue pour les contraventions de la 4° classe.<p/>
+<p/>   Seront punis de l'amende prévue pour les contraventions de la 3° classe ceux qui auront enlevé, déchiré, recouvert ou altéré par un procédé quelconque, de manière à les travestir ou à les rendre illisibles, des affiches électorales émanant de simples particuliers, apposées ailleurs que sur les propriétés de ceux qui auront commis cette lacération ou altération.<p/>
+<p/>   La peine sera de l'amende prévue pour les contraventions de la 4° classe, si le fait a été commis par un fonctionnaire ou agent de l'autorité publique, à moins que les affiches n'aient été apposées dans les emplacements réservés par l'article 15.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000729725" datedebut="2999-01-01" datepublitexte="1994-02-26" datesignatexte="1993-03-29" id="JORFTEXT000000729725" naturetexte="DECRET" nortexte="JUSX9300012Z" num="" numtexte="93-726" sens="source" typelien="MODIFICATION">Décret 93-726 1993-03-29 art. 1 et 2 JORF 30 mars 1993 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datedebut="1964-10-28" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006353093" naturetexte="CODE" nortexte="" num="L48" numtexte="" sens="cible" typelien="CITATION">Code électoral - art. L48 (V)</LIEN>
+</LIENS>
+</ARTICLE>

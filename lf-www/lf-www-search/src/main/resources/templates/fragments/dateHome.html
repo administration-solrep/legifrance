@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <fieldset th:fragment="frag (facet, id, name, value, type, classAppend)">
+    <legend class="legend-date-home ">Rechercher un JORF par date ou par période de publication</legend>
+    <div class="search-filter-criterion-content">
+      <div th:replace="~{fragments/dateJorfHome :: frag (facet=${facet}, id=${id}, name=${name}, value=${value}, type=${type}, classAppend=${classAppend}, disabledDate=${disabledDate}, minDate=${minDate}, maxDate=${maxDate}, validationValidators=${validationValidators})}"></div>
+    </div>
+  </fieldset>
+</body>
+</html>

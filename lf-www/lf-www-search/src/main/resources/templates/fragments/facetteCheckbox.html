@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="frag (facette, refGroupe, facettePrefix, ouverture, addClass, soumissionURL, isListe)" th:class="'js-to_expand '+${ouverture}">
+  <fieldset th:id="${refGroupe}">
+    <legend class="search-filter-criterion-title">[[#{__${facettePrefix+'.title'}__}]]</legend>
+    <div class="search-filter-criterion-content">
+      <div class="filter-autocomplete"
+        th:data-autocomplete="${facette.toJson()}" th:data-name="${refGroupe}" data-facette="true" th:data-url="${soumissionURL}" th:data-liste="${isListe}">
+        <div class="filter-autocomplete-content" th:classappend="${addClass.equals('facette-simple')}?'facette-simple':''"></div>
+      </div>
+    </div>
+  </fieldset>
+</div>
+</body>
+</html>

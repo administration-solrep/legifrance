@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+          <div class="head-code-page">
+
+              <h1 th:class="${#strings.length(titreTexte)<200}?main-title:main-title-light" th:utext="${titreTexte}">Code de la consommation</h1>
+
+          </div>
+
+          <th:block th:if="${titreTexte!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+        <p class="vigor-title" th:if="${versionText!=null}">[[${versionText}]]</p>
+
+    <div class="page-content folding-element">
+
+      <div class="summary-box">
+        <a class="summary-link closed"
+          th:if="${sommaire!=null && sommaire.sections!=null && !sommaire.sections.isEmpty()}"
+          href=""
+          id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          onkeypress="javascript:buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire');javascript:buildSummaryOnClick();return false;"
+          data-off="Naviguer dans le sommaire"
+          data-on="Replier le sommaire"
+          th:isSummaryLoaded="0">
+          Naviguer dans le sommaire
+        </a>
+
+        <div th:replace="~{fragments/sommaireKaliText :: sommaire_kali_text(${sommaireKaliText}, ${dateConsult})}"></div>
+      </div>
+
+      <input type="hidden" id="dateConsultation" th:value="${dateConsult}"/>
+
+      <div th:replace="~{fragments/kaliArticle :: displayArticle(${article}, ${kaliText.cid}, '-1', false, ${searchParameter}, ${showModifyLink}, null, null)}"></div>
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'droit_national';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'conventions_collectives';
+
+      //page_category2
+      pageCategory2 = (/*[[${isTextBase}]]*/) ? "texte_de_base" : "texte_attache";
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+
+    // Pour le chargement du sommaire d'un article KALI a la demande.
+    function buildSummaryOnClick(){
+      var data = {
+        id : /*[[${id}]]*/,
+        idConteneur : /*[[${idConteneur}]]*/,
+        summaryFund : /*[[${summaryFund}]]*/
+      };
+      buildSummary(data);
+    }
+  </script>
+</body>
+</html>

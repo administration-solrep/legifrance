@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Chapitre II : Dispositions transitoires et finales.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2007-09-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006089658</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2007-09-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006417019" num="14" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-09-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006417020" num="15" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006417022" num="16" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-09-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006268261" num="17" ordre="1073806247" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000278146" date_publi="2007-09-19" date_renseignee="T" date_signature="2007-09-17" mesure_nominative="F" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'EMPLOI" nature="DECRET" nature_ordre="4" nor="ECEP0762185D" num="2007-1361" num_parution_jo="0217">
+<TITRE_TXT c_titre_court="Décret n°2007-1361 du 17 septembre 2007" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000278146">Décret n° 2007-1361 du 17 septembre 2007 modifiant le décret n° 2000-1011 du 17 octobre 2000 portant statut particulier des personnels scientifiques de laboratoire du ministère de l'économie, des finances et de l'industrie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-1361 du 17 septembre 2007" debut="2007-09-19" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006056978">Décret n°2007-1361 du 17 septembre 2007 modifiant le décret n° 2000-1011 du 17 octobre 2000 portant statut particulier des personnels scientifiques de laboratoire du ministère de l'économie, des finances et de l'industrie.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

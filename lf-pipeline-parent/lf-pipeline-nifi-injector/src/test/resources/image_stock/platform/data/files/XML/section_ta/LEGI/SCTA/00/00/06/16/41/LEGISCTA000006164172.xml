@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 5 : Les suites données aux contrôles par la Cour des comptes.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2008-06-14</DATE_FIN>
+<CID>LEGISCTA000006164172</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2000-04-16" etat="ABROGE" fin="2008-05-19" id="LEGIARTI000006358295" num="R134-21" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="ABROGE" fin="2008-05-19" id="LEGIARTI000006358296" num="R134-22" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="ABROGE" fin="2008-05-19" id="LEGIARTI000006358297" num="R134-23" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="ABROGE" fin="2008-06-14" id="LEGIARTI000006358298" num="D134-24" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="ABROGE" fin="2008-06-14" id="LEGIARTI000006358300" num="D134-25" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="ABROGE" fin="2008-06-14" id="LEGIARTI000006358301" num="D134-26" ordre="257694" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115552" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115552">LIVRE Ier : La Cour des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134868" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134868">TITRE III : Compétences et attributions</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148696" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148696">CHAPITRE IV : Contrôle de la sécurité sociale</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018979166" datedebut="2008-06-14" datepublitexte="2008-06-13" datesignatexte="2008-06-11" id="LEGIARTI000018980016" naturetexte="DECRET" nortexte="PRMX0812849D" num="3" numtexte="2008-549" sens="cible" typelien="ABROGE">Décret n°2008-549
+ du 11 juin 2008 - art. 3 (V)</LIEN>
+</LIENS>
+</SECTION_TA>

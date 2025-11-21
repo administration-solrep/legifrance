@@ -1,0 +1,31 @@
+{
+  "fond": "%s",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "%s",
+        "operateur": "ET",
+        "criteres": [
+          {
+            "valeur": "%s",
+            "typeRecherche": "%s",
+            "operateur": "ET"
+          }
+        ]
+      }
+    ],
+    "filtres": [
+      {
+        "facette": "NATURE",
+        "valeurs": ["LOI","ORDONNANCE","DECRET","ARRETE"],
+        "multiValeurs" : null,
+        "dates" : null,
+        "singleDate" : null
+      },
+      {
+        "facette": "%s",
+        "singleDate": %d
+      }
+    ]
+  }
+}

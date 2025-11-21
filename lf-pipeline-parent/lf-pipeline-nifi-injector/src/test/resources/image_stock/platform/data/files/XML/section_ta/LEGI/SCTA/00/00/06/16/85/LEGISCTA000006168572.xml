@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 1 : Repos hebdomadaire</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2005-04-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006168572</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183608" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006183608" isParent="F" niv="6" ordre="42949" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183608.xml">Sous-section 1 : Dérogation au repos dominical.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183609" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006183609" isParent="F" niv="6" ordre="85898" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183609.xml">Sous-section 2 : Suspension du repos hebdomadaire.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183610" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006183610" isParent="F" niv="6" ordre="128847" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183610.xml">Sous-section 3 : Equipes de suppléance et organisation du travail de façon continue pour raisons économiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006183611" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006183611" isParent="F" niv="6" ordre="171796" url="/LEGI/SCTA/00/00/06/18/36/LEGISCTA000006183611.xml">Sous-section 4 : Dispositions particulières aux départements d'outre-mer.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" etat_juridique="MODIFIE" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006098287" debut="1979-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006121479" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006121479">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006138444" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006138444">Titre Ier : Réglementation du travail salarié</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006152666" debut="2005-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006152666">Chapitre IV : Repos hebdomadaire et quotidien</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

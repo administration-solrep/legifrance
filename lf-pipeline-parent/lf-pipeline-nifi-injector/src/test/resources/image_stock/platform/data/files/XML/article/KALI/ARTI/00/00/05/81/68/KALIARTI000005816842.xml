@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816842</ID>
+<ANCIEN_ID>K4ZAAXXXXXX00000XAAXEXXB</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816842.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816841</CID>
+<NUM/>
+<TITRE/>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="2">85898</TECH_ORDRE>
+<MCS_TXT/>
+<CALIPSOS/>
+<HISTORIQUE>Modifié par Avenant n° 4 du 23 novembre 1995 en vigueur au 1er janvier 1996 BO conventions collectives 2004-28 étendu par arrêté du 25 octobre 2004 JORF 9 novembre 2004.</HISTORIQUE>
+<DATE_DEBUT>1995-11-23</DATE_DEBUT>
+<DATE_FIN>2017-07-09</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000035144028" nature="TI" numero="" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666529" date_publi="2999-01-01" date_renseignee="T" date_signature="1982-03-22" mesure_nominative="F" ministere="" nature="Accord professionnel" nature_ordre="50" nor="ASET0450683M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Statut du personnel des associations chargées de la gestion des CFA du bâtiment" debut="1982-03-22" etat_juridique="ABROGE" fin="2017-07-09" id_txt="KALITEXT000005666529">Accord professionnel  du 22 mars 1982 relatif au statut du personnel des associations chargées de la gestion des CFA du bâtiment</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709934" debut="1982-03-22" etat="ABROGE" fin="2017-07-09" id="KALISCTA000005709934">Préambule</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000035144028" date_publi="1982-03-22" etat="ABROGE" nature="TI" num="" numero="" origine="KALI" titre="Accord professionnel  du 22 mars 1982 relatif au statut du personnel des associations chargées de la gestion des CFA du bâtiment" url="conteneur/KALI/CONT/00/00/35/14/40/KALICONT000035144028.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="1982-03-22" etat="REMPLACE" fin="1995-11-23" id="KALIARTI000005816841" num="" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-11-23" etat="ABROGE" fin="2017-07-09" id="KALIARTI000005816842" num="" ordre="" origine="KALI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les associations gestionnaires de CFA contribuent au bon accomplissement de la mission de formation et d'enseignement d'intérêt général dont sont investis les CFA.</p>
+<p>Les CFA sont des établissements d'enseignement dépendant de la profession du bâtiment et des travaux publics conventionnés avec la région et le CCCA.</p>
+<p>Le présent accord règle les conditions de travail du personnel des associations gestionnaires.</p>
+<p>Le personnel des associations gestionnaires bénéficie des dispositions de la convention collective nationale du 29 mai 1958 des employés, techniciens et agents de maîtrise du bâtiment (ETAM) ou de celles de la convention collective nationale du 23 juillet 1956 des ingénieurs, assimilés et cadres du bâtiment (IAC) selon les fonctions exercées, sauf sur les points qui sont traités par le présent accord.</p>
+<p>Tous les avenants et annexes auxdites conventions collectives qui entreraient en vigueur après la signature du présent accord devront être expressément entérinés et, le cas échéant, adaptés par les signataires du présent accord pour être applicables au personnel des associations gestionnaires.</p>
+<p>A cette fin, les parties signataires (1) conviennent de se rencontrer à la requête de la partie la plus diligente le plus tôt possible après la signature desdits avenants et annexes et au plus tard dans le mois qui suit la réception de cette requête.</p>
+<p>Aucune association gestionnaire ne pourra déroger dans un sens favorable ou défavorable aux dispositions du présent accord.</p>
+<p>Il est en outre rappelé que chaque association gestionnaire s'est conventionnellement engagée auprès du comité central de coordination de l'apprentissage du bâtiment et des travaux publics (CCCA) à respecter le présent accord.</p>
+<p>
+<em>
+<font color="#999999" size="1">(</font>
+<font color="#999999" size="1">1) Le terme « signataires » est exclu de l'extension comme étant contraire aux dispositions du premier alinéa de l'article L. 133-1 du code du travail (arrêté du 25 octobre 2004).</font>
+</em>
+</p>
+<p/>
+<p>
+<font color="#999999"/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="RATTACHEMENT">203</LIEN>
+<LIEN cidtexte="KALITEXT000005662580" datedebut="1958-07-01" datepublitexte="2999-01-01" datesignatexte="1958-05-29" id="KALITEXT000005662580" naturetexte="CONVENTION COLLECTIVE NATIONALE" nortexte="" num="" numtexte="" sens="source" typelien="RATTACHEMENT">255</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Accord professionnel 1982-03-22 BO conventions collectives 2004-28 étendu par arrêté du 25 octobre 2004 JORF 9 novembre 2004</LIEN>
+<LIEN cidtexte="KALITEXT000031493255" datedebut="2015-09-01" datepublitexte="2999-01-01" datesignatexte="2015-06-30" id="KALIARTI000031493257" naturetexte="Accord" nortexte="ASET1550780M" num="" numtexte="" sens="source" typelien="ABROGATION">Statut du personnel des associations gestionnai... - art. (VE)</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Bâtiment et travaux publics</ACT_PRO>
+<ACT_PRO>Bâtiment ETAM</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3002</NUM_BROCH>
+<NUM_BROCH>3107</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070720</ID>
+<ANCIEN_ID>ABIAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/07/LEGITEXT000006070720.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006070720</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1986-10-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2006-03-31</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>5</NATURE_ORDRE>
+<TITRE>Arrêté du 16 octobre 1986</TITRE>
+<TITREFULL>Arrêté du 16 octobre 1986 fixant le programme et les modalités de l'examen d'aptitude à la profession d'administrateur judiciaire</TITREFULL>
+<NUM_VERSION/>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1986-11-08</DATE_DEBUT>
+<DATE_FIN>2006-03-31</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2006-03-22 art. 11 JORF 31 mars 2006</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le garde des sceaux, ministre de la justice,<p/>
+<p/>   Vu la loi n° 85-99 du 25 janvier 1985 relative aux administrateurs judiciaires, mandataires liquidateurs et experts en diagnostic d'entreprise, et notamment son article 5 ;<p/>
+<p/>   Vu le décret n° 85-1389 du 27 décembre 1985 relatif aux administrateurs judiciaires, mandataires liquidateurs et experts en diagnostic d'entreprise et notamment ses articles 11 et 13,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Pour le ministre et par délégation :<p/>
+ Le directeur des affaires civiles et du sceau,<p/>
+ P. LECLERQ.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

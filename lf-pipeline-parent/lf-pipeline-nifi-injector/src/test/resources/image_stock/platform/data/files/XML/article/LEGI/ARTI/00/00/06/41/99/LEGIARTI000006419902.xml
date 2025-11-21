@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419902</ID>
+<ANCIEN_ID>PCEACXXXXXX014AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/99/LEGIARTI000006419902.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419902</CID>
+<NUM>14</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>VIGUEUR</ETAT>
+<TECH_ORDRE numero="23">644235</TECH_ORDRE>
+<DATE_DEBUT>1980-07-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000684244" date_publi="1947-04-03" date_renseignee="T" date_signature="1947-04-02" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="47-585" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°47-585 du 2 avril 1947" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000684244">Loi n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 47-585 du 2 avril 1947" debut="1947-04-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068035">Loi n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089711" debut="1947-04-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089711">Titre Ier : Statut des sociétés coopératives de messageries de presse.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Titre Ier : Statut des sociétés coopératives de messageries de presse.</TITRE_TM_CV>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1980-07-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419902" num="14" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La comptabilité des sociétés coopératives de messageries de presse doit être tenue conformément aux dispositions d'un plan comptable qui sera arrêté par un décret en Conseil d'Etat. Le bilan desdites sociétés devra être établi conformément à ce plan.<p/>
+<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684244" datedebut="2999-01-01" datepublitexte="1947-04-03" datesignatexte="1947-04-02" id="JORFTEXT000000684244" naturetexte="LOI" nortexte="" num="" numtexte="47-585" sens="source" typelien="CREATION">Loi 47-585 1947-04-02 JORF 3 avril 1947 rectificatif JORF 23 mai 1947</LIEN>
+<LIEN cidtexte="JORFTEXT000000705205" datedebut="2999-01-01" datepublitexte="1980-07-09" datesignatexte="1980-07-07" id="JORFTEXT000000705205" naturetexte="LOI" nortexte="" num="" numtexte="80-514" sens="source" typelien="MODIFICATION">Loi 80-514 1980-07-07 article unique JORF 9 juillet 1980</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTEKALI>
+<META>
+<META_COMMUN>
+<ID>KALITEXT000027497551</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>texte/struct/KALI/TEXT/00/00/27/49/75/KALITEXT000027497551.xml</URL>
+<NATURE>ACCORD</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>KALITEXT000005671172</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">2000-12-18</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-10-02</DERNIERE_MODIFICATION>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_TXT debut="2013-01-01" fin="2999-01-01" id="KALITEXT000027497551" num="" ordre="" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2001-01-01" fin="2013-01-01" id="KALITEXT000005671172" num="" ordre="" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="KALISCTA000005714896" debut="2001-01-01" etat="VIGUEUR_ETEN" fin="2013-01-01" id="KALISCTA000005714896" isParent="T" niv="1" ordre="429496729" url="/KALI/SCTA/00/00/05/71/48/KALISCTA000005714896.xml">1. Définition des garanties prévoyance</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005714896" debut="2013-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000027497545" isParent="T" niv="1" ordre="429496729" url="/KALI/SCTA/00/00/27/49/75/KALISCTA000027497545.xml">1. Régime décès, incapacité de travail, invalidité, maternité-paternité</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005748295" debut="2001-01-01" etat="VIGUEUR_ETEN" fin="2013-01-01" id="KALISCTA000005748295" isParent="T" niv="1" ordre="644245093" url="/KALI/SCTA/00/00/05/74/82/KALISCTA000005748295.xml">Garantie frais de santé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005748295" debut="2013-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000027497529" isParent="T" niv="1" ordre="644245093" url="/KALI/SCTA/00/00/27/49/75/KALISCTA000027497529.xml">2. Régime frais de soins de santé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005714900" debut="2001-01-01" etat="VIGUEUR_ETEN" fin="2013-01-01" id="KALISCTA000005714900" isParent="F" niv="1" ordre="858993458" url="/KALI/SCTA/00/00/05/71/49/KALISCTA000005714900.xml">2. Cotisations </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005714900" debut="2013-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000027497511" isParent="F" niv="1" ordre="858993458" url="/KALI/SCTA/00/00/27/49/75/KALISCTA000027497511.xml">3. Cotisations</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000027484051" debut="2013-01-01" etat="MODIFIE" fin="2014-03-01" id="KALISCTA000027497504" isParent="F" niv="1" ordre="1288490187" url="/KALI/SCTA/00/00/27/49/75/KALISCTA000027497504.xml">4. Financement de la portabilité des garanties des régimes décès, incapacité de travail, invalidité, maternité-paternité et frais de soins de santé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000027484051" debut="2014-03-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000029367990" isParent="F" niv="1" ordre="1288490187" url="/KALI/SCTA/00/00/29/36/79/KALISCTA000029367990.xml">4. Financement et mise en œuvre de la portabilité des garanties des régimes décès, incapacité de travail, invalidité, maternité-paternité et frais de soins de santé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005714901" debut="2001-01-01" etat="VIGUEUR_ETEN" fin="2013-01-01" id="KALISCTA000005714901" isParent="T" niv="1" ordre="1717986916" url="/KALI/SCTA/00/00/05/71/49/KALISCTA000005714901.xml">3. Gestion du régime de prévoyance ; Protocole det l'institution de prévoyance du groupe Mornay</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005714901" debut="2013-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000027497509" isParent="T" niv="1" ordre="1717986916" url="/KALI/SCTA/00/00/27/49/75/KALISCTA000027497509.xml">5. Gestion des régimes décès, incapacité de travail, invalidité et frais de soins de santé</LIEN_SECTION_TA>
+</STRUCT>
+</TEXTEKALI>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='home', noTopButton='noTopButton')}">
+
+  <body>
+  <div th:insert="~{fragments/homepage :: home_page}"></div>
+  <div>
+    <esi:include th:src="${cmsContentPath + '/homepage'}"/>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', 'accueil');
+      window.EA_datalayer.push('page_name', 'accueil');
+      window.EA_datalayer.push('pagelabel', 'accueil,,,,accueil');
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+
+    //Marquages des click sur le menu Accès rapides
+    accesRapideEulerian()
+  </script>
+  </body>
+
+</html>

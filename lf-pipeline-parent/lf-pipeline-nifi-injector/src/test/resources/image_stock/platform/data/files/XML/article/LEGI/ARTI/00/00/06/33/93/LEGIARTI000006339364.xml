@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006339364</ID>
+<ANCIEN_ID>MCEATXXXXXX028AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/93/LEGIARTI000006339364.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006339364</CID>
+<NUM>28</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="4">171796</TECH_ORDRE>
+<DATE_DEBUT>1985-12-03</DATE_DEBUT>
+<DATE_FIN>1991-05-14</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320895" date_publi="1985-12-03" date_renseignee="T" date_signature="1985-11-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="85-1268" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-1268 du 29 novembre 1985" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000320895">Loi n°85-1268 du 29 novembre 1985 RELATIVE A LA DOTATION GLOBALE DE FONCTIONNEMENT (DGF)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-1268 du 29 novembre 1985" debut="1985-12-03" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006068875">Loi n° 85-1268 du 29 novembre 1985 relative à la dotation globale de fonctionnement.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-12-03" etat="MODIFIE" fin="1991-05-14" id="LEGIARTI000006339364" num="28" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-05-14" etat="ABROGE" fin="1994-01-04" id="LEGIARTI000006339365" num="28" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Les communes de la collectivité territoriale de Saint-Pierre-et-Miquelon bénéficient de la dotation de base instituée par l'article L. 234-2 du code des communes. Elles reçoivent une quote-part de la dotation de péréquation, de la dotation de compensation et des concours particuliers régis par les articles L. 234-4, L. 234-10, L. 234-13 et L. 234-14 du code des communes. Chacune de ces quotes-parts est calculée dans les les conditions prévues par l'article l. 262-6 du code des communes.<p/>
+<p/>   Elles bénéficient, en outre, des dispositions de l'article L. 234-19-1 du code des communes.<p/>
+<p/>   Un décret en Conseil d'Etat fixe les règles particulières de répartition entre les communes de chacune de ces quotes-parts.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320895" datedebut="1985-12-03" datepublitexte="1985-12-03" datesignatexte="1985-11-29" id="LEGIARTI000006339371" naturetexte="LOI" nortexte="" num="30" numtexte="85-1268" sens="cible" typelien="CITATION">Loi n°85-1268 du 29 novembre 1985 - art. 30 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000357352" datedebut="1991-12-24" datepublitexte="1991-12-24" datesignatexte="1991-12-23" id="LEGIARTI000006387847" naturetexte="DECRET" nortexte="INTB9100498D" num="3" numtexte="91-1296" sens="cible" typelien="CITATION">Décret n°91-1296 du 23 décembre 1991 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000363149" datedebut="1994-01-04" datepublitexte="1994-01-04" datesignatexte="1993-12-31" id="LEGIARTI000006339860" naturetexte="LOI" nortexte="INTX9300143L" num="24" numtexte="93-1436" sens="cible" typelien="CITATION">Loi n°93-1436 du 31 décembre 1993 - art. 24 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datedebut="1977-03-20" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006346169" naturetexte="CODE" nortexte="" num="L234-10" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L234-10 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datedebut="1977-03-20" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006346181" naturetexte="CODE" nortexte="" num="L234-13" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L234-13 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datedebut="1977-03-20" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006346187" naturetexte="CODE" nortexte="" num="L234-14" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L234-14 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datedebut="1981-01-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006346237" naturetexte="CODE" nortexte="" num="L234-19-1" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L234-19-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datedebut="0003-05-19" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006346128" naturetexte="CODE" nortexte="" num="L234-2" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L234-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datedebut="1979-01-04" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006346140" naturetexte="CODE" nortexte="" num="L234-4" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L234-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datedebut="1977-03-20" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006346343" naturetexte="CODE" nortexte="" num="L262-6" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L262-6 (M)</LIEN>
+</LIENS>
+</ARTICLE>

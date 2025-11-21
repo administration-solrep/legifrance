@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>CHAPITRE Ier : Règles générales de procédure</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006164189</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034536837" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034536837" isParent="F" niv="6" ordre="51130563" url="/LEGI/SCTA/00/00/34/53/68/LEGISCTA000034536837.xml">Section 1 : Principes généraux </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034537377" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034537377" isParent="F" niv="6" ordre="102261126" url="/LEGI/SCTA/00/00/34/53/73/LEGISCTA000034537377.xml">Section 2 : Exercice du droit de communication </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034537500" debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034537500" isParent="F" niv="6" ordre="153391689" url="/LEGI/SCTA/00/00/34/53/75/LEGISCTA000034537500.xml">Section 3 : Dématérialisation des échanges </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000020001142" debut="2008-12-27" etat="ABROGE" fin="2013-04-01" id="LEGISCTA000020042731" isParent="F" niv="6" ordre="204522252" url="/LEGI/SCTA/00/00/20/04/27/LEGISCTA000020042731.xml">Section 1 : Dispositions communes aux activités juridictionnelles et administratives</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000020002625" debut="2008-12-27" etat="ABROGE" fin="2013-04-01" id="LEGISCTA000020042851" isParent="T" niv="6" ordre="255652815" url="/LEGI/SCTA/00/00/20/04/28/LEGISCTA000020042851.xml">Section 2 : Dispositions relatives aux activités juridictionnelles</LIEN_SECTION_TA>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358474" num="R241-1" ordre="664697319" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-07-06" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000036019633" num="R241-1" ordre="664697319" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2015-07-06" id="LEGIARTI000036019724" num="R241-1" ordre="664697319" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358835" num="R241-2" ordre="715827882" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358836" num="R241-2" ordre="715827882" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036020069" num="R241-2" ordre="715827882" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358475" num="R241-3" ordre="766958445" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036020557" num="R241-3" ordre="766958445" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358477" num="R241-4" ordre="818089008" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000036020772" num="R241-4" ordre="818089008" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358478" num="R241-5" ordre="869219571" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036020861" num="R241-5" ordre="869219571" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358479" num="R241-6" ordre="920350134" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036021665" num="R241-6" ordre="920350134" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358480" num="R241-7" ordre="971480697" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-02-13" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030225161" num="R241-7" ordre="971480697" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2015-02-13" id="LEGIARTI000036021892" num="R241-7" ordre="971480697" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358481" num="R241-8" ordre="1022611260" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000036022162" num="R241-8" ordre="1022611260" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358482" num="R241-9" ordre="1073741823" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000036022571" num="R241-9" ordre="1073741823" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358483" num="R241-10" ordre="1124872386" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000036022652" num="R241-10" ordre="1124872386" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358837" num="R241-11" ordre="1176002949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358838" num="R241-11" ordre="1176002949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036022708" num="R241-11" ordre="1176002949" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358839" num="R241-12" ordre="1227133512" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358840" num="R241-12" ordre="1227133512" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036022825" num="R241-12" ordre="1227133512" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358841" num="R241-13" ordre="1278264075" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358842" num="R241-13" ordre="1278264075" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036022908" num="R241-13" ordre="1278264075" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358484" num="R241-14" ordre="1329394638" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000036023248" num="R241-14" ordre="1329394638" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358485" num="R241-15" ordre="1380525201" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000036023382" num="R241-15" ordre="1380525201" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358843" num="R241-16" ordre="1431655764" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358844" num="R241-16" ordre="1431655764" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036023528" num="R241-16" ordre="1431655764" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358845" num="R241-17" ordre="1482786327" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358846" num="R241-17" ordre="1482786327" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036023582" num="R241-17" ordre="1482786327" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358847" num="R241-18" ordre="1533916890" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358848" num="R241-18" ordre="1533916890" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-07-06" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030841057" num="R241-18" ordre="1533916890" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2015-07-06" id="LEGIARTI000036023622" num="R241-18" ordre="1533916890" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358486" num="R241-18-1" ordre="1585047453" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036023682" num="R241-18-1" ordre="1585047453" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2016-12-15" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000033598155" num="R241-18-2" ordre="1636178016" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358849" num="R241-19" ordre="1687308579" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358850" num="R241-19" ordre="1687308579" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036023749" num="R241-19" ordre="1687308579" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358852" num="R241-20" ordre="1738439142" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358853" num="R241-20" ordre="1738439142" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036024510" num="R241-20" ordre="1738439142" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358854" num="R241-21" ordre="1789569705" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358855" num="R241-21" ordre="1789569705" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000036024683" num="R241-21" ordre="1789569705" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358488" num="R241-21-1" ordre="1840700268" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036024946" num="R241-21-1" ordre="1840700268" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358856" num="R241-22" ordre="1891830831" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358857" num="R241-22" ordre="1891830831" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-02-13" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030225166" num="R241-22" ordre="1891830831" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2015-02-13" id="LEGIARTI000036025120" num="R241-22" ordre="1891830831" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358858" num="R241-23" ordre="1942961394" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358859" num="R241-23" ordre="1942961394" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036025249" num="R241-23" ordre="1942961394" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358489" num="R241-24" ordre="1994091957" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036025375" num="R241-24" ordre="1994091957" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358490" num="R241-25" ordre="2045222520" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036025482" num="R241-25" ordre="2045222520" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358491" num="R241-26" ordre="2096353083" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-07-06" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030841062" num="R241-26" ordre="2096353083" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2015-07-06" id="LEGIARTI000036025596" num="R241-26" ordre="2096353083" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358492" num="R241-27" ordre="2121918365" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000036025669" num="R241-27" ordre="2121918365" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2002-09-28" id="LEGIARTI000006358860" num="R241-28" ordre="2134701006" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358861" num="R241-28" ordre="2134701006" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036025702" num="R241-28" ordre="2134701006" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-04-16" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358493" num="R241-29" ordre="2141092326" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2013-04-01" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000036025756" num="R241-29" ordre="2141092326" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-09-28" etat="ABROGE" fin="2008-12-27" id="LEGIARTI000006358494" num="R241-30" ordre="2144287986" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2008-12-27" id="LEGIARTI000006358495" num="R241-31" ordre="2145885816" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-02-13" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030225169" num="R241-31" ordre="2145885816" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2013-04-01" etat="MODIFIE" fin="2015-02-13" id="LEGIARTI000036025824" num="R241-31" ordre="2145885816" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2015-02-13" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000030225180" num="R241-32" ordre="2146684731" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-02-13" etat="MODIFIE" fin="2016-10-01" id="LEGIARTI000030225176" num="R241-33" ordre="2147084189" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-10-01" etat="ABROGE" fin="2017-05-01" id="LEGIARTI000033202386" num="R241-33" ordre="2147084189" origine="LEGI" version="3.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115553" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115553">LIVRE II : Les chambres régionales et territoriales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134870" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134870">PREMIÈRE PARTIE : Les chambres régionales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148708" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148708">TITRE IV : Procédure</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006070249" datedebut="2017-05-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000034610356" naturetexte="CODE" nortexte="" num="R254-1" numtexte="" sens="cible" typelien="CITATION">Code des juridictions financières - art. R254-1 (V)</LIEN>
+</LIENS>
+</SECTION_TA>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006068866</ID>
+<ANCIEN_ID>PFEBE</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/06/88/LEGITEXT000006068866.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000320667</CID>
+<NUM>84-833</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1984-09-14</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1984-09-13</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2010-11-12</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>1</NATURE_ORDRE>
+<TITRE>Loi organique n° 84-833 du 13 septembre 1984</TITRE>
+<TITREFULL>Loi organique  n° 84-833 du 13 septembre 1984 relative à la limite d'âge des magistrats hors hiérarchie de la Cour de cassation</TITREFULL>
+<NUM_VERSION>84-833</NUM_VERSION>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1984-09-14</DATE_DEBUT>
+<DATE_FIN>2010-11-12</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023032607" datedebut="2010-11-12" datepublitexte="2010-11-11" datesignatexte="2010-11-10" id="LEGIARTI000023035407" naturetexte="LOI_ORGANIQUE" nortexte="JUSX1017469L" num="3" numtexte="2010-1341" sens="cible" typelien="ABROGE">LOI organique n° 2010-1341
+ du 10 novembre 2010 - art. 3</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000320667</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Par le Président de la République, François MITTERRAND<p/>
+ Le Premier ministre, Laurent FABIUS<p/>
+ Le ministre de l'économie, des finances et du budget, Pierre BEREGOVOY<p/>
+ Le garde des sceaux, ministre de la justice, Robert BADINTER<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU>
+<p/>   Travaux préparatoires : loi organique n° 84-833 :<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Projet de loi organique n° 2107.<p/>
+<p/>   Rapport de M. Labazée, au nom de la commission des lois, n° 2168,<p/>
+<p/>   Discussion les 13 et 14 juin 1984.<p/>
+<p/>   Adoption, après déclaration d'urgence, le 14 juin 1984.<p/>
+<p/>   Sénat :<p/>
+<p/>   Projet de loi organique, adopté par l'Assemblée nationale après déclaration d'urgence, n° 393 (1983-1984).<p/>
+<p/>   Rapport de M. Larché, au nom de la commission des lois, n° 495 (1983-1984).<p/>
+<p/>   Avis de la commission des finances, n° 493 (1983-1984).<p/>
+<p/>   Discussion et adoption le 22 août 1984.<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Rapport de Labazée, au nom de la commission mixte paritaire, n° 2328.<p/>
+<p/>   Sénat :<p/>
+<p/>   Rapport de M. Larché, au nom de la commission mixte paritaire, n° 500 (1983-1984).<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Projet de loi organique, modifié par le Sénat, n° 2326,<p/>
+<p/>   Rapport de M. Labazée, au nom de la commission des lois, n° 2330.<p/>
+<p/>   Discussion et adoption le 24 août 1984.<p/>
+<p/>   Sénat :<p/>
+<p/>   Projet de loi organique, adopté avec modifications par l'Assemblée nationale, n° 502 (1983-1984).<p/>
+<p/>   Rapport de M. Larché, au nom de la commission des lois, n° 504 (1983-1984).    Discussion et adoption le 28 août 1984.<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Projet de loi organique, modifié par le Sénat, n° 2332.<p/>
+<p/>   Rapport de M. Labazée, au nom de la commission des lois, n° 2335.<p/>
+<p/>   Discussion et adoption le 5 septembre 1984.<p/>
+<p/>   Conseil constitutionnel :<p/>
+<p/>   Décision du 12 septembre 1984, publiée au Journal officiel du 14 septembre 1984.<p/>
+</CONTENU>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

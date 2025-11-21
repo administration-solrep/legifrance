@@ -1,0 +1,17 @@
+{
+                "recherche": {
+
+        "champs": [{
+                                              "typeChamp": "ALL",
+                                              "criteres": [{
+                                                              "typeRecherche": "TOUS_LES_MOTS_DANS_UN_CHAMP",
+                                                              "valeur": "patrice platel",
+                                                              "proximite": 2
+                                              }]
+                              }],
+                              "pageNumber": 1,
+                              "pageSize": 10
+
+                },
+                "fond": "JORF"
+}

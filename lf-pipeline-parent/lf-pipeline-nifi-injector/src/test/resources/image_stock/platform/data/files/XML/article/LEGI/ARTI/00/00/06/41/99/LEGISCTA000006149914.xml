@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 3 : Dispositions communes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1993-07-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006149914</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419472" num="20" ordre="6135" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419478" num="20-1" ordre="12270" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419487" num="20-2" ordre="18405" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419493" num="20-3" ordre="24540" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1993-07-23" etat="MODIFIE" fin="1998-09-01" id="LEGIARTI000006419509" num="20-4" ordre="30675" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1998-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419510" num="20-4" ordre="30675" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1994-01-01" etat="MODIFIE" fin="1998-09-01" id="LEGIARTI000006419522" num="20-5" ordre="36810" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1998-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419523" num="20-5" ordre="36810" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117612" debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117612">Titre Ier bis : De la nationalité française</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136066" debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136066">Chapitre II : De la nationalité française d'origine</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

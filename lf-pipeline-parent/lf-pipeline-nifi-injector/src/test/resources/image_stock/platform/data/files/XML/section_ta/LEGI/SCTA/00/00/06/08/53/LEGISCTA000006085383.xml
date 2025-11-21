@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>TITRE IV : DES INSTRUMENTS FINANCIERS DE L'ÉTAT.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1995-02-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085383</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1999-06-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340114" num="32" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1995-02-05" etat="MODIFIE" fin="1999-06-29" id="LEGIARTI000006340117" num="33" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1999-06-29" etat="MODIFIE" fin="2009-05-14" id="LEGIARTI000006340118" num="33" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-05-14" etat="MODIFIE" fin="2015-03-22" id="LEGIARTI000020627986" num="33" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2015-03-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027575034" num="33" ordre="128847" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006340028" num="34" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1996-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340121" num="35" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1996-02-27" etat="MODIFIE" fin="1996-12-31" id="LEGIARTI000006340120" num="35" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1995-02-05" etat="MODIFIE" fin="1996-02-27" id="LEGIARTI000006340119" num="35" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006340029" num="36" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340123" num="37" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1995-02-05" etat="MODIFIE" fin="2000-12-31" id="LEGIARTI000006340122" num="37" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006340030" num="38" ordre="472439" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1999-06-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340124" num="38-1" ordre="515388" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000531809" date_publi="1995-02-05" date_renseignee="T" date_signature="1995-02-04" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="INTX9400057L" num="95-115" num_parution_jo="0031">
+<TITRE_TXT c_titre_court="Loi n° 95-115 du 4 février 1995" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000531809">LOI n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement du territoire (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 95-115 du 4 février 1995" debut="1995-02-05" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005617704">Loi n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement du territoire</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

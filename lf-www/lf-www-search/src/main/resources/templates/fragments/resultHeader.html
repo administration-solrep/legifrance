@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <div id="results" th:fragment="entete_recherche (nbResult,id,object)">
+    <div class="head-filter">
+
+      <p class="nb-result head-filter-title" aria-live="polite"
+        th:text="${nbResult}+' '+#{result.message}+${id=='all'?' __#{result.message.withdate}__ __${#calendars.format(#calendars.createNow(), 'dd/MM/yyyy')}__' : ''}">
+        666 résultat(s) trouvé(s) au 12/07/2017</p>
+      <div class="head-filter-content">
+        <div class="sort">
+          <div class="form-group">
+            <label
+            th:unless="${object.hasNoSortingOptions()}" class="hidden-element" for="sortValue">Trier par</label>
+            <select class="form-select" id="sortValue" onChange="changeFilter(this.getAttribute('data-id'), 'sortValue');"
+                    th:data-id="${id}"
+            name="sortValue" title="trier par - chargement automatique :"
+            th:unless="${object.hasNoSortingOptions()}"
+            aria-describedby="desc-sort">
+
+            <option th:text="#{__${sortOption.value}__}"
+              th:each="sortOption : ${object.getSortOptions()}"
+              th:value="${sortOption.key}"
+              th:selected="${sortOption.key.toString()==object.sortValue}?selected">Pertinence</option>
+
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="hidden-element" for="sort-num">Nombre de résultats par page</label>
+            <select class="form-select"
+              id="sort-num" name="pageSize" th:data-id="${id}"
+                    onChange="changeFilter(this.getAttribute('data-id'), 'sort-num');"
+              title="Nombre de résultats par page - chargement automatique :"
+              aria-describedby="desc-sort">
+
+              <option th:text="#{result.nb10}" value="10"
+                th:selected="${object.pageSize==10}?selected">Afficher
+                N résultats par page</option>
+              <option th:text="#{result.nb25}" value="25"
+                th:selected="${object.pageSize==25}?selected">Afficher
+                N résultats par page</option>
+              <option th:text="#{result.nb50}" value="50"
+                th:selected="${object.pageSize==50}?selected">Afficher
+                2N résultats par page</option>
+              <option th:text="#{result.nb100}" value="100"
+                th:selected="${object.pageSize==100}?selected">Afficher
+                2N résultats par page</option>
+            </select>
+            <input th:id="page_+${id}" name="page" type="hidden"
+              aria-hidden="true" th:value="${object.page}" />
+          </div>
+          <p id="desc-sort" class="hidden-element">La liste sera mise à
+            jour dès sélection.</p>
+          <input th:id="tab_selection_+${id}" name="tab_selection"
+            type="hidden" aria-hidden="true" th:value="${tab_selection}" />
+        </div>
+
+        <div th:replace="~{fragments/actionList::pageActions}"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

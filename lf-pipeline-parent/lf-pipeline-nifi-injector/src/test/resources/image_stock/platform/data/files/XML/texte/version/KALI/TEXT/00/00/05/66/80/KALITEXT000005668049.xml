@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>KALITEXT000005668049</ID>
+<ANCIEN_ID>KVRAA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>texte/version/KALI/TEXT/00/00/05/66/80/KALITEXT000005668049.xml</URL>
+<NATURE>Convention collective nationale </NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>KALITEXT000005668049</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR>ASET9650574M</NOR>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1996-04-11</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-01-01</DERNIERE_MODIFICATION>
+<ORIGINE_PUBLI numero_bo=""/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635741" nature="IDCC" numero="1922" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>50</NATURE_ORDRE>
+<TITRE>Convention collective nationale du 11 avril 1996</TITRE>
+<TITREFULL>Convention collective nationale de la radiodiffusion du 11 avril 1996 (accord d'étape).  Etendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996.</TITREFULL>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>92-2A</CODE>
+</CODES_NOMENCLATURES>
+<LIBELLE_EXTENSION/>
+<LIBELLE_ELARGISSEMENT/>
+            <INFOS_RESTRUCTURATION_BRANCHE>
+               <CONTENU>
+                  <p>Nouveau contenu du champ restructuration branche. Juste apres un exemple de liens vers : <a href="/conv_coll/article/KALIARTI000020495225" title="Convention collective nationale de la distribution directe du 9 février 2004 - art. 1.1 (V)">article 1.1 de la convention collective de la distribution du 9 février 2004</a>.</p>
+               </CONTENU>
+            </INFOS_RESTRUCTURATION_BRANCHE>
+            <DESCRIPTION_FUSION>
+               <CONTENU>
+                  <p>Nouveau contenu du champ restructuration branche. Juste apres un exemple de liens vers : <a href="/conv_coll/article/KALIARTI000020495225" title="Convention collective nationale de la distribution directe du 9 février 2004 - art. 1.1 (V)">article 1.1 de la convention collective de la distribution du 9 février 2004</a>.zoukeke100;Suite du texte pour atteindre une taille de deux cent caracteres pour le scenario de test de S. 200;Suite du texte pour atteindre une taille de trois cent caractere pour le scenario de test de S. 300;Suite du texte pour atteindre 1 taille de quatre cent caracteres pour le scenario de test de S. 400;Suite du texte pour atteindre une taille de cinq cent caracteres pour le scenario de test de S. 500|On depasse les 500 caracteres e partir du : |</p>
+               </CONTENU>
+            </DESCRIPTION_FUSION>
+            <INFORMATIONS_COMPLEMENTAIRES>
+               <CONTENU>
+                  <p>Nouveau contenu du champ restructuration branche. Juste apres un exemple de liens vers : <a href="/conv_coll/article/KALIARTI000020495225" title="Convention collective nationale de la distribution directe du 9 février 2004 - art. 1.1 (V)">article 1.1 de la convention collective de la distribution du 9 février 2004</a>.</p>
+               </CONTENU>
+            </INFORMATIONS_COMPLEMENTAIRES>
+<NUM_VERSION/>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<RENVOI>
+<CONTENU/>
+</RENVOI>
+<DATE_DEBUT>1996-04-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<MCS_TXT>
+<MC>RADIODIFFUSION</MC>
+<MC>PROGRAMMATEUR, PROGRAMMATRICE </MC>
+<MC>ASSISTANT, ASSISTANTE A LA PROGRAMMATION</MC>
+<MC>CHEF D'ANTENNE</MC>
+<MC>ANIMATRICE-TECHNICO-REALISATRICE</MC>
+<MC>PRODUCTEUR-SPEAKER, PRODUCTRICE SPEAKER DE MESSAGES PUBLICITAIRES</MC>
+<MC>ANIMATEUR-TECHNICO-REALISATEUR</MC>
+<MC>SERVICES DE RADIODIFFUSION SONORE</MC>
+<MC>DIRECTEUR DES PROGRAMMES RADIO</MC>
+<MC>Radio</MC>
+</MCS_TXT>
+<MCS_APPELLATION/>
+<LIENS>
+<LIEN cidtexte="KALITEXT000020468726" datedebut="2008-12-05" datepublitexte="2009-04-01" datesignatexte="2008-12-05" id="KALIARTI000020468741" naturetexte="Accord" nortexte="ASET0950172M" num="" numtexte="" sens="cible" typelien="CITATION">Classifications et salaires - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000020468743" datedebut="2008-12-05" datepublitexte="2009-04-01" datesignatexte="2008-12-05" id="KALIARTI000020468746" naturetexte="Accord" nortexte="ASET0950169M" num="" numtexte="" sens="cible" typelien="CITATION">Salaires - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000022219277" datedebut="2009-06-29" datepublitexte="2010-05-17" datesignatexte="2009-06-29" id="KALITEXT000022219277" naturetexte="Accord" nortexte="ASET1050189M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">relatif à la santé au travail des intermittents du spectacle  (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000032241924" datedebut="2017-07-01" datepublitexte="2016-03-17" datesignatexte="2015-12-17" id="KALIARTI000032241936" naturetexte="Accord" nortexte="ASET1650093M" num="2" numtexte="" sens="cible" typelien="CITATION">Création d'un régime de santé et de prévoyance - art. 2 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000032508566" datedebut="2016-02-11" datepublitexte="2016-05-10" datesignatexte="2015-12-17" id="KALIARTI000032508569" naturetexte="Accord" nortexte="ASET1650242M" num="" numtexte="" sens="cible" typelien="CITATION">Salaires minima - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000035176414" datedebut="2017-08-11" datepublitexte="2017-07-12" datesignatexte="2017-01-25" id="KALIARTI000035176416" naturetexte="Accord" nortexte="ASET1750386M" num="" numtexte="" sens="cible" typelien="CITATION">Salaires minima au titre de l'année 2016 - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000041764325" datedebut="2019-12-19" datepublitexte="2020-03-30" datesignatexte="2019-11-27" id="KALITEXT000041764325" naturetexte="Avenant" nortexte="ASET2050045M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">à l'avenant du 19 mars 2019 relatif à la mise en place de la CPPNI (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000038907850" datedebut="2019-01-01" datepublitexte="2999-01-01" datesignatexte="2018-11-19" id="KALITEXT000038907850" naturetexte="Accord professionnel" nortexte="ASET1950578M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">AFDAS (OPCO) (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820875" naturetexte="ACCORD" nortexte="ASET9950656M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820876" naturetexte="ACCORD" nortexte="ASET9950656M" num="1" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 1 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820886" naturetexte="ACCORD" nortexte="ASET9950656M" num="10" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 10 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820887" naturetexte="ACCORD" nortexte="ASET9950656M" num="11" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 11 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820888" naturetexte="ACCORD" nortexte="ASET9950656M" num="12" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 12 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820889" naturetexte="ACCORD" nortexte="ASET9950656M" num="13" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 13 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820877" naturetexte="ACCORD" nortexte="ASET9950656M" num="2" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 2 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820878" naturetexte="ACCORD" nortexte="ASET9950656M" num="3" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 3 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820880" naturetexte="ACCORD" nortexte="ASET9950656M" num="4" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 4 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820881" naturetexte="ACCORD" nortexte="ASET9950656M" num="5" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 5 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820882" naturetexte="ACCORD" nortexte="ASET9950656M" num="6" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 6 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820883" naturetexte="ACCORD" nortexte="ASET9950656M" num="7" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 7 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820884" naturetexte="ACCORD" nortexte="ASET9950656M" num="8" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 8 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668061" datedebut="1999-06-28" datepublitexte="2999-01-01" datesignatexte="1999-06-28" id="KALIARTI000005820885" naturetexte="ACCORD" nortexte="ASET9950656M" num="9" numtexte="" sens="cible" typelien="RATTACHEMENT">AMÉNAGEMENT ET RÉDUCTION DU TEMPS DE TRAVAIL, Préa - art. 9 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832563" naturetexte="ACCORD" nortexte="ASET0050367M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832569" naturetexte="ACCORD" nortexte="ASET0050367M" num="1er" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 1 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832575" naturetexte="ACCORD" nortexte="ASET0050367M" num="2" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 2 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832578" naturetexte="ACCORD" nortexte="ASET0050367M" num="3" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 3 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832584" naturetexte="ACCORD" nortexte="ASET0050367M" num="4" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 4 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832590" naturetexte="ACCORD" nortexte="ASET0050367M" num="5" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 5 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832594" naturetexte="ACCORD" nortexte="ASET0050367M" num="6" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 6 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832600" naturetexte="ACCORD" nortexte="ASET0050367M" num="7" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 7 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832606" naturetexte="ACCORD" nortexte="ASET0050367M" num="8" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 8 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005672125" datedebut="1999-06-03" datepublitexte="2999-01-01" datesignatexte="1999-06-03" id="KALIARTI000005832613" naturetexte="ACCORD" nortexte="ASET0050367M" num="9" numtexte="" sens="cible" typelien="RATTACHEMENT">Accord du 3 juin 1999 - art. 9 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000033867487" datedebut="2017-07-01" datepublitexte="2999-01-01" datesignatexte="2016-10-12" id="KALIARTI000033867490" naturetexte="Adhésion" nortexte="ASET1651037M" num="" numtexte="" sens="cible" typelien="CITATION">Adhésion par lettre de la FASAP FO à l'accord d... - art. (V)</LIEN>
+<LIEN cidtexte="KALITEXT000005668057" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820867" naturetexte="Annexe" nortexte="" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Annexe : Conseil supérieur de l'audiovisuel Commun - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668055" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820866" naturetexte="Annexe" nortexte="" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Annexe : Conseil supérieur de l'audiovisuel Commun - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668053" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820865" naturetexte="Annexe" nortexte="" num="44" numtexte="" sens="cible" typelien="RATTACHEMENT">Annexe : Loi n° 86-1067 du 30 septembre 1986 - art. 44 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806124" naturetexte="AVENANT" nortexte="ASET0450382M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art.  (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806135" naturetexte="AVENANT" nortexte="ASET0450382M" num="1" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 1 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806145" naturetexte="AVENANT" nortexte="ASET0450382M" num="2" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 2 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806159" naturetexte="AVENANT" nortexte="ASET0450382M" num="3" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 3 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806173" naturetexte="AVENANT" nortexte="ASET0450382M" num="4" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 4 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806183" naturetexte="AVENANT" nortexte="ASET0450382M" num="5" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 5 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806196" naturetexte="AVENANT" nortexte="ASET0450382M" num="6" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 6 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806208" naturetexte="AVENANT" nortexte="ASET0450382M" num="7" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 7 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806219" naturetexte="AVENANT" nortexte="ASET0450382M" num="8" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 8 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005661603" datedebut="2003-12-31" datepublitexte="2999-01-01" datesignatexte="2003-12-31" id="KALIARTI000005806229" naturetexte="AVENANT" nortexte="ASET0450382M" num="9" numtexte="" sens="cible" typelien="RATTACHEMENT">Avenant du 31 décembre 2003 - art. 9 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820862" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820863" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820837" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="1.1" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 1.1 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820838" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="1.2" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 1.2 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820839" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="1.3" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 1.3 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820840" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="1.4" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 1.4 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820841" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="1.5" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 1.5 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820842" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="1.6" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 1.6 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820843" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="1.7" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 1.7 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820844" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.1" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 2.1 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820845" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.2" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 2.2 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820846" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.3" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 2.3 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820848" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.4" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 2.4 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820849" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.5" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 2.5 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820850" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="3.1" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 3.1 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820851" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="3.2" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 3.2 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820852" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="3.2.1" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 3.2.1 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820853" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="3.2.1" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 3.2.1 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820854" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="3.2.2" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 3.2.2 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820855" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="3.3" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 3.3 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820856" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="3.4" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 3.4 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820859" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="4.1" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 4.1 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820860" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="4.2" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 4.2 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820861" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="4.3" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 4.3 (VE)</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="cible" typelien="RATTACHEMENT"/>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820864" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="5" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 5 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000033867470" datedebut="2016-10-29" datepublitexte="2999-01-01" datesignatexte="2016-04-30" id="KALITEXT000033867470" naturetexte="Avenant" nortexte="ASET1651042M" num="" numtexte="2" sens="cible" typelien="RATTACHEMENT">Contrat à durée déterminée d'usage (VNE)</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Convention collective nationale 1996-04-11 étendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820845" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.2" numtexte="" sens="cible" typelien="RATTACHEMENT">Convention collective nationale du 11 avril 1996 - art. 2.2 (Ab)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820847" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.3" numtexte="" sens="cible" typelien="RATTACHEMENT">CONVENTION COLLECTIVE NATIONALE du 11 avril 1996 - art. 2.3 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820848" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.4" numtexte="" sens="cible" typelien="RATTACHEMENT">Convention collective nationale du 11 avril 1996 - art. 2.4 (Ab)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820849" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="2.5" numtexte="" sens="cible" typelien="RATTACHEMENT">Convention collective nationale du 11 avril 1996 - art. 2.5 (Ab)</LIEN>
+<LIEN cidtexte="KALITEXT000025084087" datedebut="2012-07-01" datepublitexte="2999-01-01" datesignatexte="2011-05-23" id="KALITEXT000025084087" naturetexte="Accord" nortexte="ASET1151415M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Egalité et prévention des discriminations (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000033606576" datedebut="2018-05-01" datepublitexte="2999-01-01" datesignatexte="2015-11-27" id="KALIARTI000033606701" naturetexte="Accord" nortexte="ASET1650970M" num="" numtexte="" sens="cible" typelien="CITATION">Egalité professionnelle femmes-hommes dans l'éc... - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000033606576" datedebut="2018-05-01" datepublitexte="2999-01-01" datesignatexte="2015-11-27" id="KALITEXT000033606576" naturetexte="Accord" nortexte="ASET1650970M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Egalité professionnelle femmes-hommes dans l'économie sociale et solidaire (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000036584217" datedebut="2006-09-22" datepublitexte="2999-01-01" datesignatexte="2006-09-22" id="KALITEXT000036584217" naturetexte="Accord" nortexte="ASET0651121M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Formation professionnelle tout au long de la vie dans l'économie sociale (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668063" datedebut="2004-09-08" datepublitexte="2999-01-01" datesignatexte="2004-09-08" id="KALIARTI000005820891" naturetexte="LETTRE D'ADHESION" nortexte="ASET0450962M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Lettre d'adhésion de la fédération nationale SAMUP - art.  (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005652437" datedebut="2005-07-25" datepublitexte="2999-01-01" datesignatexte="2005-07-25" id="KALIARTI000005786684" naturetexte="Adhésion par lettre" nortexte="ASET0551017M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Lettre d'adhésion du syndicat national des radios  - art.  (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668065" datedebut="2005-07-25" datepublitexte="2999-01-01" datesignatexte="2005-07-25" id="KALIARTI000005820892" naturetexte="Adhésion par lettre" nortexte="ASET0551017M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">Lettre d'adhésion du syndicat national des radios  - art.  (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668069" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALIARTI000005820893" naturetexte="Convention collective nationale " nortexte="" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">SALAIRES - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668071" datedebut="1998-01-14" datepublitexte="2999-01-01" datesignatexte="1998-01-14" id="KALIARTI000005820894" naturetexte="AVENANT" nortexte="ASET9850089M" num="1er" numtexte="1" sens="cible" typelien="RATTACHEMENT">SALAIRES - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668077" datedebut="2003-07-02" datepublitexte="2999-01-01" datesignatexte="2003-07-02" id="KALIARTI000005820897" naturetexte="AVENANT" nortexte="ASET0150839M" num="" numtexte="4" sens="cible" typelien="RATTACHEMENT">SALAIRES journalistes - art.  ()</LIEN>
+<LIEN cidtexte="KALITEXT000005668081" datedebut="2004-06-23" datepublitexte="2999-01-01" datesignatexte="2004-06-23" id="KALIARTI000005820900" naturetexte="AVENANT" nortexte="ASET0450881M" num="" numtexte="6" sens="cible" typelien="RATTACHEMENT">Salaires - art.  ()</LIEN>
+<LIEN cidtexte="KALITEXT000005668083" datedebut="2005-04-27" datepublitexte="2999-01-01" datesignatexte="2005-04-27" id="KALIARTI000005820901" naturetexte="AVENANT" nortexte="ASET0550794M" num="" numtexte="7" sens="cible" typelien="RATTACHEMENT">Salaires - art.  ()</LIEN>
+<LIEN cidtexte="KALITEXT000005668085" datedebut="2005-10-19" datepublitexte="2999-01-01" datesignatexte="2005-10-19" id="KALIARTI000005820902" naturetexte="AVENANT" nortexte="ASET0551350M" num="" numtexte="8" sens="cible" typelien="RATTACHEMENT">Salaires - art.  ()</LIEN>
+<LIEN cidtexte="KALITEXT000005668087" datedebut="2006-11-30" datepublitexte="2999-01-01" datesignatexte="2006-11-30" id="KALIARTI000005820903" naturetexte="AVENANT" nortexte="ASET0750229M" num="" numtexte="9" sens="cible" typelien="RATTACHEMENT">Salaires - art.  (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000037953797" datedebut="2018-11-08" datepublitexte="2999-01-01" datesignatexte="2018-07-19" id="KALITEXT000037953797" naturetexte="Dénonciation par lettre" nortexte="ASET1850953M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">de l'avenant n° 2 du 30 avril 2016 à l'accord collectif national du 29 novembre 2007 relatif aux ... (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000018773481" datedebut="2007-11-29" datepublitexte="2999-01-01" datesignatexte="2007-11-29" id="KALITEXT000018773481" naturetexte="Accord collectif national" nortexte="ASET0850140M" num="" numtexte="" sens="cible" typelien="RATTACHEMENT">relatif aux salariés employés sous contrat à durée déterminée d'usage  (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000033867470" datedebut="2016-10-29" datepublitexte="2999-01-01" datesignatexte="2016-04-30" id="KALITEXT000033867470" naturetexte="Avenant" nortexte="ASET1651042M" num="" numtexte="2" sens="cible" typelien="RATTACHEMENT">à l'accord du 29 novembre 2017 relatif au contrat à durée déterminée d'usage (VNE)</LIEN>
+</LIENS>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<FAIT_A>
+<CONTENU/>
+</FAIT_A>
+<SIGNPATRON>
+<CONTENU>
+<p/>
+    Syndicat national des radios privées ;<p/>
+    Syndicats des interprofessionnels des radios et télévisions indépendantes ;<p/>
+    Conseil national des radios associatives ;<p/>
+    Fédération française des radios chrétiennes ;<p/>
+    Confédération nationale des radios libres ;<p/>
+    Syndicat des réseaux nationaux.<p/>
+</CONTENU>
+</SIGNPATRON>
+<SIGNSYNDIC>
+<CONTENU>
+<p/>Fédération des arts et des spectacles, de l'audiovisuel et de la presse C.G.T.-F.O. ; <p/>Fédération de la communication, de la culture et du spectacle C.F.E.-C.G.C. ; <p/>Fédération communication culture C.F.D.T.<p/>
+</CONTENU>
+</SIGNSYNDIC>
+<ORGADHERE>
+<CONTENU>
+<p/>Syndicat national de radiodiffusion et de la télévision CGT par lettre du 21 janvier 1998 (BO CC 98-7). <p/>Fédération française des syndicats de la communication écrite, graphique, du spectacle et de l'audiovisuel CFTC, 8, boulevard Berthier, 75017 Paris, par lettre du 13 mai 2002 (BO CC 2002-22). <p/>Fédération nationale SAMUP (FNS), 21 bis, rue Victor-Massé, 75009 Paris, par lettre du 8 septembre 2004 (BO CC 2004-39). <p/>Syndicat national des radios libres, par lettre du 25 juillet 2005 (BO CC 2005-33).<p/>
+</CONTENU>
+</ORGADHERE>
+<ORGDENONCE>
+<CONTENU/>
+</ORGDENONCE>
+<SIGNEXT>
+<CONTENU/>
+</SIGNEXT>
+<EXECUTION>
+<CONTENU/>
+</EXECUTION>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+    <CONDITION_DIFFERE>Champ actuel condition du differe !!!</CONDITION_DIFFERE>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

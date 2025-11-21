@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Salaires à compter du 1er janvier 1996</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1996-03-06</DATE_DEBUT>
+<DATE_FIN>1997-11-07</DATE_FIN>
+<CID>KALISCTA000005709930</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="1996-03-06" etat="ABROGE" fin="1997-11-07" id="KALIARTI000005816834" num="" ordre="42949" origine="KALI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666527" date_publi="2999-01-01" date_renseignee="T" date_signature="1996-03-06" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET9650293M" num="5" num_parution_jo="">
+<TITRE_TXT c_titre_court="Salaires" debut="1996-03-06" etat_juridique="ABROGE" fin="1997-11-07" id_txt="KALITEXT000005666527">Avenant n° 5 du 6 mars 1996 relatif aux salaires</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section V bis : Information du contribuable sur les renseignements ou documents obtenus auprès de tiers</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2005-12-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163128</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2005-12-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006315750" num="L76 B" ordre="42949" origine="LEGI" version="3.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069583" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Livre des procédures fiscales" debut="1938-06-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006069583">Livre des procédures fiscales</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084350" debut="1938-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084350">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114549" debut="1938-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114549">Première partie : Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006133962" debut="1938-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006133962">Titre II : Le contrôle de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147328" debut="1938-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147328">Chapitre premier : Le droit de contrôle de l'administration</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

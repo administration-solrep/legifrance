@@ -1,0 +1,8 @@
+<div class="item" th:fragment="filtreSelect (label, idChamp, nameChamp, facette)"  xmlns:th="http://www.thymeleaf.org" th:remove="${facette==null}?all">
+      <label th:for="${idChamp}">[[${label}]]</label>
+
+      <select
+        multiple class="form-select-multiple" th:id="${idChamp}" th:name="${nameChamp}">
+        <option th:each="facetteElement : ${facette.values}" th:value="${facetteElement.key}" th:selected="${__${nameChamp}__ != null ? #lists.contains(__${nameChamp}__,facetteElement.key.toString()):'false'}" >[[${facetteElement.value.label}]]</option>
+      </select>
+</div>

@@ -1,0 +1,16 @@
+{
+  "fond": "JORF",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "valeur": "%s",
+            "typeRecherche": "UN_DES_MOTS"
+          }
+        ]
+      }
+    ]
+  }
+}

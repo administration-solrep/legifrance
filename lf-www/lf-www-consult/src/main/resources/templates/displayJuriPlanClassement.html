@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'consultation-plan-classement')}">
+<body th:remove="tag">
+  <div class="content contentPdc">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+
+    <h1 th:class="${#strings.length(textObject.title)<200}?main-title:main-title-light" th:utext="${textObject.title}"></h1>
+
+    <div class="small-search-block" role="search">
+      <form id="searchFormPdc" method="get" th:action="${(fond=='cetat')?'/ceta/planclassement':'/'+ fond +'/planclassement'}" enctype="application/x-www-form-urlencoded">
+        <fieldset>
+          <input id="tab_selection" name="tab_selection" type="text" class="hidden-element" th:value="${fond}">
+          <input id="searchField" name="searchField" type="text" class="hidden-element" value="ALL">
+          <legend class="hidden-element" id="codeSearchInfo">Recherche par mots clés</legend>
+          <label th:for="${juriFacetPdcSearchArbroName+'_form'}" class="hidden-element">[[#{juri.planclassement.recherche}]]</label>
+          <input th:id="${juriFacetPdcSearchArbroName+'_form'}" th:name="${juriFacetPdcSearchArbroName+'_form'}"
+              type="text" class="text-input" th:value="${!#strings.isEmpty(inputTextValue)?inputTextValue:''}"
+              th:placeholder="#{juri.planclassement.recherche}">
+
+          <p class="nbResult" role="status"></p>
+          <button type="submit" class="form-submit search" id="recherche-plan-classement">
+            <span aria-hidden="true" class="icon"></span> <span
+              class="hidden-element">Valider la recherche</span>
+          </button>
+          <a class="reset-link reset-link-search pdc" role="button" title="Réinitialiser le contenu du champ de formulaire"
+            id="reset-link-sommaire" th:href="${(fond=='cetat')?'/ceta/planclassement':'/'+ fond +'/planclassement'}">Réinitialiser</a>
+        </fieldset>
+      </form>
+
+    </div>
+
+    <th:block th:if="${textObject.title!=null}">
+              <div id="stickyScrollDefault"></div>
+      </th:block>
+
+        <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+
+    <div class="content-page">
+      <p class="head-filter-title-pdc" th:if="${!isSearchByNiveau}" th:text="${totalHitPdc+' résultat(s) trouvé(s)'}" >
+        5 résultat(s) trouvé(s) </p>
+      <th:block th:if="${isSearchByNiveau}">
+        <div id="breadcrumbs"></div>
+      </th:block>
+      <span class="breadcrumbPdc" th:if="${isSearchByNiveau}" id="prevLevel" ></span>
+      <ul class="plan-classement-list">
+        <li th:replace="~{fragments/planClassementSection :: listSections(${fond}, ${textObject.listPlanClassement}, ${searchParameter}, ${isSearchByNiveau}, ${totalHitPdc}, ${page})}"></li>
+      </ul>
+    </div>
+
+    </div>
+  </div>
+
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'droit_national';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'jurisprudence';
+
+      //page_category2
+      pageCategory2 = '';
+
+      // Récupération du fond de provenance.
+      var href = document.location.pathname.split("/");
+      if (href.includes('/recherche')) {
+        fondSelected = href[0];
+      }else {
+        fondSelected = href[1];
+      }
+
+      // Ajustement du level2 en fonction du type de page appelée.
+      switch (fondSelected) {
+      case 'juri':
+        pageCategory2 = 'judiciaire';
+        break;
+      case 'ceta':
+      case 'cetat':
+        pageCategory2 = 'administrative';
+        break;
+      };
+
+      //page_category3
+      pageCategory3 = 'plan_de_classement';
+
+      //pagelabel
+      if (pageCategory3 != "") {
+        pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+      } else {
+        pageLabel = [pageGroup, pageCategory1, pageCategory2, pageName];
+      }
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      if (pageCategory3 != "") {
+        window.EA_datalayer.push('page_category3', pageCategory3);
+      }
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

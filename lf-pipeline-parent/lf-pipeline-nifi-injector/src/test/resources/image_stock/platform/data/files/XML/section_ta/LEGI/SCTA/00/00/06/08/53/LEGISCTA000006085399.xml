@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre IV : Des associations pour l'exercice des cultes.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1905-12-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085399</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1905-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340345" num="18" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1966-06-17" etat="MODIFIE" fin="2006-01-01" id="LEGIARTI000006340346" num="19" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2009-05-14" id="LEGIARTI000006340347" num="19" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-05-14" etat="MODIFIE" fin="2011-05-19" id="LEGIARTI000020628221" num="19" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2011-05-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024025852" num="19" ordre="128847" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1905-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340348" num="20" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1905-12-11" etat="MODIFIE" fin="2015-07-25" id="LEGIARTI000006340349" num="21" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-07-25" etat="MODIFIE" fin="2018-08-12" id="LEGIARTI000030930220" num="21" ordre="214745" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2018-08-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037313305" num="21" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1905-12-11" etat="MODIFIE" fin="2015-07-25" id="LEGIARTI000006340350" num="22" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-07-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030930218" num="22" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2015-07-25" id="LEGIARTI000006340351" num="23" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-07-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030930222" num="23" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1905-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340355" num="24" ordre="343592" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000508749" date_publi="1905-12-11" date_renseignee="T" date_signature="1905-12-09" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 9 décembre 1905 concernant la séparation des Eglises et de l'Etat" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000508749">Loi du 9 décembre 1905 concernant la séparation des Eglises et de l'Etat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 9 décembre 1905" debut="1905-12-11" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070169">Loi du 9 décembre 1905 concernant la séparation des Eglises et de l'Etat.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+
+    <div class="head-code-page">
+
+      <div>
+
+        <h1
+          th:class="${#strings.length(kaliCont.titre)<200}?main-title:main-title-light"
+          th:text="${kaliCont.titre}">Convention collective</h1>
+
+          <div class="frame-block" th:remove="${kaliCont.num==null and (kaliCont.categorisation == null or kaliCont.categorisation.isEmpty())}?all">
+            <div>
+              <div th:if="${kaliCont.descriptionFusionHtml != null && !kaliCont.descriptionFusionHtml.isEmpty()}" th:utext=${kaliCont.descriptionFusionHtml}></div>
+              <ul class="picto-list">
+                      <li th:if="${kaliCont.num != null}">Convention collective nationale [[${kaliCont.numeroTexte}]]</li>
+                      <li th:if="${kaliCont.activitePro != null and !kaliCont.activitePro.isEmpty()}" th:each="activite:${kaliCont.activitePro}">[[${activite}]]</li>
+                    </ul>
+                  </div>
+          </div>
+
+
+
+        <div class="small-search-block" role="search">
+          <fieldset>
+            <legend class="hidden-element" id="kaliSearchInfo">Recherche simple dans la convention</legend>
+            <label for="small-search" class="hidden-element">[[#{kali.noeud.recherche}]]</label>
+            <input id="small-search" type="text"
+              class="text-input" th:placeholder="#{kali.noeud.recherche}">
+
+            <div class="form-radio" role="radiogroup"
+              aria-labelledby="kaliSearchInfo">
+              <input name="search" class="form-radio-input" type="radio" id="searchInSectionCode" checked />
+              <label class="form-radio-label" for="searchInSectionCode">Rechercher dans le sommaire de la convention</label>
+              <input name="search" class="form-radio-input" type="radio" id="searchInAllKali" />
+              <label class="form-radio-label" for="searchInAllKali">Rechercher dans toute la convention</label>
+            </div>
+            <input type="hidden" th:value="${kaliCont.id}" id="kaliIdContInput" />
+            <a class="reset-link reset-link-search" role="button"
+              title="Réinitialiser le contenu du champ de formulaire"
+              id="reset-link-sommaire" href="javascript:void(0)">Réinitialiser</a>
+            <button type="submit" class="form-submit search"
+              id="recherche-sommaire">
+              <span aria-hidden="true" class="icon"></span> <span
+                class="hidden-element">Valider la recherche</span>
+            </button>
+          </fieldset>
+        </div>
+
+      </div>
+    </div>
+
+    <th:block th:if="${kaliCont!=null && kaliCont.titre!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+
+    <div class="page-content">
+      <div class="see-abrogated">
+        <input type="checkbox" name="seeAbrogated" id="seeAbrogatedConsult"
+          onclick="javascript:showHideAbrogatedKali($('#seeAbrogatedConsult').is(':checked'), this.getAttribute('data-id'))"
+          th:checked="${consultAbrogated}" th:title="#{kali.seeabrogated}" th:data-id="${kaliCont.id}"/>
+        <label for="seeAbrogatedConsult">[[#{kali.seeabrogated}]]</label>
+      </div>
+
+
+      <button type="button" class="toggle-sommary js-toggle-sommary"
+        data-on="Tout replier" data-off="Tout déplier" aria-expanded="true">Tout
+        replier</button>
+      <ul
+        class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element with-border"
+        id="liste-sommaire" data-on="Replier" data-off="Déplier">
+        <li
+          th:replace="~{fragments/sectionKaliCont :: listSections(${kaliCont.sections}, true)}"></li>
+      </ul>
+
+    </div>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'droit_national';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'conventions_collectives';
+
+      //page_category2
+      pageCategory2 = 'sommaire';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+</body>
+</html>

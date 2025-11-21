@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816871</ID>
+<ANCIEN_ID>KTIAAXXXXXX00002XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816871.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816871</CID>
+<NUM>2 (1)</NUM>
+<TITRE/>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>REMPLACE</ETAT>
+<TECH_ORDRE numero="3">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>boites rigides ou pliantes</MC>
+<MC>CARTONNAGES POUR LA PHOTO ECHANTILLONNAGE</MC>
+<MC>ARTICLES MOULES EN PATE A PAPIER</MC>
+<MC>MANDRINS, BOBINES, TUBES EN CARTON</MC>
+<MC>vaisselle en carton</MC>
+<MC>CARTONNAGES DE BUREAU, CLASSEMENT, MAGASIN</MC>
+<MC>cartons</MC>
+<MC>boites</MC>
+<MC>emballages protecteurs</MC>
+<MC>BOITES D'EMBALLAGES </MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>CHAMP_APPLICATION</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE>Modifié par Avenant n° 70 du 31 mai 1978 étendu par arrêté du 9 novembre 1978 JONC 6 janvier 1979.</HISTORIQUE>
+<DATE_DEBUT>1978-05-31</DATE_DEBUT>
+<DATE_FIN>2003-12-15</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666590" date_publi="2999-01-01" date_renseignee="T" date_signature="1969-01-09" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 9 janvier 1969" debut="1969-01-09" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666590">Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971.</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>21-2A</CODE>
+<CODE>21-2B</CODE>
+<CODE>21-2E</CODE>
+<CODE>21-2G</CODE>
+<CODE>21-2L</CODE>
+<CODE>22-1J</CODE>
+<CODE>22-2C</CODE>
+<CODE>25-2G</CODE>
+</CODES_NOMENCLATURES>
+<TM>
+<TITRE_TM cid="KALISCTA000005709944" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005709944">I - Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005744907" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744907">Ouvriers, employés, agents de maîtrise et cadres (1re partie)</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005760040" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760040">Champ d'application</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="1978-05-31" etat="REMPLACE" fin="2003-12-15" id="KALIARTI000005816871" num="2 (1)" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-23" etat="MODIFIE" fin="2003-04-23" id="KALIARTI000005816872" num="2" ordre="" origine="KALI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-23" etat="MODIFIE" fin="2003-12-15" id="KALIARTI000005816874" num="2" ordre="" origine="KALI" version="3.0"/>
+</VERSION>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="2003-12-15" etat="REMPLACE" fin="2999-01-01" id="KALIARTI000005816876" num="2" ordre="" origine="KALI" version="4.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-04-14" etat="MODIFIE" fin="2012-05-01" id="KALIARTI000024579374" num="2" ordre="" origine="KALI" version="5.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2012-05-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000025750334" num="2" ordre="" origine="KALI" version="6.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La présente convention, conformément à la loi du 11 février 1950 (section II du chapitre IV bis du titre II du livre Ier du code du travail), est applicable dans les départements suivants relevant des chambres syndicales régionales du cartonnage ci-après :<p/>
+<p/> Chambre syndicale des fabricants de cartonnages des Alpes-Maritimes :<p/> Départements : Alpes-Maritimes.<p/>
+<p/> Chambre syndicale des fabricants de cartonnages de Bourgogne et de Franche-Comté :<p/> Départements : Côte-d'Or, Doubs, Haute-Saône, Jura, Nièvre, Saône-et-Loire, territoire de Belfort et Yonne.<p/>
+<p/> Chambre syndicale lyonnaise du cartonnage :<p/> Départements : Ain, Haute-Savoie, Isère, Rhône et Savoie.<p/>
+<p/> Groupement professionnel des fabricants de cartonnages de Nîmes et du Gard :<p/> Départements : Aveyron, Gard, Hérault et Lozère.<p/>
+<p/> Syndicat des fabricants de cartonnages de la région du Nord :<p/> Départements : Aisne, Ardennes, Nord, Pas-de-Calais et Somme.<p/>
+<p/> Chambre syndicale des fabricants de cartonnages de la région de l'Ouest :<p/> Départements : Cher (partie Nord) comprenant les cantons ci-après :<p/> Argent-sur-Sauldre, Aubigny-sur-Nère, Baugy, Bourges, Graçay, Henrichemont, La Chapelle-d'Angillon, La Guerche-sur-l'Aubois, Léré, Les Aix-d'Angillon, Lury, Mehun-sur-Yère, Nérondes, Saint-Martin-d'Auxigny, Sancergues, Sancerre, Vailly-sur-Sauldre, Vierzon. Côtes-du-Nord, Deux-Sèvres, Eure-et-Loir, Finistère, Ille-et-Vilaine, Indre-et-Loire, Loire-Atlantique, Loiret, Loir-et-Cher, Maine-et-Loire, Mayenne, Morbihan, Sarthe, Vendée et Vienne.<p/>
+<p/> Chambre syndicale des fabricants de cartonnages de la région parisienne :<p/> Départements : Essonne, Hauts-de-Seine, Oise, Paris, Seine-et-Marne, Seine-Saint-Denis, Val-de-Marne, Val-d'Oise et Yvelines.<p/>
+<p/> Chambre syndicale des fabricants de cartonnages du Sud-Est.<p/> Départements : Bouches-du-Rhône, Var.<p/>
+<p/> Chambre syndicale des fabricants de cartonnages du Sud-Ouest :<p/> Départements : Charente, Charente-Maritime, Dordogne, Gers, Gironde, Landes, Lot-et-Garonne et Basses-Pyrénées.<p/>
+<p/>Chambre syndicale des fabricants de cartonnages de Toulouse et de sa région :<p/> Départements : Ariège, Aude, Haute-Garonne, Hautes-Pyrénées, Pyrénées-Orientales, Tarn et Tarn-et-Garonne.<p/>
+<p/> Chambre syndicale des fabricants de cartonnages de la vallée du Rhône :<p/> Départements : Ardèche, Alpes-de-Haute-Provence, Hautes-Alpes, Drôme et Vaucluse.<p/>
+<p/> Chambre syndicale des fabricants de cartonnages de Normandie (2) :<p/> Départements : Calvados, Eure, Manche, Orne et Seine-Maritime.<p/>
+<p/> Chambre syndicale des fabricants de cartonnages de la région du Centre (2) :<p/> Départements : Haute-Vienne.<p/>
+<p/>
+<p/>   Conformément à l'accord professionnel national, signé le 6 juin 1968, les signataires de la présente convention se déclarent favorables à son extension à toute la profession et à accepter l'adhésion qui serait apportée ultérieurement par toute chambre syndicale ou entreprise non signataire.<p/>
+<p/>   Cette adhésion devra être notifiée à toute les organisations signataires et au secrétariat du conseil des prud'hommes de la région concernée.<p/>
+<p/>   La présente convention règle les conditions générales des rapports entre employeurs et travailleurs de l'un ou l'autre sexe, y compris les ouvriers et ouvrières à domicile employés dans les entreprises de fabrication de cartonnages entrant dans son champ d'application.<p/>
+<p/>   Elle s'applique également au personnel ne relevant par directement de l'industrie du cartonnage, mais travaillant dans les entreprises liées par la présente convention.<p/>
+<p/>   Toutefois, en ce qui concerne les travailleurs dont l'emploi dans l'entreprise relève d'une autre industrie, leur classification et leurs rémunérations (salaires et primes) ne pourront en aucun cas être inférieures à celles dudit emploi dans cette autre industrie.<p/>
+<p/>   Cette convention s'appliquera au personnel des industries de la transformation du carton énumérées ci-après par référence à la nomenclature des activités économiques et des produits publiée en annexe du décret n° 73-1036 du 9 novembre 1973 sous les numéros suivants :<p/> Activité :<p/> 50-06 Fabrication de carton ondulé et de produits en carton ondulé :<p/>
+<p/>   Pour ce qui concerne seulement les produits en carton ondulé sauf lorsque les fabrications de caisses et de boîtes en carton ondulé sont intégrées dans la même entreprise à des fabrications de carton ondulé quel que soit le nombre d'établissements ou d'usines composant l'entreprise.<p/>
+<p/> Produits<p/> 50-06 Carton ondulé et produits en carton ondulé :<p/>
+<p/>   Ce groupe comprend notamment des produits destinés à l'emballage :<p/> cartons, boîtes, découpes, cales, emballages protecteurs.<p/>
+<p/>Activité :<p/> 50-07 Fabrication de cartonnages :<p/>
+<p/>   Les activités de ce groupe utilisent le carton comme matière de base pour la fabrication de boîtes d'emballages publicitaires et de produits finis divers.<p/> Remarque :<p/>
+<p/>   Les unités de ce groupe effectuent usuellement certaines activités d'impression.<p/> Produits<p/> 50-07 Cartonnages :<p/>
+<p/>   Ce groupe comprend notamment :<p/>
+<p/>   Produits finis en carton, en complexes carton-aluminium ou carton-matières plastiques, imprimés ou non, destinés principalement à l'emballage ou au conditionnement :<p/>
+<p/>   Boîtes rigides ou pliantes ;<p/>
+<p/>   Etuis.<p/>
+<p/>   Il comprend aussi la vaisselle en carton.<p/>
+<p/>   Il ne comprend pas :<p/>
+<p/>   Emballages en carton ondulé (cf. 50-06) ;<p/>
+<p/>   Pochettes à disques imprimées (cf. 51-15).<p/>
+<font color="808080">
+<em>   (1) L'arrêté du 14 juin 1974 ayant élargi à certains départements le champ d'application de la convention, celle-ci est applicable sur le territoire métropolitain sauf la Corse.<p/>    (2) Ces chambres syndicales ont adhéré à la convention.<p/>
+</em>
+</font>
+</CONTENU>
+</BLOC_TEXTUEL>
+<NOTA>
+<CONTENU>   (1) L'arrêté du 14 juin 1974 ayant élargi à certains départements le champ d'application de la convention, celle-ci est applicable sur le territoire métropolitain sauf la Corse.<p/>    (2) Ces chambres syndicales ont adhéré à la convention.<p/>
+</CONTENU>
+</NOTA>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 1 1969-02-18 étendu par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 11 1970-04-14 étendu par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 12 1970-06-10 étendu par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 35 1974-04-14 étendu par arrêté du 15 mai 1974 JONC 15 juin 1974</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 8 1969-10-23 étendu par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="KALITEXT000025201705" datedebut="2012-01-01" datepublitexte="2999-01-01" datesignatexte="2011-11-09" id="KALIARTI000025201709" naturetexte="Avenant" nortexte="ASET1151523M" num="1er" numtexte="1" sens="cible" typelien="CITATION">Champ d'application - art. 1er (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000024575065" datedebut="2012-01-01" datepublitexte="2999-01-01" datesignatexte="2011-04-14" id="KALIARTI000024575069" naturetexte="Avenant" nortexte="ASET1150835M" num="1er" numtexte="141" sens="cible" typelien="CITATION">Champ d'application de la convention - art. 1er (VE)</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du travail Livre Ier titre II chapitre IV bis section II</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Convention collective nationale 1969-01-09 en vigueur le 1er janvier 1969 étendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret 73-1036 1973-11-09 annexe</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Industries du cartonnage</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3135</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

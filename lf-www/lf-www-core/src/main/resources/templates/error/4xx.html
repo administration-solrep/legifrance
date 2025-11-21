@@ -1,0 +1,48 @@
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='home', noTopButton='noTopButton')}">
+
+  <body>
+    <div class="content">
+      <div class="main-col">
+        <div class="main-header">
+          <div class="main-header-title">
+            <h1 class="main-title">Erreur [(${statusCode})]</h1>
+          <h4>[(${errorMsg})]</h4>
+            <div th:insert="~{fragments/doOnError}"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+      //pagegroup
+      pageGroup = 'erreur';
+
+      //code de l'erreur
+      statusCode = /*[[${statusCode}]]*/ ;
+
+      //Titre de la page
+      var pageName = 'erreur_' + statusCode;
+
+      //page_category 1, 2 et 3
+      pageCategory1 = '';
+      pageCategory2 = '';
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('error', '1');
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+  </script>
+  </body>
+</html>

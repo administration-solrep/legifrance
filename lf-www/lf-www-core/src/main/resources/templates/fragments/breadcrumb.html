@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <nav class="breadcrumb" role="navigation" id="filAriane" aria-label="Vous êtes ici : "
+    th:fragment="filAriane (breadcrumb)">
+    <ol class="container">
+      <li class="home">
+        <span aria-hidden="true"></span>
+        <a href="/" title="accueil">
+          <span th:text="#{fil_ariane.home}">Accueil</span>
+        </a>
+      </li>
+      <li th:each="crumb : ${breadcrumb}">
+        <span aria-hidden="true"> </span>
+        <a href="#" th:href="${crumb.url}" th:if="${!crumb.last}" th:text="${crumb.text}">
+          Rubrique
+        </a>
+        <strong aria-current="page" th:data-ref="${crumb.url}" th:if="${crumb.last}" th:text="${crumb.text}">
+          Rubrique
+        </strong>
+      </li>
+    </ol>
+  </nav>
+</body>
+</html>

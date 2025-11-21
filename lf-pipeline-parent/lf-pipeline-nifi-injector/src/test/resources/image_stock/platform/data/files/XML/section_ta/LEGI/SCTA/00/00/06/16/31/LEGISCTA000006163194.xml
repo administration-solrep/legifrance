@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>II  - Transports et sécurité routière.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2004-12-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006163194</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006322235" num="125" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006322236" num="126" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2004-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006322237" num="127" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006322238" num="128" ordre="171796" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000789373" date_publi="2004-12-31" date_renseignee="T" date_signature="2004-12-30" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="ECOX0400222L" num="2004-1484" num_parution_jo="0304">
+<TITRE_TXT c_titre_court="Loi n° 2004-1484 du 30 décembre 2004" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000789373">LOI n° 2004-1484 du 30 décembre 2004  de finances pour 2005 (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 2004-1484 du 30 décembre 2004" debut="2004-12-31" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005991863">Loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005 (1).</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006084654" debut="2004-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084654">DEUXIÈME PARTIE : MOYENS DES SERVICES ET DISPOSITIONS SPÉCIALES</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006114817" debut="2004-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006114817">TITRE II : DISPOSITIONS PERMANENTES</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134230" debut="2004-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134230">B. - Autres mesures.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006147644" debut="2004-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006147644">Equipement, transports, aménagement du territoire, : tourisme et mer</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

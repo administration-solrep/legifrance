@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='code-consommation', noTopButton='noTopButton')}">
+<body th:remove="tag">
+  <div class="main-col no-content">
+    <h1>Pas de contenu disponible à cette date</h1>
+    <div class="chronolegi-block block-navigation-right">
+      <div class="content">
+        <div class="wrapper-datepicker">
+          <label for="datepicker">Version à la date <span class="hidden-element">(format
+                : JJ/MM/AAA)</span></label>
+          <button class="btn datepicker-today-button" aria-label="version d’aujourd’hui" title="JJ/MM/AAAA" onclick="eulerianClick(this, 'datepicker-today-button'); todayButton('datepicker')">d'aujourd'hui</button>
+          <div>ou du</div>
+          <div class="date-selector dates ds-unique">
+            <input id="datepicker" maxlength="10" placeholder="JJ/MM/AAAA" title="JJ/MM/AAAA" class="input-date input-date-chrono"
+              type="text" />
+          </div>
+          <button type="submit" class="form-submit search-no-content search-chrono">
+            <span aria-hidden="true" class="icon"></span>
+            <span class="hidden-element">valider la recherche à la date</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="head-code-page">
+    <a href="javascript:history.back()">Retourner à la page
+      précédente</a><br /> <a href="/">Aller à la page d'accueil</a>
+  </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070711</ID>
+<ANCIEN_ID>PAIAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/07/LEGITEXT000006070711.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006070711</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1986-10-14</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1988-03-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>5</NATURE_ORDRE>
+<TITRE>Arrêté du 14 octobre 1986</TITRE>
+<TITREFULL>Arrêté du 14 octobre 1986 fixant le montant de l'allocation forfaitaire spéciale attribuée aux appelés du contingent servant dans la police nationale</TITREFULL>
+<NUM_VERSION/>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1986-10-01</DATE_DEBUT>
+<DATE_FIN>1988-03-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1986-10-14 art. 2 date d'effet</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1988-08-31 art. 2 JORF 9 septembre 1988 en vigueur le 1 mars 1988</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le ministre délégué auprès du ministre de l'économie, des finances et de la privatisation, chargé du budget, et le ministre délégué auprès du ministre de l'intérieur, chargé de la sécurité,<p/>
+<p/>   Vu la loi n° 85-835 du 7 août 1985 relative à la modernisation de la police nationale, et notamment son article 5 ;<p/>
+<p/>   Vu le décret n° 86-312 du 3 mars 1986 pris pour l'application de l'article 5 de la loi n° 85-835 du 7 août 1985 relative à la modernisation de la police nationale et complétant le code du service national ;<p/>
+<p/>   Vu le décret n° 86-1109 du 14 octobre 1986 portant attribution d'une allocation forfaitaire spéciale aux appelés du contingent servant dans la police nationale,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Le ministre délégué auprès du ministre de l'intérieur,<p/>
+ chargé de la sécurité,<p/>
+ Pour le ministre et par délégation :<p/>
+ Le directeur général de la police nationale,<p/>
+ P. VERBRUGGHE<p/>
+ Le ministre délégué auprès du ministre de l'économie,<p/>
+ des finances et de la privatisation,<p/>
+ chargé du budget,<p/>
+ Pour le ministre et par délégation :<p/>
+ Par empêchement du directeur du budget,<p/>
+ Le sous-directeur,<p/>
+ J.-P. MARCHETTI<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

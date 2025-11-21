@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (template=~{::body},templateClass='page-recherche page-advanced-search-form', addGlobalSearch=false)}">
+<body th:remove="tag">
+  <div class="content">
+
+    <div class="main-col">
+
+      <div class="main-header">
+        <div class="main-header-title">
+          <h1 class="main-title">Recherche avancée</h1>
+          <p th:if="!${'true'.equals(isToMask)}" class="info-maj">
+            <span class="icon" aria-hidden="true"></span>Besoin d'aide ? <a
+              href="">Aide à la recherche avancée</a>
+          </p>
+        </div>
+        <div class="main-header-side">
+          <div th:replace="~{fragments/actionList::pageActions}"></div>
+        </div>
+      </div>
+
+      <div class="advanced-search-form" id="group-initial">
+
+        <fieldset id="search-container">
+          <legend id="group-initial-label" class="hidden-element">Groupe
+            de critères (niveau 1)</legend>
+          <p id="label-recherche">Rechercher dans :</p>
+          <div class="one-rule">
+            <div class="one-rule-wrapper">
+              <div
+                th:replace="~{fragments/searchBase :: searchBaseCombo('select-tab',true)}"></div>
+            </div>
+          </div>
+
+          <div class="item-advanced-search">
+
+            <div class="one-rule type-linked" id="block-rule-0-1">
+
+              <fieldset id="rule-0-1">
+                <legend id="rule-0-1-label" class="hidden-element">Critère
+                  (niveau 1)</legend>
+
+                <div class="one-rule-wrapper"
+                  th:with="rule=${searchDto!=null and searchDto.group!=null and searchDto.group.rules!=null and searchDto.group.rules.size()>=1?searchDto.group.rules.get(0):null}">
+
+                  <div
+                    th:replace="~{fragments/searchOperator :: operator('0','1',${searchDto.group.operator},${searchDto.group.rules.size()==1})}"></div>
+                  <div
+                    th:replace="~{fragments/searchField :: searchFieldCombo('select-target-group-0-1',${rule==null?null:rule.ruleTarget})}"></div>
+                  <div class="search-input">
+                    <label for="input-search-0-1" class="hidden-element">[[#{search.text.input}]]</label>
+                                        <input id="input-search-0-1"
+                                            type="text"
+                                            class="text-input"
+                                            th:placeholder="#{search.text.input}"
+                                            th:value="${rule==null?'':rule.term}"
+                                            th:onkeyup="'validateTroncatureSearchAdvance(\'0-1\', \'\')'"
+                                            aria-required="true"
+                                            data-validation="required"
+                                            data-validation-display-mode="block" />
+                                    </div>
+                  <div
+                    th:replace="~{fragments/searchType :: searchType('0-1',${rule})}" ></div>
+
+                </div>
+
+
+              </fieldset>
+
+            </div>
+            <th:block th:if="${searchDto.group.rules.size()>1}">
+              <th:block th:each="rule, statusRule : ${searchDto.group.rules}">
+                <th:block th:if="${statusRule.index>0}">
+                  <div class="one-rule"
+                    th:replace="~{fragments/rule2 :: rule (${rule},'0',${statusRule.index+1},true,${searchDto.group.operator})}"></div>
+                </th:block>
+              </th:block>
+            </th:block>
+            <th:block th:if="${searchDto.group.groups.size()>0}">
+              <th:block th:each="child,status : ${searchDto.group.groups}"
+                th:with="idLevelChild='1-'+${status.index+1}">
+                <th:block
+                  th:if="${child.getGroups().size()>0 || child.rules.size()>0 }">
+                  <div class="group-rules"
+                    th:replace="~{fragments/ruleGroup2 :: group(${child},${idLevelChild})}"></div>
+                </th:block>
+              </th:block>
+            </th:block>
+          </div>
+          <ul class="search-action">
+
+            <li class="search-action-item hide-mobile">
+              <button type="button"
+                class="search-action-cta resetAll advanced-search-reset-link"
+                data-cible="group-initial"
+                onclick="renitFocusAdvencedSearch()">
+                <span class="icon" aria-hidden="true"></span> <span class="text">Réinitialiser
+                  la recherche</span>
+              </button>
+            </li>
+            <li class="search-action-item">
+              <button type="button" class="search-action-cta addGroup"
+                data-cible="group-initial">
+                <span class="icon" aria-hidden="true"></span> <span class="text">Ajouter
+                  un groupe de critères</span>
+              </button>
+            </li>
+            <li class="search-action-item">
+              <button type="button" class="search-action-cta addRule"
+                data-cible="group-initial" hidden="hidden">
+                <span class="icon" aria-hidden="true"></span> <span class="text">Ajouter
+                  un critère</span>
+              </button>
+            </li>
+            <li class="search-action-item hide-desktop">
+              <button type="button"
+                class="search-action-cta resetAll advanced-search-reset-link">
+                <span class="icon" aria-hidden="true"></span> <span class="text">Réinitialiser
+                  la recherche</span>
+              </button>
+            </li>
+          </ul>
+        </fieldset>
+      </div>
+
+
+      <th:block th:each="tab : ${tabs}">
+
+        <div th:id="'form_facette_'+${tab.tabName}"
+          class="form-advanced-search" th:with="tabName=${tab.tabName}" data-loaded="false"></div>
+
+
+        <div th:id="'form_preference_affichage_'+${tab.tabName}"
+          class="form-advanced-search stickyBarFormPreference" th:with="tabName=${tab.tabName}">
+          <input type="hidden" name="isAdvancedResult" th:value="true"/>
+
+          <div class="search-advanced-launch">
+
+            <div class="search-advanced-pref">
+              <fieldset>
+                <legend class="hidden-element">Préférences d'affichage</legend>
+
+                <div class="search-advanced-pref-wrapper">
+
+                  <p class="search-advanced-pref-title">Préférences
+                    d'affichage</p>
+
+                  <div class="search-advanced-pref-content"
+                    th:with="sortMap=${__${'sortOption'+tabName}__}">
+                    <div class="sort">
+                      <div class="form-group"
+                        th:if="${sortMap!=null && sortMap.size()>0}">
+                        <label class="hidden-element"
+                          th:for="'search-advanced-pref-order-'+${tab.tabName}">Trier par</label> <select
+                          class="form-select" th:id="'search-advanced-pref-order-'+${tab.tabName}"
+                          name="sortValue"
+                          title="trier par - chargement automatique :">
+                          <option th:text="#{__${sortOption.value}__}"
+                            th:each="sortOption : ${sortMap}"
+                            th:value="${sortOption.key}"
+                            th:selected="${sortOption.key.toString().equals(__${'sortValue'+tabName}__)}?selected">Pertinence</option>
+                        </select>
+                      </div>
+
+                      <div th:replace="~{fragments/nbPage :: nbPageSelector(${tab.tabName})}"></div>
+
+                    </div>
+                  </div>
+
+                </div>
+
+              </fieldset>
+            </div>
+
+
+            <div class="search-advanced-submit">
+
+              <button type="submit"
+                class="form-submit search launch-search-btn"
+                th:id="'launch-search-btn-all'">
+                <span class="text">Lancer la recherche</span> <span class="icon"
+                  aria-hidden="true"></span>
+              </button>
+
+            </div>
+          </div>
+
+        </div>
+      </th:block>
+    </div>
+  </div>
+</body>
+</html>

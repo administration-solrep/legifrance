@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>CHAPITRE Ier : Nominations</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006164178</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358407" num="R221-1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2012-06-30" id="LEGIARTI000006358743" num="R221-2" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2012-06-30" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000026087148" num="R221-2" ordre="85898" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034609316" num="R221-2" ordre="85898" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2002-09-13" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000006358745" num="R221-3" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034609321" num="R221-3" ordre="128847" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358747" num="R221-4" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358750" num="R221-5" ordre="214745" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2007-04-13" id="LEGIARTI000006358749" num="R221-5" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358752" num="R221-6" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358754" num="R221-7" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2006-10-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358757" num="R221-8" ordre="386541" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2006-10-17" id="LEGIARTI000006358756" num="R221-8" ordre="429490" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358759" num="R221-9" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358761" num="R221-10" ordre="515388" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-09-13" etat="MODIFIE" fin="2006-02-28" id="LEGIARTI000006358763" num="R221-11" ordre="558337" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2006-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358764" num="R221-11" ordre="601286" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2002-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358766" num="R221-12" ordre="644235" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358768" num="R221-13" ordre="687184" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006358409" num="R221-14" ordre="730133" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-09-28" etat="MODIFIE" fin="2017-05-01" id="LEGIARTI000006358410" num="R221-15" ordre="773082" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034609327" num="R221-15" ordre="773082" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115553" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006115553">LIVRE II : Les chambres régionales et territoriales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134870" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006134870">PREMIÈRE PARTIE : Les chambres régionales des comptes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148706" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006148706">TITRE II : Dispositions statutaires</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

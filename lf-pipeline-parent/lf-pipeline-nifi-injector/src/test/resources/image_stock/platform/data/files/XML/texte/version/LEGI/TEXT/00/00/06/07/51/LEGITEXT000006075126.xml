@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006075126</ID>
+<ANCIEN_ID>PAIID</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/51/LEGITEXT000006075126.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000341406</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>DEFD0770438A</NOR>
+<DATE_PUBLI>2007-11-20</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">2007-11-12</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2009-12-13</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000341406" num="" ordre="" version="INITIALE"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2009-10-07" fin="2009-12-13" id="LEGITEXT000021122511" num="" ordre="" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2007-11-20" fin="2009-10-07" id="LEGITEXT000006075126" num="" ordre="" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2007-11-20" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000006908145" num="1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-11-20" etat="MODIFIE" fin="2009-10-07" id="LEGIARTI000006908250" num="2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-10-07" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000021122048" num="2" ordre="85898" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-11-20" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000006908347" num="3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-11-20" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000006908467" num="4" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-11-20" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000006908579" num="5" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-11-20" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000006908699" num="6" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-11-20" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000006908825" num="7" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-11-20" etat="MODIFIE" fin="2009-10-07" id="LEGIARTI000006908958" num="8" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-10-07" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000021122046" num="8" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2007-11-20" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000006909091" num="9" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2007-11-20" etat="ABROGE" fin="2009-12-13" id="LEGIARTI000006909214" num="10" ordre="429490" origine="LEGI" version="1.0"/>
+</STRUCT>
+<LIENS_MODIFICATEURS/>
+</TEXTELR>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<div th:fragment="frag (name,id, legende, facette,showHeader)">
+  <fieldset th:remove="${facette == null} ? all">
+    <legend
+      th:class="${showHeader?'search-filter-criterion-title':'hidden-element'}">[[${legende}]]</legend>
+      <div class="search-filter-criterion-content">
+      <div class="filter-autocomplete"
+        th:data-autocomplete="${facette.toJson()}" th:data-name="${name}" >
+        <div class="form-group">
+          <label th:for="${id}" class="hidden-element">[[#{__${name+'.filterLabel'}__}]]</label>
+          <input th:id="${id}" type="text"
+            class="form-control"
+            th:aria-describedby="${'desc-query-filter-type-'+id}"
+            autocomplete="off">
+          <p class="hidden-element" th:id="${'desc-query-filter-type-'+id}">[[#{__${name+'.helpLabel'}__}]]</p>
+        </div>
+        <div class="filter-autocomplete-content"></div>
+      </div>
+      <div class="search-reset">
+        <button class="search-reset-cta" type="button"
+          th:title="'Réinitialiser '+#{__${name+'.initLabel'}__}" th:if="${showHeader == false}">
+          <span class="icon" aria-hidden="true"></span> <span class="text">Réinitialiser
+            <span class="hidden-element">[[#{__${name+'.initLabel'}__}]]</span>
+          </span>
+        </button>
+        <th:block th:if="${showHeader == true and facette.toJson().length != 2}">
+          <button class="search-checkall-cta" type="button"
+              th:title="'Cocher l\'ensemble des critères'">
+            <span class="text">
+              Tout cocher
+            </span>
+          </button><span class="search-separator-cta">|</span>
+          <button class="search-reset-cta" type="button"
+              th:title="'Décocher l\'ensemble des critères'">
+            <span class="text">
+              Tout décocher
+            </span>
+          </button>
+        </th:block>
+      </div>
+    </div>
+  </fieldset>
+</div>

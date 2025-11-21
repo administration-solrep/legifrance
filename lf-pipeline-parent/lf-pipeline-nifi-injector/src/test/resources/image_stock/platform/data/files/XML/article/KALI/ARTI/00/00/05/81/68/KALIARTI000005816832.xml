@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816832</ID>
+<ANCIEN_ID>KTH92001XXX00000XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816832.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816832</CID>
+<NUM/>
+<TITRE/>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>répétiteurs à domicile</MC>
+<MC>hôtesses et chauffeurs d'accompagnement</MC>
+<MC>ASSISTANCE (Société d')</MC>
+<MC>Médecins et infirmiers de transport</MC>
+<MC>gardes d'animaux</MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>SALAIRES</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE/>
+<DATE_DEBUT>1995-06-13</DATE_DEBUT>
+<DATE_FIN>1996-03-06</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635497" nature="IDCC" numero="1801" titreSCT="Textes Salaires"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666523" date_publi="2999-01-01" date_renseignee="T" date_signature="1995-06-13" mesure_nominative="F" ministere="" nature="AVENANT" nature_ordre="50" nor="ASET9550671M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Salaires" debut="1995-06-13" etat_juridique="ABROGE" fin="1996-03-06" id_txt="KALITEXT000005666523">Avenant n° 1 du 13 juin 1995 relatif aux salaires</TITRE_TXT>
+<APPLI_GEO>NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+<TM>
+<TITRE_TM cid="KALISCTA000005709928" debut="1995-06-13" etat="ABROGE" fin="1996-03-06" id="KALISCTA000005709928">Salaires à compter du 1er avril 1995</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635497" date_publi="1994-04-13" etat="VIGUEUR_ETEN" nature="IDCC" num="1801" numero="0000000000001801" origine="KALI" titre="Convention collective nationale des sociétés d'assistance du 13 avril 1994. Etendue par arrêté du 8 février 1995 JORF 18 février 1995" url="conteneur/KALI/CONT/00/00/05/63/54/KALICONT000005635497.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-06-13" etat="ABROGE" fin="1996-03-06" id="KALIARTI000005816832" num="" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>Article 1er<p/>
+<p/>   L'article 51 " Rémunération annuelle garantie " est modifié comme suit :<p/>
+<p/>   " A compter du 1er avril 1995, la rémunération annuelle garantie de la profession est fixée à 79 410 F brut. "<p/>Article 2<p/>
+<p/>   Le barème des rémunérations minimales annuelles garanties, tel que figurant à la suite de l'article 54, est modifié comme suit et applicable à compter du 1er avril 1995. Si nécessaire, les entreprises procédant après cette date à la mise en oeuvre des classifications doivent appliquer le barème ci-dessus avec effet rétroactif au 1er avril 1995.<p/>
+<p/>
+<TABLE>
+<TR>
+<TD>NIVEAU</TD>
+<TD> MONTANT </TD>
+</TR>
+<TR>
+<TD>  A   </TD>
+<TD> 79.410 F</TD>
+</TR>
+<TR>
+<TD>  B   </TD>
+<TD> 87.550 F</TD>
+</TR>
+<TR>
+<TD>  C   </TD>
+<TD> 94.680 F</TD>
+</TR>
+<TR>
+<TD>  D   </TD>
+<TD>103.840 F</TD>
+</TR>
+<TR>
+<TD>  E   </TD>
+<TD>118.090 F</TD>
+</TR>
+<TR>
+<TD>  F   </TD>
+<TD>132.340 F</TD>
+</TR>
+<TR>
+<TD>  G   </TD>
+<TD>152.700 F</TD>
+</TR>
+<TR>
+<TD>  H   </TD>
+<TD>185.280 F</TD>
+</TR>
+<TR>
+<TD>  I   </TD>
+<TD>249.410 F</TD>
+</TR>
+</TABLE>
+<p/>Article 3<p/>
+<p/>   Le 15 décembre 1995, les parties conviennent de se réunir pour examiner le résultat des travaux de mise en oeuvre des classifications au niveau de la branche, conformément à la convention collective nationale de l'assistance.<p/>
+<p/>   A cette occasion, les parties signataires prennent l'engagement d'examiner l'évolution du niveau des rémunérations minimales au regard de l'évolution économique nationale.<p/>
+<p/>   En outre, les nouvelles négociations salariales paritaires de branche débuteront en tout état de cause au plus tard au mois de février 1996.<p/>Article 4<p/>
+<p/>   L'article 7 f " Indemnisation des salariés ", alinéa 3, est modifié comme suit à compter du jour de la signature du présent accord :<p/>
+<p/>   " Autres dépenses liées au déplacement :<p/>
+<p/>   - frais de repas lorsque le salarié n'engage aucune dépense d'hébergement : remboursement dans la limite de 95 F par repas ;<p/>
+<p/>   - frais d'hébergement et de repas : remboursement global dans la limite de 340 F par jour.<p/>
+<p/>   Ces montants seront réexaminés dans le cadre de la négociation annuelle. "<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Avenant n° 1 1995-06-13 BO conventions collectives 95-29 étendu par arrêté du 5 octobre 1995 JORF 14 octobre 1995</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Sociétés d'assistance</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3279</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

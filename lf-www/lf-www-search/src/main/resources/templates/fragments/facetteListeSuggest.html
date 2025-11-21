@@ -1,0 +1,20 @@
+<div th:fragment="frag (legende, facette, refGroupe, ouverture)"
+  th:class="'js-to_expand '+${ouverture}">
+    <div th:remove="${facette == null} ? all" class="facetteSuggest">
+    <script th:inline="javascript">
+    /*<![CDATA[*/
+
+        var facetteSuggestion = [[${facette}]];
+      var facetteSuggestionGroup= [[${refGroupe}]];
+    /*]]>*/
+    </script>
+      <input type="text" class="form-text ui-autocomplete-input facette-liste-auto-suggest"
+        th:placeholder="#{__${refGroupe}__.cue}" placeholder="Element à chercher" th:id="${refGroupe+'_suggest'}"
+        th:name="${refGroupe+'_suggest'}" autocomplete="off" />
+
+      <label th:for="${refGroupe+'_suggest'}" class="hidden-element">Aide à la sélection d'élément</label>
+
+
+    </div>
+      <div th:replace="~{fragments/facette :: frag ('', ${legende},  ${facette}, ${refGroupe}, ${refGroupe}, ${ouverture},'', false)}"></div>
+</div>

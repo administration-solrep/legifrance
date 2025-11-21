@@ -1,0 +1,34 @@
+{
+    "recherche": {
+        "champs": [
+            {
+                "typeChamp": "TITLE",
+                "criteres": [
+                    {
+                        "proximite": 2,
+                        "valeur": "14NT01189",
+                        "typeRecherche": "UN_DES_MOTS"
+                    }
+                ]
+            }
+        ],
+        "filtres": [
+            {
+                "facette": "JURIDICTION_NATURE",
+                "multiValeurs": {
+                    "COURS_APPEL": [
+                        "paris",
+                        "nantes"
+                    ]
+                }
+            },
+            {
+                "facette": "PUBLICATION_RECUEIL",
+                "valeurs": [
+                    "PUBLIE"
+                ]
+            }
+        ]
+    },
+  "fond" : "CETAT"
+}

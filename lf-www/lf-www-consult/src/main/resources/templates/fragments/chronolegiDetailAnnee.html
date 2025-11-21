@@ -1,0 +1,119 @@
+
+<input type="hidden" th:value="${regroupement.isDetailLoaded()}"
+  class="isDetailLoaded" />
+<div th:each="version : ${regroupement.versions}"
+  th:with="current=false" class="version-item"
+  th:classappend="${current? 'current-version current-version-opened' : ''} ">
+  <div class="detail-timeline">
+    <button class="detail-timeline-cta" th:aria-expanded="${current}"
+      th:classappend="${current} ? 'opened' : ''"
+      th:title="'Détail des modifications du ' + ${#dates.format(version.value.dateDebut,'dd/MM/yyyy').equals('22/02/2222')}? '__#{date.not.found}__' : ${#dates.format(version.value.dateDebut,'dd MMMM yyyy')}">
+      <span class="hidden-element">Détail des modifications</span>
+    </button>
+    <h3 class="detail-timeline-title">
+      <th:block
+        th:if="${#dates.format(version.value.dateDebut,'dd/MM/yyyy').equals('22/02/2222')}">
+        <a th:if='${isNavigationDate && !version.value.isEndVersion}'
+          th:href="${chronoBaseURL}+${#dates.format(version.value.dateDebut,'yyyy-MM-dd')}"
+          th:data-date="${#dates.format(version.value.dateDebut,'dd/MM/yyyy')}">
+          [[#{date.not.found}]] </a>
+        <th:block
+          th:if='${!isNavigationDate || version.value.isEndVersion }'>
+          <a th:if="${useUrlBuilder && !version.value.isEndVersion }"
+            class="version-navigation"
+            th:href="${T(fr.gouv.lf.www.shared.dto.URLBuilder).buildUrlNavigationChrono(type,idToLoad, idToLoadSection, #dates.format(version.value.dateDebut,'dd/MM/yyyy'), #dates.format(#dates.createNow(),'dd/MM/yyyy'))}">
+            [[#{date.not.found}]] </a>
+          <span th:if="${!useUrlBuilder || version.value.isEndVersion}">[[#{date.not.found}]]</span>
+        </th:block>
+      </th:block>
+      <th:block
+        th:if="${!#dates.format(version.value.dateDebut,'dd/MM/yyyy').equals('22/02/2222')}">
+        <a th:if="${isNavigationDate && !version.value.isEndVersion}"
+          th:href="${chronoBaseURL}+${#dates.format(version.value.dateDebut,'yyyy-MM-dd')}"
+          th:data-date="${#dates.format(version.value.dateDebut,'dd/MM/yyyy')}">
+          [[${#dates.format(version.value.dateDebut,'dd MMMM yyyy')}]] </a>
+        <th:block th:if='${!isNavigationDate || version.value.isEndVersion}'>
+          <a th:if="${useUrlBuilder && !version.value.isEndVersion }"
+            class="version-navigation"
+            th:href="${T(fr.gouv.lf.www.shared.dto.URLBuilder).buildUrlNavigationChrono(type,idToLoad, idToLoadSection, #dates.format(version.value.dateDebut,'dd/MM/yyyy'), #dates.format(#dates.createNow(),'dd/MM/yyyy'))}">
+            [[${#dates.format(version.value.dateDebut,'dd MMMM yyyy')}]] </a>
+          <span th:if="${!useUrlBuilder || version.value.isEndVersion}">[[${#dates.format(version.value.dateDebut,'dd MMMM yyyy')}]]</span>
+        </th:block>
+      </th:block>
+      <span th:if="${current}" class="hidden-element">actif</span>
+    </h3>
+  </div>
+  <div th:each="articleModif : ${version.value.articlesModificateurs}"
+    class="content-detail-timeline">
+    <th:block th:if="${articleModif.value.id != 'UNKNOWN'}">
+      <th:block
+        th:if="${articleModif.value.transformeDateDebutCiblePourUR() != null}">
+        <h4 class="txt-title">
+          <a
+            th:href="'/loda/id/'+${articleModif.value.id}+'/'+${articleModif.value.transformeDateDebutCiblePourUR()}+'#'+${articleModif.value.id}">[[${articleModif.value.title}]]</a>
+        </h4>
+      </th:block>
+      <th:block
+        th:if="${articleModif.value.transformeDateDebutCiblePourUR() == null}">
+        <h4 class="txt-title">
+          <a
+            th:href="'/loda/id/'+${articleModif.value.id}+'/'+${version.value.calculDateDebutPourURL()}+'#'+${articleModif.value.id}">[[${articleModif.value.title}]]</a>
+        </h4>
+      </th:block>
+    </th:block>
+    <th:block th:if="${articleModif.value.id == 'UNKNOWN'}">
+      <p>[[${articleModif.value.title}]]</p>
+    </th:block>
+    <div id="tip-detail-timeline1" class="content-tip-timeline"
+      th:aria-hidden="${!current}">
+      <ul>
+        <li th:each="action : ${articleModif.value.actions}">
+          <p class="tag-state-small">[[${action.value.action.actionText}]]</p>
+          <ul>
+            <li th:each="sectionParent : ${action.value.parents}"><th:block
+                th:if="${sectionParent.value.texteCible == null}">
+                <div class="list-item"
+                  th:if="${sectionParent.value.articlesCibles!=null && !sectionParent.value.articlesCibles.isEmpty()}">
+                  <div>
+                    Article
+                    <ul class="list-arcticle-chrono">
+                      <li th:each="article : ${sectionParent.value.articlesCibles}">
+                        <a th:href="${article.value.constructLink()}">[[${article.value.name}]]</a>
+                      </li>
+                    </ul>
+                    - <a th:href="${sectionParent.value.constructLink()}">
+                      [[${sectionParent.value.name}]]</a>
+                  </div>
+                </div>
+                <div class="list-item"
+                  th:if="${sectionParent.value.sectionsCibles!=null && !sectionParent.value.sectionsCibles.isEmpty()}">
+                  <p>
+                    <a th:href="${sectionParent.value.constructLink()}">
+                      [[${sectionParent.value.name}]]</a>
+                  </p>
+                  <div>
+                    Section
+                    <ul class="list-section-chrono">
+                      <li th:each="section : ${sectionParent.value.sectionsCibles}">
+                        <a th:href="${section.value.constructLink()}">[[${section.value.name}]]</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </th:block> <th:block
+                th:if="${sectionParent.value.texteCible != null && action.value.action.getType() != 'VERSEMENT'}">
+                <th:block th:if="${articleModif.value.id != 'UNKNOWN'}">
+                  <div class="list-item">Modification du titre :
+                    [[${sectionParent.value.texteCible.name}]]</div>
+                </th:block>
+                <th:block th:if="${articleModif.value.id == 'UNKNOWN'}">
+                  <div class="list-item">Création du texte :
+                    [[${sectionParent.value.texteCible.name}]]</div>
+                </th:block>
+              </th:block></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

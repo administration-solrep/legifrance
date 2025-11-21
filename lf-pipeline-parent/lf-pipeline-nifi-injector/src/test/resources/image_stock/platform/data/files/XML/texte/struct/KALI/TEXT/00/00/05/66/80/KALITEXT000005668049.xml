@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTEKALI>
+    <META>
+        <META_COMMUN>
+            <ID>KALITEXT000005668049</ID>
+            <ANCIEN_ID/>
+            <ORIGINE>KALI</ORIGINE>
+            <URL>texte/struct/KALI/TEXT/00/00/05/66/80/KALITEXT000005668049.xml</URL>
+            <NATURE>Convention collective nationale</NATURE>
+        </META_COMMUN>
+        <META_SPEC>
+            <META_TEXTE_CHRONICLE>
+                <CID>KALITEXT000005668049</CID>
+                <NUM/>
+                <NUM_PARUTION/>
+                <NUM_SEQUENCE/>
+                <NOR>ASET9650574M</NOR>
+                <DATE_PUBLI>2999-01-01</DATE_PUBLI>
+                <DATE_TEXTE date_renseignee="T">1996-04-11</DATE_TEXTE>
+                <DERNIERE_MODIFICATION>2008-12-05</DERNIERE_MODIFICATION>
+                <ORIGINE_PUBLI numero_bo=""/>
+                <PAGE_DEB_PUBLI/>
+                <PAGE_FIN_PUBLI/>
+                <CONTENEURS_STRUCTURE>
+                    <CONTENEUR_STRUCTURE id="KALICONT000005635741" nature="IDCC" numero="1922"
+                                         titreSCT="Texte de base"/>
+                </CONTENEURS_STRUCTURE>
+            </META_TEXTE_CHRONICLE>
+        </META_SPEC>
+    </META>
+    <VERSIONS>
+        <VERSION etat="VIGUEUR_ETEN">
+            <LIEN_TXT debut="1996-04-11" fin="2999-01-01" id="KALITEXT000005668049" num="" ordre="" version="1.0"/>
+        </VERSION>
+    </VERSIONS>
+    <STRUCT>
+        <LIEN_SECTION_TA cid="KALISCTA000005711373" debut="1996-04-11" etat="VIGUEUR_ETEN" fin="2999-01-01"
+                         id="KALISCTA000005711373" isParent="T" niv="1" ordre="42949"
+                         url="/KALI/SCTA/00/00/05/71/13/KALISCTA000005711373.xml">Titre Ier : Dispositions générales
+        </LIEN_SECTION_TA>
+    </STRUCT>
+</TEXTEKALI>

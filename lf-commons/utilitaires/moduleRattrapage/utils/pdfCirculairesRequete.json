@@ -1,0 +1,1 @@
+{"query": {"bool": {"must": [{"prefix": {"pathToFile": "/circulaires"}}],"must_not": [],"should": []}}}

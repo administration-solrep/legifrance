@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="F">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006068841</ID>
+<ANCIEN_ID>PEEAL</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/06/88/LEGITEXT000006068841.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000692733</CID>
+<NUM>84-52</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1984-01-27</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1984-01-26</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2000-06-22</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>1</NATURE_ORDRE>
+<TITRE>Loi n°84-52 du 26 janvier 1984</TITRE>
+<TITREFULL>Loi n°84-52 du 26 janvier 1984 sur l'enseignement supérieur</TITREFULL>
+<NUM_VERSION>84-52</NUM_VERSION>
+<ETAT>ABROGE</ETAT>
+<DATE_DEBUT>1984-01-27</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000583540" datedebut="2003-04-15" datepublitexte="2000-06-22" datesignatexte="2000-06-15" id="LEGIARTI000006435990" naturetexte="ORDONNANCE" nortexte="MENX0000033R" num="7" numtexte="2000-549" sens="source" typelien="ABROGATION">Ordonnance n° 2000-549 du 15 juin 2000 - art. 7 (V)</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE>JORFTEXT000000692733</ID_VERSION_PRECEDENTE>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU/>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Le Président de la République : FRANCOIS MITTERRAND.<p/>
+ Le Premier ministre, PIERRE MAUROY.<p/>
+ Le ministre de l'économie, des finances et du budget, JACQUES DELORS.<p/>
+ Le ministre des affaires sociales et de la solidarité nationale, PIERRE BEREGOVOY.<p/>
+ Le ministre de l'intérieur et de la décentralisation, GASTON DEFFERRE.<p/>
+ Le ministre de la défense, CHARLES HERNU.<p/>
+ Le ministre des relations extérieures, CLAUDE CHEYSSON.<p/>
+ Le ministre de l'agriculture, MICHEL ROCARD.<p/>
+ Le ministre de l'industrie et de la recherche, LAURENT FABIUS.<p/>
+ Le ministre de l'éducation nationale, ALAIN SAVARY.<p/>
+ Le ministre de l'urbanisme et du logement, PAUL QUILES.<p/>
+ Le ministre de la formation professionnelle, MARCEL RIGOUT.<p/>
+ Le ministre délégué à la culture, JACK LANG.<p/>
+ Le ministre délégué au temps libre, à la jeunesse et aux sports, EDWIGE AVICE.<p/>
+ Le ministre délégué auprès du Premier ministre, chargé des droits de la femme, YVETTE ROUDY.<p/>
+ Le ministre délégué auprès du ministre des relations extérieures, chargé de la coopération et du développement, CHRISTIAN NUCCI.<p/>
+ Le ministre délégué auprès du ministre de l'industrie et de la recherche, chargé des P.T.T., LOUIS MEXANDEAU.<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU>
+<p/>   TRAVAUX PREPARATOIRES (1)<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Projet de loi n° 1400 ;<p/>
+<p/>   Rapport de M. Cassaing, au nom de la commission des affaires culturelles, n° 1509 ;<p/>
+<p/>   Discussion les 24, 25, 26, 27, 28, 29, 30, 31 mai, 1er, 2, 3, 4, 6, 7, 8, 9, 10 juin 1983 ;<p/>
+<p/>   Adoption, après déclaration d'urgence, le 10 juin 1983.<p/>
+<p/>   Sénat :<p/>
+<p/>   Projet de loi, adopté après déclaration d'urgence par l'Assemblée nationale, n° 384 (1982-1983) ;<p/>
+<p/>   Rapport de M. Séramy, au nom de la commission des affaires culturelles, n° 19 (1983-1984) ;<p/>
+<p/>   Avis de la commission des finances n° 30 (1983-1984) ;<p/>
+<p/>   Discussion les 26, 27 octobre, 8, 9, 15 novembre 1983 ;<p/>
+<p/>   Adoption le 15 novembre 1983.<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Rapport de M. Cassaing, au nom de la commission mixte paritaire, n° 1847.<p/>
+<p/>   Sénat :<p/>
+<p/>   Rapport de M. Séramy, au nom de la commission mixte paritaire, n° 86 (1983-1984).<p/>
+<p/>   Assemblée nationale :<p/>
+<p/>   Projet de loi, modifié par le Sénat, n° 1800 ;<p/>
+<p/>   Rapport de M. Cassaing, au nom de la commission des affaires culturelles, n° 1866 ;<p/>
+<p/>   Discussion les 9 et 10 décembre 1983 ;<p/>
+<p/>   Adoption le 10 décembre 1983.<p/>
+<p/>   Sénat :<p/>
+<p/>   Projet de loi, adopté avec modifications par l'Assemblée nationale en deuxième et nouvelle lecture, n° 125 (1983-1984) ;<p/>
+<p/>   Rapport de M. Séramy, au nom de la commission des affaires culturelles, n° 129 (1983-1984) ;<p/>
+<p/>    Discussion et rejet le 15 décembre 1983.<p/>
+<p/>    Assemblée nationale :<p/>
+<p/>    Projet de loi, rejeté par le Sénat en deuxième et nouvelle lecture, n° 1896 ;<p/>
+<p/>    Rapport de M. Cassaing, au nom de la commission des affaires culturelles, n° 1915 ;<p/>
+<p/>    Discussion et adoption le 20 décembre 1983.<p/>
+<p/>    Conseil constitutionnel :<p/>
+<p/>    Décision du 20 janvier 1984, publiée au Journal officiel du 21 janvier 1984.<p/>
+</CONTENU>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

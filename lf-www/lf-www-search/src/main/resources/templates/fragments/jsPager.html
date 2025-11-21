@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+  <th:block th:fragment="pager_js (beginPage,endPage,nbPage,curPage)">
+    <nav role="navigation" aria-label="pagination">
+      <div class="container-pager">
+
+                <ul class="pager type-reload">
+                  <li class="pager-previous txt-link" th:if="${beginPage<curPage and curPage<=endPage}">
+                    <a href="#" th:data-num="${curPage-1}" title="Aller à la page précédente">Précédent</a>
+                  </li>
+          <li class="pager-item" th:if="${beginPage>1}">
+                    <a href="#" data-num="1" title="Aller à la page 1"><span>1</span></a>
+                  </li>
+          <li class="pager-ellipsis" th:if="${nbPage>5 and beginPage>2}"><span></span></li>
+                  <li class="pager-item" th:each="i : ${#numbers.sequence(beginPage,endPage)}" th:classappend="${curPage==i} ? 'current'">
+                    <span th:if="${curPage==i}" class="hidden-element">Page </span>
+                    <a th:remove="${curPage==i}?tag" href="#" th:data-num="${i}" title="Aller à la page N" th:title="'Aller à la page '+${i}">
+                        <span>[[${i}]]</span>
+                    </a>
+                    <span th:if="${curPage==i}" class="hidden-element"> (active)</span>
+                  </li>
+          <li class="pager-ellipsis" th:if="${nbPage>5 and endPage<nbPage-1}"><span></span></li>
+          <li class="pager-item" th:if="${nbPage>endPage and nbPage>1}">
+            <a href="#" th:data-num="${nbPage}" th:title="'Aller à la page '+${nbPage}"><span th:text="${nbPage}"></span></a>
+          </li>
+                  <li class="pager-next txt-link" th:if="${beginPage<=curPage and curPage<endPage}">
+                    <a href="#" th:data-num="${curPage+1}" title="Aller à la page suivante">Suivant</a>
+                  </li>
+                </ul>
+
+      </div>
+    </nav>
+  </th:block>
+
+</body>
+</html>

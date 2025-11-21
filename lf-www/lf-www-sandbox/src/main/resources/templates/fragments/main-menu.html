@@ -1,0 +1,29 @@
+!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+  <body>
+
+    <div th:fragment="main-menu">
+      <ul>
+    <li th:replace="~{fragments/main-menu-item ::menuItem ('/'		,'home',	'Home'	,'home page'	,'home')}">Home</li>
+    <li th:replace="~{fragments/main-menu-item ::menuItem ('/hello'	,'hello',	'Hello'	,'hello page'	,'home')}">Hello</li>
+    <li th:replace="~{fragments/main-menu-item ::menuItem ('/theme'	,'theme',	'Theme'	,'theme page'	,'home')}">Theme</li>
+    <li>Theme Items
+      <ul>
+        <li th:replace="~{fragments/main-menu-item ::menuItem ('/theme/item/titles'	,'titles',	'Titles'	,''	,'')}">...</li>
+        <li th:replace="~{fragments/main-menu-item ::menuItem ('/theme/item/buttons'	,'buttons',	'Buttons'	,''	,'')}">...</li>
+        <li th:replace="~{fragments/main-menu-item ::menuItem ('/theme/item/fonts'	,'fonts',	'Fonts'	,''	,'')}">...</li>
+        <li th:replace="~{fragments/main-menu-item ::menuItem ('/theme/item/form'		,'form',	'Forms'	,''	,'')}">...</li>
+        <li th:replace="~{fragments/main-menu-item ::menuItem ('/theme/item/grid'		,'grid',	'Grids'	,''	,'')}">...</li>
+        <li th:replace="~{fragments/main-menu-item ::menuItem ('/theme/item/notifications'		,'notifications',	'Notifications'	,''	,'')}">...</li>
+        <li th:replace="~{fragments/main-menu-item ::menuItem ('/theme/item/panel'		,'panel',	'Panels'	,''	,'')}">...</li>
+      </ul>
+    </li>
+      </ul>
+
+    </div>
+
+  </body>
+
+</html>

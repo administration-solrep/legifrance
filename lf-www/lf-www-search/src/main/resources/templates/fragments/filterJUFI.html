@@ -1,0 +1,105 @@
+<div id="advancedSearchFilterJUFI" class="search-advanced-precise"
+  xmlns:th="http://www.thymeleaf.org" th:fragment="rechercheAvanceeJUFI">
+
+  <fieldset>
+    <legend class="search-advanced-precise-title">
+      <span class="icon" aria-hidden="true"></span> Affiner la recherche
+    </legend>
+  </fieldset>
+
+  <div class="search-filter">
+    <fieldset>
+      <legend class="search-filter-title js-expandmore">
+        Par publication au recueil<span class="tag-filter"> <span
+          class="icon" aria-hidden="true"></span> <span
+          class="hidden-element">(contient des filtres actifs)</span>
+        </span>
+      </legend>
+      <!-- TODO -->
+      <div class="search-filter-content js-to_expand is-opened">
+        <div class="search-filter-content-wrapper">
+          <div class="search-filter-criterion">
+            <div
+              th:replace="~{fragments/facettePrecise :: frag (${jufiFacetPublicationRecueilName},'jufiFacettePublication','Publication au recueil',${jufiFacettePublication},true)}">
+            </div>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+  </div>
+  <div class="search-filter">
+    <fieldset>
+      <legend class="search-filter-title js-expandmore">
+        Par juridiction<span class="tag-filter"> <span class="icon"
+          aria-hidden="true"></span> <span class="hidden-element">(contient
+            des filtres actifs)</span>
+        </span>
+      </legend>
+      <!-- TODO -->
+      <div class="search-filter-content js-to_expand is-opened">
+        <div class="search-filter-content-wrapper">
+          <div class="search-filter-criterion">
+            <div
+              th:replace="~{fragments/facettePrecise :: frag (${jufiFacetJuridictionNatureName},'jufiFacetteJuridiction','Juridiction',${jufiFacetteJuridiction},true)}">
+            </div>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+  </div>
+  <div class="search-filter">
+    <fieldset>
+      <legend class="search-filter-title js-expandmore">
+        Par date <span class="tag-filter"> <span class="icon"
+          aria-hidden="true"></span> <span class="hidden-element">(contient
+            des filtres actifs)</span>
+        </span>
+      </legend>
+      <div class="search-filter-content js-to_expand is-opened">
+        <div class="search-filter-content-wrapper">
+          <div class="search-filter-criterion">
+            <fieldset>
+              <legend class="search-filter-criterion-title">Date ou
+                période de décision</legend>
+              <div class="search-filter-criterion-content">
+                <div
+                  th:replace="~{fragments/dateRange :: frag (${jufiFacetDateDecisionName},'jufiDateDecision','Date ou période de décision','ds-range',${jufiDateDecision})}"></div>
+                <div class="search-reset">
+                  <button class="search-reset-cta" type="button"
+                    title="Réinitialiser le critère Date ou période de décision">
+                    <span class="icon" aria-hidden="true"></span> <span
+                      class="text">Réinitialiser <span
+                      class="hidden-element">le critère Date ou période de
+                        décision</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="search-filter">
+    <fieldset>
+      <legend class="search-filter-title js-expandmore">
+        Par référence précise <span class="tag-filter"> <span
+          class="icon" aria-hidden="true"></span> <span
+          class="hidden-element">(contient des filtres actifs)</span>
+        </span>
+      </legend>
+
+      <div class="search-filter-content js-to_expand is-opened">
+        <div class="search-filter-content-wrapper">
+          <div class="search-filter-criterion">
+            <fieldset
+              th:replace="~{fragments/filterSimple :: filtreTexte ('Numéro de décision','jufiNumeroDecision',${jufiFacetNumeroDecisionName},${numeroDecision})}">
+            </fieldset>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+  </div>
+</div>

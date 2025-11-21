@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Annexe à la convention collective pour le personnel des industries de cartonnages du 9 janvier 1969</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1969-02-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>KALISCTA000005709970</CID>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Textes Attachés"/>
+</CONTENEURS_STRUCTURE>
+<RENVOI/>
+<STRUCTURE_TA>
+<LIEN_ART debut="1969-02-10" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005817204" num="" ordre="42949" origine="KALI" version="1.0"/>
+<LIEN_SECTION_TA cid="KALISCTA000005744984" debut="1969-02-10" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744984" isParent="F" niv="2" ordre="85898" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744984.xml">Titre Ier : Généralisation de commissions paritaires de l'emploi</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744986" debut="1969-02-10" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744986" isParent="F" niv="2" ordre="128847" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744986.xml">Titre II : Information et consultation du comité d'entreprise sur les projets de licenciements collectifs pour raisons économiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744987" debut="1969-02-10" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744987" isParent="F" niv="2" ordre="171796" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744987.xml">Titre III : Garanties prévues en cas de mutations et licenciements collectifs d'ordre économique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="KALISCTA000005744988" debut="1969-02-10" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744988" isParent="F" niv="2" ordre="214745" url="/KALI/SCTA/00/00/05/74/49/KALISCTA000005744988.xml">Titre IV : Dispositions diverses</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666600" date_publi="2999-01-01" date_renseignee="T" date_signature="1969-01-09" mesure_nominative="F" ministere="" nature="Annexe" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Sécurité de l'emploi" debut="1969-02-10" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666600">Accord national interprofessionnel du 10 février 1969 relatif à la sécurité de l'emploi</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES/>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

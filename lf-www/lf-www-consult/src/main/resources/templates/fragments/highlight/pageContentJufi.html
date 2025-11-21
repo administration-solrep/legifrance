@@ -1,0 +1,107 @@
+<th:block th:fragment="pageContent(textObject, CID, dereferenced)">
+
+  <div class="main-col">
+
+    <h1
+      th:class="${#strings.length(textObject.title)<200}?main-title:main-title-light"
+      th:utext="${textObject.title}"></h1>
+
+    <div class="frame-block print-sommaire">
+      <div>
+        <h2 class="title horsAbstract print-black">
+          [[${textObject.juridiction}]] - [[${textObject.formation}]]</h2>
+        <ul>
+          <li th:if="${textObject.nature != null && textObject.num != null}" th:utext="${textObject.nature} +' / '+ ${textObject.num}">
+            [[${textObject.nature}]] / N°[[${textObject.num}]]</li>
+          <li th:if="${textObject.nature == null && textObject.num != null}" th:utext="${textObject.num}">
+            N°[[${textObject.num}]]</li>
+          <li th:if="${textObject.demandeur != null}" th:utext="${textObject.demandeur}">
+            [[${textObject.demandeur}]]</li>
+          <li th:if="${textObject.publication != null}" th:utext="${textObject.getLabelOfPublication()}">
+            [[${textObject.getLabelOfPublication()}]]</li>
+        </ul>
+      </div>
+      <div class="titreLecture">
+        <div class="h2 title horsAbstract print-black">Lecture du
+          [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(textObject.dateLecture,'EEEE
+          dd MMMM yyyy')}]]</div>
+      </div>
+    </div>
+
+    <div class="frame-block print-sommaire"
+      th:if="${textObject.president != null || textObject.rapporteur != null || textObject.avocats != null}">
+      <div th:if="!${#strings.isEmpty(textObject.president)}">
+        <th:block>
+          <dl>
+          <dt>Président</dt>
+          <dd th:utext="${textObject.president}">[[${textObject.president}]]</dd>
+          </dl>
+        </th:block>
+      </div>
+      <div th:if="!${#strings.isEmpty(textObject.rapporteur)}">
+        <th:block>
+          <dl>
+          <dt>Rapporteur</dt>
+          <dd th:utext="${textObject.rapporteur}">[[${textObject.rapporteur}]]</dd>
+          </dl>
+        </th:block>
+      </div>
+      <div th:if="!${#strings.isEmpty(textObject.avocats)}">
+        <th:block>
+          <dl>
+          <dt>Avocat(s)</dt>
+          <dd th:utext="${textObject.avocats}">[[${textObject.avocats}]]</dd>
+          </dl>
+        </th:block>
+      </div>
+    </div>
+
+    <th:block th:if="${textObject.title!=null}">
+      <div id="stickyScrollDefault"></div>
+    </th:block>
+
+    <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+    <div class="content-page">
+      <h2 class="title">Texte intégral</h2>
+
+      <div th:utext="${textObject.html}"></div>
+    </div>
+
+    <div class="frame-block print-sommaire abstract" th:if="${textObject.hasDescripteurs() || textObject.hasResume() || textObject.hasCitation()}">
+      <h2 class="title">Analyse</h2>
+      <ul class="button-expand">
+        <li th:if="!${#strings.isEmpty(textObject.descripteurs)}">
+          <h3>
+            <button type="button" aria-expanded="false">
+              <span class="icon" aria-hidden=true> </span> Abstrats
+            </button>
+          </h3>
+          <div class="js-child texte">
+            <div th:utext="${textObject.descripteurs}"></div>
+          </div>
+        </li>
+        <li th:if="!${#strings.isEmpty(textObject.resume)}">
+          <h3>
+            <button type="button" aria-expanded="false">
+              <span class="icon" aria-hidden=true> </span> Résumé
+            </button>
+          </h3>
+          <div class="js-child texte">
+            <div th:utext="${textObject.resume}"></div>
+          </div>
+        </li>
+        <li th:if="!${#strings.isEmpty(textObject.citation)}">
+          <h3>
+            <button type="button" aria-expanded="false">
+              <span class="icon" aria-hidden=true> </span> Commentaires
+            </button>
+          </h3>
+          <div class="js-child texte">
+            <div th:utext="${textObject.citation}"></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+</th:block>

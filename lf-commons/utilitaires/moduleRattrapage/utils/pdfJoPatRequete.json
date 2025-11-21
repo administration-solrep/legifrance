@@ -1,0 +1,1 @@
+{"query": {"bool": {"must": [{"prefix": {"pathToFile": "/JO_PAT"}}],"must_not": [],"should": []}}}

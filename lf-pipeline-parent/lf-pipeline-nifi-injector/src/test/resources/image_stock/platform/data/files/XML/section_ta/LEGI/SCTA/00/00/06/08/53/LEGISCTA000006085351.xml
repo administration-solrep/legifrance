@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>TITRE Ier : DE L'ORGANISATION TERRITORIALE DE L'ÉTAT.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1992-02-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085351</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1992-02-08" etat="ABROGE" fin="1997-05-10" id="LEGIARTI000006339709" num="2" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-02-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006339710" num="3" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-02-08" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000006339711" num="4" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029945057" num="4" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339611" num="5" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-02-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006339712" num="6" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-02-08" etat="MODIFIE" fin="2001-12-12" id="LEGIARTI000006339713" num="7" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2001-12-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006339714" num="7" ordre="300643" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2006-04-15" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000006339716" num="7-1" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2001-12-12" etat="MODIFIE" fin="2006-04-15" id="LEGIARTI000006339715" num="7-1" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1992-02-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006339717" num="8" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006339612" num="9" ordre="472439" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000722113" date_publi="1992-02-08" date_renseignee="T" date_signature="1992-02-06" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="INTX9000102L" num="92-125" num_parution_jo="0033">
+<TITRE_TXT c_titre_court="Loi n° 92-125 du 6 février 1992" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000722113">LOI d'orientation n° 92-125 du 6 février 1992 relative à l'administration territoriale de la République  </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 92-125 du 6 février 1992" debut="1992-02-08" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006078688">Loi n° 92-125 du 6 février 1992 relative à l'administration territoriale de la République</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

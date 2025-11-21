@@ -1,0 +1,1 @@
+{"query": {"bool": {"must": [{"prefix": {"pathToFile": "/accords_entreprise"}}],"must_not": [],"should": []}}}

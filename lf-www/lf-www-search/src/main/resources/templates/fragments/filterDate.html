@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<body
+  th:fragment="filtreDate (label, formatage, idChamp, nameChamp, valeur, classAppend)">
+
+        <label th:for="${idChamp}" th:text="${label}">Choisir
+          une date</label>
+        <p th:remove="${#strings.isEmpty(formatage)}?all"
+          class="format-date-search" th:id="'p_'+${idChamp}" th:text="${formatage}">format
+          : JJ/MM/AAAA</p>
+      <div class="date-selector dates" th:classAppend="${classAppend}"
+        th:attr="data-disabled-dates=${disabledDate!=null? disabledDate:''}, data-min-date=${minDate!=null?minDate:''}, data-max-date=${maxDate!=null?maxDate:''}">
+
+        <input th:id="${idChamp}" th:name="${nameChamp}"
+          class="input-date input-date-facette" type="text"
+          th:aria-describedby="'p_'+${idChamp}" title="Saisir une période : JJ/MM/AAAA > JJ/MM/AAAA - mise à jour automatique"
+          th:value="${valeur}" />
+      </div>
+    <a th:id="${idChamp}+'-reset'" class="reset-link" role="button"
+      href="javascript:void(0);" th:data-id="${idChamp}"
+      onclick="videChampDate(this.getAttribute('data-id')">Réinitialiser</a>
+
+
+</body>
+</html>

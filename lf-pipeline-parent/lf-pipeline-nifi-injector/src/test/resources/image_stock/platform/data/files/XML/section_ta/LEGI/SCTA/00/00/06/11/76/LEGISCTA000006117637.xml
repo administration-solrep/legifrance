@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Paragraphe 3 : Délits contre les personnes.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1881-07-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006117637</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1944-05-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419790" num="29" ordre="42949" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1944-05-20" id="LEGIARTI000030743290" num="29" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1952-12-20" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006419728" num="30" ordre="1074192788" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-06-16" id="LEGIARTI000006419729" num="30" ordre="1074192788" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419730" num="30" ordre="1074192788" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2002-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419731" num="30" ordre="1074192788" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1952-12-20" id="LEGIARTI000030743291" num="30" ordre="1074192788" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1944-05-20" etat="MODIFIE" fin="2013-08-07" id="LEGIARTI000006419791" num="31" ordre="1610838217" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2013-08-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027813149" num="31" ordre="1610838217" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1944-05-20" id="LEGIARTI000030743292" num="31" ordre="1610838217" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1972-07-02" id="LEGIARTI000006419732" num="32" ordre="1879160932" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1972-07-02" etat="MODIFIE" fin="1990-07-14" id="LEGIARTI000006419733" num="32" ordre="1879160932" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1990-07-14" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006419734" num="32" ordre="1879160932" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-06-16" id="LEGIARTI000006419735" num="32" ordre="1879160932" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419736" num="32" ordre="1879160932" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2004-12-31" id="LEGIARTI000006419737" num="32" ordre="1879160932" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2004-12-31" etat="MODIFIE" fin="2012-08-08" id="LEGIARTI000006419738" num="32" ordre="1879160932" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="2012-08-08" etat="MODIFIE" fin="2017-01-29" id="LEGIARTI000026268330" num="32" ordre="1879160932" origine="LEGI" version="8.0"/>
+<LIEN_ART debut="2017-01-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033975090" num="32" ordre="1879160932" origine="LEGI" version="9.0"/>
+<LIEN_ART debut="1972-07-02" etat="MODIFIE" fin="1977-12-31" id="LEGIARTI000006419739" num="33" ordre="2013322289" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1977-12-31" etat="MODIFIE" fin="1990-07-14" id="LEGIARTI000006419740" num="33" ordre="2013322289" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1990-07-14" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006419741" num="33" ordre="2013322289" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-06-16" id="LEGIARTI000006419742" num="33" ordre="2013322289" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419743" num="33" ordre="2013322289" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2004-12-31" id="LEGIARTI000006419744" num="33" ordre="2013322289" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="2004-12-31" etat="MODIFIE" fin="2012-08-08" id="LEGIARTI000006419745" num="33" ordre="2013322289" origine="LEGI" version="8.0"/>
+<LIEN_ART debut="2012-08-08" etat="MODIFIE" fin="2017-01-29" id="LEGIARTI000026268337" num="33" ordre="2013322289" origine="LEGI" version="9.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1972-07-02" id="LEGIARTI000030743307" num="33" ordre="2013322289" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-01-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033975085" num="33" ordre="2013322289" origine="LEGI" version="10.0"/>
+<LIEN_ART debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419792" num="34" ordre="2080402968" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1944-05-20" etat="MODIFIE" fin="1998-06-18" id="LEGIARTI000006419793" num="35" ordre="2113943307" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1998-06-18" etat="MODIFIE" fin="2009-04-01" id="LEGIARTI000006419794" num="35" ordre="2113943307" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2009-04-01" etat="MODIFIE" fin="2010-01-06" id="LEGIARTI000020148658" num="35" ordre="2113943307" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2010-01-06" etat="MODIFIE" fin="2011-05-21" id="LEGIARTI000021662487" num="35" ordre="2113943307" origine="LEGI" version="5.0"/>
+<LIEN_ART debut="2011-05-21" etat="MODIFIE" fin="2013-06-09" id="LEGIARTI000024046481" num="35" ordre="2113943307" origine="LEGI" version="6.0"/>
+<LIEN_ART debut="2013-06-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027522594" num="35" ordre="2113943307" origine="LEGI" version="7.0"/>
+<LIEN_ART debut="1881-07-29" etat="MODIFIE" fin="1944-05-20" id="LEGIARTI000030743355" num="35" ordre="2113943307" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1944-05-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419795" num="35 bis" ordre="2130713477" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419799" num="35 ter" ordre="2139098562" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419800" num="35 ter" ordre="2139098562" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2000-06-16" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006419801" num="35 quater" ordre="2143291104" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419802" num="35 quater" ordre="2143291104" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_renseignee="T" date_signature="1881-07-29" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089707" debut="1881-07-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089707">CHAPITRE IV : DES CRIMES ET DELITS COMMIS PAR LA VOIE DE LA PRESSE OU PAR TOUT AUTRE MOYEN DE PUBLICATION</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

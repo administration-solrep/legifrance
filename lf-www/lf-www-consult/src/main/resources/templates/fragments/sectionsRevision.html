@@ -1,0 +1,29 @@
+<th:block th:fragment="sections(listSection)">
+  <ul>
+    <li th:each="section : ${listSection}">
+      <div class="text-section">
+        <h6 class="name-link-article">
+          <a th:href="${section.article.constructLink()}" th:if="${section.article.id !=null && !section.article.id.equals('') && section.article.dateDebut!=null}">[[${section.article.name}]]</a>
+          <th:block th:if="${section.article.id ==null || section.article.id.equals('') || section.article.dateDebut ==null}">
+            [[${section.article.name}]]
+          </th:block>
+        </h6>
+        <th:block th:if="${section.article.dateDebut!=null}">
+          <p th:if="${!section.article.isEndDateInfinite() && section.article.isStarted() }">
+            Version en vigueur du [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(section.article.dateDebut,'dd MMMM yyyy')}]] au [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(section.article.dateFin,'dd MMMM yyyy')}]]
+          </p>
+          <p th:if="${section.article.isEndDateInfinite() && section.article.isStarted()}">
+            Version en vigueur depuis le [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(section.article.dateDebut,'dd MMMM yyyy')}]]
+          </p>
+          <p th:if="${!section.article.isStarted()}">
+            Version en vigueur à partir du [[${T(fr.gouv.lf.commons.core.util.LegifranceDateUtils).formatWithFrLocale(section.article.dateDebut,'dd MMMM yyyy')}]]
+          </p>
+        </th:block>
+        <p th:if="${section.article.modifications!=null}" class="name-edit" th:each="modification : ${section.article.modifications}">
+          <span>[[${modification.type.actionTextInverse}]]</span>
+          [[${modification.modificateur.name}]]
+        </p>
+      </div>
+    </li>
+  </ul>
+</th:block>

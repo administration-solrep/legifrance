@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Titre II : Attribution des biens, pensions.</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1905-12-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006085397</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1905-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340315" num="3" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1905-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340316" num="4" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1980-07-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340318" num="5" ordre="128847" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1905-12-11" etat="MODIFIE" fin="1980-07-09" id="LEGIARTI000006340317" num="5" ordre="171796" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1908-04-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340326" num="6" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1908-04-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340327" num="7" ordre="257694" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1905-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006340328" num="8" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1908-04-14" etat="MODIFIE" fin="2015-07-25" id="LEGIARTI000006340329" num="9" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-07-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030930214" num="9" ordre="343592" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1908-04-14" etat="MODIFIE" fin="2015-07-25" id="LEGIARTI000006340330" num="10" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-07-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030930216" num="10" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1905-12-11" etat="ABROGE" fin="2011-05-19" id="LEGIARTI000006340331" num="11" ordre="429490" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000508749" date_publi="1905-12-11" date_renseignee="T" date_signature="1905-12-09" mesure_nominative="F" ministere="" nature="LOI" nature_ordre="1" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 9 décembre 1905 concernant la séparation des Eglises et de l'Etat" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000508749">Loi du 9 décembre 1905 concernant la séparation des Eglises et de l'Etat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 9 décembre 1905" debut="1905-12-11" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070169">Loi du 9 décembre 1905 concernant la séparation des Eglises et de l'Etat.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000668093" datedebut="2015-10-01" datepublitexte="1901-08-17" datesignatexte="1901-08-16" id="LEGIARTI000030860374" naturetexte="DECRET" nortexte="" num="15-7" numtexte="" sens="cible" typelien="CITATION">Décret du 16 août 1901 - art. 15-7 (VD)</LIEN>
+</LIENS>
+</SECTION_TA>

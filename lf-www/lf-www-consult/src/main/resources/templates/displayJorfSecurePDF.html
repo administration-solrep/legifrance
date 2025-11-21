@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout_minimal :: layout (template=~{::body},templateClass='journal-officiel',noTopButton='noTopButton',sig=${sig})}">
+<body th:remove="tag">
+  <div class="round-container captcha-error" th:if="${errorStr != null and !errorStr.equals('')}">[[${errorStr}]]</div>
+  <div th:if="${errorStr.equals('')}" class="round-container">
+    <h1 class="pdf-title">[[${joLongTitle}]]</h1>
+    <th:block th:if="${(sig!=null and sig=='VALIDATED') or #strings.isEmpty(sig)}">
+      <object th:data="'/download/secure/file/'+${token}+'#page='+${pagePdf}" width="1024" height="1385">
+      <p>Vous n'avez pas de plugin PDF mais vous pouvez <a th:href="'/download/secure/file/'+${token}">télécharger le fichier.</a></p>
+    </object>
+    </th:block>
+  </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+
+      var file = /*[[${file}]]*/
+      if (file != null) {
+        //pagegroup
+        pageGroup = 'telechargement';
+
+        // Récupération de l'origine du pdf
+        fileOrigine = /*[[${file.origine}]]*/
+
+        //Titre de la page
+        var pageName = cleanTitleForEulerian(document.title);
+
+        //page_category1
+        pageCategory1 = '';
+
+        if(fileOrigine == 'BODMR') {
+        tag.page.set({
+          name : title,
+          chapter1 : 'BODMR',
+          chapter2 : 'ConsultationFichier',
+            level2:'80'
+        });
+        } else {
+          tag.page.set({
+            name : title,
+            chapter1 : 'JORF',
+
+      }
+
+        //page_category2
+        pageCategory2 = '';
+
+        //page_category3
+        pageCategory3 = '';
+
+        pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+        window.EA_datalayer = [];
+        // Informations de page :
+        window.EA_datalayer.push('pagegroup', pageGroup);
+        window.EA_datalayer.push('page_name', pageName);
+        window.EA_datalayer.push('page_category1', pageCategory1);
+        window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+        // Envoi des données :
+        window.EA_push(window.EA_datalayer);
+      }
+    })();
+  </script>
+</body>
+</html>

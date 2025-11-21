@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006075135</ID>
+<ANCIEN_ID>AKFAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/51/LEGITEXT000006075135.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000692746</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">1817-09-10</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-05-08</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000692746" num="" ordre="" version="INITIALE"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1817-09-10" fin="2999-01-01" id="LEGITEXT000006075135" num="" ordre="" version="1.0"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1817-09-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006914917" num="1" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1817-09-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006914928" num="2" ordre="85898" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1817-09-10" etat="MODIFIE" fin="1991-01-05" id="LEGIARTI000006914939" num="3" ordre="128847" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1991-01-05" etat="MODIFIE" fin="2009-05-01" id="LEGIARTI000006914940" num="3" ordre="171796" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2009-05-01" etat="MODIFIE" fin="2016-02-01" id="LEGIARTI000020550716" num="3" ordre="171796" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2016-02-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031009077" num="3" ordre="171796" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="2014-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028662453" num="3-1" ordre="193270" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030989468" num="3-2" ordre="204007" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2017-05-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032342695" num="3-3" ordre="209376" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1817-09-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006914951" num="4" ordre="214745" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006914967" num="5" ordre="257694" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1817-09-10" etat="MODIFIE" fin="2002-01-18" id="LEGIARTI000006914966" num="5" ordre="300643" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1817-09-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006914976" num="6" ordre="343592" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-12-02" etat="MODIFIE" fin="2016-12-16" id="LEGIARTI000006914986" num="7" ordre="386541" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033615958" num="7" ordre="386541" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1988-12-02" etat="MODIFIE" fin="2002-01-18" id="LEGIARTI000006914997" num="8" ordre="429490" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2002-01-18" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000006914998" num="8" ordre="472439" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2016-12-16" id="LEGIARTI000030963976" num="8" ordre="472439" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="2016-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033615962" num="8" ordre="472439" origine="LEGI" version="4.0"/>
+<LIEN_ART debut="1817-09-10" etat="MODIFIE" fin="2016-12-16" id="LEGIARTI000006915006" num="9" ordre="515388" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033615964" num="9" ordre="515388" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="1817-09-10" etat="MODIFIE" fin="2016-12-16" id="LEGIARTI000006915017" num="10" ordre="558337" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033615967" num="10" ordre="558337" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-01-18" etat="MODIFIE" fin="2016-12-16" id="LEGIARTI000006915028" num="11" ordre="601286" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2016-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033615970" num="11" ordre="601286" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1817-09-10" etat="MODIFIE" fin="2002-01-18" id="LEGIARTI000006915027" num="11" ordre="644235" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1988-12-02" etat="MODIFIE" fin="2016-12-16" id="LEGIARTI000006915038" num="12" ordre="687184" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033615973" num="12" ordre="687184" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2002-01-18" etat="MODIFIE" fin="2011-03-30" id="LEGIARTI000006915057" num="13" ordre="730133" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2011-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023780953" num="13" ordre="730133" origine="LEGI" version="3.0"/>
+<LIEN_ART debut="1817-09-10" etat="MODIFIE" fin="2002-01-18" id="LEGIARTI000006915056" num="13" ordre="773082" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2009-02-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020196929" num="13-1" ordre="773082" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2010-12-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023275557" num="13-2" ordre="794556" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1817-09-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006915071" num="14" ordre="816031" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1817-09-10" etat="ABROGE" fin="1991-10-30" id="LEGIARTI000006915087" num="15" ordre="858980" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2015-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031009084" num="15" ordre="858980" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-08-08" etat="MODIFIE" fin="2016-07-01" id="LEGIARTI000030988718" num="15-1" ordre="880454" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2016-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032235943" num="15-1" ordre="880454" origine="LEGI" version="2.0"/>
+<LIEN_ART debut="2015-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030988727" num="15-2" ordre="891191" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="1817-09-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006914907" num="16" ordre="901929" origine="LEGI" version="1.0"/>
+</STRUCT>
+<LIENS_MODIFICATEURS>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Ordonnance 1817-09-10 Bulletin des lois, 7è S., B. 175, n° 2823</LIEN>
+</LIENS_MODIFICATEURS>
+</TEXTELR>

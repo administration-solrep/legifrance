@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005820837</ID>
+<ANCIEN_ID>KVRAAXXXXXX00101XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/82/08/KALIARTI000005820837.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005820837</CID>
+<NUM>1.1</NUM>
+<TITRE/>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>REMPLACE</ETAT>
+<TECH_ORDRE numero="1">42949</TECH_ORDRE>
+<MCS_TXT>
+<MC>RADIODIFFUSION</MC>
+<MC>PROGRAMMATEUR, PROGRAMMATRICE </MC>
+<MC>ASSISTANT, ASSISTANTE A LA PROGRAMMATION</MC>
+<MC>CHEF D'ANTENNE</MC>
+<MC>ANIMATRICE-TECHNICO-REALISATRICE</MC>
+<MC>PRODUCTEUR-SPEAKER, PRODUCTRICE SPEAKER DE MESSAGES PUBLICITAIRES</MC>
+<MC>ANIMATEUR-TECHNICO-REALISATEUR</MC>
+<MC>SERVICES DE RADIODIFFUSION SONORE</MC>
+<MC>DIRECTEUR DES PROGRAMMES RADIO</MC>
+<MC>Radio</MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>CHAMP_APPLICATION</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE/>
+<DATE_DEBUT>1996-04-11</DATE_DEBUT>
+<DATE_FIN>2008-12-05</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635741" nature="IDCC" numero="1922" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005668049" date_publi="2999-01-01" date_renseignee="T" date_signature="1996-04-11" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="ASET9650574M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 11 avril 1996" debut="1996-04-11" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005668049">Convention collective nationale de la radiodiffusion du 11 avril 1996 (accord d'étape).  Etendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996.</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>92-2A</CODE>
+</CODES_NOMENCLATURES>
+<TM>
+<TITRE_TM cid="KALISCTA000005711373" debut="1996-04-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005711373">Titre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005745916" debut="1996-04-11" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005745916">Champ d'application</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635741" date_publi="1996-04-11" etat="VIGUEUR_ETEN" nature="IDCC" num="1922" numero="0000000000001922" origine="KALI" titre="Convention collective nationale de la radiodiffusion du 11 avril 1996 (accord d'étape).  Etendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996." url="conteneur/KALI/CONT/00/00/05/63/57/KALICONT000005635741.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="1996-04-11" etat="REMPLACE" fin="2008-12-05" id="KALIARTI000005820837" num="1.1" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2008-12-05" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000020495225" num="1.1" ordre="" origine="KALI" version="2.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La convention collective nationale de la radiodiffusion régit les rapports entre :<p/>
+<p/>   - d'une part, les entreprises exploitant des services de radiodiffusion sonore des catégories A, B, C et D telles que définies dans les communiqués n° 34 et 281 du C.S.A. ci-annexés ou fournissant auxdits services des programmes et exerçant sur le territoire national (y compris les D.O.M.), code NAF 922 A ;<p/>
+<p/>   - d'autre part, les salariés de ces entreprises, quels que soient la nature ou la durée de leur contrat, les modalités de leur rémunération, leur temps de travail, leur lieu d'engagement et le lieu d'exécution de leur contrat.<p/>
+<p/>   Au sens de la présente convention, on entend par entreprise exploitant des services de radiodiffusion sonore toute personne dont la forme est autorisée par la réglementation en vigueur (société, fondation ou association). Sont exclus du champ d'application de la présente convention les sociétés nationales de programme chargées de la conception et de la programmation d'émissions de radiodiffusion sonore et prévues par l'article 44 de la loi du 30 septembre 1986 ci-annexé (Radio France, R.F.I., R.F.O.), ainsi que les sociétés exploitant des services de radiodiffusion sonore commerciaux à vocation nationale généralistes (R.M.C., Europe 1, R.T.L.).<p/>
+<p/>   Sont également exclus du champ d'application de la présente convention les journalistes et assimilés, qui entrent dans le champ de la convention collective des journalistes conclue le 27 octobre 1987.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000020468726" datedebut="2008-12-05" datepublitexte="2009-04-01" datesignatexte="2008-12-05" id="KALIARTI000020468730" naturetexte="Accord" nortexte="ASET0950172M" num="" numtexte="" sens="cible" typelien="CITATION">Classifications et salaires - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000023176097" datedebut="2010-06-08" datepublitexte="2010-12-08" datesignatexte="2010-06-08" id="KALIARTI000023176100" naturetexte="Accord" nortexte="ASET1051038M" num="" numtexte="" sens="cible" typelien="CITATION">Salaires - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005668049" datedebut="1996-04-11" datepublitexte="2999-01-01" datesignatexte="1996-04-11" id="KALITEXT000005668049" naturetexte="Convention collective nationale " nortexte="ASET9650574M" num="" numtexte="" sens="source" typelien="RATTACHEMENT">1922</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Convention collective nationale 1996-04-11 étendue par arrêté du 22 octobre 1996 JORF 1er novembre 1996</LIEN>
+<LIEN cidtexte="KALITEXT000031415730" datedebut="2016-05-01" datepublitexte="2999-01-01" datesignatexte="2015-07-08" id="KALIARTI000031415732" naturetexte="Avenant" nortexte="ASET1550798M" num="" numtexte="" sens="cible" typelien="CITATION">Durée de travail des personnels à temps partiel - art. (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000030335221" datedebut="2020-01-01" datepublitexte="2999-01-01" datesignatexte="2014-11-06" id="KALIARTI000042204376" naturetexte="Accord" nortexte="ASET1550000M" num="Préambule" numtexte="" sens="cible" typelien="CITATION">Durée de travail des personnels à temps partiel - art. Préambule (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000018121807" datedebut="2007-07-05" datepublitexte="2999-01-01" datesignatexte="2007-07-05" id="KALIARTI000018121809" naturetexte="Avenant" nortexte="ASET0750923M" num="" numtexte="10" sens="cible" typelien="CITATION">Salaires - art. (VE)</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Radiodiffusion</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3285</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

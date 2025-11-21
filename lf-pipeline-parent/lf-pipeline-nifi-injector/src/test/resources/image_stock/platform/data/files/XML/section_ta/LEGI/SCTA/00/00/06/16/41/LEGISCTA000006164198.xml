@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Section 1 : Organisation des juridictions</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>2000-04-16</DATE_DEBUT>
+<DATE_FIN>2002-09-28</DATE_FIN>
+<CID>LEGISCTA000006164198</CID>
+<STRUCTURE_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180787" debut="2000-04-16" etat="ABROGE" fin="2002-09-28" id="LEGISCTA000006180787" isParent="T" niv="7" ordre="42949" url="/LEGI/SCTA/00/00/06/18/07/LEGISCTA000006180787.xml">Sous-section 1 : Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006180788" debut="2000-04-16" etat="ABROGE" fin="2002-09-28" id="LEGISCTA000006180788" isParent="F" niv="7" ordre="85898" url="/LEGI/SCTA/00/00/06/18/07/LEGISCTA000006180788.xml">Sous-section 4 : Fonctionnement des chambres.</LIEN_SECTION_TA>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006085911" debut="2000-04-16" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006115554" debut="2000-04-16" etat="ABROGE" fin="2004-09-08" id="LEGISCTA000006115554">LIVRE II : Les chambres régionales et territoriales des comptes. </TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000018686331" debut="2000-04-16" etat="ABROGE" fin="2004-09-08" id="LEGISCTA000018686331">DEUXIEME PARTIE : Les chambres régionales des comptes.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006134872" debut="2000-04-16" etat="ABROGE" fin="2002-09-28" id="LEGISCTA000006134872">TITRE Ier : Missions et organisation. </TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006148710" debut="2000-04-16" etat="ABROGE" fin="2002-09-28" id="LEGISCTA000006148710">CHAPITRE II : Organisation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

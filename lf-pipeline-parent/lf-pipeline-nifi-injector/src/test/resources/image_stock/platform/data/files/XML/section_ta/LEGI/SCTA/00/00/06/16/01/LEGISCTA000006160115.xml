@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Dosage des halogènes extractibles par solvant</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1968-12-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006160115</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1968-12-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006863894" num="ANNEXE I 1" ordre="42949" origine="LEGI" version="1.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000625626" date_publi="1968-12-03" date_renseignee="T" date_signature="1968-10-01" mesure_nominative="F" ministere="" nature="ARRETE" nature_ordre="5" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 1 octobre 1968" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000625626">Arrêté du 1 octobre 1968 METHODES OFFICIELLES DE RECHERCHES DES RESIDUS DE PESTICIDES DANS LE VIN, LES JUS DE RAISINS, LA FARINE, LES FRUITS, LES LEGUMES, LE BEURRE, LE LAIT ET LES AGRUMES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 octobre 1968" debut="1968-12-02" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006074714">Arrêté du 1 octobre 1968 relatif aux méthodes officielles de recherches des résidus de pesticides dans le vin, les jus de raisins, la farine, les fruits, les légumes, le beurre, le lait et les agrumes.</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006110301" debut="1968-12-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006110301">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006130293" debut="1968-12-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006130293">Recherche des résidus de pesticides dans les vins et les jus de raisins</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006144646" debut="1968-12-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006144646">1) Recherche des pesticides organochlorés et bromées</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

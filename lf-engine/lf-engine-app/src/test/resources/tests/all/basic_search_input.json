@@ -1,0 +1,15 @@
+{
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [{
+          "typeRecherche": "UN_DES_MOTS",
+          "valeur": "coin",
+          "proximite": 2
+        }]
+      }
+    ]
+  },
+  "fond" : "ALL"
+}

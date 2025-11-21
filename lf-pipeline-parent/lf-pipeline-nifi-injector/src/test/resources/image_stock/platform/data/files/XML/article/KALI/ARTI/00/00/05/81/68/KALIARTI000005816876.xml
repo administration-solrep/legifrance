@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005816876</ID>
+<ANCIEN_ID>KTIAAXXXXXX00002XAAXEXXD</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/81/68/KALIARTI000005816876.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>KALIARTI000005816871</CID>
+<NUM>2</NUM>
+<TITRE/>
+<VERSION_ART>4.0</VERSION_ART>
+<ETAT>REMPLACE</ETAT>
+<TECH_ORDRE numero="5">85898</TECH_ORDRE>
+<MCS_TXT>
+<MC>boites rigides ou pliantes</MC>
+<MC>CARTONNAGES POUR LA PHOTO ECHANTILLONNAGE</MC>
+<MC>ARTICLES MOULES EN PATE A PAPIER</MC>
+<MC>MANDRINS, BOBINES, TUBES EN CARTON</MC>
+<MC>vaisselle en carton</MC>
+<MC>CARTONNAGES DE BUREAU, CLASSEMENT, MAGASIN</MC>
+<MC>cartons</MC>
+<MC>boites</MC>
+<MC>emballages protecteurs</MC>
+<MC>BOITES D'EMBALLAGES </MC>
+</MCS_TXT>
+<CALIPSOS>
+<CALIPSO>CHAMP_APPLICATION</CALIPSO>
+</CALIPSOS>
+<HISTORIQUE>Modifié par Avenant n° 1 du 15 décembre 2003 BO conventions collectives 2004-2 étendu par arrêté du 1er mars 2004 JORF 11 mars 2004.</HISTORIQUE>
+<DATE_DEBUT>2003-12-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+<CONTENEURS_STRUCTURE>
+<CONTENEUR_STRUCTURE id="KALICONT000005635973" nature="IDCC" numero="489" titreSCT="Texte de base"/>
+</CONTENEURS_STRUCTURE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="KALITEXT000005666590" date_publi="2999-01-01" date_renseignee="T" date_signature="1969-01-09" mesure_nominative="F" ministere="" nature="Convention collective nationale " nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Convention collective nationale du 9 janvier 1969" debut="1969-01-09" etat_juridique="VIGUEUR_ETEN" fin="2999-01-01" id_txt="KALITEXT000005666590">Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971.</TITRE_TXT>
+<APPLI_GEO>A NATIONAL</APPLI_GEO>
+<CODES_NOMENCLATURES>
+<CODE>21-2A</CODE>
+<CODE>21-2B</CODE>
+<CODE>21-2E</CODE>
+<CODE>21-2G</CODE>
+<CODE>21-2L</CODE>
+<CODE>22-1J</CODE>
+<CODE>22-2C</CODE>
+<CODE>25-2G</CODE>
+</CODES_NOMENCLATURES>
+<TM>
+<TITRE_TM cid="KALISCTA000005709944" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005709944">I - Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005744907" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005744907">Ouvriers, employés, agents de maîtrise et cadres (1re partie)</TITRE_TM>
+<TM>
+<TITRE_TM cid="KALISCTA000005760040" debut="1969-01-09" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALISCTA000005760040">Champ d'application</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635973" date_publi="1969-01-09" etat="VIGUEUR_ETEN" nature="IDCC" num="489" numero="0000000000000489" origine="KALI" titre="Convention collective nationale pour le personnel des industries de cartonnage du 9 janvier 1969. Etendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971." url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635973.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="1978-05-31" etat="REMPLACE" fin="2003-12-15" id="KALIARTI000005816871" num="2 (1)" ordre="" origine="KALI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-23" etat="MODIFIE" fin="2003-04-23" id="KALIARTI000005816872" num="2" ordre="" origine="KALI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-23" etat="MODIFIE" fin="2003-12-15" id="KALIARTI000005816874" num="2" ordre="" origine="KALI" version="3.0"/>
+</VERSION>
+<VERSION etat="REMPLACE">
+<LIEN_ART debut="2003-12-15" etat="REMPLACE" fin="2999-01-01" id="KALIARTI000005816876" num="2" ordre="" origine="KALI" version="4.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-04-14" etat="MODIFIE" fin="2012-05-01" id="KALIARTI000024579374" num="2" ordre="" origine="KALI" version="5.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2012-05-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000025750334" num="2" ordre="" origine="KALI" version="6.0"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La présente convention conclue en application des chapitres Ier et II du titre III du livre Ier du code du travail est applicable à l'ensemble du territoire national y compris les DOM.<p/>
+<p/>   Elle ne fait pas obstacle aux droits spécifiques de certaines régions administratives et/ou aux usages locaux.<p/>
+<p/>   Elle règle les conditions générales des rapports entre employeurs et salariés, y compris les salariés à domicile employés dans les entreprises de fabrication de cartonnages entrant dans son champ d'application.<p/>
+<p/>   Elle s'applique également au personnel ne relevant pas directement de l'industrie du cartonnage, mais travaillant dans les entreprises liées par la présente convention.<p/>
+<p/>   Toutefois, en ce qui concerne les salariés dont l'emploi dans l'entreprise relève d'une autre industrie, leur classification et leurs rémunérations (salaires et primes) ne pourront en aucun cas être inférieures à celles dudit emploi dans cette autre industrie.<p/>
+<p/>   Cette convention s'appliquera aux ouvriers, employés, agents de maîtrise et cadres des deux sexes dont l'activité s'exerce dans les industries de la transformation du carton énumérées ci-après par référence à la nomenclature d'activité française (NAF) constituée par le décret n° 921-29 du 2 octobre 1992 et entrée en vigueur au 1er janvier 1993.<p/>
+<p/>   21.2 A : Fabrication d'emballage en carton ondulé à l'exclusion des entreprises fabriquant du carton ondulé.<p/>
+<p/>   21.2 B : Fabrication de cartonnage.<p/>
+<p/>   21.2 E : Fabrication de vaisselle en carton.<p/>
+<p/>   21.2 L : Fabrication de tubes, mandrins et bobines en carton.<p/>
+<p/>   Fabrication d'articles moulés en pâte à papier.<p/>
+<p/>   22.2 C : Fabrication de cartonnage pour la photo échantillonnage.<p/>
+<p/>   Fabrication de cartonnages de bureau, magasin, classement.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000005666590" datedebut="1969-01-09" datepublitexte="2999-01-01" datesignatexte="1969-01-09" id="KALITEXT000005666590" naturetexte="Convention collective nationale " nortexte="" num="" numtexte="" sens="source" typelien="RATTACHEMENT">489</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 1 1969-02-18 étendu par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 11 1970-04-14 étendu par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 12 1970-06-10 étendu par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 128 2003-04-23 BO conventions collectives 2003-23</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 35 1974-04-14 étendu par arrêté du 15 mai 1974 JONC 15 juin 1974</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 70 1978-05-31 étendu par arrêté du 9 novembre 1978 JONC 6 janvier 1979</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Avenant n° 8 1969-10-23 étendu par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+<LIEN cidtexte="KALITEXT000025201705" datedebut="2012-01-01" datepublitexte="2999-01-01" datesignatexte="2011-11-09" id="KALIARTI000025201709" naturetexte="Avenant" nortexte="ASET1151523M" num="1er" numtexte="1" sens="cible" typelien="CITATION">Champ d'application - art. 1er (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000024575065" datedebut="2012-01-01" datepublitexte="2999-01-01" datesignatexte="2011-04-14" id="KALIARTI000024575069" naturetexte="Avenant" nortexte="ASET1150835M" num="1er" numtexte="141" sens="cible" typelien="CITATION">Champ d'application de la convention - art. 1er (VE)</LIEN>
+<LIEN cidtexte="" datedebut="" datepublitexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Convention collective nationale 1969-01-09 en vigueur le 1er janvier 1969 étendue par arrêté du 2 août 1971 JONC 31 août 1971 et rectificatif au JONC du 28 novembre 1971</LIEN>
+</LIENS>
+<ACTS_PRO>
+<ACT_PRO>Industries du cartonnage</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3135</NUM_BROCH>
+</NUMS_BROCH>
+<NUMERO_BO/>
+</ARTICLE>

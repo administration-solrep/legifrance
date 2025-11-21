@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006411514</ID>
+<ANCIEN_ID>PBAXXXXXXXX5X0901AAAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/15/LEGIARTI000006411514.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006411514</CID>
+<NUM>901</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="1800">42949</TECH_ORDRE>
+<DATE_DEBUT>1976-01-01</DATE_DEBUT>
+<DATE_FIN>2005-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089129" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089129">Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117256" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117256">Titre VI : Dispositions particulières à la cour d'appel.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006135928" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006135928">Sous-titre Ier : La procédure devant la formation collégiale.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149711" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149711">Chapitre Ier : La procédure en matière contentieuse.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165221" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165221">Section I : La procédure avec représentation obligatoire.</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006181698" debut="1976-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006181698">Sous-section I : La procédure ordinaire.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre VI : Dispositions particulières à la cour d'appel.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Sous-titre Ier : La procédure devant la formation collégiale.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre Ier : La procédure en matière contentieuse.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section I : La procédure avec représentation obligatoire.</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Sous-section I : La procédure ordinaire.</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006411514" num="901" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2006-03-01" id="LEGIARTI000006411515" num="901" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-01" etat="MODIFIE" fin="2011-01-01" id="LEGIARTI000006411516" num="901" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-01-01" etat="MODIFIE" fin="2012-05-06" id="LEGIARTI000021450374" num="901" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-05-06" etat="MODIFIE" fin="2017-09-01" id="LEGIARTI000025820256" num="901" ordre="" origine="LEGI" version="5.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034757155" num="901" ordre="" origine="LEGI" version="6.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   La déclaration d'appel est faite par acte contenant, à peine de nullité :<p/>
+<p/>   1° a) Si l'appelant est une personne physique : ses nom, prénoms, domicile, nationalité, date et lieu de naissance ;<p/>
+<p/>   b) Si l'appelant est une personne morale : sa forme, sa dénomination, son siège social et l'organe qui la représente légalement.<p/>
+<p/>   2° Les nom, prénoms et domicile de l'intimé ou, s'il s'agit d'une personne morale, sa dénomination et son siège social.<p/>
+<p/>   3° La constitution de l'avoué de l'appelant.<p/>
+<p/>   4° L'indication du jugement.<p/>
+<p/>   5° L'indication de la cour devant laquelle l'appel est porté.<p/>
+<p/>   La déclaration indique, le cas échéant, les chefs du jugement auxquels l'appel est limité et le nom de l'avocat chargé d'assister l'appelant devant la cour.<p/>
+<p/>   Elle est signée par l'avoué.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datedebut="2999-01-01" datepublitexte="1975-12-09" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret 75-1123 1975-12-05 JORF 9 décembre 1975 rectificatif JORF 27 Janvier 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000023791805" datedebut="2013-01-01" datepublitexte="2011-03-31" datesignatexte="2011-03-30" id="LEGIARTI000026914174" naturetexte="ARRETE" nortexte="JUST1108798A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 30 mars 2011 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025802207" datedebut="2999-01-01" datepublitexte="2012-05-05" datesignatexte="2012-05-03" id="JORFARTI000025802296" naturetexte="DECRET" nortexte="JUSC1204079D" num="19" numtexte="2012-634" sens="cible" typelien="CITATION">Décret n°2012-634  du 3 mai 2012 - art. 19, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000025835354" datedebut="2999-01-01" datepublitexte="2012-05-10" datesignatexte="2012-04-18" id="JORFARTI000025835364" naturetexte="ARRETE" nortexte="JUST1222336A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 18 avril 2012 - art. 2, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datedebut="2018-06-08" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037344787" naturetexte="CODE" nortexte="" num="R661-6" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. R661-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datedebut="2017-09-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000034757061" naturetexte="CODE" nortexte="" num="85" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 85 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datedebut="2017-09-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000034757258" naturetexte="CODE" nortexte="" num="ANNEXE, art. 42" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. ANNEXE, art. 42 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

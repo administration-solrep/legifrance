@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION mesure_nominative="F" tech_vigueur="T">
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070718</ID>
+<ANCIEN_ID>PBHO8</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/06/07/07/LEGITEXT000006070718.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006070718</CID>
+<NUM>2006-1213</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ECOX0602434D</NOR>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE date_renseignee="T">2006-10-04</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2006-10-05</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+<VERSION_TXT>1.0</VERSION_TXT>
+<NATURE_ORDRE>4</NATURE_ORDRE>
+<TITRE>Décret n°2006-1213 du 4 octobre 2006</TITRE>
+<TITREFULL>Décret n°2006-1213 du 4 octobre 2006 modifiant le décret n° 73-276 du 14 mars 1973 relatif au statut particulier du corps de l'inspection générale des finances.</TITREFULL>
+<NUM_VERSION>2006-1213</NUM_VERSION>
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>2006-10-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018737992" datedebut="2999-01-01" datepublitexte="2008-04-30" datesignatexte="2008-04-28" id="JORFTEXT000018737992" naturetexte="DECRET" nortexte="IOCC0808766D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 28 avril 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019123475" datedebut="2999-01-01" datepublitexte="2008-07-05" datesignatexte="2008-07-02" id="JORFTEXT000019123475" naturetexte="DECRET" nortexte="IOCC0815244D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 2 juillet 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019387113" datedebut="2999-01-01" datepublitexte="2008-08-29" datesignatexte="2008-08-28" id="JORFTEXT000019387113" naturetexte="DECRET" nortexte="IOCC0814047D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 28 août 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019387124" datedebut="2999-01-01" datepublitexte="2008-08-29" datesignatexte="2008-08-28" id="JORFTEXT000019387124" naturetexte="DECRET" nortexte="IOCC0811859D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 28 août 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000019461021" datedebut="2999-01-01" datepublitexte="2008-09-12" datesignatexte="2008-09-11" id="JORFTEXT000019461021" naturetexte="DECRET" nortexte="IOCC0818850D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 11 septembre 2008, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020728855" datedebut="2999-01-01" datepublitexte="2009-06-12" datesignatexte="2009-06-11" id="JORFTEXT000020728855" naturetexte="DECRET" nortexte="IOCC0907918D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 11 juin 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020900506" datedebut="2999-01-01" datepublitexte="2009-07-25" datesignatexte="2009-07-24" id="JORFTEXT000020900506" naturetexte="DECRET" nortexte="IOCC0911407D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 24 juillet 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000020900519" datedebut="2999-01-01" datepublitexte="2009-07-25" datesignatexte="2009-07-24" id="JORFTEXT000020900519" naturetexte="DECRET" nortexte="IOCC0912988D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 24 juillet 2009, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000022783368" datedebut="2999-01-01" datepublitexte="2010-09-03" datesignatexte="2010-09-01" id="JORFTEXT000022783368" naturetexte="DECRET" nortexte="IOCC1018063D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 1er septembre 2010, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000024668359" datedebut="2999-01-01" datepublitexte="2011-10-15" datesignatexte="2011-10-14" id="JORFTEXT000024668359" naturetexte="DECRET" nortexte="IOCC1118174D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 14 octobre 2011, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000026206356" datedebut="2999-01-01" datepublitexte="2012-07-20" datesignatexte="2012-07-19" id="JORFTEXT000026206356" naturetexte="DECRET" nortexte="INTC1228524D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 19 juillet 2012, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000026369980" datedebut="2999-01-01" datepublitexte="2012-09-15" datesignatexte="2012-09-14" id="JORFTEXT000026369980" naturetexte="DECRET" nortexte="INTC1232813D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 14 septembre 2012, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028323152" datedebut="2999-01-01" datepublitexte="2013-12-14" datesignatexte="2013-12-11" id="JORFTEXT000028323152" naturetexte="DECRET" nortexte="INTC1328693D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 11 décembre 2013, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033927940" datedebut="2999-01-01" datepublitexte="2017-01-27" datesignatexte="2017-01-26" id="JORFTEXT000033927940" naturetexte="DECRET" nortexte="INTC1700396D" num="" numtexte="" sens="cible" typelien="CITATION">Décret du 26 janvier 2017, v. init.</LIEN>
+</LIENS>
+<DOSSIERS_LEGISLATIFS/>
+<ID_VERSION_PRECEDENTE/>
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p/>   Le Président de la République,<p/>
+<p/>   Sur le rapport du Premier ministre, du ministre de l'économie, des finances et de l'industrie et du ministre de la fonction publique,<p/>
+<p/>   Vu la loi n° 83-634 du 13 juillet 1983 modifiée portant droits et obligations des fonctionnaires, ensemble la loi n° 84-16 du 11 janvier 1984 modifiée portant dispositions statutaires relatives à la fonction publique de l'Etat ;<p/>
+<p/>   Vu la loi n° 84-834 du 13 septembre 1984 modifiée relative à la limite d'âge dans la fonction publique et le secteur public, notamment son article 8 ;<p/>
+<p/>   Vu le décret n° 73-276 du 14 mars 1973 modifié relatif au statut particulier du corps de l'inspection générale des finances ;<p/>
+<p/>   Vu le décret n° 85-344 du 18 mars 1985 modifié portant application de l'article 24 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l'Etat ;<p/>
+<p/>   Vu le décret n° 85-779 du 24 juillet 1985 portant application de l'article 25 de la loi n° 84-16 du 11 janvier 1984 fixant les emplois supérieurs pour lesquels la nomination est laissée à la décision du Gouvernement, modifié par le décret n° 88-199 du 29 février 1988 ;<p/>
+<p/>   Vu le décret n° 85-986 du 16 septembre 1985 modifié relatif au régime particulier de certaines positions des fonctionnaires de l'Etat et à certaines modalités de cessation définitive de fonctions ;<p/>
+<p/>   Vu le décret n° 95-860 du 27 juillet 1995 modifié instituant les fonctions d'inspecteur général en service extraordinaire à l'inspection générale des finances, à l'inspection générale de l'administration au ministère de l'intérieur et à l'inspection des affaires sociales ;<p/>
+<p/>   Vu le décret n° 2002-682 du 29 avril 2002 modifié relatif aux conditions générales d'évaluation, de notation et d'avancement des fonctionnaires de l'Etat ;<p/>
+<p/>   Vu le décret n° 2004-708 du 16 juillet 2004 relatif à la mobilité et au détachement des fonctionnaires des corps recrutés par la voie de l'Ecole nationale d'administration, modifié par le décret n° 2005-1569 du 15 décembre 2005 ;<p/>
+<p/>   Vu l'avis du comité technique paritaire ministériel du ministère de l'économie, des finances et de l'industrie en date du 25 septembre 2006 ;<p/>
+<p/>   Le Conseil d'Etat (section des finances) entendu ;<p/>
+<p/>   Le conseil des ministres entendu,<p/>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>Par le Président de la République :<p/>
+ Jacques Chirac<p/>
+ Le Premier ministre,<p/>
+ Dominique de Villepin<p/>
+ Le ministre de l'économie,<p/>
+ des finances et de l'industrie,<p/>
+ Thierry Breton<p/>
+ Le ministre de la fonction publique,<p/>
+ Christian Jacob<p/>
+ Le ministre délégué au budget<p/>
+ et à la réforme de l'Etat,<p/>
+ porte-parole du Gouvernement,<p/>
+ Jean-François Copé<p/>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+<SM>
+<CONTENU/>
+</SM>
+<ANNEXE>
+<CONTENU/>
+</ANNEXE>
+</TEXTE_VERSION>

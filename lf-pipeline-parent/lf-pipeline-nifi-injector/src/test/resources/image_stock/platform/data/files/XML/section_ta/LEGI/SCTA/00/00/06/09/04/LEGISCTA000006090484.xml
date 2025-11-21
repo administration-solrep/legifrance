@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SECTION_TA>
+<TITRE_TA>Annexes</TITRE_TA>
+<COMMENTAIRE/>
+<ID_VERSION_PRECEDENTE/>
+<DATE_DEBUT>1997-11-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<CID>LEGISCTA000006090484</CID>
+<STRUCTURE_TA>
+<LIEN_ART debut="1997-11-11" etat="MODIFIE" fin="2008-11-15" id="LEGIARTI000006433420" num="ANNEXE" ordre="42949" origine="LEGI" version="1.0"/>
+<LIEN_ART debut="2008-11-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000019763658" num="ANNEXE" ordre="42949" origine="LEGI" version="2.0"/>
+</STRUCTURE_TA>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000737433" date_publi="1997-11-11" date_renseignee="T" date_signature="1997-10-14" mesure_nominative="F" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nature_ordre="5" nor="ECOI9700635A" num="" num_parution_jo="0262">
+<TITRE_TXT c_titre_court="Arrêté du 14 octobre 1997" debut="2999-01-01" etat_juridique="" fin="2999-01-01" id_txt="JORFTEXT000000737433">Arrêté du 14 octobre 1997 portant autorisation d'établissement d'un réseau    ouvert au public en vue de l'exploitation de services de télécommunications    ALT 8</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 octobre 1997" debut="1997-11-11" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000005624576">Arrêté du 14 octobre 1997 portant autorisation d'établissement d'un réseau ouvert au public en vue de l'exploitation de services de télécommunications ALT 8</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<LIENS/>
+</SECTION_TA>

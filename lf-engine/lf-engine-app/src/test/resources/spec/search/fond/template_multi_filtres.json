@@ -1,0 +1,17 @@
+{
+  "fond": "%s",
+  "recherche": {
+    "champs": [
+      {
+        "typeChamp": "ALL",
+        "criteres": [
+          {
+            "valeur": "%s",
+            "typeRecherche": "%s"
+          }
+        ]
+      }
+    ],
+    "filtres": %s
+  }
+}

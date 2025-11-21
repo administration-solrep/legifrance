@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006418081</ID>
+<ANCIEN_ID>PCAXXXXXXXX1X227L22AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/80/LEGIARTI000006418081.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006418081</CID>
+<NUM>227-22</NUM>
+<VERSION_ART>1.0</VERSION_ART>
+<ETAT>MODIFIE</ETAT>
+<TECH_ORDRE numero="7">1589113</TECH_ORDRE>
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>1998-06-18</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE/>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089684" debut="1990-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117597" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117597">Livre II : Des crimes et délits contre les personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136041" debut="1992-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136041">Titre II : Des atteintes à la personne humaine</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006149832" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006149832">Chapitre VII : Des atteintes aux mineurs et à la famille</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006165321" debut="1994-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006165321">Section 5 : De la mise en péril des mineurs</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Partie législative</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Livre II : Des crimes et délits contre les personnes</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Titre II : Des atteintes à la personne humaine</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Chapitre VII : Des atteintes aux mineurs et à la famille</TITRE_TM_CV>
+<TM>
+<TITRE_TM_CV>Section 5 : De la mise en péril des mineurs</TITRE_TM_CV>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="1998-06-18" id="LEGIARTI000006418081" num="227-22" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-06-18" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006418082" num="227-22" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2004-03-10" id="LEGIARTI000006418083" num="227-22" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-03-10" etat="MODIFIE" fin="2007-03-07" id="LEGIARTI000006418084" num="227-22" ordre="" origine="LEGI" version="4.0"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-07" etat="MODIFIE" fin="2013-08-07" id="LEGIARTI000006418085" num="227-22" ordre="" origine="LEGI" version="5.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-08-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027811128" num="227-22" ordre="" origine="LEGI" version="6.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p/>   Le fait de favoriser ou de tenter de favoriser la corruption d'un mineur est puni de cinq ans d'emprisonnement et de 500 000 F d'amende. Ces peines sont portées à sept ans d'emprisonnement et 700 000 F d'amende lorsque le mineur est âgé de moins de quinze ans.<p/>
+<p/>   Les mêmes peines sont notamment applicables au fait, commis par un majeur, d'organiser des réunions comportant des exhibitions ou des relations sexuelles auxquelles un mineur assiste ou participe.<p/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000877119" datedebut="2013-06-09" datepublitexte="1881-07-30" datesignatexte="1881-07-29" id="LEGIARTI000027522594" naturetexte="LOI" nortexte="" num="35" numtexte="" sens="cible" typelien="CITATION">Loi du 29 juillet 1881 - art. 35 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000540288" datedebut="2999-01-01" datepublitexte="1992-07-23" datesignatexte="1992-07-22" id="JORFTEXT000000540288" naturetexte="LOI" nortexte="JUSX8900010L" num="" numtexte="92-684" sens="source" typelien="CODIFICATION">Loi 92-684 1992-07-22</LIEN>
+<LIEN cidtexte="JORFTEXT000000540288" datedebut="2999-01-01" datepublitexte="1992-07-23" datesignatexte="1992-07-22" id="JORFTEXT000000540288" naturetexte="LOI" nortexte="JUSX8900010L" num="" numtexte="92-684" sens="source" typelien="SPEC_APPLI">Loi 92-684 1992-07-22 art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datedebut="2999-01-01" datepublitexte="1992-12-23" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="SPEC_APPLI">Loi 92-1336 1992-12-16 art. 373</LIEN>
+<LIEN cidtexte="JORFTEXT000000556901" datedebut="2002-03-05" datepublitexte="1998-06-18" datesignatexte="1998-06-17" id="LEGIARTI000006492919" naturetexte="LOI" nortexte="JUSX9700090L" num="35" numtexte="98-468" sens="cible" typelien="CITATION">Loi n°98-468 du 17 juin 1998 - art. 35 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000024043415" datedebut="2999-01-01" datepublitexte="2011-05-21" datesignatexte="2011-05-20" id="JORFARTI000024043416" naturetexte="DECISION" nortexte="CSCX1113976S" num="" numtexte="2011-132 QPC" sens="cible" typelien="CITATION">Décision n°2011-132 QPC  du 20 mai 2011 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000025062182" datedebut="2999-01-01" datepublitexte="2011-12-31" datesignatexte="2011-12-20" id="JORFARTI000025062184" naturetexte="DELIBERATION" nortexte="CSAC1135425X" num="" numtexte="2011-64" sens="cible" typelien="CITATION">Délibération n° 2011-64  du 20 décembre 2011 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000032401821" datedebut="2016-04-16" datepublitexte="2016-04-15" datesignatexte="2016-04-14" id="LEGIARTI000032403074" naturetexte="LOI" nortexte="JUSD1522885L" num="3" numtexte="2016-457" sens="cible" typelien="CITATION">LOI n°2016-457 du 14 avril 2016 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000033419103" datedebut="2999-01-01" datepublitexte="2016-11-19" datesignatexte="2016-11-17" id="JORFARTI000033420067" naturetexte="DECRET" nortexte="DEVK1527797D" num="R3113-26" numtexte="2016-1550" sens="cible" typelien="CITATION">Décret n°2016-1550 du 17 novembre 2016 - art. R3113-26, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000033419103" datedebut="2999-01-01" datepublitexte="2016-11-19" datesignatexte="2016-11-17" id="JORFARTI000033420146" naturetexte="DECRET" nortexte="DEVK1527797D" num="R3211-27" numtexte="2016-1550" sens="cible" typelien="CITATION">Décret n°2016-1550 du 17 novembre 2016 - art. R3211-27, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="1998-06-18" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006574785" naturetexte="CODE" nortexte="" num="2-3" numtexte="" sens="cible" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 2-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2003-03-19" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006574839" naturetexte="CODE" nortexte="" num="8" numtexte="" sens="cible" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071029" datedebut="1981-02-03" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006490138" naturetexte="CODE" nortexte="" num="334-2" numtexte="" sens="cible" typelien="CONCORDE">CODE PENAL - art. 334-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datedebut="2016-04-16" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000032405621" naturetexte="CODE" nortexte="" num="L133-6" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. L133-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datedebut="2000-06-22" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006524882" naturetexte="CODE" nortexte="" num="L362-5" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. L362-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datedebut="2002-01-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006525083" naturetexte="CODE" nortexte="" num="L462-6" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. L462-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069472" datedebut="1994-03-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006286920" naturetexte="CODE" nortexte="" num="L46" numtexte="" sens="cible" typelien="CITATION">Code de la consommation des boissons et des mesure - art. L46 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datedebut="2018-09-19" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037411327" naturetexte="CODE" nortexte="" num="R212-4" numtexte="" sens="cible" typelien="CITATION">Code de la route. - art. R212-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2000-06-22" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006688073" naturetexte="CODE" nortexte="" num="L3336-2" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L3336-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datedebut="2001-07-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006688484" naturetexte="CODE" nortexte="" num="L3813-40" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L3813-40 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datedebut="2019-03-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037950542" naturetexte="CODE" nortexte="" num="L160-14" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L160-14 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datedebut="2015-12-23" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000031699837" naturetexte="CODE" nortexte="" num="L322-3" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L322-3 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datedebut="2019-06-01" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037964559" naturetexte="CODE" nortexte="" num="R160-17" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R160-17 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datedebut="2013-03-31" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000027226138" naturetexte="CODE" nortexte="" num="R322-9" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R322-9 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2013-08-07" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000027813052" naturetexte="CODE" nortexte="" num="706-47" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 706-47 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2016-10-31" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000033328567" naturetexte="CODE" nortexte="" num="D147-31" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D147-31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datedebut="2014-02-21" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000028625140" naturetexte="CODE" nortexte="" num="D49-23" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D49-23 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datedebut="2018-08-24" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037330119" naturetexte="CODE" nortexte="" num="R3113-26" numtexte="" sens="cible" typelien="CITATION">Code des transports - art. R3113-26 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datedebut="2018-08-24" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000037330035" naturetexte="CODE" nortexte="" num="R3211-27" numtexte="" sens="cible" typelien="CITATION">Code des transports - art. R3211-27 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="1998-06-18" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418112" naturetexte="CODE" nortexte="" num="227-27-1" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 227-27-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2006-04-05" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418117" naturetexte="CODE" nortexte="" num="227-28-3" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 227-28-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2005-12-13" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006418124" naturetexte="CODE" nortexte="" num="227-31" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 227-31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datedebut="2012-03-29" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000025585814" naturetexte="CODE" nortexte="" num="227-33" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 227-33 (V)</LIEN>
+</LIENS>
+</ARTICLE>

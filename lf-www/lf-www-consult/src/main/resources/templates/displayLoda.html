@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+          <div class="head-code-page">
+
+            <h1 th:remove="${lodaText.title==null}?all" th:class="${lodaText.title!=null and #strings.length(lodaText.title)<200}?main-title:main-title-light" th:utext="${lodaText.title}">Code de la consommation</h1>
+            <p class="info-maj" th:remove="${lodaText.modifDate==null}?all"><span class="icon" aria-hidden="true"></span>Dernière mise à jour des données de ce texte : [[${lodaText.modifDate}]]</p>
+            <p class="subtitle" th:remove="${lodaText.nor==null}?all" th:utext= "'NOR : '+${lodaText.nor}">NOR : [[${lodaText.nor}]]</p>
+            <p class="subtitle word-break-all" th:remove="${lodaText.eli==null} ? all">ELI : [[${lodaText.eli}]]</p>
+            <p class="subtitle word-break-all" th:remove="${lodaText.alias==null} ? all">Alias : [[${lodaText.alias}]]</p>
+            <p class="info word-break-all" th:remove="${lodaText.jorfText==null} ? all"><a th:href="${lodaText.jorfUrl}" th:remove="${lodaText.jorfUrl==''} ? tag">[[${lodaText.jorfText}]]</a></p>
+        <th:block>
+        <ul class="links-init-version">
+            <li th:remove="${lodaText.urlInitVersion==null} ? all"><a
+              th:with="url = ${T(fr.gouv.lf.commons.core.util.LegifranceUrlUtil).addSearchParameterToUrl(lodaText.urlInitVersion,searchParameter)}"
+              th:href="|${url}|">Accéder à la version initiale</a></li>
+        </ul>
+      </th:block>
+
+      <div th:if="${lodaText.appellations!= null && !lodaText.appellations.isEmpty()}"
+        class="bloc-info">
+        <h3>Intitulé(s) non officiel(s)</h3>
+        <ul class="picto-list">
+          <li th:each="appellation:${lodaText.appellations}" th:utext="${appellation}" />
+        </ul>
+      </div>
+
+      <th:block th:if="${!#lists.isEmpty(lodaText.dossiersLegislatifs)}">
+        <ul th:replace="~{fragments/listeDossiersLegislatifs :: listeDossierLegi (${lodaText.dossiersLegislatifs}, 'consultation')}">
+        </ul>
+      </th:block>
+
+      <div class="small-search-block" role="search">
+          <fieldset>
+            <legend class="hidden-element" id="lodaSearchInfo">Recherche simple dans le code</legend>
+            <label for="small-search" class="hidden-element">[[#{loda.sommaire.recherche}]]</label>
+            <input id="small-search"
+              type="text" class="text-input"
+              th:placeholder="#{loda.sommaire.recherche}">
+
+            <p class="nbResult" role="status"></p>
+            <div class="form-radio" role="radiogroup">
+
+              <input name="search" class="form-radio-input" type="text" id="searchInSectionCode"/>
+            </div>
+            <input type="hidden" th:value="${lodaText.titleHash}" id="lodaTitleInput"/>
+            <button type="submit" class="form-submit search" id="recherche-sommaire">
+              <span aria-hidden="true" class="icon"></span> <span
+                class="hidden-element">Valider la recherche</span>
+            </button>
+            <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire"
+              id="reset-link-sommaire" href="javascript:void(0)">Réinitialiser</a>
+          </fieldset>
+        </div>
+
+      <th:block th:with="isNavigationDate= true">
+              <div class="loda" th:insert="~{fragments/chronolegi :: chrono}"></div>
+            </th:block>
+
+          </div>
+
+          <th:block th:if="${chronolegiObject!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+          <div class="vigor-title version" th:remove="${''.equals(jurisState)}?all">Version [[${jurisState}]]</div>
+
+          <div th:insert="~{fragments/overlay}" id="overlayContent"></div>
+
+          <div class="page-content">
+      <div class="see-abrogated">
+        <input type="checkbox" name="seeAbrogated" id="seeAbrogatedLodaConsult"
+               onclick="javascript:showHideAbrogatedLodaJorf($('#seeAbrogatedLodaConsult').is(':checked'), this.getAttribute('data-id'))"
+            th:title="#{code.seeabrogated}" th:data-id="${lodaText.cid}"/>
+        <label for="seeAbrogatedLodaConsult">[[#{code.seeabrogated}]]</label>
+      </div>
+
+      <div class="summary-box">
+        <a class="summary-link closed"
+          th:if="${lodaText.lstSubParts!=null && !lodaText.lstSubParts.isEmpty() && !lodaText.subPartsContainsOnlyArticle()}"
+          href="" id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          onkeypress="javascript:buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire');javascript:buildSummaryOnClick();return false;"
+          data-off="Naviguer dans le sommaire" data-on="Replier le sommaire"
+          isSummaryLoaded="0">
+          Naviguer dans le sommaire </a>
+
+        <div th:replace="~{fragments/sommaireLoda :: sommaire_loda_text(${lodaText})}"></div>
+      </div>
+      <div data-anchor="topAnchor"></div>
+
+            <div  class="summary-preface" th:remove="${lodaText.visa==null} ? all" th:utext="${lodaText.visa}"></div>
+            <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}">
+
+            <ul class="code-consommation-list summary-list summary-list-headers-tag js-list-expanded folding-element" data-on="Replier" data-off="Déplier" th:remove="${lodaText.lstSubParts == null or lodaText.lstSubParts.isEmpty()}?all" id="liste-sommaire">
+              <li th:replace="~{fragments/section :: listSections(${lodaText.lstSubParts}, ${lodaText.cid},'', ${searchParameter})}"></li>
+            </ul>
+            <div class="summary-annexe" th:remove="${lodaText.signers==null} ? all" th:utext="${lodaText.signers}"></div>
+      <div class="nota" th:remove="${lodaText.nota==null} ? all" th:utext="${lodaText.nota}"></div>
+        <th:block th:if="${lodaText.isComporteLiensSP()}">
+          <div class="tabs-secondary tabs-main" id="spTextButton">
+            <button class="js-tab-secondary tabs__link ajax-load-tab-liens-service-public tab-first-order" tabindex="0" th:id="'tip-tab-liens-sp-'+${lodaText.id}+'-button'" th:data-tip="'tip-tab-liens-sp-'+${lodaText.id}" th:data-textecid="${lodaText.cid}" th:data-context="text" aria-expanded="false" th:aria-describedby="${lodaText.id}" onclick="eulerianClick(this, 'InformationsPratiques')">
+              [[#{article.liens.service.public}]]
+            </button>
+            <div th:id="'tip-tab-liens-sp-'+${lodaText.id}" class="tabs-secondary-content" aria-hidden="true">
+              <div class="hidden-element js-first" tabindex="-1">[[#{article.liens.service.public}]]</div>
+              <div th:id="'tip-tab-liens-sp-'+${lodaText.id}+'-content'" class="loader"></div>
+            </div>
+          </div>
+        </th:block>
+      <div class="summary-annexe" th:remove="${lodaText.prepWork==null} ? all" th:utext="${lodaText.prepWork}"></div>
+          </div>
+        </div>
+
+  <!-- Marquage Eulerian -->
+  <script th:inline="javascript">
+    (function(){
+
+      //pagegroup
+      pageGroup = 'droit_national';
+
+      //Titre de la page
+      var pageName = cleanTitleForEulerian(document.title);
+
+      //page_category1
+      pageCategory1 = 'textes';
+
+      //page_category2
+      pageCategory2 = 'texte_integral';
+
+      //page_category3
+      pageCategory3 = '';
+
+      //pagelabel
+      pageLabel = [pageGroup, pageCategory1, pageCategory2, pageCategory3, pageName];
+
+      window.EA_datalayer = [];
+      // Informations de page :
+      window.EA_datalayer.push('pagegroup', pageGroup);
+      window.EA_datalayer.push('page_name', pageName);
+      window.EA_datalayer.push('page_category1', pageCategory1);
+      window.EA_datalayer.push('page_category2', pageCategory2);
+      window.EA_datalayer.push('pagelabel', pageLabel.join(","));
+
+      // Envoi des données :
+      window.EA_push(window.EA_datalayer);
+    })();
+
+    // Pour le chargement du sommaire d'un texte consolide a la demande.
+    var d = /*[[${textId}]]*/;
+
+    function buildSummaryOnClick(){
+      var data = {
+        textId : /*[[${cid}]]*/,
+        dateCode : /*[[${dateConsult}]]*/,
+        searchedString : /*[[${searchedString}]]*/,
+        summaryFund : /*[[${summaryFund}]]*/,
+        isCurrentDate: /*[[${isCurrentDate}]]*/
+      };
+      buildSummary(data);
+    }
+  </script>
+</body>
+</html>

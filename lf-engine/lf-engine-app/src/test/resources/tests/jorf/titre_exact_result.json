@@ -1,0 +1,45 @@
+{
+  "bool" : {
+    "should" : [ {
+        "bool" : {
+          "must" : [ {
+              "bool" : {
+                "must" : [ {
+                    "bool" : {
+                      "must" : [ {
+                          "bool" : {
+                            "should" : [ {
+                                "match_phrase" : {
+                                  "titreLong.search" : {
+                                    "query" : "ingénieur des ponts et chaussées",
+                                    "slop" : 0,
+                                    "zero_terms_query" : "NONE",
+                                    "boost" : 20.0
+                                  }
+                                }
+                              }
+                            ],
+                            "adjust_pure_negative" : true,
+                            "boost" : 1.0
+                          }
+                        }
+                      ],
+                      "adjust_pure_negative" : true,
+                      "boost" : 1.0
+                    }
+                  }
+                ],
+                "adjust_pure_negative" : true,
+                "boost" : 1.0
+              }
+            }
+          ],
+          "adjust_pure_negative" : true,
+          "boost" : 1.0
+        }
+      }
+    ],
+    "adjust_pure_negative" : true,
+    "boost" : 1.0
+  }
+}

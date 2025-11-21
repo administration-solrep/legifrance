@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026069785</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/06/97/LEGIARTI000026069785.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+<CID>LEGIARTI000006419321</CID>
+<NUM>17</NUM>
+<VERSION_ART>2.0</VERSION_ART>
+<ETAT>ABROGE</ETAT>
+<TECH_ORDRE numero="51">42949</TECH_ORDRE>
+<DATE_DEBUT>1889-06-28</DATE_DEBUT>
+<DATE_FIN>1927-08-15</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<ID_VERSION_PRECEDENTE>LEGIARTI000026069684</ID_VERSION_PRECEDENTE>
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070721" date_publi="2999-01-01" date_renseignee="T" date_signature="2999-01-01" mesure_nominative="F" ministere="" nature="CODE" nature_ordre="50" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code civil" debut="1803-03-15" etat_juridique="VIGUEUR" fin="2999-01-01" id_txt="LEGITEXT000006070721">Code civil</TITRE_TXT>
+<TM>
+<TITRE_TM cid="LEGISCTA000006089697" debut="1803-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089697">Livre Ier : Des personnes</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006117612" debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006117612">Titre Ier bis : De la nationalité française</TITRE_TM>
+<TM>
+<TITRE_TM cid="LEGISCTA000006136064" debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006136064">Chapitre Ier : Dispositions générales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+<CONTEXTE_VERSION>
+<TM>
+<TITRE_TM_CV>Livre Ier : Des personnes</TITRE_TM_CV>
+<TM>
+<TM/>
+</TM>
+</TM>
+</CONTEXTE_VERSION>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1803-03-15" etat="MODIFIE" fin="1889-06-28" id="LEGIARTI000026069684" num="17" ordre="" origine="LEGI" version="1.0"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1889-06-28" etat="ABROGE" fin="1927-08-15" id="LEGIARTI000026069785" num="17" ordre="" origine="LEGI" version="2.0"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1993-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006419321" num="17" ordre="" origine="LEGI" version="3.0"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Perdent la qualité de Français :</p>
+<p/>
+<p>1° Le Français naturalisé à l'étranger ou celui qui acquiert sur sa demande la nationalité étrangère par l'effet de la loi.</p>
+<p/>
+<p>S'il est encore soumis aux obligations du service militaire pour l'armée active, la naturalisation à l'étranger ne fera perdre la qualité de Français que si elle a été autorisée par le gouvernement français ;</p>
+<p/>
+<p>2° Le Français qui a décliné la nationalité française dans les cas prévus au paragraphe 4 de l'article 8 et aux articles 12 et 18 ;</p>
+<p/>
+<p>3° Le Français qui, ayant accepté des fonctions publiques conférées par un gouvernement étranger, les conserve nonobstant l'injonction du gouvernement français de les résigner dans un délai déterminé ;</p>
+<p/>
+<p>4° Le Français qui, sans autorisation du Gouvernement, prend du service militaire à l'étranger, sans préjudice des lois pénales contre le Français qui se soustrait aux obligations de la loi militaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000314389" datedebut="2999-01-01" datepublitexte="1889-06-28" datesignatexte="1889-06-26" id="JORFTEXT000000314389" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Loi du 26 juin 1889, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000312717" datedebut="2999-01-01" datepublitexte="1927-08-14" datesignatexte="1927-08-10" id="JORFTEXT000000312717" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Loi du 10 août 1927 article 13 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071189" datedebut="1973-01-10" datepublitexte="2999-01-01" datesignatexte="2999-01-01" id="LEGIARTI000006523975" naturetexte="CODE" nortexte="" num="1" numtexte="" sens="source" typelien="CONCORDANCE">Code de la nationalité française. - art. 1 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

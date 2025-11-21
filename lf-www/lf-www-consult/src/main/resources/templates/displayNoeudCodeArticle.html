@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{fragments/layout :: layout (~{::body},'code-consommation')}">
+<body th:remove="tag">
+  <div id="stickyPage">
+    <div th:replace="~{fragments/actionList::pageActions}"></div>
+  </div>
+
+  <div class="main-col">
+
+  <div class="head-code-page">
+
+        <div class="h1" th:classappend="${sommaireCode != null && #strings.length(sommaireCode.title)<200}?main-title:main-title-light" th:utext="${sommaireCode.title}">Code de la consommation</div>
+
+        <div class="small-search-block" role="search">
+        <fieldset>
+          <legend class="hidden-element" id="codeSearchInfo">Recherche simple dans le code</legend>
+          <label for="small-search-noeud" class="hidden-element">[[#{code.noeud.recherche}]]</label>
+          <input id="small-search-noeud"
+            type="text" class="text-input"
+            th:placeholder="#{code.noeud.recherche}">
+          <button type="submit" class="form-submit search" id="recherche-noeud">
+            <span aria-hidden="true" class="icon"></span> <span
+              class="hidden-element">Valider la recherche</span>
+          </button>
+          <p class="nbResult" role="status"></p>
+          <div class="form-radio" role="radiogroup">
+            <input name="search" class="form-radio-input" type="radio" id="searchInSectionCode" checked />
+            <label class="form-radio-label" for="searchInSectionCode">Rechercher dans cet article</label>
+
+            <input name="search" class="form-radio-input" type="radio" id="searchInAllCode"/>
+            <label class="form-radio-label" for="searchInAllCode">Rechercher dans tout le code</label>
+          </div>
+          <input type="hidden" th:value="${sommaireCode.titleHash}" id="codeTitleInput"/>
+          <a class="reset-link reset-link-search" role="button" title="Réinitialiser le contenu du champ de formulaire"
+            id="reset-link-noeud" href="javascript:void(0)">Réinitialiser</a>
+        </fieldset>
+      </div>
+
+            <div class="loda">
+              <th:block th:with="isNavigationDate = true">
+                <div th:replace="~{fragments/chronolegi :: chrono}"></div>
+              </th:block>
+            </div>
+          </div>
+
+          <h2 class="vigor-title" th:if="${!''.equals(jurisState)}">Version [[${jurisState}]]</h2>
+          <h2 class="vigor-title" th:if="${notFindContent}">[[#{no.content.find}]]</h2>
+
+          <th:block th:if="${chronolegiObject!=null}">
+            <div id="stickyScrollDefault"></div>
+        </th:block>
+
+          <div class="page-content folding-element">
+
+      <div class="summary-box">
+        <a class="summary-link closed"
+          th:if="${!notFindContent && sommaireCode.lstSubParts!=null && !sommaireCode.lstSubParts.isEmpty() && isSommaireCorrect}"
+          href=""
+          id="navigationSommaire"
+          role="button"
+          aria-expanded="false"
+          aria-pressed = "true"
+          tabindex="0"
+          data-off="Naviguer dans le sommaire du code"
+          data-on="Replier le sommaire du code"
+          onkeypress="javascript:buildSummaryOnClick();return false;"
+          onclick="eulerianClick(this,'NaviguerDansLeSommaire'); javascript:buildSummaryOnClick();return false;"
+          th:isSummaryLoaded="0">
+          Naviguer dans le sommaire du code
+        </a>
+
+        <div th:replace="~{fragments/sommaireCode :: sommaire_code(${sommaireCode}, ${dateConsult}, ${isCurrentDate}, ${isSommaireCorrect})}"></div>
+            </div>
+
+            <input type="hidden" id="dateConsultation" th:value="${#dates.format(dateConsult,'yyyy-MM-dd')}"/>
+
+            <div th:replace="~{fragments/article :: displayArticle(${article}, ${sommaireCode.cid}, '-1', false, ${searchParameter})}"></div>
+
+
+          </div>
+        </div>
+
+  <script th:inline="javascript">
+    /*<![CDATA[*/
+    // Pour le chargement du sommaire d'un code a la demande.
+    function buildSummaryOnClick(){
+      var data = {
+        textId : /*[[${textId}]]*/,
+        dateCode : /*[[${dateCode}]]*/,
+        summaryFund : /*[[${summaryFund}]]*/,
+        isCurrentDate: /*[[${isCurrentDate}]]*/
+      };
+      buildSummary(data);
+    }
+    /*]]>*/
+  </script>
+</body>
+</html>
